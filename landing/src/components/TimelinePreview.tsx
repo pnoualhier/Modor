@@ -108,7 +108,7 @@ export const TimelinePreview: React.FC = () => {
               {/* Direct action link */}
               <div className="pt-2">
                 <a
-                  href={METRICS.appUrl}
+                  href={`${METRICS.appUrl}#timeline`}
                   className="inline-flex items-center gap-2 text-sm font-semibold text-[#9A3412] hover:text-[#7C2D12] group"
                 >
                   <Compass className="w-4 h-4" />

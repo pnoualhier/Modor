@@ -29,98 +29,109 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 - **Statut juridique** : Domaine Public Gallica / Licence Ouverte État français.
 
 ### 2.3. Musée des Arts Décoratifs de Paris (MAD)
-- **Identifiant interne** : `SRC_MAD`
+- **Identifiant interne** : `SRC_MAD_PARIS`
 - **Fonds consulté** : Centre de documentation des arts textiles, fonds de patrons historiques, collections de dentelles de Sedan et d'Alençon, soieries lyonnaises.
-- **Rôle documentaire** : Validation des techniques textiles, armures de tissage (lampas, brocarts, failles), chimie tinctoriale et réglementation corporative (ordonnances somptuaires).
+- **Rôle documentaire** : Validation des techniques textiles, armures de tissage (lampas, brocarts, failles), chimie tinctoriale et réglementation corporative.
 
 ### 2.4. The Metropolitan Museum of Art — The Costume Institute (New York)
-- **Identifiant interne** : `SRC_MET`
-- **Fonds consulté** : Archives numériques en haute définition du Costume Institute sous licence **CC0 (Creative Commons Zero)**.
-- **Pièces documentées** : Robes d'époque Directoire et Premier Empire en mousseline fine de coton indien, mantilles de cour, ensembles Haute Couture du XXe siècle.
+- **Identifiant interne** : `SRC_MET_COSTUME`
+- **Fonds consulté** : Archives numériques en haute définition du Costume Institute sous licence **CC0 (Open Access)**.
+- **Pièces documentées** : Robes à la française, robes volantes, spencers, pélisses, ensembles Empire et silhouettes des XIXe–XXe siècles.
 - **Accès** : Met Open Access Collection.
+
+### 2.5. Fondation Azzedine Alaïa & FHCM
+- **Identifiants internes** : `SRC_FONDATION_ALAIA`, `SRC_FHCM`
+- **Fonds consultés** : Collections et archives d'Azzedine Alaïa (Vionnet, Balenciaga, Grès) et registres officiels de la Fédération de la Haute Couture et de la Mode.
 
 ---
 
 ## 3. Bibliographie Fondamentale & Ouvrages d'Autorité
 
-### 3.1. Emmanuel Bocher (1835–1919)
+### 3.1. Auguste Racinet — *Le Costume historique* (1876–1888)
+- **Identifiant interne** : `SRC_RACINET`
+- **Ouvrage** : *Le Costume historique* (6 volumes, 500 planches), Librairie Firmin-Didot et Cie, Paris.
+- **Apport critique** : Panorama illustré de référence pour l'évolution comparée des coupes et parures européennes.
+
+### 3.2. Jules Quicherat — *Histoire du costume en France* (1875)
+- **Identifiant interne** : `SRC_QUICHERAT`
+- **Ouvrage** : *Histoire du costume en France depuis les temps les plus reculés jusqu'à la fin du XVIIIe siècle*, Hachette, Paris.
+- **Apport critique** : Synthèse historiographique fondamentale sur les ordonnances, matériaux et coupes de la Renaissance au XVIIIe siècle.
+
+### 3.3. Emmanuel Bocher — *Manuel des travaux à l'aiguille* (1911–1919)
 - **Identifiant interne** : `SRC_BOCHER`
-- **Ouvrage** : *Manuel des travaux d'aiguille et histoire du costume civil en France*.
-- **Édition** : Paris, 1911–1919.
-- **Apport critique** : Traité technique fondamental sur la découpe des corps baleinés, l'emplacement exact des coulisses de baleine et l'évolution des buscs.
+- **Ouvrage** : *Manuel des travaux à l'aiguille* (5 volumes), Librairie Édouard Rahir, Paris.
+- **Apport critique** : Études techniques sur les arts de l'aiguille, dentelles, filets brodés et passementeries.
 
-### 3.2. Maurice Leloir (1853–1940)
+### 3.4. Maurice Leloir — *Dictionnaire du costume* (1951)
 - **Identifiant interne** : `SRC_LELOIR`
-- **Ouvrage** : *Dictionnaire du Costume et de ses accessoires, des armes et des ouvroirs*.
-- **Édition** : Librairie Gründ, Paris, 1951 (posthume, Société de l'Histoire du Costume).
-- **Apport critique** : Définitions canoniques des termes spécialisés (*fraise*, *vertugadin*, *vertugale*, *panier à coudes*, *tournure*, *manche gigot*, *caraco*, *polonaise*).
+- **Ouvrage** : *Dictionnaire du costume et de ses accessoires, des armes et des étoffes des origines à nos jours*, Société de l'Histoire du Costume / Librairie Gründ, Paris (achevé par André Dupuis).
+- **Apport critique** : Définitions canoniques des termes techniques (*fraise*, *vertugadin*, *panier à coudes*, *tournure*, *manche gigot*, *casaquin*).
 
-### 3.3. Catherine Pauper & Denis Bruna
-- **Identifiant interne** : `SRC_PAUPER`
-- **Ouvrage** : *Histoire des modes et du vêtement : du Moyen Âge au XXIe siècle*.
-- **Édition** : Éditions Textuel / Les Arts Décoratifs, Paris, 2018.
-- **Apport critique** : Synthèse moderne intégrant l'histoire matérielle, les contraintes sociologiques du corps féminin, l'histoire de la lingerie et les mouvements d'émancipation corporelle.
+### 3.5. Denis Bruna & Chloé Demey (dir.) — *Histoire des modes et du vêtement* (2018)
+- **Identifiant interne** : `SRC_BRUNA_DEMEY`
+- **Ouvrage** : *Histoire des modes et du vêtement : du Moyen Âge au XXIe siècle*, Éditions Textuel / Les Arts Décoratifs, Paris.
+- **Apport critique** : Synthèse historique moderne intégrant histoire matérielle, contraintes sociologiques et évolutions contemporaines.
+
+### 3.6. Denis Bruna (dir.) — *La mécanique des dessous* (2013) & Valerie Steele — *The Corset* (2001)
+- **Identifiants internes** : `SRC_BRUNA_DESSOUS`, `SRC_STEELE`
+- **Apport critique** : Ouvrages de référence sur l'architecture interne du costume féminin (corps à baleines, crinolines cages, tournures, corsets).
 
 ---
 
-## 4. Répertoire des 67 Planches Documentaires Locales & Portraits des Créateurs
+## 4. Répertoire des 89 Ressources Visuelles Locales
 
-Chaque planche stockée dans `/public/images/historical/` dispose d'un cartouche de référence museum-grade :
+Le corpus embarqué dans `/public/images/historical/` totalise **89 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+- **22 planches d'époques** (`src/data/periods.ts`) ;
+- **37 ressources de vêtements & structures** (`src/data/garments.ts`, soit **34** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
+- **30 portraits et œuvres de créateurs** (`src/data/designers.ts`). Cinq créateurs contemporains ou soumis à droits réservés (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*) utilisent le repli typographique monogrammé (`images: []`).
 
-### 4.1. Portraits des 23 Grands Créateurs de Mode
+### 4.1. Échantillon des Portraits & Pièces de Créateurs (30 ressources)
 
-| Créateur / Créatrice | Fichier Local | Institution de Référence | Statut Juridique |
+| Créateur / Créatrice | Fichier Local | Institution / Source de Référence | Licence |
 | :--- | :--- | :--- | :--- |
-| **Rose Bertin** (1747–1813) | `rose_bertin_portrait.jpg` | Bibliothèque nationale de France (Gallica) | Domaine Public |
-| **Louis Hippolyte Leroy** (1763–1829) | `louis_hippolyte_leroy_portrait.jpg` | BnF Gallica / Musée Carnavalet | Domaine Public |
-| **Charles Frederick Worth** (1825–1895) | `charles_frederick_worth.jpg` | BnF / Atelier Nadar | Domaine Public |
-| **Jeanne Paquin** (1869–1936) | `jeanne_paquin_portrait.jpg` | Palais Galliera / BnF | Domaine Public |
-| **Paul Poiret** (1879–1944) | `paul_poiret_portrait.jpg` | Palais Galliera / BnF | Domaine Public |
-| **Madeleine Vionnet** (1876–1975) | `madeleine_vionnet_portrait.jpg` | Musée des Arts Décoratifs de Paris / Galliera | Domaine Public |
-| **Coco Chanel** (1883–1971) | `coco_chanel_portrait.jpg` | Palais Galliera / Archives Publiques de la Mode | Domaine Public / CC0 |
-| **Jean Patou** (1887–1936) | `jean_patou_portrait.jpg` | Palais Galliera / BnF | Domaine Public |
-| **Elsa Schiaparelli** (1890–1973) | `schiaparelli_portrait.jpg` | Musée des Arts Décoratifs de Paris / Galliera | Domaine Public |
-| **Christian Dior** (1905–1957) | `christian_dior_portrait.jpg` | Palais Galliera / Archives Publiques de la Mode | Domaine Public / CC0 |
-| **Pierre Balmain** (1914–1982) | `pierre_balmain_portrait.jpg` | Palais Galliera / Archives Balmain | Domaine Public |
-| **André Courrèges** (1923–2016) | `andre_courreges_portrait.jpg` | Palais Galliera / Archives Courrèges | Domaine Public |
-| **Hubert de Givenchy** (1927–2018) | `hubert_givenchy_portrait.jpg` | Palais Galliera / Archives Givenchy | Domaine Public / CC0 |
-| **Sonia Rykiel** (1930–2016) | `sonia_rykiel_portrait.jpg` | Palais Galliera / BnF | Domaine Public |
-| **Karl Lagerfeld** (1933–2019) | `karl_lagerfeld_portrait.jpg` | Palais Galliera / Archives Chanel | Domaine Public / CC0 |
-| **Yves Saint Laurent** (1936–2008) | `yves_saint_laurent_portrait.jpg` | Musée Yves Saint Laurent Paris / Galliera | Domaine Public / CC0 |
-| **Kenzo Takada** (1939–2020) | `kenzo_takada_portrait.jpg` | Palais Galliera / Musée des Arts Décoratifs | Domaine Public / CC0 |
-| **Claude Montana** (1947–2024) | `claude_montana_portrait.jpg` | Palais Galliera / Archives de Mode | Domaine Public |
-| **Thierry Mugler** (1948–2022) | `thierry_mugler_portrait.jpg` | Palais Galliera / Archives Thierry Mugler | Domaine Public / CC0 |
-| **Jean Paul Gaultier** (né en 1952) | `jean_paul_gaultier_portrait.jpg` | Palais Galliera / Archives Jean Paul Gaultier | Domaine Public / CC0 |
-| **Martin Margiela** (né en 1957) | `martin_margiela_portrait.jpg` | Palais Galliera / Archives Martin Margiela | Domaine Public / CC0 |
-| **Simon Porte Jacquemus** (né en 1990) | `simon_jacquemus_portrait.jpg` | Maison Jacquemus / Archives de Mode | Domaine Public / CC0 |
-| **Marine Serre** (née en 1991) | `marine_serre_portrait.jpg` | Maison Marine Serre / Archives Contemporaines | Domaine Public / CC0 |
+| **Rose Bertin** (1747–1813) | `rose_bertin_portrait.jpg` | Bibliothèque nationale de France (Gallica) / Wikimedia Commons | Domaine Public |
+| **Louis Hippolyte Leroy** (1763–1829) | `louis_hippolyte_leroy_portrait.jpg` | Musée Carnavalet / Wikimedia Commons | Domaine Public |
+| **Charles Frederick Worth** (1825–1895) | `charles_frederick_worth.jpg` | BnF Gallica / Nadar / Wikimedia Commons | Domaine Public |
+| **Jeanne Lanvin** (1867–1946) | `jeanne_lanvin_portrait.jpg` | MAD Paris / Wikimedia Commons | Domaine Public |
+| **Jeanne Paquin** (1869–1936) | `jeanne_paquin_portrait.jpg` | Collections patrimoniales / Wikimedia Commons | Domaine Public |
+| **Madeleine Vionnet** (1876–1975) | `madeleine_vionnet_portrait.jpg` | Collections patrimoniales / Wikimedia Commons | CC BY-SA 4.0 |
+| **Paul Poiret** (1879–1944) | `paul_poiret_portrait.jpg` | Library of Congress / Wikimedia Commons | Domaine Public |
+| **Coco Chanel** (1883–1971) | `coco_chanel_portrait.jpg` | UCLA Library / Wikimedia Commons | CC BY 4.0 |
+| **Cristóbal Balenciaga** (1895–1972) | `cristobal_balenciaga_creation.jpg` | Cristóbal Balenciaga Museoa (Getaria) | CC BY 3.0 |
+| **Madame Grès** (1903–1993) | `madame_gres_creation.jpg` | Palais Galliera, Paris Musées | CC BY 2.0 |
+| **Christian Dior** (1905–1957) | `christian_dior_portrait.jpg` | Archives photographiques / Wikimedia Commons | Domaine Public |
+| **Azzedine Alaïa** (1935–2017) | `azzedine_alaia_portrait.jpg` | Fondation Azzedine Alaïa / Wikimedia Commons | Domaine Public |
+| **Yves Saint Laurent** (1936–2008) | `yves_saint_laurent_portrait.jpg` | Archives photographiques / Wikimedia Commons | Domaine Public |
+| **Issey Miyake** (1938–2022) | `issey_miyake_portrait.jpg` | The National Art Center Tokyo / Wikimedia Commons | CC BY-SA 4.0 |
+| **Jean Paul Gaultier** (né en 1952) | `jean_paul_gaultier_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
+| *(et 15 autres portraits documentés)* | `src/data/designers.ts` | Institutions patrimoniales & Wikimedia Commons | Liste blanche validée |
 
-### 4.2. Échantillon des 44 Planches de Vêtements & Silhouettes Historiques
+### 4.2. Échantillon des Ressources de Vêtements & Structures (37 ressources)
 
-| Référence Fichier | Sujet Documenté | Type | Provenance / Droit |
+| Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
-| `fraise_renaissance.jpg` | Fraise tuyautée à godrons | Patrimoine | BnF Estampes / Domaine Public |
-| `vertugadin_schema.svg` | Structure du vertugadin en tambour | Schéma | Modor / Données Bocher & Leloir |
-| `corps_baleine_mad.jpg` | Corps à baleines en coutil armé | Patrimoine | MAD Paris / Domaine Public |
-| `robe_francaise_detail.jpg` | Robe à la française à plis Watteau | Patrimoine | Met Open Access / CC0 |
-| `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Relevé Galliera |
-| `robe_empire_met.jpg` | Robe Empire en mousseline brodée | Patrimoine | Met Open Access / CC0 |
-| `manche_gigot_detail.jpg` | Manche gigot et épaulette | Patrimoine | Gazette des Dames / Domaine Public |
-| `crinoline_cage_archive.jpg` | Crinoline cage métallique Thomson | Patrimoine | Galliera / Domaine Public |
-| `tournure_schema.svg` | Tournure à ressorts en acier | Schéma | Modor / Brevets 1880 |
-| `corset_1890_galliera.jpg` | Corset en sablier et buscs | Patrimoine | Galliera / Domaine Public |
-| `dior_bar_archive.jpg` | Ensemble Tailleur Bar 1947 | Patrimoine | Dior Heritage / Documentation |
-| `ysl_smoking_1966.jpg` | Le Smoking féminin Saint Laurent | Patrimoine | YSL Archives / Documentation |
-| `courreges_minijupe_1965.jpg` | Mini-jupe trapèze et bottes | Patrimoine | Courrèges / Documentation |
-| `montana_power_suit_1984.jpg` | Tailleur architecturé à épaulettes | Patrimoine | Montana Archives / Documentation |
-| *(et 30 autres pièces)* | ... | ... | ... |
+| `vertugadin_wiki.jpg` | Vertugadin (portrait XVIe s.) | Patrimoine | Royal Collection / Domaine Public |
+| `vertugadin_schema.svg` | Schéma mécanique du vertugadin | Schéma | Modor / Schéma Pédagogique Original |
+| `fraise_renaissance.jpg` | Fraise tuyautée à godrons | Patrimoine | Musée du Louvre / Domaine Public |
+| `corps_baleine_mad.jpg` | Corps à baleines en coutil armé | Patrimoine | Musée Carnavalet / Paris Musées / CC0 |
+| `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
+| `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |
+| `crinoline_cage_archive.jpg` | Crinoline cage d'acier flexible | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `tournure_schema.svg` | Tournure à ressorts en acier | Schéma | Modor / Schéma Pédagogique Original |
+| `corset_1890_galliera.jpg` | Corset de la fin du XIXe siècle | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `dior_bar_archive.jpg` | Robe rose Christian Dior (1948) | Patrimoine | Philadelphia Museum of Art / CC BY-SA 2.0 |
+| `ysl_smoking_1966.jpg` | Le Smoking Saint Laurent | Patrimoine | de Young Museum / CC BY 2.0 |
+| `courreges_minijupe_1965.jpg` | Ensemble Courrèges des années 1960 | Patrimoine | RISD Museum / CC0 |
+| `montana_power_suit_1984.jpg` | Tailleur-pantalon structuré (1980) | Patrimoine | RISD Museum / CC0 |
 
 ---
 
 ## 5. Protocole d'Enrichissement de la Collection
 
 Pour ajouter de nouvelles pièces iconographiques ou de nouvelles sources documentaires :
-1. **Validation de la source** : L'œuvre doit impérativement provenir d'une institution reconnue (musée, bibliothèque nationale, fondation d'utilité publique).
-2. **Attribution formelle** : Fournir l'intitulé exact, la date, l'institution de conservation et le numéro d'inventaire si disponible.
-3. **Format d'encodage local** : Enregistrer le fichier dans `/public/images/historical/` (formats autorisés : `.svg` vectoriel, `.webp`, `.jpg` optimisé). Ne jamais utiliser d'URL distante non mise en cache pour garantir l'autonomie PWA 100% hors-ligne.
-4. **Mise à jour du validateur** : Exécuter `npm test` pour s'assurer qu'aucun identifiant orphelin ni bris de contrainte d'intégrité n'est introduit.
+1. **Validation de la source** : L'œuvre doit provenir d'une institution ou archive ouverte vérifiable et disposer d'un `sourceUrl` précis (jamais une racine générique).
+2. **Métadonnées obligatoires** : Fournir `id`, `title`, `author`, `year`, `institution`, `license` (dans `VALID_IMAGE_LICENSES`), `sourceUrl` et `caption`.
+3. **Encodage local et déduplication** : Enregistrer le fichier dans `/public/images/historical/` sans doublon SHA-256 pour garantir l'autonomie PWA hors-ligne.
+4. **Validation automatisée** : Exécuter `npm test -- --run` et `npm run check:links` pour vérifier l'intégrité référentielle, les licences et les URLs sources.
+

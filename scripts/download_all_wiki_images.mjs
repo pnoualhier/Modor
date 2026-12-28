@@ -4,212 +4,380 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
+// Manifeste synchronisé des 86 ressources photographiques patrimoniales (Wikimedia Commons)
+// Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
+// sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
-  // Designers
+  // === PÉRIODES HISTORIQUES (22 planches) ===
   {
-    filename: 'rose_bertin_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/4/43/Rose_Bertin_Trinquesse.png'
+    filename: 'marguerite_valois.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Reine_Marguerite_de_Valois.jpg'
   },
   {
-    filename: 'charles_frederick_worth.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/7/79/Charles_Fr%C3%A9d%C3%A9ric_Worth.jpg'
+    filename: 'baroque_fontange.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Madame_de_Montespan_Pierre_Mignard_Studio.JPG'
   },
   {
-    filename: 'jeanne_paquin_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/9/99/Madame_Paquin%2C_c.1915.png'
+    filename: 'robe_francaise_met.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Madame_de_Pompadour.jpg'
   },
   {
-    filename: 'paul_poiret_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/a/a6/Paulpoiret.jpg'
+    filename: 'madame_recamier.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Madame_R%C3%A9camier_painted_by_Jacques-Louis_David_in_1800.jpg'
   },
   {
-    filename: 'coco_chanel_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/2/22/Coco_Chanel_in_Los_Angeles%2C_1931_%28cropped%29.jpg'
+    filename: 'imperatrice_josephine.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Baron_Fran%C3%A7ois_G%C3%A9rard_-_Jos%C3%A9phine_in_coronation_costume_-_Google_Art_Project.jpg'
   },
   {
-    filename: 'madeleine_vionnet_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/6/6e/DUNAND_Jules_John_-_MADELEINE_VIONNET.jpg'
+    filename: 'romantisme_gigot.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Hersent_-_Marie-Am%C3%A9lie_de_Bourbon,_princesse_des_Deux-Siciles,_reine_des_Fran%C3%A7ais.jpg'
   },
   {
-    filename: 'schiaparelli_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/9/97/%22Portrait_d%27Elsa_Schiaparelli%22_de_J._Dunand_%28mus%C3%A9e_des_arts_d%C3%A9coratifs%2C_Paris%29.jpg'
+    filename: 'imperatrice_eugenie_winterhalter.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Winterhalter_Franz_Xavier_The_Empress_Eugenie_Surrounded_by_her_Ladies_in_Waiting.jpg'
   },
   {
-    filename: 'christian_dior_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/8/83/Christian_Dior_1954.jpg'
+    filename: 'robe_tournure_worth.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ensemble_MET_26.371b-d_threequarter_front_CP4.jpg'
   },
   {
-    filename: 'pierre_balmain_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/9/93/Pierre_Balmain_and_Ruth_Ford%2C_photographed_by_Carl_Van_Vechten%2C_November_9%2C_1947.jpg'
+    filename: 'paquin_1895.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ball_gown_MET_147327.jpeg'
   },
   {
-    filename: 'hubert_givenchy_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/e/e1/Hubert_de_Givenchy_in_Beverly_Hills%2C_1978.jpg'
+    filename: 'doucet_1905.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Evening_dress_MET_59.129.7a-b_CP2.jpg'
   },
   {
-    filename: 'yves_saint_laurent_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Yves_Saint-Laurent_at_his_old_studio_of_the_same_name%2C_1961_%28cropped%29.jpg'
+    filename: 'gazette_bonton_1913.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gazette_du_Bon_Ton_fashion_plate_1914.jpg'
   },
   {
-    filename: 'andre_courreges_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/8/82/Andr%C3%A9_Courr%C3%A8ges.jpg'
+    filename: 'chanel_1926.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Designs_by_Chanel_and_Myrbor_-_Harper%27s_Bazar_1925-09.jpg'
   },
   {
-    filename: 'thierry_mugler_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/8/83/Manfred_Thierry_Mugler.jpg'
+    filename: 'vionnet_1935.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Madeleine_Vionnet_evening_gown_in_ombr%C3%A9_silk_chiffon_crepe,_c1932_01.jpg'
   },
   {
-    filename: 'claude_montana_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/e/ea/Montana_lynx_fur_jacket%2C_Slupinski_D%C3%BCsseldorf_2011_%281%29.jpg'
+    filename: 'dior_new_look_1947.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Dior_(Moscow_exhibition,_2011)_26.jpg'
   },
   {
-    filename: 'jean_paul_gaultier_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/4/41/Jean_Paul_Gaultier_im_Schwuz_am_17-Mar-2015_arte_2.jpg'
+    filename: 'givenchy_1954.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Givenchy_dress_from_spring-summer_collection_of_1953.jpg'
   },
   {
-    filename: 'karl_lagerfeld_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Karl_Lagerfeld_2014.jpg'
+    filename: 'ysl_mondrian_1965.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mondriaanmode_door_Yves_Saint_Laurent_(1966).jpg'
   },
   {
-    filename: 'simon_jacquemus_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/5/51/Simon_Porte_Jacquemus%2C_2015_at_the_Paris_Fashion_Week_Spring.jpg'
+    filename: 'ysl_saharienne_1970.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/1968-1970_Yves_Saint_Laurent_designs;_(Mus%C3%A9e_national_d%27art_moderne,_Paris).jpg'
   },
   {
-    filename: 'louis_hippolyte_leroy_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/d/de/En_t%C3%AAte_Leroy_1807.jpg'
+    filename: 'gaultier_corset_1984.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gaultier_Cone_bra.jpg'
   },
   {
-    filename: 'jean_patou_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/2/21/Jean_Patou.jpg'
+    filename: 'margiela_1996.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/1997_Maison_Martin_Margiela_white_dress_and_red_coat,_Winter_1997-98_collection_2.jpg'
   },
   {
-    filename: 'sonia_rykiel_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/a/a1/Sonia_Rykiel_.jpg'
+    filename: 'dior_galliano_2003.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/1998_pink_ensemble_by_John_Galliano_for_Dior.jpg'
   },
   {
-    filename: 'kenzo_takada_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/c/c6/Kenzo_Takada_cropped_2_Kenzo_Takada_20170310.jpg'
+    filename: 'jacquemus_2019.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Exploring_at_Paris_Fashion_Week_AW17_(Unsplash).jpg'
   },
   {
-    filename: 'martin_margiela_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/f/f4/1997_Maison_Martin_Margiela_white_dress_and_red_coat%2C_Winter_1997-98_collection_2.jpg'
-  },
-  {
-    filename: 'marine_serre_portrait.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/5/5d/Marine_Serre_-_Awakened_Icon_-_Amor_Fati_SS_2021.jpg'
+    filename: 'marine_serre_2023.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Marine_Serre_-_Awakened_Icon_-_Amor_Fati_SS_2021.jpg'
   },
 
-  // Garments (22 garments)
+  // === VÊTEMENTS & STRUCTURES (34 planches) ===
   {
     filename: 'vertugadin_wiki.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/6/66/Anne_of_Denmark_Gheeraerts.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Anne_of_Denmark_Gheeraerts.jpg'
   },
   {
     filename: 'fraise_renaissance.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/4/4a/Guise.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois_Clouet_-_Elisabeth_of_Austria_(ca._1571)_-_Google_Art_Project.jpg'
   },
   {
     filename: 'corps_baleine_mad.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/Corps_d%27habit_de_cour%2C_1920.1.1870%281%29.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corps_d%27habit_de_cour,_1920.1.1870(1).jpg'
   },
   {
     filename: 'robe_francaise_detail.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/6/6c/Robe_%C3%A0_la_Fran%C3%A7aise_MET_DT4364.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Robe_%C3%A0_la_Fran%C3%A7aise_MET_DT4364.jpg'
   },
   {
     filename: 'robe_anglaise_galliera.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/c/c4/Robe_%C3%A0_l%27Anglaise.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Robe_%C3%A0_l%27Anglaise.jpg'
   },
   {
     filename: 'panier_wiki.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Woman%27s_Corset_LACMA_M.2007.211.353.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Panniers_1.jpg'
   },
   {
     filename: 'robe_empire_met.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/7/7d/Merry-Joseph_Blondel_-_Felicite-Louise-Julie-Constance_de_Durfort.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Merry-Joseph_Blondel_-_Felicite-Louise-Julie-Constance_de_Durfort.jpg'
   },
   {
     filename: 'manche_gigot_detail.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/2/28/Ferdinand_Georg_Waldm%C3%BCller_-_Der_Notar_Dr._Josef_August_Eltz_mit_seiner_Gattin_Caroline%2C_geb._Schaumburg%2C_und_den_acht_Kindern_in_Ischl_-_2567_-_%C3%96sterreichische_Galerie_Belvedere.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_Georg_Waldm%C3%BCller_-_Der_Notar_Dr._Josef_August_Eltz_mit_seiner_Gattin_Caroline,_geb._Schaumburg,_und_den_acht_Kindern_in_Ischl_-_2567_-_%C3%96sterreichische_Galerie_Belvedere.jpg'
   },
   {
     filename: 'crinoline_cage_archive.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/e/e7/Cage_crinoline_MET_1976.208.9_S.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cage_crinoline_MET_1976.208.9_S.jpg'
   },
   {
     filename: 'tournure_wiki.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/a/a2/Bustle_c._1885.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bustle_c._1885.jpg'
   },
   {
     filename: 'corset_1890_galliera.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/f/f1/Corset_MET_DT200606.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corset_MET_DT200606.jpg'
   },
   {
     filename: 'jupon_dentelle.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/f/f8/Petticoat_MET_50.10.17_CP4.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Petticoat_MET_50.10.17_CP4.jpg'
   },
   {
     filename: 'robe_belle_epoque_detail.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/c/c5/Harrods_1909.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ball_gown_MET_67.110.182a-b_threequarter_front_CP4.jpg'
   },
   {
     filename: 'robe_garconne_1925.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/8/82/Louise_Brooks_ggbain_32453u_crop.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Louise_Brooks_ggbain_32453u_crop.jpg'
   },
   {
     filename: 'robe_charleston_perles.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/d/d3/Halflange_mouwloze_avondjapon_van_goudkant_en_lam%C3%A9_in_de_rok_uitlopend_tot_een_koperrode_kleur%2C_met_een_verlaagde_taille%2C_objectnr_20846%281%29.JPG'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Halflange_mouwloze_avondjapon_van_goudkant_en_lam%C3%A9_in_de_rok_uitlopend_tot_een_koperrode_kleur,_met_een_verlaagde_taille,_objectnr_20846(1).JPG'
   },
   {
     filename: 'robe_biais_vionnet.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/6/6e/DUNAND_Jules_John_-_MADELEINE_VIONNET.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vionnet_evening_gown,_embroidered_silk_net,_1931.jpg'
   },
   {
     filename: 'dior_bar_archive.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/8/83/Christian_Dior_1954.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pink_silk_dress_by_Christian_Dior,_Paris,_Spring_1948.jpg'
   },
   {
     filename: 'tailleur_chanel_1954.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/b/b2/Bundesarchiv_Bild_183-59393-0002%2C_Zur_Vorbereitung_der_Wahlen%2C_Kleiner_Betrieb_mit_gro%C3%9Fen_Zielen..jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Suit_by_Coco_Chanel,_c._1955,_wool,_silk_-_Mus%C3%A9e_de_la_mode_-_Montreal,_Canada_-_DSC07028.jpg'
   },
   {
     filename: 'ysl_smoking_1966.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/1/18/Yves_St_Laurent_le_smoking_at_deYoung_Museum_San_Francisco.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Yves_St_Laurent_le_smoking_at_deYoung_Museum_San_Francisco.jpg'
   },
   {
     filename: 'courreges_minijupe_1965.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/8/88/Woman_in_miniskirt_with_big_purple_bag.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9_Courr%C3%A8ges_dress_and_coat,_c.1966.jpg'
   },
   {
     filename: 'flare_pants_70s.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/6/64/TeenIn11968a.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Spijkerbroek_van_blauw_katoenen_denim_met_wijd_uitlopende_pijpen,_%E2%80%9CWrangler%E2%80%9D,_objectnr_25676.JPG'
   },
   {
     filename: 'montana_power_suit_1984.jpg',
-    url: 'https://upload.wikimedia.org/wikipedia/commons/3/3d/Margaret_Thatcher_stock_portrait_%28cropped%29.jpg'
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/1980_Yves_Saint_Laurent_RIve_Gauche_black_satin_pantsuit,_gold_guipure_lace_trim_02.jpg'
+  },
+  {
+    filename: 'robe_volante_met.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Robe_Volante_MET_DP230975.jpg'
+  },
+  {
+    filename: 'casaquin_xviii_risd.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/French_Casaquin_-_RISD_Museum.jpg'
+  },
+  {
+    filename: 'chemise_a_la_reine_vigee.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/MA-Lebrun.jpg'
+  },
+  {
+    filename: 'redingote_feminine_1790.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Woman%27s_Coat_(redingote)_LACMA_M.57.24.9.jpg'
+  },
+  {
+    filename: 'spencer_empire_met.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Spencer_MET_1983.84_F.jpg'
+  },
+  {
+    filename: 'tea_gown_1900_met.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tea_gown_MET_CI44.122dig.jpg'
+  },
+  {
+    filename: 'pelisse_empire_met.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pelisse_MET_2002.249_F.jpg'
+  },
+  {
+    filename: 'costume_cycliste_1895.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Courses_et_bicyclettes,_Luchon,_TRU_C_35_-_Fonds_Trutat.jpg'
+  },
+  {
+    filename: 'jupe_culotte_1911_auteuil.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Auteuil,_19-2-11,_les_jupes-culottes_(nouvelle_mode_pour_les_femmes)_-_btv1b53111301q.jpg'
+  },
+  {
+    filename: 'robe_fourreau_1955.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cocktail_dress_MET_1979.424.4_F.jpg'
+  },
+  {
+    filename: 'robe_trapeze_1958.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Yves_St_Laurent_early_gown_deYoung_Museum_San_Francisco.jpg'
+  },
+  {
+    filename: 'robe_portefeuille_dvf.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Diane_von_F%C3%BCrstenberg_wrap_dress_display_at_LACMA_04.jpg'
+  },
+
+  // === CRÉATEURS & CRÉATRICES (30 portraits/créations) ===
+  {
+    filename: 'rose_bertin_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rose_Bertin_Trinquesse.png'
+  },
+  {
+    filename: 'charles_frederick_worth.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Fr%C3%A9d%C3%A9ric_Worth.jpg'
+  },
+  {
+    filename: 'jeanne_paquin_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Madame_Paquin,_c.1915.png'
+  },
+  {
+    filename: 'paul_poiret_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Paulpoiret.jpg'
+  },
+  {
+    filename: 'coco_chanel_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Coco_Chanel_in_Los_Angeles,_1931_(cropped).jpg'
+  },
+  {
+    filename: 'madeleine_vionnet_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/DUNAND_Jules_John_-_MADELEINE_VIONNET.jpg'
+  },
+  {
+    filename: 'schiaparelli_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/%22Portrait_d%27Elsa_Schiaparelli%22_de_J._Dunand_(mus%C3%A9e_des_arts_d%C3%A9coratifs,_Paris).jpg'
+  },
+  {
+    filename: 'christian_dior_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Dior_1954.jpg'
+  },
+  {
+    filename: 'pierre_balmain_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Balmain_and_Ruth_Ford,_photographed_by_Carl_Van_Vechten,_November_9,_1947.jpg'
+  },
+  {
+    filename: 'hubert_givenchy_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hubert_de_Givenchy_in_Beverly_Hills,_1978.jpg'
+  },
+  {
+    filename: 'yves_saint_laurent_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Yves_Saint-Laurent_at_his_old_studio_of_the_same_name,_1961_(cropped).jpg'
+  },
+  {
+    filename: 'andre_courreges_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9_Courr%C3%A8ges.jpg'
+  },
+  {
+    filename: 'thierry_mugler_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Manfred_Thierry_Mugler.jpg'
+  },
+  {
+    filename: 'jean_paul_gaultier_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Paul_Gaultier_im_Schwuz_am_17-Mar-2015_arte_2.jpg'
+  },
+  {
+    filename: 'karl_lagerfeld_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Lagerfeld_2014.jpg'
+  },
+  {
+    filename: 'simon_jacquemus_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Simon_Porte_Jacquemus,_2015_at_the_Paris_Fashion_Week_Spring.jpg'
+  },
+  {
+    filename: 'louis_hippolyte_leroy_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/En_t%C3%AAte_Leroy_1807.jpg'
+  },
+  {
+    filename: 'jean_patou_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Patou.jpg'
+  },
+  {
+    filename: 'sonia_rykiel_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sonia_Rykiel_.jpg'
+  },
+  {
+    filename: 'kenzo_takada_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kenzo_Takada_cropped_2_Kenzo_Takada_20170310.jpg'
+  },
+  {
+    filename: 'jeanne_lanvin_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Dufau_portrait_de_Jeanne_Lanvin.jpg'
+  },
+  {
+    filename: 'madame_gres_creation.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/1975_Robe_du_soir_de_Gr%C3%A8s_(Palais_Galliera,_Paris).jpg'
+  },
+  {
+    filename: 'cristobal_balenciaga_creation.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Balenciaga_Museoa_exhibit_04.JPG'
+  },
+  {
+    filename: 'pierre_cardin_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Cardin_2010.jpg'
+  },
+  {
+    filename: 'paco_rabanne_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/French_couturier_Paco_Rabanne_visited_Kyiv_in_2006.jpg'
+  },
+  {
+    filename: 'azzedine_alaia_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/AzzedineAlaia_Beaux_Arts_Tunis.jpg'
+  },
+  {
+    filename: 'christian_lacroix_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Lacroix_-_2018_(cropped).jpg'
+  },
+  {
+    filename: 'chantal_thomass_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chantal_Thomas_en_novembre_2011.jpg'
+  },
+  {
+    filename: 'issey_miyake_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Issey_Miyake_Tokyo_2016.jpg'
+  },
+  {
+    filename: 'jean_charles_de_castelbajac_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_Jean-Charles_de_Castelbajac_by_Nicola_Pianalto.jpg'
   }
 ];
 
 function downloadFile(url, destPath) {
   return new Promise((resolve, reject) => {
     const file = fs.createWriteStream(destPath);
-    const req = https.get(url, { headers: { 'User-Agent': 'ModorEncyclopediaBot/1.0 (https://modor.app; contact@modor.app)' } }, (res) => {
+    https.get(url, { headers: { 'User-Agent': 'ModorEncyclopediaBot/1.0 (https://modor.pages.dev)' } }, (res) => {
       if (res.statusCode === 301 || res.statusCode === 302) {
         file.close();
-        fs.unlinkSync(destPath);
+        if (fs.existsSync(destPath)) fs.unlinkSync(destPath);
         return downloadFile(res.headers.location, destPath).then(resolve).catch(reject);
       }
       if (res.statusCode !== 200) {
         file.close();
-        fs.unlinkSync(destPath);
+        if (fs.existsSync(destPath)) fs.unlinkSync(destPath);
         return reject(new Error(`Failed with status ${res.statusCode} for ${url}`));
       }
       res.pipe(file);
       file.on('finish', () => {
         file.close(() => resolve(destPath));
       });
-    });
-    req.on('error', (err) => {
+    }).on('error', (err) => {
       file.close();
       if (fs.existsSync(destPath)) fs.unlinkSync(destPath);
       reject(err);
@@ -218,7 +386,7 @@ function downloadFile(url, destPath) {
 }
 
 async function main() {
-  console.log(`Starting download of ${IMAGES_TO_DOWNLOAD.length} images from Wikipedia/Wikimedia Commons...`);
+  console.log(`Starting download of ${IMAGES_TO_DOWNLOAD.length} verified images from Wikimedia Commons...`);
   let success = 0;
   let failed = 0;
 
@@ -227,7 +395,7 @@ async function main() {
     try {
       await downloadFile(item.url, targetPath);
       const stats = fs.statSync(targetPath);
-      console.log(`✓ [${stats.size} bytes] ${item.filename} downloaded from ${item.url.slice(0, 70)}...`);
+      console.log(`✓ [${stats.size} bytes] ${item.filename}`);
       success++;
     } catch (err) {
       console.error(`✗ Failed ${item.filename}:`, err.message);

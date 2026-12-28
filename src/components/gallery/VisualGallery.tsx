@@ -66,6 +66,8 @@ export const VisualGallery: React.FC<VisualGalleryProps> = ({
     });
   });
 
+  const designerPortraitsCount = galleryItems.filter((item) => item.originType === 'designer').length;
+
   const filteredItems = galleryItems.filter((item) => {
     if (selectedType === 'portraits') {
       return item.originType === 'designer';
@@ -103,7 +105,7 @@ export const VisualGallery: React.FC<VisualGalleryProps> = ({
           <span className="text-xs text-[#77736D]">Nature de l'image :</span>
           {[
             { value: 'all', label: 'Toutes les illustrations' },
-            { value: 'portraits', label: 'Portraits de créateurs (23)' },
+            { value: 'portraits', label: `Portraits de créateurs (${designerPortraitsCount})` },
             { value: 'patrimoine', label: 'Œuvres & Estampes authentiques' },
             { value: 'schema', label: 'Schémas pédagogiques originaux' },
           ].map((t) => (
@@ -128,7 +130,7 @@ export const VisualGallery: React.FC<VisualGalleryProps> = ({
           const { image } = item;
           return (
             <div
-              key={idx}
+              key={`${item.originId}-${image.id || idx}`}
               onClick={() => setSelectedImage(item)}
               className="bg-white rounded-xl border border-[#D9CBB7]/60 overflow-hidden shadow-xs hover:shadow-md transition-all cursor-pointer flex flex-col justify-between group"
             >
@@ -233,7 +235,7 @@ export const VisualGallery: React.FC<VisualGalleryProps> = ({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <span className="font-bold text-[#77736D] uppercase text-[10px] block">Auteur / Atelier :</span>
-                  <span>{selectedImage.image.author || 'Atelier documentaire d\'époque'}</span>
+                  <span>{selectedImage.image.author || 'Auteur non renseigné'}</span>
                 </div>
                 <div>
                   <span className="font-bold text-[#77736D] uppercase text-[10px] block">Date de création :</span>
@@ -248,6 +250,19 @@ export const VisualGallery: React.FC<VisualGalleryProps> = ({
                   <span className="font-semibold text-[#242321]">{selectedImage.image.license}</span>
                 </div>
               </div>
+              {selectedImage.image.sourceUrl && (
+                <div className="pt-2 border-t border-[#D9CBB7]/30 flex justify-end">
+                  <a
+                    href={selectedImage.image.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#9A3412] hover:underline"
+                  >
+                    <span>Consulter la notice d'archive source</span>
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                </div>
+              )}
             </div>
 
             {/* Linked Entity Action */}

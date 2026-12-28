@@ -24,30 +24,33 @@ Toute période intégrée dans `HISTORICAL_PERIODS` doit obligatoirement renseig
 10. **Typologie des robes (`dressesDescription`)** : Coupes principales (robe à la française, robe à l'anglaise, robe chemise, robe princesse).
 11. **Matières et techniques (`materialsAndTechniques`)** : Textiles, soieries lyonnaises, toiles peintes, velours, teintures, découpes.
 12. **Gamme de couleurs et motifs (`colorsAndPatterns`)** : Nuances dominantes (bleu pastel, rose Pompadour, noir de suie, blanc immaculé).
-13. **Accessoires et sous-structures (`accessoriesAndUndergarments`)** : Éventails, manchons, réticules, parasols, gants, jupons.
-14. **Coiffures et ornements de tête (`hairAndBeauty`)** : Postiches, poudres à la fécule, fontanges, chignons à la girafe, coiffes à la garçonne.
-15. **Chaussures et parures (`shoesAndAdornments`)** : Mules à talon bobine, escarpins de satin, bottines à boutons, sandales minimalistes.
-16. **Usages vestimentaires (`clothingUses`)** : Différenciation robe de cour, toilette du matin, habit de visite, tenue de bal, vêtement de sport.
-17. **Personnalités et muses de référence (`notableFigures`)** : Figures historiques ayant imposé un style (Catherine de Médicis, Marie-Antoinette, Joséphine de Beauharnais, Eugénie de Montijo).
-18. **Lois somptuaires et réglementations (`sumptuaryLaws`)** : Édicts royaux, ordonnances ou contraintes économiques (rationnements de guerre 1940-1944).
-19. **Pièces et créateurs liés (`garmentIds`, `designerIds`, `sourceIds`)** : Références croisées strictement validées par le compilateur d'intégrité.
+13. **Dessous & sous-structures (`undergarmentsDescription`)** : Corps à baleines, vertugadins, paniers, crinolines, tournures, corsets et gaines.
+14. **Accessoires (`accessoriesDescription`)** : Éventails, manchons, réticules, ombrelles, gants longs et sacs.
+15. **Coiffures et parures de tête (`hairstylesDescription`)** : Coiffes en cœur, fontanges, poufs, bandeaux, coupes à la garçonne.
+16. **Souliers (`shoesDescription`)** : Chopines, mules à talon, escarpins plats, bottines à boutons, stilettos.
+17. **Usages vestimentaires & hiérarchies sociales (`clothingUses`, `socialDifferences`, `notableFigures`, `evolutionToNext`)** : Tenues de cour, ville, bal ou sport ; clivages sociaux ; figures de référence et transition vers l'époque suivante.
+18. **Typologie générale du vêtement (`clothingDescription`)** : Synthèse des pièces quotidiennes et vestiaires complémentaires.
+19. **Liens croisés et sources (`garmentIds`, `designerIds`, `sourceIds`, `images`)** : Références croisées **strictement bidirectionnelles** contrôlées par `validateEncyclopediaIntegrity()`.
 
 ---
 
-## 3. Typologie des Vêtements Historiques
+## 3. Typologie des Vêtements Historiques (`GarmentCategory`)
 
-Les vêtements sont classés selon une taxonomie stricte :
-- **Structures (`structures`)** : Armatures destinées à modifier le volume naturel du corps (vertugadin, corps à baleines, panier, crinoline, tournure, corset).
-- **Robes (`robes`)** : Pièces maîtresses d'apparat ou du quotidien (robe à la française, robe Empire, New Look, robe Charleston).
-- **Ensembles (`ensembles`)** : Costumes deux pièces ou trois pièces (tailleur féminin Belle Époque, Le Smoking Saint Laurent, power suit des années 80).
-- **Accessoires (`accessoires`)** : Éléments indispensables à l'encadrement du corps (fraise tuyautée, ombrelle, gants longs).
-- **Pantalons (`pantalons`)** : Évolution de la conquête du vêtement bifide par les femmes (pantalon d'intérieur Poiret, pantalon patte d'éléphant, denim moderne).
+Les 34 pièces du catalogue relèvent des catégories définies dans `src/types/index.ts` :
+- **Structures (`structures`)** : Armatures modifiant le volume naturel du corps (vertugadin, corps à baleines, panier, crinoline cage, tournure).
+- **Corsets & Jupons (`corsets`, `jupons`)** : Dessous structurants et jupons d'apparat.
+- **Robes (`robes`)** : Robes d'apparat ou du quotidien (robe volante, robe à la française, robe à l'anglaise, robe-chemise, robe Empire, tea-gown, robe garçonne, robe en biais, tailleur Bar, robe fourreau, robe trapèze, robe portefeuille, mini-jupe...).
+- **Corsages & Vestes (`corsages`, `vestes`)** : Casaquin, spencer, tailleur féminin, smoking féminin, tailleur années 1980.
+- **Manteaux (`manteaux`)** : Redingote féminine, pelisse.
+- **Pantalons (`pantalons`)** : Costume de cycliste, jupe-culotte, pantalon pattes d'éléphant.
+- **Accessoires (`accessoires`)** : Éléments d'encadrement emblématiques (fraise tuyautée, manche gigot).
 
 ---
 
-## 4. Panthéon des Créateurs et Maisons de Couture
+## 4. Panthéon des Créateurs, Nationalités & Iconographie
 
-Pour figurer au panthéon de l'encyclopédie, chaque notice de créateur doit documenter :
-- Le rôle de précurseur ou de réformateur de la silhouette ;
-- Les brevets ou innovations techniques déposées (ex: Worth inventeur du défilé sur mannequin vivant, Vionnet inventrice de la coupe en biais, Dior instigateur du métrage abondant d'après-guerre) ;
-- L'ancrage dans la haute couture parisienne et son influence internationale.
+Pour figurer au panthéon de l'encyclopédie (`src/data/designers.ts`), chaque notice doit documenter :
+- Le nom de naissance et d'usage, la nationalité civile attestée (sans amalgame avec le pays d'activité de la maison, ex. Worth Britannique, Balenciaga & Rabanne Espagnols, Alaïa Tunisien, Miyake Japonais, Margiela Belge), et le statut de la maison ;
+- Les innovations techniques et créations attestées, ainsi que des citations sourcées (aucune citation apocryphe) ;
+- **Règle d'authenticité iconographique (« 1 fiche = 1 objet attesté »)** : Chaque fichier d'image dans `public/images/historical/` porte obligatoirement `author`, `year`, `institution`, un `license` figurant sur la liste blanche `VALID_IMAGE_LICENSES` et un `sourceUrl` précis. En l'absence de visuel libre ou vérifié, la fiche utilise un repli typographique monogrammé (`images: []`).
+

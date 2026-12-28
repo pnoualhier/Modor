@@ -40,8 +40,8 @@ Les fonctionnalités sont réparties selon une arborescence claire, accessible d
    - *Comparateur de Silhouettes* : Canon de proportion normalisé (8,5 têtes), calques d'armature et métriques comparatives.
    - *Anatomie du Costume* : Dissection interactive par hotspots sur le corps du mannequin.
 3. **Vestiaire & Haute Couture** :
-   - *Catalogue des Vêtements & Structures* : Fiches illustrées des pièces historiques avec photos Wikipédia/Wikimedia.
-   - *Panthéon des Créateurs* : 23 biographies illustrées des grands couturiers et marchandes de modes.
+   - *Catalogue des Vêtements & Structures* : Fiches illustrées des 34 pièces historiques avec planches et clichés issus de musées et collections publiques.
+   - *Panthéon des Créateurs* : 35 biographies documentées des grands couturiers, couturières et modistes.
 4. **Pédagogie & Recherche** :
    - *Grand Quiz de la Mode* : 18 questions d'érudition réparties par siècles.
    - *Recherche Globale* : Recherche instantanée plein texte (`Ctrl+K`).
@@ -64,13 +64,13 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 - `silhouettes.ts` : Définitions vectorielles SVG paramétriques des silhouettes.
 - `anatomy.ts` : Modèles anatomiques et coordonnées des points tactiles.
 - `quizzes.ts` : Banque de questions avec justifications documentaires.
-- `sources.ts` : Répertoire des 9 institutions partenaires (incluant Fondation Azzedine Alaïa et FHCM) et licences patrimoniales.
+- `sources.ts` : Répertoire des 13 sources institutionnelles et bibliographiques de référence (Galliera, BnF Gallica, MAD Paris, The MET, Racinet, Quicherat, Bocher, Leloir, Bruna & Demey, Bruna, Steele, Fondation Alaïa, FHCM).
 
 ---
 
 ## 5. Environnement d'Exécution & Déploiement
 
 - **Serveur de développement** : Vite sur le port 3000.
-- **Framework** : React 18 avec TypeScript.
+- **Framework** : React 19 avec TypeScript.
 - **Styles** : Tailwind CSS v4.
 - **Hébergement** : 100% compatible Cloudflare Pages, Vercel, Netlify, serveurs statiques Nginx ou GitHub Pages.

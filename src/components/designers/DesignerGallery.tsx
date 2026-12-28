@@ -19,7 +19,15 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
 }) => {
   const [selectedNationality, setSelectedNationality] = useState<string>('all');
   const [selectedDesigner, setSelectedDesigner] = useState<Designer | null>(null);
-  const [zoomedImage, setZoomedImage] = useState<{ url: string; title: string; institution: string; license: string } | null>(null);
+  const [zoomedImage, setZoomedImage] = useState<{
+    url: string;
+    title: string;
+    institution: string;
+    license: string;
+    author?: string;
+    year?: string;
+    sourceUrl?: string;
+  } | null>(null);
 
   const availableNationalities = [
     'all',
@@ -75,7 +83,7 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
               Grands Créateurs &amp; Maisons de Couture
             </h2>
             <p className="text-sm text-[#77736D] max-w-2xl mt-2 leading-relaxed">
-              Découvrez les {HISTORICAL_DESIGNERS.length} visionnaires de la mode parisienne accompagnés de leurs portraits photographiques et gravures d'archives patrimoniales (Wikipédia, Gallica, Musées de la Mode).
+              Découvrez les {HISTORICAL_DESIGNERS.length} visionnaires de la mode parisienne accompagnés de leurs portraits photographiques et gravures d'archives patrimoniales (Wikimedia Commons, Gallica BnF, Musées de la Mode).
             </p>
           </div>
 
@@ -291,6 +299,9 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
                           title: img.title,
                           institution: img.institution,
                           license: img.license,
+                          author: img.author,
+                          year: img.year,
+                          sourceUrl: img.sourceUrl,
                         });
                       }}
                       className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white gap-1.5 text-xs font-medium cursor-pointer"
@@ -301,7 +312,7 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
                   </div>
 
                   <div className="space-y-2 text-xs flex-1">
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-2">
                       <span className="inline-flex items-center gap-1 bg-[#F4EDE1] text-[#242321] text-[10px] font-semibold px-2 py-0.5 rounded-full border border-[#D9CBB7]/80">
                         <Camera className="w-3 h-3 text-[#9A3412]" />
                         {selectedDesigner.images[0].institution}
@@ -319,13 +330,40 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
                       {selectedDesigner.images[0].caption}
                     </p>
 
-                    <div className="pt-2 border-t border-[#D9CBB7]/40 text-[11px] text-[#55524E]">
-                      <span className="font-semibold text-[#242321]">Fonds de conservation : </span>
-                      <span>{selectedDesigner.images[0].institution}</span>
+                    <div className="pt-2 border-t border-[#D9CBB7]/40 space-y-1 text-[11px] text-[#55524E]">
+                      {selectedDesigner.images[0].author && (
+                        <div>
+                          <span className="font-semibold text-[#242321]">Auteur / Photographe : </span>
+                          <span>{selectedDesigner.images[0].author}</span>
+                        </div>
+                      )}
+                      {selectedDesigner.images[0].year && (
+                        <div>
+                          <span className="font-semibold text-[#242321]">Date du cliché / œuvre : </span>
+                          <span>{selectedDesigner.images[0].year}</span>
+                        </div>
+                      )}
+                      <div>
+                        <span className="font-semibold text-[#242321]">Fonds de conservation : </span>
+                        <span>{selectedDesigner.images[0].institution}</span>
+                      </div>
                     </div>
 
-                    <div className="text-[10px] text-[#77736D] font-mono">
-                      Référence d'archive : {selectedDesigner.images[0].id}
+                    <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                      <span className="text-[10px] text-[#77736D] font-mono">
+                        Réf. : {selectedDesigner.images[0].id}
+                      </span>
+                      {selectedDesigner.images[0].sourceUrl && (
+                        <a
+                          href={selectedDesigner.images[0].sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-[11px] text-[#9A3412] font-semibold hover:underline"
+                        >
+                          <span>Notice &amp; licence source</span>
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -470,7 +508,22 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
             <div className="p-4 flex items-center justify-between border-b border-[#D9CBB7]/40">
               <div>
                 <h4 className="text-sm font-serif font-bold text-[#242321]">{zoomedImage.title}</h4>
-                <p className="text-xs text-[#77736D]">{zoomedImage.institution} · {zoomedImage.license}</p>
+                <p className="text-xs text-[#77736D]">
+                  {zoomedImage.author ? `${zoomedImage.author} · ` : ''}
+                  {zoomedImage.year ? `${zoomedImage.year} · ` : ''}
+                  {zoomedImage.institution} · {zoomedImage.license}
+                </p>
+                {zoomedImage.sourceUrl && (
+                  <a
+                    href={zoomedImage.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-[11px] text-[#9A3412] hover:underline mt-0.5"
+                  >
+                    <span>Consulter la source</span>
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                )}
               </div>
               <button
                 onClick={() => setZoomedImage(null)}

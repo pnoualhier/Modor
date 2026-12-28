@@ -37,11 +37,11 @@ export const HISTORICAL_PERIODS: Period[] = [
       {
         id: 'IMG_REN_01',
         title: 'Portrait de Marguerite de Valois, reine de France et de Navarre',
-        author: 'Atelier de François Clouet',
-        year: 'vers 1572',
-        institution: 'Musée Carnavalet / BnF',
-        license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        author: 'Peintre anonyme de l\'école française (portrait conservé à Chantilly)',
+        year: 'XVIe siècle',
+        institution: 'Wikimedia Commons / Collections patrimoniales',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Reine_Marguerite_de_Valois.jpg',
         imageUrl: '/images/historical/marguerite_valois.jpg',
         svgFallback: 'renaissance_court',
         caption: 'Marguerite de Valois vêtue de la robe de cour à corsage baleiné en pointe, fraise tuyautée et manches garnies de crevés.',
@@ -50,7 +50,7 @@ export const HISTORICAL_PERIODS: Period[] = [
     ],
     garmentIds: ['GAR_VERTUGADIN', 'GAR_FRAISE', 'GAR_CORPS_BALEINE'],
     designerIds: [],
-    sourceIds: ['SRC_BNF_GALLICA', 'SRC_GALLIERA', 'SRC_BOCHER', 'SRC_PAUPER']
+    sourceIds: ['SRC_BNF_GALLICA', 'SRC_GALLIERA', 'SRC_RACINET', 'SRC_BRUNA_DESSOUS']
   },
   {
     id: 'PER_BAROQUE_LOUIS_XIV',
@@ -87,21 +87,21 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_BAR_01',
-        title: 'Femme de qualité en habit d\'hiver avec coiffure à la Fontange',
-        author: 'Jean de Saint-Jean / Nicolas Bonnart',
-        year: 'vers 1690',
-        institution: 'Bibliothèque nationale de France (Gallica)',
+        title: 'Portrait de Madame de Montespan arborant la mode de cour du Grand Siècle',
+        author: 'Atelier de Pierre Mignard',
+        year: 'XVIIe siècle',
+        institution: 'Collections patrimoniales / Wikimedia Commons',
         license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Madame_de_Montespan_Pierre_Mignard_Studio.JPG',
         imageUrl: '/images/historical/baroque_fontange.jpg',
         svgFallback: 'baroque_court',
-        caption: 'Gravure de Bonnart montrant le manteau de robe retroussé, la coiffure à la Fontange dressée et le manchon d\'hermine.',
+        caption: 'Portrait d\'après Pierre Mignard montrant le corsage ajusté, les dentelles en cascade et les étoffes précieuses de la cour de Louis XIV.',
         type: 'patrimoine'
       }
     ],
     garmentIds: ['GAR_CORPS_BALEINE', 'GAR_JUPON'],
     designerIds: [],
-    sourceIds: ['SRC_BNF_GALLICA', 'SRC_GALLIERA', 'SRC_BOCHER']
+    sourceIds: ['SRC_BNF_GALLICA', 'SRC_GALLIERA', 'SRC_RACINET']
   },
   {
     id: 'PER_ROCOCO_XVIII',
@@ -129,7 +129,7 @@ export const HISTORICAL_PERIODS: Period[] = [
     accessoriesDescription: 'L\'éventail peint est un instrument de langage codé dans les salons galants. Boîtes à mouches en écaille et or, tabatières précieuses, fichus de gaze légère (menteurs) jetés négligemment sur les décolletés.',
     hairstylesDescription: 'Des coiffures poudrées modestes du début du siècle succèdent, sous Marie-Antoinette et Léonard Autié, les célèbres poufs : échafaudages de crin et de faux cheveux atteignant parfois un mètre de hauteur, supportant des maquettes de vaisseaux (Pouf à la Belle Poule) ou des compositions florales.',
     shoesDescription: 'Souliers à petits talons bobine recouverts de brocart fleuri, fermés sur le cou-de-pied par des boucles en strass ou pierres fines interchangeables.',
-    materialsAndTechniques: 'Pékins, gros de Tours, tafta changeant, indiennes de Jouy imprimées au bloc de bois, gaze de soie légère, dentelles de Valenciennes et blonde de Caen.',
+    materialsAndTechniques: 'Pékins, gros de Tours, taffetas changeant, indiennes de Jouy imprimées au bloc de bois, gaze de soie légère, dentelles de Valenciennes et blonde de Caen.',
     colorsAndPatterns: 'Pastels raffinés : vert céladon, rose pompadour, jonquille, gorge de pigeon, lilas et rayures bayadères fleuries.',
     clothingUses: 'Tenues de cour strictes pour Versailles, toilettes de salon pour les soupers parisiens, robes de jardin à l\'anglaise pour les promenades pastorales au Petit Trianon.',
     socialDifferences: 'L\'apparition de la robe de couronne côtoie chez les citadines modestes le caraco (veste courte ajustée) porté sur une simple jupe de droguet ou de siamoise.',
@@ -138,19 +138,19 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_ROC_01',
-        title: 'Robe à la française en soie façonnée aux fleurs polychromes',
-        author: 'Atelier parisien / Donateurs anonymes',
-        year: 'vers 1765',
-        institution: 'Palais Galliera / The Metropolitan Museum of Art',
-        license: 'Domaine Public / Open Access CCO',
-        sourceUrl: 'https://www.metmuseum.org/art/collection/search/82436',
+        title: 'Portrait de Madame de Pompadour en robe à la française',
+        author: 'François Boucher',
+        year: '1756',
+        institution: 'Alte Pinakothek, Munich (Bayerische Staatsgemäldesammlungen)',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour.jpg',
         imageUrl: '/images/historical/robe_francaise_met.jpg',
         svgFallback: 'rococo_francaise',
-        caption: 'Chef-d\'œuvre du costume XVIIIe siècle : robe à la française sur paniers, plis Watteau au dos et manchettes à pagode.',
+        caption: 'Chef-d\'œuvre de François Boucher (1756) : robe à la française en taffetas vert ornée d\'échelles de rubans et de manchettes en dentelle sur paniers.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_ROBE_FRANCAISE', 'GAR_PANIER', 'GAR_ROBE_ANGLAISE', 'GAR_CORPS_BALEINE'],
+    garmentIds: ['GAR_ROBE_FRANCAISE', 'GAR_PANIER', 'GAR_ROBE_ANGLAISE', 'GAR_CORPS_BALEINE', 'GAR_ROBE_VOLANTE', 'GAR_CASAQUIN', 'GAR_ROBE_CHEMISE', 'GAR_REDINGOTE_FEMININE'],
     designerIds: ['DES_ROSE_BERTIN'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
   },
@@ -179,7 +179,7 @@ export const HISTORICAL_PERIODS: Period[] = [
     undergarmentsDescription: 'Disparition complète des paniers et des corps à baleines étouffants. Les femmes ne portent sous leur robe qu\'une simple chemise de corps ou un maillot couleur chair, donnant l\'illusion de la nudité des statues antiques.',
     accessoriesDescription: 'Réticules (petits sacs à main à cordon, ancêtres du sac féminin moderne, nécessaires puisque les robes n\'ont plus de poches), ombrelles, éventails miniatures républicains.',
     hairstylesDescription: 'Coiffures courtes inspirées de l\'Antiquité : coiffure « à la Titus » ou « à la victime » (nuque tondue rappelant le passage sous le couperet de la guillotine), diadèmes dorés et rubans spartiates.',
-    shoesDescription: 'Sandales plates nouées sur le mollet par des lanières de ruban (cothurnes républicaines) en chevreau souple sans talon.',
+    shoesDescription: 'Sandales plates nouées sur le mollet par des lanières de ruban (cothurnes républicains) en chevreau souple sans talon.',
     materialsAndTechniques: 'Mousseline de coton blanc des Indes, linon, batiste, gaze de coton. Le coton remplace la soie lyonnaise alors en crise économique.',
     colorsAndPatterns: 'Blanc omniprésent, souligné d\'accents tricolores (bleu, blanc, rouge) ou de grecques dorées et palmettes néoclassiques.',
     clothingUses: 'Promenades au jardin des Tuileries, bals des victimes sous le Directoire, fêtes civiques de l\'Être suprême.',
@@ -190,20 +190,20 @@ export const HISTORICAL_PERIODS: Period[] = [
       {
         id: 'IMG_REV_01',
         title: 'Portrait de Madame Récamier en robe de mousseline blanche',
-        author: 'François Gérard / Jacques-Louis David',
-        year: '1800-1802',
-        institution: 'Musée du Louvre / Musée Carnavalet',
+        author: 'Jacques-Louis David',
+        year: '1800',
+        institution: 'Musée du Louvre (Paris)',
         license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Madame_R%C3%A9camier_painted_by_Jacques-Louis_David_in_1800.jpg',
         imageUrl: '/images/historical/madame_recamier.jpg',
         svgFallback: 'directoire_antique',
-        caption: 'Icône du Directoire et du Consulat : robe fluide en mousseline blanche à taille sous la poitrine et pieds nus dans des sandales.',
+        caption: 'Icône du Directoire et du Consulat par Jacques-Louis David (1800) : robe fluide en mousseline blanche à taille sous la poitrine et pieds nus.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_ROBE_EMPIRE'],
+    garmentIds: ['GAR_ROBE_EMPIRE', 'GAR_ROBE_CHEMISE', 'GAR_REDINGOTE_FEMININE', 'GAR_SPENCER', 'GAR_PELISSE'],
     designerIds: [],
-    sourceIds: ['SRC_GALLIERA', 'SRC_BNF_GALLICA', 'SRC_BOCHER']
+    sourceIds: ['SRC_GALLIERA', 'SRC_BNF_GALLICA', 'SRC_QUICHERAT']
   },
   {
     id: 'PER_XIX_EMPIRE',
@@ -240,21 +240,21 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_EMP_01',
-        title: 'L\'Impératrice Joséphine en grand costume de sacre',
-        author: 'Robert Lefèvre / François Gérard',
-        year: '1806',
+        title: 'Portrait de l\'Impératrice Joséphine en costume de sacre',
+        author: 'François Gérard',
+        year: '1807–1808',
         institution: 'Musée national des châteaux de Malmaison et Bois-Préau',
         license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Baron_Fran%C3%A7ois_G%C3%A9rard_-_Jos%C3%A9phine_in_coronation_costume_-_Google_Art_Project.jpg',
         imageUrl: '/images/historical/imperatrice_josephine.jpg',
         svgFallback: 'empire_column',
-        caption: 'Grand habit de cour du Premier Empire : taille haute sous la gorge, broderies d\'or impériales et manteau de velours rouge semé d\'abeilles.',
+        caption: 'Grand habit de cour du Premier Empire par François Gérard : taille haute sous la gorge, broderies d\'or impériales et manteau de velours cramoisi.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_ROBE_EMPIRE'],
+    garmentIds: ['GAR_ROBE_EMPIRE', 'GAR_REDINGOTE_FEMININE', 'GAR_SPENCER', 'GAR_PELISSE'],
     designerIds: ['DES_LEROY'],
-    sourceIds: ['SRC_GALLIERA', 'SRC_BOCHER', 'SRC_MET_COSTUME']
+    sourceIds: ['SRC_GALLIERA', 'SRC_RACINET', 'SRC_MET_COSTUME']
   },
   {
     id: 'PER_XIX_ROMANTISME',
@@ -284,28 +284,28 @@ export const HISTORICAL_PERIODS: Period[] = [
     shoesDescription: 'Petits bottillons en soie lacés sur le côté ou escarpins à bout carré très plat en chevreau.',
     materialsAndTechniques: 'Mousselines imprimées, mérinos de Reims, reps de soie, taffetas glacé, broderie anglaise délicate.',
     colorsAndPatterns: 'Teintes romantiques : vert réséda, pensée, feuille morte, mauve, beige mastic et rayures contrastées.',
-    clothingUses: 'Salons littéraires du faubourg Saint-Germain, représentations à l\'Opéra Garnier, visites de charité chrétienne.',
+    clothingUses: 'Salons littéraires du faubourg Saint-Germain, représentations à l\'Opéra de Paris (Salle Le Peletier), visites de charité chrétienne.',
     socialDifferences: 'L\'écrivaine George Sand brave le scandale en portant le costume masculin (pantalon et redingote), réservé légalement aux hommes par la préfecture de police de Paris.',
     notableFigures: ['Duchesse de Berry', 'Marie Dorval', 'George Sand', 'Comtesse de Boigne'],
     evolutionToNext: 'Dans les années 1840, les manches dégonflent brutalement et glissent le long du bras, tandis que le volume de la jupe explose grâce à l\'invention de la cage mécanique.',
     images: [
       {
         id: 'IMG_ROM_01',
-        title: 'Élégante en robe de promenade à manches gigot et capote cabriolet',
-        author: 'Gavarni / Journal des Dames et des Modes',
-        year: 'vers 1830',
-        institution: 'Palais Galliera / BnF',
+        title: 'Portrait de la reine Marie-Amélie de Bourbon en robe à manches gigot',
+        author: 'Louis Hersent',
+        year: '1836',
+        institution: 'Château de Versailles / Wikimedia Commons',
         license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Louis_Hersent_-_Marie-Am%C3%A9lie_de_Bourbon,_princesse_des_Deux-Siciles,_reine_des_Fran%C3%A7ais.jpg',
         imageUrl: '/images/historical/romantisme_gigot.jpg',
         svgFallback: 'romantisme_sablier',
-        caption: 'Gravure de mode illustrant l\'apogée de la manche gigot et la capote cabriolet sous la Restauration.',
+        caption: 'Portrait officiel peint par Louis Hersent (1836) illustrant l\'ampleur des manches gigot et la taille fine sous la Monarchie de Juillet.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_MANCHE_GIGOT', 'GAR_CORSET', 'GAR_JUPON'],
+    garmentIds: ['GAR_MANCHE_GIGOT', 'GAR_CORSET', 'GAR_JUPON', 'GAR_REDINGOTE_FEMININE', 'GAR_SPENCER', 'GAR_PELISSE'],
     designerIds: [],
-    sourceIds: ['SRC_GALLIERA', 'SRC_BNF_GALLICA', 'SRC_BOCHER']
+    sourceIds: ['SRC_GALLIERA', 'SRC_BNF_GALLICA', 'SRC_RACINET']
   },
   {
     id: 'PER_XIX_CRINOLINE',
@@ -316,7 +316,7 @@ export const HISTORICAL_PERIODS: Period[] = [
     startYear: 1840,
     endYear: 1870,
     shortDescription: 'Sous Napoléon III et l\'impératrice Eugénie, la crinoline cage en acier révolutionne la silhouette. Charles Frederick Worth fonde la Haute Couture parisienne moderne.',
-    historicalContext: 'Période de prospérité industrielle, d\'urbanisme haussmannien à Paris et d\'expositions universelles (1855, 1867). L\'impératrice Eugénie impulse une cour brillante aux Tuileries et à Compiègne. Naissance des premiers grands magasins parisiens (Le Bon Marché fondé par Aristide Boucicaut en 1852).',
+    historicalContext: 'Période de prospérité industrielle, d\'urbanisme haussmannien à Paris et d\'expositions universelles (1855, 1867). L\'impératrice Eugénie impulse une cour brillante aux Tuileries et à Compiègne. Essor des grands magasins parisiens : Le Bon Marché, fondé en 1838 par Paul Videau et transformé en grand magasin moderne par Aristide Boucicaut à partir de 1852.',
     socialContext: 'La bourgeoisie triomphante affiche sa fortune à travers l\'abondance de métrages textiles (jusqu\'à 30 mètres de soie par robe). La silhouette encombrante cantonne la femme dans un rôle d\'ornement statutaire tout en lui offrant un espace inviolable.',
     silhouetteDescription: 'Silhouette pyramidale et monumentale : corsage en pointe rigide enserrant le buste, jupe en dôme sphérique immense pouvant dépasser deux mètres de diamètre.',
     silhouetteMetrics: {
@@ -325,11 +325,11 @@ export const HISTORICAL_PERIODS: Period[] = [
       hipsVolume: 'sphérique (crinoline)',
       shouldersLine: 'naturelle',
       skirtLength: 'au sol / traîne',
-      internalStructures: ['Crinoline cage d\'acier flexible (Tavernier/Worth)', 'Corset Second Empire baleiné', 'Jupon de dessus']
+      internalStructures: ['Crinoline cage d\'acier flexible (brevets Milliet 1856 / Person-Tavernier)', 'Corset Second Empire baleiné', 'Jupon de dessus']
     },
     dressesDescription: 'Robe à transformation : un même bas de robe est assorti d\'un corsage de jour (boutonné haut jusqu\'au cou à manches pagode) et d\'un corsage du soir (très décolleté aux épaules nues bordé de berthes de dentelle). Jupes à volants superposés (jusqu\'à cinq volants festonnés).',
     clothingDescription: 'Châles de cachemire géants triangulaires, paletots amples épousant le dôme de la jupe, mantelets en velours d\'hiver bordés de passementerie.',
-    undergarmentsDescription: 'Révolution technique de 1856 : l\'armature en crin de cheval (crinoline) est remplacée par la « crinoline cage » brevetée par Tavernier, composée de lames flexibles d\'acier retenues par des rubans. Plus légère que dix jupons de toile, elle confère à la démarche un balancement gracieux.',
+    undergarmentsDescription: 'Révolution technique de 1856 : l\'armature en crin de cheval (crinoline) est remplacée par la « crinoline cage » (brevetée dès avril 1856 par R. C. Milliet à Besançon, perfectionnée par Auguste Person / Tavernier et industrialisée par W. S. Thomson), composée de lames flexibles d\'acier retenues par des rubans. Plus légère que dix jupons de toile, elle confère à la démarche un balancement gracieux.',
     accessoriesDescription: 'Gants courts en chevreau pour le soir, éventails en nacre peints, jumelles d\'opéra émaillées, ombrelles pliantes en dentelle.',
     hairstylesDescription: 'Coiffure bandeaux plats lissés à l\'eau gommée sur les oreilles, ramenés en chignon bas retenu dans une résille de chenille ou de perles. Couronnes de fleurs artificielles pour le bal.',
     shoesDescription: 'Bottines fines en satin ou chevreau fermées par des boutons de nacre sur la face externe de la tige.',
@@ -345,18 +345,18 @@ export const HISTORICAL_PERIODS: Period[] = [
         title: 'L\'Impératrice Eugénie entourée de ses dames d\'honneur',
         author: 'Franz Xaver Winterhalter',
         year: '1855',
-        institution: 'Musée national du palais de Compiègne',
+        institution: 'Musée national du château de Compiègne',
         license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Winterhalter_Franz_Xavier_The_Empress_Eugenie_Surrounded_by_her_Ladies_in_Waiting.jpg',
         imageUrl: '/images/historical/imperatrice_eugenie_winterhalter.jpg',
         svgFallback: 'crinoline_dome',
         caption: 'Tableau manifeste du Second Empire : déferlement de robes de bal en crinoline de tulle et de satin aux coloris pastel éclatants.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_CRINOLINE', 'GAR_CORSET', 'GAR_JUPON'],
+    garmentIds: ['GAR_CRINOLINE', 'GAR_CORSET', 'GAR_JUPON', 'GAR_PELISSE'],
     designerIds: ['DES_WORTH'],
-    sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_BOCHER', 'SRC_PAUPER']
+    sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_RACINET', 'SRC_BRUNA_DESSOUS']
   },
   {
     id: 'PER_XIX_TOURNURE',
@@ -393,20 +393,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_TOU_01',
-        title: 'Robe de promenade à tournure et draperies de satin bordeaux',
-        author: 'Maison Worth / Paris',
+        title: 'Ensemble à tournure et draperies en faille et velours',
+        author: 'Franziska Noll Gross',
         year: 'vers 1885',
-        institution: 'Palais Galliera / The Metropolitan Museum of Art',
-        license: 'Domaine Public / Open Access CCO',
-        sourceUrl: 'https://www.metmuseum.org/art/collection/search/81119',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ensemble_MET_26.371b-d_threequarter_front_CP4.jpg',
         imageUrl: '/images/historical/robe_tournure_worth.jpg',
         svgFallback: 'tournure_bustle',
-        caption: 'Robe d\'après-midi de Charles Frederick Worth illustrant la projection spectaculaire de la tournure arrière et le travail de draperie en cascade.',
+        caption: 'Ensemble à tournure de la fin du XIXe siècle (vers 1885) illustrant la projection arrière de la seconde tournure et le travail de draperie.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_TOURNURE', 'GAR_CORSET', 'GAR_JUPON'],
-    designerIds: ['DES_WORTH', 'DES_PAQUIN'],
+    garmentIds: ['GAR_TOURNURE', 'GAR_CORSET', 'GAR_JUPON', 'GAR_TEA_GOWN'],
+    designerIds: ['DES_WORTH'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_BNF_GALLICA']
   },
   {
@@ -444,19 +444,19 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_FIN_01',
-        title: 'Manteau de théâtre et robe à manches gigot par Jeanne Paquin',
-        author: 'Maison Paquin / Paris',
-        year: 'vers 1895',
-        institution: 'Palais Galliera / BnF',
-        license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        title: 'Robe de bal de fin de siècle par Jacques Doucet',
+        author: 'Jacques Doucet',
+        year: '1897',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ball_gown_MET_147327.jpeg',
         imageUrl: '/images/historical/paquin_1895.jpg',
         svgFallback: 'hour_glass_s',
-        caption: 'Modèle de la Maison Paquin illustrant la virtuosité des manches gigot géantes et la coupe fluide de la jupe Art Nouveau.',
+        caption: 'Robe de bal de Jacques Doucet (1897) illustrant le cintrage fin de siècle, la jupe en cloche évasée et la transition vers l\'Art Nouveau.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_MANCHE_GIGOT', 'GAR_TAILLEUR_FEMININ', 'GAR_CORSET'],
+    garmentIds: ['GAR_MANCHE_GIGOT', 'GAR_TAILLEUR_FEMININ', 'GAR_CORSET', 'GAR_SPENCER', 'GAR_TEA_GOWN', 'GAR_COSTUME_CYCLISTE'],
     designerIds: ['DES_PAQUIN', 'DES_WORTH'],
     sourceIds: ['SRC_GALLIERA', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
   },
@@ -486,7 +486,7 @@ export const HISTORICAL_PERIODS: Period[] = [
     accessoriesDescription: 'Chapeaux gigantesques (les chapeaux gainsborough ou cloches géantes) chargés de bouquets de fleurs, de fruits en cire et d\'oiseaux empaillés entiers, maintenus par de redoutables épingles à chapeau.',
     hairstylesDescription: 'Coiffure ondulée crêpée volumineuse (coiffure Gibson) étirée en hauteur, rehaussée de postiches et de peignes en corne ouvragée.',
     shoesDescription: 'Bottines à boutons bicolores (empeigne en chevreau noir, tige en drap beige ou gris perle) et escarpins à barrettes pour la danse.',
-    materialsAndTechniques: 'Dentelle d\'Irlande, mousseline de soie, satin souple liberty, tulle brodé de pailettes d\'argent, velours d\'Orient.',
+    materialsAndTechniques: 'Dentelle d\'Irlande, mousseline de soie, satin souple liberty, tulle brodé de paillettes d\'argent, velours d\'Orient.',
     colorsAndPatterns: 'Pastels poudrés (mauve, céladon, rose thé) puis choc chromatique oriental sous l\'influence des Ballets russes (orange vif, pourpre, émeraude, or).',
     clothingUses: 'Déjeuners au bois de Boulogne, mondanités aux courses d\'Epsom et de Longchamp, soirées à l\'Opéra.',
     socialDifferences: 'Alors que la haute couture habille les souveraines du monde entier, les suffragettes et premières femmes médecins adoptent un costume tailleur sobre et pratique.',
@@ -496,18 +496,18 @@ export const HISTORICAL_PERIODS: Period[] = [
       {
         id: 'IMG_BEL_01',
         title: 'Robe du soir en mousseline et dentelle par Jacques Doucet',
-        author: 'Maison Doucet / Paris',
-        year: 'vers 1905',
-        institution: 'Palais Galliera / Musée des Arts Décoratifs',
-        license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        author: 'Jacques Doucet',
+        year: '1905–1910',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Evening_dress_MET_59.129.7a-b_CP2.jpg',
         imageUrl: '/images/historical/doucet_1905.jpg',
         svgFallback: 'hour_glass_s',
-        caption: 'Robe Belle Époque de Jacques Doucet incarnant la silhouette ondulante en S, les volants de dentelle cascade et la grâce Art Nouveau.',
+        caption: 'Robe du soir de Jacques Doucet (1905–1910) incarnant la silhouette ondulante en S et le raffinement des dentelles Belle Époque.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_ROBE_BELLE_EPOQUE', 'GAR_CORSET', 'GAR_TAILLEUR_FEMININ'],
+    garmentIds: ['GAR_ROBE_BELLE_EPOQUE', 'GAR_CORSET', 'GAR_TAILLEUR_FEMININ', 'GAR_TEA_GOWN', 'GAR_COSTUME_CYCLISTE', 'GAR_JUPE_CULOTTE'],
     designerIds: ['DES_POIRET', 'DES_PAQUIN', 'DES_LANVIN'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_BNF_GALLICA']
   },
@@ -546,20 +546,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_TRA_01',
-        title: 'Illustration de mode de la Gazette du Bon Ton',
-        author: 'Georges Lepape / Gazette du Bon Ton',
-        year: '1913',
-        institution: 'Bibliothèque nationale de France (Gallica)',
+        title: 'Planche de mode de La Gazette du Bon Ton',
+        author: 'Xavier Gosé',
+        year: '1914',
+        institution: 'La Gazette du Bon Ton / Wikimedia Commons',
         license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gazette_du_Bon_Ton_fashion_plate_1914.jpg',
         imageUrl: '/images/historical/gazette_bonton_1913.jpg',
         svgFallback: 'transitional_flare',
-        caption: 'Planche de la Gazette du Bon Ton signée Georges Lepape montrant les robes fluides de Paul Poiret inspirées de l\'Orient et des Ballets Russes.',
+        caption: 'Planche de La Gazette du Bon Ton signée Xavier Gosé (1914) illustrant la transition entre ligne entravée d\'avant-guerre et élégance épurée.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_TAILLEUR_FEMININ'],
-    designerIds: ['DES_POIRET', 'DES_CHANEL', 'DES_VIONNET'],
+    garmentIds: ['GAR_TAILLEUR_FEMININ', 'GAR_JUPE_CULOTTE'],
+    designerIds: ['DES_POIRET', 'DES_CHANEL', 'DES_VIONNET', 'DES_PAQUIN', 'DES_LANVIN'],
     sourceIds: ['SRC_BNF_GALLICA', 'SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
@@ -597,20 +597,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_FOL_01',
-        title: 'Petite robe noire et style garçonne des Années Folles',
-        author: 'Maison Chanel / Gazette du Bon Ton',
-        year: '1926',
-        institution: 'Palais Galliera / Musée de la Mode de Paris',
+        title: 'Créations Chanel et Myrbor dans Harper\'s Bazar',
+        author: 'Mary MacKinnon',
+        year: '1925',
+        institution: 'Harper\'s Bazar / Wikimedia Commons',
         license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Designs_by_Chanel_and_Myrbor_-_Harper%27s_Bazar_1925-09.jpg',
         imageUrl: '/images/historical/chanel_1926.jpg',
         svgFallback: 'tubular_flapper',
-        caption: 'La révolution stylistique de Gabrielle Chanel : petite robe noire épurée, coupe à la garçonne et sautoir de perles.',
+        caption: 'Illustration d\'époque publiée dans Harper\'s Bazar (septembre 1925) présentant la ligne droite garçonne de Gabrielle Chanel et Myrbor.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_ROBE_GARCONNE', 'GAR_ROBE_CHARLESTON', 'GAR_TAILLEUR_FEMININ'],
-    designerIds: ['DES_CHANEL', 'DES_VIONNET', 'DES_PATOU', 'DES_LANVIN'],
+    garmentIds: ['GAR_ROBE_GARCONNE', 'GAR_ROBE_CHARLESTON', 'GAR_TAILLEUR_FEMININ', 'GAR_JUPE_CULOTTE'],
+    designerIds: ['DES_CHANEL', 'DES_VIONNET', 'DES_PATOU', 'DES_LANVIN', 'DES_SCHIAPARELLI'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_BNF_GALLICA']
   },
   {
@@ -648,20 +648,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_30S_01',
-        title: 'Robe du soir drapée en biais par Madeleine Vionnet',
-        author: 'Madeleine Vionnet / Studio Dorvyne',
-        year: 'vers 1935',
-        institution: 'Palais Galliera / Musée des Arts Décoratifs',
-        license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        title: 'Robe du soir en mousseline de soie coupée en biais par Madeleine Vionnet',
+        author: 'Madeleine Vionnet (cliché RISD Museum)',
+        year: 'vers 1932',
+        institution: 'Rhode Island School of Design (RISD) Museum',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Madeleine_Vionnet_evening_gown_in_ombr%C3%A9_silk_chiffon_crepe,_c1932_01.jpg',
         imageUrl: '/images/historical/vionnet_1935.jpg',
         svgFallback: 'bias_cut',
-        caption: 'Chef-d\'œuvre de coupe en biais par Madeleine Vionnet : le tissu de crêpe de soie moule le corps sans aucune armature artificielle.',
+        caption: 'Chef-d\'œuvre de coupe en biais par Madeleine Vionnet (vers 1932) : le crêpe de mousseline ombré épouse le corps sans armature.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_ROBE_EN_BIAIS', 'GAR_TAILLEUR_FEMININ'],
-    designerIds: ['DES_VIONNET', 'DES_SCHIAPARELLI', 'DES_GRES', 'DES_BALENCIAGA'],
+    garmentIds: ['GAR_ROBE_EN_BIAIS', 'GAR_TAILLEUR_FEMININ', 'GAR_JUPE_CULOTTE'],
+    designerIds: ['DES_VIONNET', 'DES_SCHIAPARELLI', 'DES_GRES', 'DES_BALENCIAGA', 'DES_LANVIN'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_BNF_GALLICA']
   },
   {
@@ -684,7 +684,7 @@ export const HISTORICAL_PERIODS: Period[] = [
       skirtLength: 'mi-mollet',
       internalStructures: ['Guêpière corsetée de Marcel Rochas', 'Jupon de tulle raide', 'Épaulettes carrées (mode de guerre)']
     },
-    dressesDescription: 'Pendant la guerre : robe d\'après-midi sobre à poches utiles et col chemisier. 1947 : Le tailleur Bar de Christian Dior (veste cintrée en shantung crème à basques rembourrées et jupe plissée en drap de laine noire de 12 mètres d\'ampleur).',
+    dressesDescription: 'Pendant la guerre : robe d\'après-midi sobre à poches utiles et col chemisier. 1947 : Le tailleur Bar de Christian Dior (veste cintrée en shantung crème à basques rembourrées et jupe plissée en drap de laine noire pouvant atteindre 12 mètres ou davantage d\'ampleur).',
     clothingDescription: 'Manteaux courts pratiques pour le vélo urbain, turbans de drap dissimulant les cheveux non lavés, tailleurs sévères confectionnés dans des couvertures militaires.',
     undergarmentsDescription: 'Retour triomphal de la guêpière en 1947 (créée par Marcel Rochas et reprise par Dior), resserrant impitoyablement la taille et amplifiant le décolleté pigeonnant.',
     accessoriesDescription: 'Chapeaux monumentaux délirants confectionnés avec des déchets d\'étoffes pour défier l\'occupant nazi, sacs à bandoulière pratiques pour le vélo.',
@@ -699,20 +699,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_NEW_01',
-        title: 'Le Tailleur Bar, manifeste du New Look de Christian Dior',
-        author: 'Willy Maywald / Maison Christian Dior',
-        year: '1947',
-        institution: 'Palais Galliera / Archives Dior',
-        license: 'Domaine Public / Données documentaires historiques',
-        sourceUrl: 'https://www.palaisgalliera.paris.fr',
+        title: 'Le Tailleur Bar, manifeste du New Look de Christian Dior (1947)',
+        author: 'shakko (photographie) / Christian Dior',
+        year: '1947 (exposition 2011)',
+        institution: 'Exposition Dior, Musée Pouchkine (Moscou) / Wikimedia Commons',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Christian_Dior_(Moscow_exhibition,_2011)_26.jpg',
         imageUrl: '/images/historical/dior_new_look_1947.jpg',
         svgFallback: 'new_look_corolle',
-        caption: 'Cliché iconique de Willy Maywald (1947) montrant le Tailleur Bar sur les quais de Seine : veste en shantung crème à basques et jupe corolle noire.',
+        caption: 'Tailleur Bar original de Christian Dior (1947) présenté en exposition : veste ajustée en shantung ivoire à basques capitonnées et jupe corolle noire.',
         type: 'patrimoine'
       }
     ],
     garmentIds: ['GAR_NEW_LOOK', 'GAR_CORSET', 'GAR_TAILLEUR_FEMININ', 'GAR_JUPON'],
-    designerIds: ['DES_DIOR', 'DES_BALMAIN'],
+    designerIds: ['DES_DIOR', 'DES_BALMAIN', 'DES_GRES', 'DES_BALENCIAGA'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_MET_COSTUME']
   },
   {
@@ -750,20 +750,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_50S_01',
-        title: 'Audrey Hepburn en robe de bal brodée par Hubert de Givenchy',
-        author: 'Maison Givenchy / Studio de tournage Sabrina',
-        year: '1954',
-        institution: 'Palais Galliera / Archives Givenchy',
-        license: 'Domaine Public / Données documentaires historiques',
-        sourceUrl: 'https://gallica.bnf.fr',
+        title: 'Robe de la collection printemps-été 1953 d\'Hubert de Givenchy',
+        author: 'Photographe de presse anonyme / Hubert de Givenchy',
+        year: '1953',
+        institution: 'Archives documentaires / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Givenchy_dress_from_spring-summer_collection_of_1953.jpg',
         imageUrl: '/images/historical/givenchy_1954.jpg',
         svgFallback: 'new_look_corolle',
-        caption: 'Hubert de Givenchy habille Audrey Hepburn : épitomé de la grâce des années 1950, bustier brodé et jupe corolle en tulle blanc.',
+        caption: 'Modèle d\'Hubert de Givenchy issu de la collection printemps-été 1953 : taille marquée et ampleur équilibrée emblématiques de l\'âge d\'or couture.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_NEW_LOOK', 'GAR_TAILLEUR_FEMININ', 'GAR_CORSET', 'GAR_JUPON'],
-    designerIds: ['DES_DIOR', 'DES_BALMAIN', 'DES_GIVENCHY', 'DES_CHANEL', 'DES_BALENCIAGA', 'DES_CARDIN', 'DES_AGHION'],
+    garmentIds: ['GAR_NEW_LOOK', 'GAR_TAILLEUR_FEMININ', 'GAR_CORSET', 'GAR_JUPON', 'GAR_ROBE_FOURREAU', 'GAR_ROBE_TRAPEZE'],
+    designerIds: ['DES_DIOR', 'DES_BALMAIN', 'DES_GIVENCHY', 'DES_CHANEL', 'DES_BALENCIAGA', 'DES_CARDIN', 'DES_AGHION', 'DES_GRES'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_MET_COSTUME']
   },
   {
@@ -802,19 +802,19 @@ export const HISTORICAL_PERIODS: Period[] = [
       {
         id: 'IMG_60S_01',
         title: 'Robe Mondrian par Yves Saint Laurent',
-        author: 'Yves Saint Laurent / Studio YSL',
-        year: '1965',
-        institution: 'Musée Yves Saint Laurent Paris / Palais Galliera',
-        license: 'Domaine Public / Données documentaires historiques',
-        sourceUrl: 'https://museeyslparis.com',
+        author: 'Eric Koch (Anefo) / Yves Saint Laurent',
+        year: '1966',
+        institution: 'Nationaal Archief (Anefo) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Mondriaanmode_door_Yves_Saint_Laurent_(1966).jpg',
         imageUrl: '/images/historical/ysl_mondrian_1965.jpg',
         svgFallback: 'trapeze_mini',
-        caption: 'La célèbre robe Mondrian (Automne-Hiver 1965) d\'Yves Saint Laurent : une géométrie pure en jersey de laine sans couture visible.',
+        caption: 'La célèbre robe Mondrian (collection Automne-Hiver 1965, présentée en 1966) d\'Yves Saint Laurent : géométrie pure en jersey de laine.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_MINI_JUPE', 'GAR_SMOKING_FEMININ', 'GAR_TAILLEUR_FEMININ'],
-    designerIds: ['DES_YSL', 'DES_COURREGES', 'DES_CARDIN', 'DES_RABANNE'],
+    garmentIds: ['GAR_MINI_JUPE', 'GAR_SMOKING_FEMININ', 'GAR_TAILLEUR_FEMININ', 'GAR_ROBE_FOURREAU', 'GAR_ROBE_TRAPEZE'],
+    designerIds: ['DES_YSL', 'DES_COURREGES', 'DES_CARDIN', 'DES_RABANNE', 'DES_GIVENCHY', 'DES_BALENCIAGA', 'DES_AGHION'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
@@ -852,20 +852,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_70S_01',
-        title: 'La Saharienne et le pantalon d\'Yves Saint Laurent',
-        author: 'Helmut Newton / Maison Yves Saint Laurent',
-        year: '1970',
-        institution: 'Musée Yves Saint Laurent Paris',
-        license: 'Domaine Public / Données documentaires historiques',
-        sourceUrl: 'https://museeyslparis.com',
+        title: 'Créations d\'Yves Saint Laurent de la période 1968–1970 (Centre Pompidou)',
+        author: 'Jean-Pierre Dalbéra (photographie) / Yves Saint Laurent',
+        year: '1968–1970 (photo 2022)',
+        institution: 'Musée national d\'art moderne, Centre Pompidou (Paris)',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:1968-1970_Yves_Saint_Laurent_designs;_(Mus%C3%A9e_national_d%27art_moderne,_Paris).jpg',
         imageUrl: '/images/historical/ysl_saharienne_1970.jpg',
         svgFallback: 'flare_trouser',
-        caption: 'Cliché magistral d\'Helmut Newton immortalisant la saharienne lacée d\'Yves Saint Laurent, emblème de la femme libre des années 1970.',
+        caption: 'Silhouettes d\'Yves Saint Laurent de 1968–1970 exposées au Centre Pompidou : fluidité, combinaisons-pantalons et libération des coupes.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_PANTALON_PATTE_ELEPHANT', 'GAR_SMOKING_FEMININ', 'GAR_TAILLEUR_FEMININ'],
-    designerIds: ['DES_YSL', 'DES_RYKIEL', 'DES_KENZO', 'DES_CASTELBAJAC', 'DES_MIYAKE', 'DES_THOMASS'],
+    garmentIds: ['GAR_PANTALON_PATTE_ELEPHANT', 'GAR_SMOKING_FEMININ', 'GAR_TAILLEUR_FEMININ', 'GAR_ROBE_PORTEFEUILLE'],
+    designerIds: ['DES_YSL', 'DES_RYKIEL', 'DES_KENZO', 'DES_CASTELBAJAC', 'DES_MIYAKE', 'DES_THOMASS', 'DES_GRES', 'DES_AGHION', 'DES_CARDIN', 'DES_RABANNE'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
@@ -895,7 +895,7 @@ export const HISTORICAL_PERIODS: Period[] = [
     hairstylesDescription: 'Coiffures crêpées volumineuses laquées (laque Elnett), mèches sculptées au gel, permanentes vaporeuses spectaculaires.',
     shoesDescription: 'Escarpins pointus à talons fins vertigineux en cuir verni aux coloris vifs ou cuissardes de cuir souple.',
     materialsAndTechniques: 'Lycra, cuir glacé noir ou rouge vif, vinyle, soie taffetas brillante, denim délavé à l\'acide (snow wash), jersey stretch.',
-    colorsAndPatterns: 'Couleurs néon flashy (fuschia, jaune fluo, bleu cobalt), noir dramatique, doré flamboyant et imprimés animaliers léopard.',
+    colorsAndPatterns: 'Couleurs néon flashy (fuchsia, jaune fluo, bleu cobalt), noir dramatique, doré flamboyant et imprimés animaliers léopard.',
     clothingUses: 'Réunions d\'affaires au sommet, défilés spectacles transformés en méga-shows rock à Bercy, soirées branchées aux Bains Douches.',
     socialDifferences: 'L\'engouement pour les marques et les logos devient un marqueur de réussite sociale immédiat pour toutes les générations.',
     notableFigures: ['Thierry Mugler', 'Claude Montana', 'Jean Paul Gaultier', 'Karl Lagerfeld', 'Azzedine Alaïa', 'Madonna'],
@@ -903,20 +903,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_80S_01',
-        title: 'Corset aux seins coniques par Jean Paul Gaultier',
-        author: 'Jean Paul Gaultier / Défilé Barbès',
-        year: '1984',
-        institution: 'Palais Galliera / Archives Jean Paul Gaultier',
-        license: 'Domaine Public / Données documentaires historiques',
-        sourceUrl: 'https://www.palaisgalliera.paris.fr',
+        title: 'Corset conique créé par Jean Paul Gaultier pour Madonna',
+        author: 'Barry Caruth (photographie) / Jean Paul Gaultier',
+        year: '1990 (exposition 2014)',
+        institution: 'Exposition « The Fashion World of Jean Paul Gaultier » / Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gaultier_Cone_bra.jpg',
         imageUrl: '/images/historical/gaultier_corset_1984.jpg',
         svgFallback: 'power_shoulder',
-        caption: 'La subversion virtuose de Jean Paul Gaultier : le corset à baleines ancestral transformé en armure sensuelle aux seins coniques.',
+        caption: 'Le bustier à seins coniques conçu par Jean Paul Gaultier pour Madonna (1990) : le corset de sous-vêtement revendiqué en armure scénique.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_TAILLEUR_ANNEES_80', 'GAR_CORSET', 'GAR_TAILLEUR_FEMININ'],
-    designerIds: ['DES_GAULTIER', 'DES_MUGLER', 'DES_MONTANA', 'DES_LAGERFELD', 'DES_ALAIA', 'DES_LACROIX', 'DES_ANDRE'],
+    garmentIds: ['GAR_TAILLEUR_ANNEES_80', 'GAR_CORSET', 'GAR_TAILLEUR_FEMININ', 'GAR_ROBE_PORTEFEUILLE'],
+    designerIds: ['DES_GAULTIER', 'DES_MUGLER', 'DES_MONTANA', 'DES_LAGERFELD', 'DES_ALAIA', 'DES_LACROIX', 'DES_ANDRE', 'DES_YSL', 'DES_THOMASS', 'DES_MIYAKE', 'DES_CASTELBAJAC'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
@@ -954,20 +954,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_90S_01',
-        title: 'Robe minimaliste et silhouette épurée des années 1990',
-        author: 'Maison Martin Margiela / Helmut Lang',
-        year: '1996',
-        institution: 'Palais Galliera / Musée des Arts Décoratifs',
-        license: 'Domaine Public / Données documentaires historiques',
-        sourceUrl: 'https://madparis.fr',
+        title: 'Silhouette déconstruite Automne-Hiver 1997–1998 par Maison Martin Margiela',
+        author: 'we-make-money-not-art (photographie) / Maison Martin Margiela',
+        year: '1997 (exposition 2009)',
+        institution: 'Exposition Maison Martin Margiela / Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:1997_Maison_Martin_Margiela_white_dress_and_red_coat,_Winter_1997-98_collection_2.jpg',
         imageUrl: '/images/historical/margiela_1996.jpg',
         svgFallback: 'contemporary_fluid',
-        caption: 'La déconstruction radicale et la pureté minimaliste des années 1990 : refus des fioritures et célébration de la coupe brute.',
+        caption: 'Mannequin-stock et superposition brute issus de la collection Automne-Hiver 1997–1998 de Maison Martin Margiela.',
         type: 'patrimoine'
       }
     ],
     garmentIds: ['GAR_TAILLEUR_FEMININ'],
-    designerIds: ['DES_MARGIELA', 'DES_GAULTIER', 'DES_LAGERFELD', 'DES_ALAIA', 'DES_LACROIX', 'DES_MIYAKE'],
+    designerIds: ['DES_MARGIELA', 'DES_GAULTIER', 'DES_LAGERFELD', 'DES_ALAIA', 'DES_LACROIX', 'DES_MIYAKE', 'DES_THOMASS', 'DES_ANDRE', 'DES_CASTELBAJAC'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
@@ -1005,20 +1005,20 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_00S_01',
-        title: 'La silhouette Y2K : jean taille basse et logomania',
-        author: 'Maison Christian Dior / John Galliano',
-        year: '2003',
-        institution: 'Palais Galliera / Archives de mode contemporaine',
-        license: 'Domaine Public / Données documentaires historiques',
-        sourceUrl: 'https://www.palaisgalliera.paris.fr',
+        title: 'Ensemble rose dessiné par John Galliano pour Christian Dior (1998)',
+        author: 'Laura Blanchard (photographie) / John Galliano pour Dior',
+        year: '1998 (exposition 2018)',
+        institution: 'Philadelphia Museum of Art / Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:1998_pink_ensemble_by_John_Galliano_for_Dior.jpg',
         imageUrl: '/images/historical/dior_galliano_2003.jpg',
         svgFallback: 'contemporary_fluid',
-        caption: 'L\'exubérance de l\'ère Y2K : le Saddle bag de John Galliano et la taille basse emblématique des années 2000.',
+        caption: 'Ensemble flamboyant signé John Galliano pour la maison Dior (1998), annonçant la théâtralité pop et rose du tournant des années 2000.',
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_PANTALON_PATTE_ELEPHANT', 'GAR_MINI_JUPE'],
-    designerIds: ['DES_LAGERFELD', 'DES_GAULTIER'],
+    garmentIds: ['GAR_PANTALON_PATTE_ELEPHANT', 'GAR_MINI_JUPE', 'GAR_TAILLEUR_FEMININ'],
+    designerIds: ['DES_LAGERFELD', 'DES_GAULTIER', 'DES_ALAIA', 'DES_LACROIX', 'DES_ANDRE'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
@@ -1056,15 +1056,15 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_10S_01',
-        title: 'La robe solaire et le micro-sac Chiquito de Jacquemus',
-        author: 'Simon Porte Jacquemus / Défilé Coup de Soleil',
-        year: '2019',
-        institution: 'Maison Jacquemus / Collections contemporaines',
-        license: 'Domaine Public / Données documentaires historiques',
-        sourceUrl: 'https://www.jacquemus.com',
+        title: 'Silhouette streetstyle à la Paris Fashion Week (2016)',
+        author: 'Flaunter',
+        year: '2016',
+        institution: 'Unsplash / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Exploring_at_Paris_Fashion_Week_AW17_(Unsplash).jpg',
         imageUrl: '/images/historical/jacquemus_2019.jpg',
         svgFallback: 'contemporary_fluid',
-        caption: 'Simon Porte Jacquemus au défilé des dix ans en Provence : célébration du lin pur, de la silhouette solaire et du micro-sac iconique Le Chiquito.',
+        caption: 'Silhouette contemporaine saisie lors de la Fashion Week de Paris (2016) : dialogue entre volumes oversized, tailoring fluide et rue.',
         type: 'patrimoine'
       }
     ],
@@ -1107,15 +1107,15 @@ export const HISTORICAL_PERIODS: Period[] = [
     images: [
       {
         id: 'IMG_20S_01',
-        title: 'Combinaison seconde peau et upcycling par Marine Serre',
-        author: 'Marine Serre / Studio créatif',
-        year: '2023',
-        institution: 'Palais Galliera / Archives contemporaines',
-        license: 'Domaine Public / Données documentaires historiques',
-        sourceUrl: 'https://marineserre.com',
+        title: 'Silhouette « Awakened Icon » à imprimé croissant de lune par Marine Serre (2021)',
+        author: 'Premeditated Chaos (photographie) / Marine Serre',
+        year: '2021 (exposition 2023)',
+        institution: 'Exposition Amor Fati / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Marine_Serre_-_Awakened_Icon_-_Amor_Fati_SS_2021.jpg',
         imageUrl: '/images/historical/marine_serre_2023.jpg',
         svgFallback: 'contemporary_fluid',
-        caption: 'Marine Serre, figure de proue de l\'upcycling couture parisien : le motif croissant de lune emblématique imprimé sur un textile régénéré.',
+        caption: 'Combinaison seconde peau à motif croissant de lune et armature réinterprétée par Marine Serre (Printemps-Été 2021).',
         type: 'patrimoine'
       }
     ],

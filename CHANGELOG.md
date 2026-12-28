@@ -4,6 +4,23 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.5.1] — 2026-12-11
+
+### 🛡️ Audit Documentaire, Iconographique & Graphique (Plan de Corrections)
+- **Qualité Bibliographique & Factuelle (`src/data/`)** :
+  - Correction intégrale des références bibliographiques dans `sources.ts` (13 sources vérifiées : distinction de Racinet, Quicherat et Bocher, correction du titre du dictionnaire de Maurice Leloir, attribution exacte de Denis Bruna & Chloé Demey et suppression des attributions apocryphes).
+  - Nettoyage factuel dans les périodes, vêtements et biographies : précision des brevets de crinoline cage (Milliet 1856, Tavernier 1857, Thomson), suppression des mentions anachronique ou non sourcées (dont la citation attribuée à tort à YSL dans `DES_YSL`).
+  - **Symétrie bidirectionnelle à 100%** entre `Period.garmentIds <-> Garment.periodIds` et `Period.designerIds <-> Designer.periodIds`, appliquée par `validateEncyclopediaIntegrity()`.
+- **Intégrité Iconographique & Licences (`public/images/historical/`)** :
+  - Normalisation stricte des licences sur liste blanche (`Domaine Public`, `CC0`, `CC BY 2.0/3.0/4.0`, `CC BY-SA 2.0/3.0/4.0`, `No restrictions`, `Schéma Pédagogique Original`) et exigence d'`author`, `year` et `sourceUrl` précis sur les **89 ressources locales** (22 planches d'époques, 37 visuels de vêtements dont 3 schémas SVG réparés, et 30 portraits/pièces de créateurs).
+  - Retrait de toutes les images hors-sujet ou anachroniques : bascule propre de `DES_AGHION`, `DES_MONTANA`, `DES_ANDRE`, `DES_MARGIELA` et `DES_SERRE` sur le repli typographique monogrammé (`images: []`).
+- **Interface, Routage & Landing Page** :
+  - Ajout de la synchronisation bidirectionnelle de route par hash (`#timeline`, `#comparator`, `#anatomy`, `#garments`, `#designers`, `#gallery`, `#quiz`, `#favorites`) dans `App.tsx`.
+  - Sélecteur multi-visuels dans `GarmentCatalog.tsx` exposant les schémas techniques SVG, surlignages vectoriels complétés pour toutes les zones dans `SilhouetteFigure.tsx`, et affichage systématique des crédits complets (`author`, `year`, `license`, `sourceUrl`).
+  - Ajout de la licence `MIT` à la racine (`/LICENSE`) et synchronisation des données et captures de la landing page (`landing/`).
+
+---
+
 ## [1.5.0] — 2026-11-07
 
 ### ✂️ Extension du Catalogue Raisonné des Vêtements (+12 fiches historiques, total 34 pièces)

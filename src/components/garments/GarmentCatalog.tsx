@@ -35,11 +35,15 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
   const [selectedCentury, setSelectedCentury] = useState<number | 'all'>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedGarment, setSelectedGarment] = useState<Garment | null>(null);
+  const [selectedImageIndex, setSelectedImageIndex] = useState<number>(0);
   const [zoomedImage, setZoomedImage] = useState<{
     url: string;
     title: string;
     institution: string;
     license: string;
+    author?: string;
+    year?: string;
+    sourceUrl?: string;
   } | null>(null);
 
   const filteredGarments = HISTORICAL_GARMENTS.filter((garment) => {
@@ -91,18 +95,18 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
               </span>
               <HelpTooltip
                 title="Comment explorer le vestiaire ?"
-                content="Chaque carte présente une pièce avec sa photo d'archive Wikipédia, ses matières (baleine, soie, acier) et son rôle dans la construction de la silhouette."
+                content="Chaque carte présente une pièce avec sa planche muséale ou d'archive, ses matières (baleine, soie, acier) et son rôle dans la construction de la silhouette."
               />
               <span className="inline-flex items-center gap-1 bg-[#F4EDE1] text-[#77736D] border border-[#D9CBB7]/60 text-[10px] font-semibold px-2 py-0.5 rounded-full">
                 <Camera className="w-3 h-3 text-[#9A3412]" />
-                Photos Wikipédia & Wikimedia
+                Archives muséales &amp; licences ouvertes
               </span>
             </div>
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-[#242321] mt-1">
-              Catalogue des Vêtements & Structures
+              Catalogue des Vêtements &amp; Structures
             </h2>
             <p className="text-sm text-[#77736D] max-w-2xl mt-2 leading-relaxed">
-              Explorez l'inventaire typologique des vêtements féminins et sous-structures : robes d'apparat, armatures métalliques, corsets, crinolines et pièces d'archives issues de Wikipédia et Wikimedia Commons.
+              Explorez l'inventaire typologique des {HISTORICAL_GARMENTS.length} vêtements féminins et sous-structures : robes d'apparat, armatures métalliques, corsets, crinolines et pièces conservées dans les collections patrimoniales ouvertes.
             </p>
           </div>
 
@@ -179,7 +183,10 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
           return (
             <div
               key={garment.id}
-              onClick={() => setSelectedGarment(garment)}
+              onClick={() => {
+                setSelectedGarment(garment);
+                setSelectedImageIndex(0);
+              }}
               className="bg-white rounded-xl border border-[#D9CBB7]/60 overflow-hidden shadow-xs hover:shadow-md transition-all cursor-pointer flex flex-col justify-between group hover:border-[#D9CBB7]"
             >
               {/* Garment Archival Illustration / Photo */}
@@ -193,12 +200,12 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   {/* Provenance badge at bottom */}
-                  <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-2.5 text-white flex items-center justify-between pointer-events-none">
-                    <p className="text-[10px] text-white/90 truncate font-serif italic max-w-[75%]">
+                  <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-2.5 text-white flex items-center justify-between gap-2 pointer-events-none">
+                    <p className="text-[10px] text-white/90 truncate font-serif italic max-w-[68%]">
                       {primaryImage.institution}
                     </p>
-                    <span className="text-[9px] font-mono text-amber-200 bg-black/50 px-1.5 py-0.5 rounded border border-white/20">
-                      Wikipédia
+                    <span className="text-[9px] font-mono text-amber-200 bg-black/50 px-1.5 py-0.5 rounded border border-white/20 truncate max-w-[30%]">
+                      {primaryImage.license}
                     </span>
                   </div>
                 </div>
@@ -336,50 +343,108 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
             </div>
 
             {/* Archival Illustration & Image Zoom Plate */}
-            {selectedGarment.images && selectedGarment.images[0] && (
-              <div className="rounded-xl overflow-hidden border border-[#D9CBB7]/60 bg-[#F4EDE1]">
-                <div className="relative aspect-16/10 w-full bg-black/5 overflow-hidden group">
-                  <ImageWithFallback
-                    src={selectedGarment.images[0].imageUrl}
-                    alt={selectedGarment.images[0].title}
-                    fallbackTitle={selectedGarment.name}
-                    fallbackSubtitle={selectedGarment.category}
-                    className="w-full h-full object-contain md:object-cover"
-                  />
-                  <button
-                    onClick={() => {
-                      const img = selectedGarment.images[0];
-                      setZoomedImage({
-                        url: img.imageUrl,
-                        title: img.title,
-                        institution: img.institution,
-                        license: img.license,
-                      });
-                    }}
-                    className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white gap-1.5 text-xs font-medium cursor-pointer"
-                  >
-                    <ZoomIn className="w-4 h-4" />
-                    <span>Agrandir l'illustration</span>
-                  </button>
-                </div>
-                <div className="p-3 bg-[#F7F4ED] border-t border-[#D9CBB7]/40 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-                  <div>
-                    <h4 className="font-serif font-bold text-[#242321] text-xs">
-                      {selectedGarment.images[0].title}
-                    </h4>
-                    <p className="text-[11px] text-[#77736D] mt-0.5">
-                      {selectedGarment.images[0].caption}
-                    </p>
+            {selectedGarment.images && selectedGarment.images.length > 0 && (() => {
+              const activeImage = selectedGarment.images[selectedImageIndex] || selectedGarment.images[0];
+              return (
+                <div className="rounded-xl overflow-hidden border border-[#D9CBB7]/60 bg-[#F4EDE1]">
+                  {selectedGarment.images.length > 1 && (
+                    <div className="px-3 py-2 bg-[#EFE8DC] border-b border-[#D9CBB7]/50 flex items-center justify-between gap-2 flex-wrap">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#77736D]">
+                        Vues disponibles ({selectedGarment.images.length}) :
+                      </span>
+                      <div className="flex items-center gap-1.5">
+                        {selectedGarment.images.map((img, idx) => (
+                          <button
+                            key={img.id || idx}
+                            onClick={() => setSelectedImageIndex(idx)}
+                            className={`px-2.5 py-1 rounded text-[11px] font-medium transition-colors ${
+                              (selectedImageIndex === idx || (selectedImageIndex >= selectedGarment.images.length && idx === 0))
+                                ? 'bg-[#242321] text-white'
+                                : 'bg-white text-[#77736D] hover:text-[#242321] border border-[#D9CBB7]/60'
+                            }`}
+                          >
+                            {img.type === 'schema' ? 'Schéma structurel' : `Planche patrimoniale${selectedGarment.images.length > 1 ? ` ${idx + 1}` : ''}`}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  <div className="relative aspect-16/10 w-full bg-black/5 overflow-hidden group">
+                    <ImageWithFallback
+                      src={activeImage.imageUrl}
+                      alt={activeImage.title}
+                      fallbackTitle={selectedGarment.name}
+                      fallbackSubtitle={selectedGarment.category}
+                      className={`w-full h-full ${activeImage.type === 'schema' ? 'object-contain bg-white p-3' : 'object-contain md:object-cover'}`}
+                    />
+                    <button
+                      onClick={() => {
+                        setZoomedImage({
+                          url: activeImage.imageUrl,
+                          title: activeImage.title,
+                          institution: activeImage.institution,
+                          license: activeImage.license,
+                          author: activeImage.author,
+                          year: activeImage.year,
+                          sourceUrl: activeImage.sourceUrl,
+                        });
+                      }}
+                      className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white gap-1.5 text-xs font-medium cursor-pointer"
+                    >
+                      <ZoomIn className="w-4 h-4" />
+                      <span>Agrandir l'illustration</span>
+                    </button>
                   </div>
-                  <div className="flex items-center gap-2 shrink-0">
-                    <span className="inline-flex items-center gap-1 bg-white text-[#242321] text-[10px] font-semibold px-2.5 py-1 rounded-full border border-[#D9CBB7]/80">
-                      <Camera className="w-3 h-3 text-[#9A3412]" />
-                      {selectedGarment.images[0].institution}
-                    </span>
+
+                  <div className="p-3.5 bg-[#F7F4ED] border-t border-[#D9CBB7]/40 space-y-2 text-xs">
+                    <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+                      <div>
+                        <h4 className="font-serif font-bold text-[#242321] text-xs">
+                          {activeImage.title}
+                        </h4>
+                        <p className="text-[11px] text-[#77736D] mt-0.5 leading-relaxed">
+                          {activeImage.caption}
+                        </p>
+                      </div>
+                      <span className="inline-flex items-center gap-1 bg-white text-[#242321] text-[10px] font-semibold px-2.5 py-1 rounded-full border border-[#D9CBB7]/80 shrink-0 self-start">
+                        <Camera className="w-3 h-3 text-[#9A3412]" />
+                        {activeImage.institution}
+                      </span>
+                    </div>
+
+                    <div className="pt-2 border-t border-[#D9CBB7]/30 flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#55524E]">
+                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        {activeImage.author && (
+                          <span>
+                            <strong className="text-[#242321]">Auteur :</strong> {activeImage.author}
+                          </span>
+                        )}
+                        {activeImage.year && (
+                          <span>
+                            <strong className="text-[#242321]">Date :</strong> {activeImage.year}
+                          </span>
+                        )}
+                        <span>
+                          <strong className="text-[#242321]">Licence :</strong> {activeImage.license}
+                        </span>
+                      </div>
+                      {activeImage.sourceUrl && (
+                        <a
+                          href={activeImage.sourceUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-[#9A3412] font-medium hover:underline shrink-0"
+                        >
+                          <span>Notice source</span>
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
-              </div>
-            )}
+              );
+            })()}
 
             {/* Definition */}
             <div className="text-[#242321] leading-relaxed font-serif italic text-base border-l-2 border-[#D9B8B3] pl-4">
@@ -534,9 +599,22 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
             </div>
             <div className="text-center text-white max-w-xl px-4 space-y-1">
               <h4 className="font-serif text-sm font-semibold text-white/95">{zoomedImage.title}</h4>
-              <p className="text-xs text-white/70 italic font-serif">
+              <p className="text-xs text-white/75 italic font-serif">
+                {zoomedImage.author ? `${zoomedImage.author} · ` : ''}
+                {zoomedImage.year ? `${zoomedImage.year} · ` : ''}
                 {zoomedImage.institution} · {zoomedImage.license}
               </p>
+              {zoomedImage.sourceUrl && (
+                <a
+                  href={zoomedImage.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-[11px] text-amber-300 hover:underline pt-1"
+                >
+                  <span>Consulter la notice d'archive</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              )}
             </div>
           </div>
         </div>

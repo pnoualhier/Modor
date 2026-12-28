@@ -71,7 +71,7 @@ export const DesignersShowcase: React.FC = () => {
               {/* Card Footer */}
               <div className="p-6 pt-0">
                 <a
-                  href={METRICS.appUrl}
+                  href={`${METRICS.appUrl}#designers`}
                   className="w-full py-2.5 px-3 bg-[#F7F4ED] hover:bg-[#242321] hover:text-white text-[#242321] border border-[#D9CBB7] text-xs font-semibold rounded-xs transition-colors flex items-center justify-center gap-1.5"
                 >
                   <Award className="w-3.5 h-3.5" />
@@ -95,7 +95,7 @@ export const DesignersShowcase: React.FC = () => {
             </p>
           </div>
           <a
-            href={METRICS.appUrl}
+            href={`${METRICS.appUrl}#designers`}
             className="shrink-0 bg-[#9A3412] hover:bg-[#7C2D12] text-white text-xs font-semibold px-6 py-3.5 rounded-xs transition-all shadow-sm flex items-center gap-2"
           >
             <Compass className="w-4 h-4" />

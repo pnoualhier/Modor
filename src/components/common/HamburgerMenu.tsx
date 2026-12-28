@@ -19,8 +19,11 @@ import {
   RefreshCw
 } from 'lucide-react';
 import { usePWAInstall } from '../../hooks/usePWAInstall';
+import { HISTORICAL_PERIODS } from '../../data/periods';
 import { HISTORICAL_GARMENTS } from '../../data/garments';
 import { HISTORICAL_DESIGNERS } from '../../data/designers';
+import { QUIZ_QUESTIONS } from '../../data/quizzes';
+import { APP_VERSION } from '../../services/updateService';
 
 interface HamburgerMenuProps {
   isOpen: boolean;
@@ -62,6 +65,11 @@ export const HamburgerMenu: React.FC<HamburgerMenuProps> = ({
     onClose();
   };
 
+  const totalImagesCount =
+    HISTORICAL_PERIODS.reduce((acc, p) => acc + p.images.length, 0) +
+    HISTORICAL_GARMENTS.reduce((acc, g) => acc + g.images.length, 0) +
+    HISTORICAL_DESIGNERS.reduce((acc, d) => acc + d.images.length, 0);
+
   const categories = [
     {
       name: 'Histoire & Époques',
@@ -69,16 +77,16 @@ export const HamburgerMenu: React.FC<HamburgerMenuProps> = ({
         {
           id: 'timeline' as NavTab,
           label: 'Frise Chronologique',
-          desc: '22 périodes historiques de 1500 à 2026',
+          desc: `${HISTORICAL_PERIODS.length} périodes historiques de 1500 à 2026`,
           icon: BookOpen,
-          badge: '22 époques'
+          badge: `${HISTORICAL_PERIODS.length} époques`
         },
         {
           id: 'gallery' as NavTab,
           label: 'Galerie Iconographique',
-          desc: '67 planches, portraits et gravures d\'archives',
+          desc: `${totalImagesCount} planches, portraits, schémas et gravures d'archives`,
           icon: Image,
-          badge: '67 œuvres'
+          badge: `${totalImagesCount} œuvres`
         }
       ]
     },
@@ -95,7 +103,7 @@ export const HamburgerMenu: React.FC<HamburgerMenuProps> = ({
         {
           id: 'anatomy' as NavTab,
           label: 'Anatomie du Costume',
-          desc: 'Dissection interactive couche par couche',
+          desc: 'Dissection interactive par zones et matières',
           icon: Sparkles,
           badge: 'Hotspots'
         }
@@ -114,7 +122,7 @@ export const HamburgerMenu: React.FC<HamburgerMenuProps> = ({
         {
           id: 'designers' as NavTab,
           label: 'Panthéon des Créateurs',
-          desc: `${HISTORICAL_DESIGNERS.length} visionnaires de Rose Bertin à Jacquemus`,
+          desc: `${HISTORICAL_DESIGNERS.length} visionnaires de Rose Bertin à Marine Serre`,
           icon: Award,
           badge: `${HISTORICAL_DESIGNERS.length} créateurs`
         }
@@ -126,9 +134,9 @@ export const HamburgerMenu: React.FC<HamburgerMenuProps> = ({
         {
           id: 'quiz' as NavTab,
           label: 'Grand Quiz de la Mode',
-          desc: 'Testez votre érudition avec 18 questions d\'époque',
+          desc: `Testez votre érudition avec ${QUIZ_QUESTIONS.length} questions d'époque`,
           icon: HelpCircle,
-          badge: '18 questions'
+          badge: `${QUIZ_QUESTIONS.length} questions`
         }
       ]
     },
@@ -345,7 +353,7 @@ export const HamburgerMenu: React.FC<HamburgerMenuProps> = ({
           )}
 
           <div className="flex items-center justify-between text-[11px] text-[#77736D] pt-1">
-            <span>Modor v1.1.0 • 100% Hors-ligne</span>
+            <span>Modor v{APP_VERSION} • 100% Hors-ligne</span>
             <button
               onClick={() => {
                 onClose();

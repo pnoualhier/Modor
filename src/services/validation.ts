@@ -36,6 +36,32 @@ export interface ValidationReport {
   };
 }
 
+export const VALID_IMAGE_LICENSES = [
+  'Domaine Public',
+  'Domaine Public (Gallica BnF)',
+  'CC0',
+  'CC0 (Open Access)',
+  'CC BY 2.0',
+  'CC BY 3.0',
+  'CC BY 4.0',
+  'CC BY-SA 2.0',
+  'CC BY-SA 3.0',
+  'CC BY-SA 4.0',
+  'No restrictions',
+  'Schéma Pédagogique Original',
+] as const;
+
+const GENERIC_SOURCE_ROOTS = new Set([
+  'https://commons.wikimedia.org',
+  'https://gallica.bnf.fr',
+  'https://www.parismuseescollections.paris.fr',
+  'https://www.cristobalbalenciagamuseoa.com',
+  'https://fondationazzedinealaia.org',
+  'https://www.metmuseum.org',
+  'https://madparis.fr',
+  'https://www.palaisgalliera.paris.fr',
+]);
+
 export function validateEncyclopediaIntegrity(): ValidationReport {
   const issues: ValidationIssue[] = [];
 
@@ -48,6 +74,11 @@ export function validateEncyclopediaIntegrity(): ValidationReport {
   ) {
     issues.push({ level, code, message, entityType, entityId });
   }
+
+  // Lookup maps for O(1) bidirectional validation
+  const periodMap = new Map(HISTORICAL_PERIODS.map((p) => [p.id, p]));
+  const garmentMap = new Map(HISTORICAL_GARMENTS.map((g) => [g.id, g]));
+  const designerMap = new Map(HISTORICAL_DESIGNERS.map((d) => [d.id, d]));
 
   // Check unique IDs
   const periodIds = new Set<string>();
@@ -73,6 +104,9 @@ export function validateEncyclopediaIntegrity(): ValidationReport {
       return;
     }
 
+    if (referencedImageUrls.has(img.imageUrl)) {
+      addIssue('error', 'DUPLICATE_IMAGE_URL', `Image dupliquée ${img.imageUrl} (${img.id}) dans ${parentType} ${parentId}`, 'image', img.id);
+    }
     referencedImageUrls.add(img.imageUrl);
 
     if (!img.imageUrl.startsWith('/images/')) {
@@ -89,12 +123,33 @@ export function validateEncyclopediaIntegrity(): ValidationReport {
       addIssue('error', 'MISSING_IMAGE_TITLE', `Image ${img.id} sans titre descriptif`, 'image', img.id);
     }
 
+    if (!img.author || img.author.trim() === '') {
+      addIssue('error', 'MISSING_IMAGE_AUTHOR', `Image ${img.id} sans auteur / photographe renseigné`, 'image', img.id);
+    }
+
+    if (!img.year || img.year.trim() === '') {
+      addIssue('error', 'MISSING_IMAGE_YEAR', `Image ${img.id} sans date / année renseignée`, 'image', img.id);
+    }
+
     if (!img.institution || img.institution.trim() === '') {
       addIssue('error', 'MISSING_IMAGE_INSTITUTION', `Image ${img.id} sans institution de provenance`, 'image', img.id);
     }
 
     if (!img.license || img.license.trim() === '') {
       addIssue('error', 'MISSING_IMAGE_LICENSE', `Image ${img.id} sans statut juridique / licence explicite`, 'image', img.id);
+    } else if (!(VALID_IMAGE_LICENSES as readonly string[]).includes(img.license)) {
+      addIssue('error', 'INVALID_IMAGE_LICENSE', `Image ${img.id} utilise une licence non normalisée : "${img.license}"`, 'image', img.id);
+    }
+
+    if (!img.sourceUrl || img.sourceUrl.trim() === '') {
+      addIssue('error', 'MISSING_IMAGE_SOURCE_URL', `Image ${img.id} sans URL de source / notice muséale`, 'image', img.id);
+    } else {
+      const normalizedSourceUrl = img.sourceUrl.trim().replace(/\/+$/, '');
+      if (!normalizedSourceUrl.startsWith('http://') && !normalizedSourceUrl.startsWith('https://')) {
+        addIssue('error', 'MALFORMED_IMAGE_SOURCE_URL', `Image ${img.id} possède un sourceUrl non HTTP(S) : ${img.sourceUrl}`, 'image', img.id);
+      } else if (GENERIC_SOURCE_ROOTS.has(normalizedSourceUrl)) {
+        addIssue('error', 'GENERIC_IMAGE_SOURCE_URL', `Image ${img.id} pointe vers une racine générique sans référence d'objet : ${img.sourceUrl}`, 'image', img.id);
+      }
     }
 
     if (!img.caption || img.caption.trim() === '') {
@@ -105,8 +160,16 @@ export function validateEncyclopediaIntegrity(): ValidationReport {
       addIssue('warning', 'INVALID_IMAGE_TYPE', `Image ${img.id} type d'illustration non reconnu : ${img.type}`, 'image', img.id);
     }
 
-    // Check complete provenance
-    if (img.title && img.institution && img.license && img.caption && img.imageUrl) {
+    if (
+      img.title &&
+      img.author &&
+      img.year &&
+      img.institution &&
+      img.license &&
+      img.sourceUrl &&
+      img.caption &&
+      img.imageUrl
+    ) {
       imagesWithCompleteProvenance++;
     }
   }
@@ -172,6 +235,10 @@ export function validateEncyclopediaIntegrity(): ValidationReport {
       addIssue('error', 'INVALID_DATES', `Créateur ${designer.id} : date de naissance supérieure au décès`, 'designer', designer.id);
     }
 
+    if (!designer.periodIds || designer.periodIds.length === 0) {
+      addIssue('warning', 'ORPHAN_DESIGNER', `Créateur ${designer.id} n'est rattaché à aucune période`, 'designer', designer.id);
+    }
+
     if (!designer.sourceIds || designer.sourceIds.length === 0) {
       addIssue('warning', 'UNREFERENCED_DESIGNER_SOURCE', `Créateur ${designer.id} sans source documentaire bibliographique rattachée`, 'designer', designer.id);
     } else {
@@ -185,7 +252,7 @@ export function validateEncyclopediaIntegrity(): ValidationReport {
     designer.images?.forEach((img) => validateImageMetadata(img, 'designer', designer.id));
   });
 
-  // 4. Periods check
+  // 4. Periods check & forward bidirectional links
   HISTORICAL_PERIODS.forEach((period) => {
     if (periodIds.has(period.id)) {
       addIssue('error', 'DUPLICATE_PERIOD_ID', `Identifiant de période dupliqué : ${period.id}`, 'period', period.id);
@@ -200,17 +267,23 @@ export function validateEncyclopediaIntegrity(): ValidationReport {
       addIssue('error', 'INCOMPLETE_PERIOD', `Période ${period.id} manque de champs historiques obligatoires`, 'period', period.id);
     }
 
-    // Bidirectional check: garmentIds
+    // Bidirectional check: Period.garmentIds <-> Garment.periodIds
     period.garmentIds.forEach((gId) => {
-      if (!garmentIds.has(gId)) {
+      const targetGarment = garmentMap.get(gId);
+      if (!targetGarment) {
         addIssue('error', 'UNRESOLVED_GARMENT_REF', `Période ${period.id} référence un vêtement inexistant : ${gId}`, 'period', period.id);
+      } else if (!targetGarment.periodIds.includes(period.id)) {
+        addIssue('error', 'ASYMMETRIC_PERIOD_GARMENT_LINK', `Lien unidirectionnel : la période ${period.id} référence ${gId}, mais ${gId} n'inclut pas ${period.id}`, 'period', period.id);
       }
     });
 
-    // Bidirectional check: designerIds
+    // Bidirectional check: Period.designerIds <-> Designer.periodIds
     period.designerIds.forEach((dId) => {
-      if (!designerIds.has(dId)) {
+      const targetDesigner = designerMap.get(dId);
+      if (!targetDesigner) {
         addIssue('error', 'UNRESOLVED_DESIGNER_REF', `Période ${period.id} référence un créateur inexistant : ${dId}`, 'period', period.id);
+      } else if (!targetDesigner.periodIds.includes(period.id)) {
+        addIssue('error', 'ASYMMETRIC_PERIOD_DESIGNER_LINK', `Lien unidirectionnel : la période ${period.id} référence ${dId}, mais ${dId} n'inclut pas ${period.id}`, 'period', period.id);
       }
     });
 
@@ -223,11 +296,25 @@ export function validateEncyclopediaIntegrity(): ValidationReport {
     period.images?.forEach((img) => validateImageMetadata(img, 'period', period.id));
   });
 
-  // 5. Bidirectional garments -> periods check
+  // 5. Reverse bidirectional checks: Garments -> Periods & Designers -> Periods
   HISTORICAL_GARMENTS.forEach((garment) => {
     garment.periodIds.forEach((pId) => {
-      if (!periodIds.has(pId)) {
+      const targetPeriod = periodMap.get(pId);
+      if (!targetPeriod) {
         addIssue('error', 'UNRESOLVED_PERIOD_REF', `Vêtement ${garment.id} référence une période inexistante : ${pId}`, 'garment', garment.id);
+      } else if (!targetPeriod.garmentIds.includes(garment.id)) {
+        addIssue('error', 'ASYMMETRIC_GARMENT_PERIOD_LINK', `Lien unidirectionnel : le vêtement ${garment.id} référence ${pId}, mais ${pId} n'inclut pas ${garment.id}`, 'garment', garment.id);
+      }
+    });
+  });
+
+  HISTORICAL_DESIGNERS.forEach((designer) => {
+    designer.periodIds.forEach((pId) => {
+      const targetPeriod = periodMap.get(pId);
+      if (!targetPeriod) {
+        addIssue('error', 'UNRESOLVED_PERIOD_REF', `Créateur ${designer.id} référence une période inexistante : ${pId}`, 'designer', designer.id);
+      } else if (!targetPeriod.designerIds.includes(designer.id)) {
+        addIssue('error', 'ASYMMETRIC_DESIGNER_PERIOD_LINK', `Lien unidirectionnel : le créateur ${designer.id} référence ${pId}, mais ${pId} n'inclut pas ${designer.id}`, 'designer', designer.id);
       }
     });
   });

@@ -294,11 +294,57 @@ export const SilhouetteFigure: React.FC<SilhouetteFigureProps> = ({
             {highlightZone === 'manches' && (
               <ellipse cx={cx - halfShoulders * 0.7} cy={shouldersY + 15} rx="14" ry="22" fill="none" stroke="#D97706" strokeWidth="2.5" className="animate-pulse" />
             )}
+            {highlightZone === 'corsage' && (
+              <path
+                d={`M ${cx - halfShoulders * 0.75} ${shouldersY + 2} L ${cx + halfShoulders * 0.75} ${shouldersY + 2} L ${cx + halfWaist + 3} ${actualWaistY - 4} L ${cx - halfWaist - 3} ${actualWaistY - 4} Z`}
+                fill="rgba(217, 119, 6, 0.16)"
+                stroke="#D97706"
+                strokeWidth="2.2"
+                className="animate-pulse"
+              />
+            )}
+            {highlightZone === 'corset' && (
+              <path
+                d={`M ${cx - halfShoulders * 0.55} ${bustY} L ${cx + halfShoulders * 0.55} ${bustY} L ${cx + halfWaist + 2} ${actualWaistY + 6} L ${cx - halfWaist - 2} ${actualWaistY + 6} Z`}
+                fill="rgba(154, 52, 18, 0.18)"
+                stroke="#D97706"
+                strokeWidth="2.2"
+                strokeDasharray="4,2"
+                className="animate-pulse"
+              />
+            )}
             {highlightZone === 'taille' && (
               <rect x={cx - halfWaist - 4} y={actualWaistY - 6} width={halfWaist * 2 + 8} height="12" rx="3" fill="none" stroke="#D97706" strokeWidth="2.5" className="animate-pulse" />
             )}
+            {highlightZone === 'structure' && (
+              <g className="animate-pulse">
+                <ellipse
+                  cx={cx}
+                  cy={actualWaistY + 28}
+                  rx={Math.max(halfHips, 24)}
+                  ry="12"
+                  fill="rgba(217, 119, 6, 0.14)"
+                  stroke="#D97706"
+                  strokeWidth="2.2"
+                  strokeDasharray="4,2"
+                />
+                <ellipse
+                  cx={cx}
+                  cy={actualSkirtBottomY - 12}
+                  rx={Math.max(halfSkirtBottom * 0.85, 28)}
+                  ry="14"
+                  fill="none"
+                  stroke="#D97706"
+                  strokeWidth="2"
+                  strokeDasharray="4,2"
+                />
+              </g>
+            )}
             {highlightZone === 'jupe' && (
               <path d={`M ${cx - halfWaist} ${actualWaistY + 15} L ${cx - halfSkirtBottom} ${actualSkirtBottomY} L ${cx + halfSkirtBottom} ${actualSkirtBottomY} L ${cx + halfWaist} ${actualWaistY + 15} Z`} fill="rgba(217, 119, 6, 0.15)" stroke="#D97706" strokeWidth="2" />
+            )}
+            {highlightZone === 'chaussures' && (
+              <ellipse cx={cx} cy={feetY - 4} rx="22" ry="10" fill="rgba(217, 119, 6, 0.16)" stroke="#D97706" strokeWidth="2.2" className="animate-pulse" />
             )}
           </g>
         )}

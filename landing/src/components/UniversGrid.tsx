@@ -70,7 +70,7 @@ export const UniversGrid: React.FC = () => {
                       <Icon className="w-5 h-5" />
                     </div>
                     <a
-                      href={METRICS.appUrl}
+                      href={`${METRICS.appUrl}${u.path}`}
                       className="text-[#77736D] hover:text-[#9A3412] p-1 transition-colors"
                       aria-label={`Ouvrir le module ${u.name} dans Modor`}
                     >
@@ -105,7 +105,7 @@ export const UniversGrid: React.FC = () => {
                 {/* Card Footer Link */}
                 <div className="mt-6 pt-3 border-t border-[#E5DFD5]">
                   <a
-                    href={METRICS.appUrl}
+                    href={`${METRICS.appUrl}${u.path}`}
                     className="text-xs font-semibold text-[#242321] group-hover:text-[#9A3412] flex items-center justify-between"
                   >
                     <span>Explorer ce module</span>

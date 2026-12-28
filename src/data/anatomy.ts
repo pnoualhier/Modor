@@ -88,7 +88,7 @@ export const ANATOMY_MODELS: AnatomyEraModel[] = [
         historicalRole: 'Point de bascule articulant le triangle supérieur du corsage et la pyramide inférieure de la jupe.',
         construction: 'Ceinture d\'orfèvrerie articulée pendant le long de la robe avec pomander (pomme de senteur parfumée).',
         materials: ['Orfèvrerie d\'or et vermeil', 'Ambre gris et musc', 'Chaînettes'],
-        usageEvolutions: 'La position de la taille remontera sous le coude au Directoire avant de revenir à sa base.',
+        usageEvolutions: 'La position de la taille remontera sous la poitrine au Directoire avant de revenir à sa base.',
         periodsUsed: ['Renaissance', 'Baroque', 'Romantisme']
       },
       {
@@ -281,7 +281,7 @@ export const ANATOMY_MODELS: AnatomyEraModel[] = [
       },
       {
         id: 'HOT_CRI_STRUCTURE',
-        name: 'Crinoline cage métallique brevetée Tavernier',
+        name: 'Crinoline cage métallique (brevets Milliet & Tavernier, 1856–1857)',
         zone: 'structure',
         xPercent: 78,
         yPercent: 64,

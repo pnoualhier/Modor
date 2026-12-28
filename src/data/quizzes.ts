@@ -83,10 +83,10 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     century: 19,
     category: 'structures',
     difficulty: 'Facile',
-    question: 'En quelle matière la crinoline cage brevetée en 1856 par Tavernier et adoptée par Charles Frederick Worth était-elle principalement fabriquée ?',
+    question: 'En quelle matière la crinoline cage brevetée à partir de 1856 (R. C. Milliet à Besançon, perfectionnée par Tavernier puis W. S. Thomson) était-elle principalement fabriquée ?',
     options: ['En fanons de baleine lourds', 'En lames d\'acier flexible à ressorts', 'En bambou séché d\'Asie', 'En fils d\'or tressés'],
     correctIndex: 1,
-    explanation: 'L\'utilisation de cerceaux d\'acier flexible laminé permit de supprimer les dix jupons de toile empesée tout en conférant à la jupe un diamètre majestueux et léger.',
+    explanation: 'À la suite du premier brevet français déposé en 1856 par R. C. Milliet à Besançon puis des perfectionnements de Tavernier et W. S. Thomson, l\'usage de cerceaux d\'acier flexible laminé remplaça les lourds jupons empesés.',
     historicalFact: 'La crinoline cage permettait un balancement gracieux à la marche, mais était redoutée en cas de coup de vent soudain dans la rue !'
   },
   {
@@ -153,7 +153,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     options: ['The French Touch', 'The New Look', 'The Belle Époque', 'The Golden Age'],
     correctIndex: 1,
     explanation: 'Après le défilé de la ligne Corolle présentant le Tailleur Bar, Carmel Snow s\'exclama : « It\'s quite a revolution, dear Christian, your dresses have such a new look ! »',
-    historicalFact: 'Le New Look réintroduisit la guêpière, les hanches rembourrées et des métrages de tissu somptueux (jusqu\'à 12 mètres pour une jupe) après l\'austérité de la guerre.'
+    historicalFact: 'Le New Look réintroduisit la guêpière, les hanches rembourrées et des métrages de tissu somptueux (jusqu\'à 12 mètres ou davantage pour certaines robes de gala) après l\'austérité de la guerre.'
   },
   {
     id: 'QUIZ_15',

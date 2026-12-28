@@ -103,7 +103,7 @@ export const WardrobeShowcase: React.FC = () => {
               {/* Card Footer */}
               <div className="p-6 pt-0">
                 <a
-                  href={METRICS.appUrl}
+                  href={`${METRICS.appUrl}#garments`}
                   className="w-full py-2.5 px-3 bg-[#FAF6F0] hover:bg-[#242321] hover:text-white text-[#242321] border border-[#D9CBB7] text-xs font-semibold rounded-xs transition-colors flex items-center justify-center gap-1.5"
                 >
                   <BookOpen className="w-3.5 h-3.5" />
@@ -129,7 +129,7 @@ export const WardrobeShowcase: React.FC = () => {
             </div>
           </div>
           <a
-            href={METRICS.appUrl}
+            href={`${METRICS.appUrl}#garments`}
             className="shrink-0 bg-[#242321] text-white hover:bg-[#9A3412] text-xs font-semibold px-5 py-3 rounded-xs transition-colors flex items-center gap-2"
           >
             <span>Explorer le vestiaire complet</span>

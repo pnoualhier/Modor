@@ -21,8 +21,34 @@ import { useFavorites } from './hooks/useFavorites';
 import { StorageService } from './services/storage';
 import { Sparkles, RefreshCw, X } from 'lucide-react';
 
+export const HASH_TO_TAB: Record<string, NavTab> = {
+  timeline: 'timeline',
+  chronologie: 'timeline',
+  comparator: 'comparator',
+  silhouettes: 'comparator',
+  anatomy: 'anatomy',
+  anatomie: 'anatomy',
+  garments: 'garments',
+  vestiaire: 'garments',
+  designers: 'designers',
+  createurs: 'designers',
+  gallery: 'gallery',
+  galerie: 'gallery',
+  quiz: 'quiz',
+  favorites: 'favorites',
+  favoris: 'favorites',
+};
+
+function resolveTabFromHash(hash: string): NavTab | null {
+  const normalized = hash.replace(/^#\/?/, '').trim().toLowerCase();
+  return HASH_TO_TAB[normalized] || null;
+}
+
 export default function App() {
-  const [activeTab, setActiveTab] = useState<NavTab>('timeline');
+  const [activeTab, setActiveTab] = useState<NavTab>(() => {
+    if (typeof window === 'undefined') return 'timeline';
+    return resolveTabFromHash(window.location.hash) || 'timeline';
+  });
   const [selectedPeriodId, setSelectedPeriodId] = useState<string | null>(null);
   const [searchModalOpen, setSearchModalOpen] = useState<boolean>(false);
   const [hamburgerOpen, setHamburgerOpen] = useState<boolean>(false);
@@ -31,6 +57,19 @@ export default function App() {
 
   const { favorites, toggleFavorite, isFavorite, refresh } = useFavorites();
   const { backgroundUpdated, dismissBackgroundNotification, forceUpdate } = useAppUpdates();
+
+  // Sync tab when browser hash changes (back/forward or external deep link)
+  useEffect(() => {
+    const handleHashChange = () => {
+      const targetTab = resolveTabFromHash(window.location.hash);
+      if (targetTab) {
+        setSelectedPeriodId(null);
+        setActiveTab(targetTab);
+      }
+    };
+    window.addEventListener('hashchange', handleHashChange);
+    return () => window.removeEventListener('hashchange', handleHashChange);
+  }, []);
 
   // Scroll to top upon view change
   useEffect(() => {
@@ -49,9 +88,16 @@ export default function App() {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, []);
 
+  const syncHash = (tab: NavTab) => {
+    if (typeof window !== 'undefined' && window.history?.replaceState) {
+      window.history.replaceState(null, '', `#${tab}`);
+    }
+  };
+
   const handleSelectPeriod = (id: string) => {
     setSelectedPeriodId(id);
     setActiveTab('timeline');
+    syncHash('timeline');
     StorageService.recordVisit('period', id);
     refresh();
   };
@@ -59,6 +105,7 @@ export default function App() {
   const handleSelectGarment = (id: string) => {
     setSelectedPeriodId(null);
     setActiveTab('garments');
+    syncHash('garments');
     StorageService.recordVisit('garment', id);
     refresh();
   };
@@ -66,6 +113,7 @@ export default function App() {
   const handleSelectDesigner = (id: string) => {
     setSelectedPeriodId(null);
     setActiveTab('designers');
+    syncHash('designers');
     StorageService.recordVisit('designer', id);
     refresh();
   };
@@ -73,6 +121,7 @@ export default function App() {
   const handleNavigate = (tab: NavTab) => {
     setSelectedPeriodId(null);
     setActiveTab(tab);
+    syncHash(tab);
   };
 
   const totalFavoritesCount =

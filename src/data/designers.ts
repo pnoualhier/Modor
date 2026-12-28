@@ -27,10 +27,13 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
       {
         id: 'IMG_DES_BERTIN',
         title: 'Portrait gravé de Rose Bertin, modiste de la reine Marie-Antoinette',
-        institution: 'Bibliothèque nationale de France (Gallica)',
+        author: 'Jean-François Janinet (d\'après Louis-Roland Trinquesse)',
+        year: 'vers 1790',
+        institution: 'Bibliothèque nationale de France (Gallica) / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Rose_Bertin_Trinquesse.png',
         imageUrl: '/images/historical/rose_bertin_portrait.jpg',
-        caption: 'Rose Bertin (1747-1813), première modiste devenue célèbre dans l\'Europe entière.',
+        caption: 'Rose Bertin (1747–1813), première modiste devenue célèbre dans l\'Europe entière.',
         type: 'patrimoine'
       }
     ],
@@ -63,10 +66,13 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
       {
         id: 'IMG_DES_WORTH',
         title: 'Portrait photographique de Charles Frederick Worth par Nadar',
-        institution: 'Bibliothèque nationale de France (Gallica)',
+        author: 'Nadar (Félix Tournachon)',
+        year: '1892',
+        institution: 'Bibliothèque nationale de France (Gallica) / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Charles_Fr%C3%A9d%C3%A9ric_Worth.jpg',
         imageUrl: '/images/historical/charles_frederick_worth.jpg',
-        caption: 'Charles Frederick Worth (1825-1895), fondateur de la Haute Couture parisienne.',
+        caption: 'Charles Frederick Worth (1825–1895), fondateur de la Haute Couture parisienne.',
         type: 'patrimoine'
       }
     ],
@@ -96,11 +102,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_PAQUIN',
-        title: 'Jeanne Paquin dans ses ateliers de la rue de la Paix',
-        institution: 'Palais Galliera / BnF',
+        title: 'Portrait de Jeanne Paquin par André Taponier',
+        author: 'André Taponier',
+        year: 'vers 1915',
+        institution: 'Collections patrimoniales / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Madame_Paquin,_c.1915.png',
         imageUrl: '/images/historical/jeanne_paquin_portrait.jpg',
-        caption: 'Jeanne Paquin (1869-1936), première femme à recevoir la Légion d\'honneur pour la haute couture.',
+        caption: 'Jeanne Paquin (1869–1936), première femme à recevoir la Légion d\'honneur pour la haute couture.',
         type: 'patrimoine'
       }
     ],
@@ -132,11 +141,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_POIRET',
-        title: 'Paul Poiret entouré de ses mannequins dans son jardin parisien',
-        institution: 'Palais Galliera / BnF',
+        title: 'Portrait photographique de Paul Poiret (vers 1913)',
+        author: 'Photographe anonyme',
+        year: 'vers 1913',
+        institution: 'Bibliothèque du Congrès / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Paulpoiret.jpg',
         imageUrl: '/images/historical/paul_poiret_portrait.jpg',
-        caption: 'Paul Poiret (1879-1944), le couturier qui délivra les femmes du corset.',
+        caption: 'Paul Poiret (1879–1944), le couturier qui délivra les femmes du corset.',
         type: 'patrimoine'
       }
     ],
@@ -170,11 +182,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_CHANEL',
-        title: 'Gabrielle Chanel assise dans les escaliers aux miroirs du 31 rue Cambon',
-        institution: 'Palais Galliera / Archives Chanel',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Portrait de Gabrielle Chanel à Los Angeles (1931)',
+        author: 'Los Angeles Times',
+        year: '1931',
+        institution: 'UCLA Library / Wikimedia Commons',
+        license: 'CC BY 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Coco_Chanel_in_Los_Angeles,_1931_(cropped).jpg',
         imageUrl: '/images/historical/coco_chanel_portrait.jpg',
-        caption: 'Coco Chanel (1883-1971), architecte de la silhouette moderne épurée.',
+        caption: 'Coco Chanel (1883–1971) en 1931, architecte de la silhouette moderne épurée.',
         type: 'patrimoine'
       }
     ],
@@ -206,11 +221,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_VIONNET',
-        title: 'Madeleine Vionnet drapant un tissu sur sa figurine de travail en bois',
-        institution: 'Musée des Arts Décoratifs de Paris / Galliera',
-        license: 'Domaine Public',
+        title: 'Portrait en laque de Madeleine Vionnet par Jean Dunand (vers 1935)',
+        author: 'Berko Gallery (d\'après Jean Dunand)',
+        year: 'vers 1935 (photo 2019)',
+        institution: 'Collections patrimoniales / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:DUNAND_Jules_John_-_MADELEINE_VIONNET.jpg',
         imageUrl: '/images/historical/madeleine_vionnet_portrait.jpg',
-        caption: 'Madeleine Vionnet (1876-1975), maîtresse incontestée de la coupe en biais.',
+        caption: 'Madeleine Vionnet (1876–1975), maîtresse incontestée de la coupe en biais, représentée par Jean Dunand.',
         type: 'patrimoine'
       }
     ],
@@ -243,11 +261,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_SCHIAP',
-        title: 'Elsa Schiaparelli photographiée par Man Ray',
-        institution: 'Musée des Arts Décoratifs de Paris / Galliera',
+        title: 'Portrait d\'Elsa Schiaparelli en laque par Jean Dunand (1933)',
+        author: 'Jean Dunand',
+        year: '1933',
+        institution: 'Musée des Arts Décoratifs de Paris / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:%22Portrait_d%27Elsa_Schiaparelli%22_de_J._Dunand_(mus%C3%A9e_des_arts_d%C3%A9coratifs,_Paris).jpg',
         imageUrl: '/images/historical/schiaparelli_portrait.jpg',
-        caption: 'Elsa Schiaparelli (1890-1973), créatrice surréaliste et inventrice du Rose Shocking.',
+        caption: 'Elsa Schiaparelli (1890–1973), créatrice surréaliste représentée par Jean Dunand (Musée des Arts Décoratifs, Paris).',
         type: 'patrimoine'
       }
     ],
@@ -278,11 +299,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_DIOR',
-        title: 'Christian Dior ajustant un modèle dans les salons de l\'avenue Montaigne',
-        institution: 'Palais Galliera / Archives Dior',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Portrait de presse de Christian Dior (1954)',
+        author: 'Photographe de presse (fonds japonais)',
+        year: '1954',
+        institution: 'Archives photographiques / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Christian_Dior_1954.jpg',
         imageUrl: '/images/historical/christian_dior_portrait.jpg',
-        caption: 'Christian Dior (1905-1957), créateur du New Look et magicien de la couture.',
+        caption: 'Christian Dior (1905–1957) photographié en 1954, créateur du New Look.',
         type: 'patrimoine'
       }
     ],
@@ -313,11 +337,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_BALMAIN',
-        title: 'Pierre Balmain dans ses salons de couture parisiens',
-        institution: 'Palais Galliera / Archives Balmain',
+        title: 'Pierre Balmain photographié par Carl Van Vechten (1947)',
+        author: 'Carl Van Vechten',
+        year: '1947',
+        institution: 'Library of Congress / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pierre_Balmain_and_Ruth_Ford,_photographed_by_Carl_Van_Vechten,_November_9,_1947.jpg',
         imageUrl: '/images/historical/pierre_balmain_portrait.jpg',
-        caption: 'Pierre Balmain (1914-1982), chantre du style « Jolie Madame ».',
+        caption: 'Pierre Balmain (1914–1982) et Ruth Ford photographiés par Carl Van Vechten en novembre 1947.',
         type: 'patrimoine'
       }
     ],
@@ -348,11 +375,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_GIVENCHY',
-        title: 'Hubert de Givenchy avec Audrey Hepburn essayant une robe de bal',
-        institution: 'Palais Galliera / Archives Givenchy',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Portrait d\'Hubert de Givenchy à Beverly Hills (1978)',
+        author: 'Larry Bessel (Los Angeles Times)',
+        year: '1978',
+        institution: 'UCLA Library / Wikimedia Commons',
+        license: 'CC BY 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Hubert_de_Givenchy_in_Beverly_Hills,_1978.jpg',
         imageUrl: '/images/historical/hubert_givenchy_portrait.jpg',
-        caption: 'Hubert de Givenchy (1927-2018) et sa muse éternelle Audrey Hepburn.',
+        caption: 'Hubert de Givenchy (1927–2018) photographié à Beverly Hills en 1978.',
         type: 'patrimoine'
       }
     ],
@@ -376,20 +406,22 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     ],
     iconicCreations: [
       'La robe Mondrian (Automne-Hiver 1965)',
-      'Le premier smoking féminin (1966) immortalisé par Helmut Newton',
+      'Le premier smoking féminin (1966), immortalisé en 1975 rue Aubriot par Helmut Newton',
       'La Saharienne lacée en gabardine de coton (1968)',
       'La collection « Russe » ou « Ballets Russes » de 1976 en taffetas et velours chatoyants'
     ],
     historicalInfluence: 'Considéré comme le plus grand couturier de la seconde moitié du XXe siècle, il a donné le pouvoir aux femmes à travers le vêtement.',
-    quote: 'Chanel a libéré les femmes, j\'ai leur ai donné le pouvoir.',
     images: [
       {
         id: 'IMG_DES_YSL',
-        title: 'Yves Saint Laurent dessinant dans son studio de l\'avenue Marceau',
-        institution: 'Musée Yves Saint Laurent Paris / Galliera',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Yves Saint Laurent dans son studio parisien (1961)',
+        author: 'L\'Espresso / Archives presse',
+        year: '1961',
+        institution: 'Archives photographiques / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yves_Saint-Laurent_at_his_old_studio_of_the_same_name,_1961_(cropped).jpg',
         imageUrl: '/images/historical/yves_saint_laurent_portrait.jpg',
-        caption: 'Yves Saint Laurent (1936-2008), le titan qui offrit le smoking aux femmes.',
+        caption: 'Yves Saint Laurent (1936–2008) photographié en 1961 lors de la fondation de sa maison.',
         type: 'patrimoine'
       }
     ],
@@ -422,11 +454,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_COURREGES',
-        title: 'André Courrèges dans son atelier immaculé de la rue François Ier',
-        institution: 'Palais Galliera / Archives Courrèges',
-        license: 'Domaine Public',
+        title: 'Portrait d\'André Courrèges (1985)',
+        author: 'Vincent Knapp',
+        year: '1985',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Courr%C3%A8ges.jpg',
         imageUrl: '/images/historical/andre_courreges_portrait.jpg',
-        caption: 'André Courrèges (1923-2016), l\'architecte de la mode de l\'ère spatiale.',
+        caption: 'André Courrèges (1923–2016) en 1985, l\'architecte de la mode de l\'ère spatiale.',
         type: 'patrimoine'
       }
     ],
@@ -458,11 +493,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_MUGLER',
-        title: 'Thierry Mugler saluant au terme de son défilé au Zénith de Paris',
-        institution: 'Palais Galliera / Archives Mugler',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Portrait de Manfred Thierry Mugler (2014)',
+        author: 'StagiaireMGIMO',
+        year: '2014',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Manfred_Thierry_Mugler.jpg',
         imageUrl: '/images/historical/thierry_mugler_portrait.jpg',
-        caption: 'Thierry Mugler (1948-2022), sculpteur d\'amazones et visionnaire du spectacle.',
+        caption: 'Thierry Mugler (1948–2022) en 2014, sculpteur d\'amazones et visionnaire du spectacle.',
         type: 'patrimoine'
       }
     ],
@@ -489,17 +527,7 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
       'Les robes manteaux asymétriques en cachemire bleu cobalt'
     ],
     historicalInfluence: 'Architecte radical de la silhouette des années 1980, son travail géométrique a inspiré Alexander McQueen et Rick Owens.',
-    images: [
-      {
-        id: 'IMG_DES_MONTANA',
-        title: 'Claude Montana photographié dans son atelier parisien',
-        institution: 'Palais Galliera / Archives de mode',
-        license: 'Domaine Public',
-        imageUrl: '/images/historical/claude_montana_portrait.jpg',
-        caption: 'Claude Montana (1947-2024), le puriste de la ligne acérée et du cuir sculptural.',
-        type: 'patrimoine'
-      }
-    ],
+    images: [],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
@@ -528,11 +556,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_GAULTIER',
-        title: 'Jean Paul Gaultier vêtu de son emblématique marinière',
-        institution: 'Palais Galliera / Archives Jean Paul Gaultier',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Portrait de Jean Paul Gaultier à Berlin (2015)',
+        author: 'Netaction',
+        year: '2015',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Jean_Paul_Gaultier_im_Schwuz_am_17-Mar-2015_arte_2.jpg',
         imageUrl: '/images/historical/jean_paul_gaultier_portrait.jpg',
-        caption: 'Jean Paul Gaultier (né en 1952), l\'enfant terrible devenu maître artisan de la haute couture.',
+        caption: 'Jean Paul Gaultier (né en 1952) photographié en 2015, créateur majeur et maître artisan de la haute couture.',
         type: 'patrimoine'
       }
     ],
@@ -547,7 +578,7 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     fashionHouse: 'Maison Chanel (1983-2019) / Fendi / Karl Lagerfeld (Paris)',
     activeDecades: ['1950s', '1960s', '1970s', '1980s', '1990s', '2000s', '2010s'],
     periodIds: ['PER_XX_1980_1990', 'PER_XX_1990_2000', 'PER_XXI_2000_2010'],
-    biography: 'Né à Hambourg, lauréat du prix du Secrétariat international de la laine en 1954 ex-aequo avec Yves Saint Laurent, il œuvre chez Jean Patou et Chloé avant de prendre les rênes de la Maison Chanel en 1983, alors considérée comme endormie. D\'une boulimie de travail légendaire, photographe et éditeur, il réinvente les symboles de Coco Chanel (le tweed, les chaînes, le camélia, le bicolore) avec une modernité insolente pendant près de quatre décennies.',
+    biography: 'Né à Hambourg, lauréat du 1er prix catégorie Manteau au concours du Secrétariat international de la laine en 1954 (tandis qu\'Yves Saint Laurent remporte le 1er prix catégorie Robe), il œuvre chez Jean Patou et Chloé avant de prendre les rênes de la Maison Chanel en 1983, alors considérée comme endormie. D\'une boulimie de travail légendaire, photographe et éditeur, il réinvente les symboles de Coco Chanel (le tweed, les chaînes, le camélia, le bicolore) avec une modernité insolente pendant près de quatre décennies.',
     innovations: [
       'Démontage et réinvention permanente du patrimoine d\'une maison historique (le « sampling » de mode)',
       'Création des décors monumentaux éphémères du Grand Palais (fusée spatiale, supermarché, plage reconstituée)',
@@ -563,11 +594,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_LAGERFELD',
-        title: 'Karl Lagerfeld saluant sous la nef du Grand Palais à Paris',
-        institution: 'Palais Galliera / Archives Chanel',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Portrait de Karl Lagerfeld en 2014',
+        author: 'Christopher William Adach',
+        year: '2014',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Karl_Lagerfeld_2014.jpg',
         imageUrl: '/images/historical/karl_lagerfeld_portrait.jpg',
-        caption: 'Karl Lagerfeld (1933-2019), le génie prolifique qui a ressuscité et transcendé la Maison Chanel.',
+        caption: 'Karl Lagerfeld (1933–2019) en 2014, le directeur artistique qui a relancé et réinventé la Maison Chanel.',
         type: 'patrimoine'
       }
     ],
@@ -597,11 +631,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_JACQUEMUS',
-        title: 'Simon Porte Jacquemus dans son studio parisien',
-        institution: 'Maison Jacquemus / Archives de mode',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Simon Porte Jacquemus lors de la Paris Fashion Week (2015)',
+        author: 'Eatoatstream / Minderbinder',
+        year: '2015',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Simon_Porte_Jacquemus,_2015_at_the_Paris_Fashion_Week_Spring.jpg',
         imageUrl: '/images/historical/simon_jacquemus_portrait.jpg',
-        caption: 'Simon Porte Jacquemus (né en 1990), le magicien solaire de la jeune création française.',
+        caption: 'Simon Porte Jacquemus (né en 1990) à la Paris Fashion Week en 2015.',
         type: 'patrimoine'
       }
     ],
@@ -630,15 +667,18 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_LEROY',
-        title: 'Portrait gravé de Louis Hippolyte Leroy, marchand de modes de l\'Impératrice Joséphine',
-        institution: 'Bibliothèque nationale de France (Gallica) / Musée Carnavalet',
+        title: 'En-tête commercial gravé de la Maison Leroy (1807)',
+        author: 'Anonyme (Maison Leroy)',
+        year: '1807',
+        institution: 'Musée Carnavalet / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:En_t%C3%AAte_Leroy_1807.jpg',
         imageUrl: '/images/historical/louis_hippolyte_leroy_portrait.jpg',
-        caption: 'Louis Hippolyte Leroy (1763-1829), modiste attitré de la cour impériale napoléonienne.',
+        caption: 'En-tête commercial gravé de la Maison Leroy (1807), marchand de modes attitré de la cour impériale.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_GALLIERA', 'SRC_BOCHER']
+    sourceIds: ['SRC_GALLIERA', 'SRC_RACINET']
   },
   {
     id: 'DES_PATOU',
@@ -666,11 +706,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_PATOU',
-        title: 'Portrait photographique d\'atelier de Jean Patou en dandy des Années Folles',
-        institution: 'Palais Galliera / BnF',
+        title: 'Portrait photographique de Jean Patou',
+        author: 'Photographe anonyme',
+        year: 'vers 1918–1925',
+        institution: 'Collections patrimoniales / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Jean_Patou.jpg',
         imageUrl: '/images/historical/jean_patou_portrait.jpg',
-        caption: 'Jean Patou (1887-1936), inventeur du sportswear chic féminin et du parfum mythique Joy.',
+        caption: 'Jean Patou (1887–1936), inventeur du sportswear chic féminin et du parfum Joy.',
         type: 'patrimoine'
       }
     ],
@@ -701,11 +744,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_RYKIEL',
-        title: 'Portrait photographique de Sonia Rykiel à Saint-Germain-des-Prés',
-        institution: 'Palais Galliera / BnF',
-        license: 'Domaine Public',
+        title: 'Portrait photographique de Sonia Rykiel (2009)',
+        author: 'nicogenin',
+        year: '2009',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Sonia_Rykiel_.jpg',
         imageUrl: '/images/historical/sonia_rykiel_portrait.jpg',
-        caption: 'Sonia Rykiel (1930-2016), la reine du tricot et inventrice de la « démode ».',
+        caption: 'Sonia Rykiel (1930–2016) en 2009, la reine du tricot et créatrice de la « démode ».',
         type: 'patrimoine'
       }
     ],
@@ -735,11 +781,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_KENZO',
-        title: 'Portrait photographique de Kenzo Takada',
-        institution: 'Wikipédia / Wikimedia Commons',
-        license: 'CC BY-SA 4.0 / Wikimedia Commons',
+        title: 'Portrait photographique de Kenzo Takada (2017)',
+        author: 'Ambassade du Japon en Ukraine',
+        year: '2017',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kenzo_Takada_cropped_2_Kenzo_Takada_20170310.jpg',
         imageUrl: '/images/historical/kenzo_takada_portrait.jpg',
-        caption: 'Kenzo Takada (1939-2020), fondateur de la maison Kenzo (photographie issue de Wikipédia).',
+        caption: 'Kenzo Takada (1939–2020) photographié en 2017, fondateur de la maison Kenzo.',
         type: 'patrimoine'
       }
     ],
@@ -749,7 +798,7 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     id: 'DES_MARGIELA',
     name: 'Martin Margiela',
     birthYear: 1957,
-    nationality: 'Française',
+    nationality: 'Belge',
     fashionHouse: 'Maison Martin Margiela (Paris)',
     activeDecades: ['1980s', '1990s', '2000s'],
     periodIds: ['PER_XX_1990_2000'],
@@ -768,17 +817,7 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     ],
     historicalInfluence: 'L\'un des créateurs les plus influents des quarante dernières années, précurseur de l\'art conceptuel et de la mode durable.',
     quote: 'Ce n\'est pas la célébrité qui doit être au centre, c\'est le vêtement.',
-    images: [
-      {
-        id: 'IMG_DES_MARGIELA',
-        title: 'Portrait conceptuel d\'atelier et étiquette blanche emblématique de Martin Margiela',
-        institution: 'Palais Galliera / Archives Martin Margiela',
-        license: 'Domaine Public / Données documentaires',
-        imageUrl: '/images/historical/martin_margiela_portrait.jpg',
-        caption: 'Martin Margiela (né en 1957), maître secret et père de la déconstruction textile.',
-        type: 'patrimoine'
-      }
-    ],
+    images: [],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
@@ -802,17 +841,7 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     ],
     historicalInfluence: 'Cheffe de file incontestée de la révolution écologique et éthique de la haute couture française du XXIe siècle.',
     quote: 'La mode doit regarder la réalité en face et cesser de détruire la planète.',
-    images: [
-      {
-        id: 'IMG_DES_SERRE',
-        title: 'Marine Serre dans son atelier de régénération textile à Paris',
-        institution: 'Maison Marine Serre / Archives contemporaines',
-        license: 'Domaine Public / Données documentaires',
-        imageUrl: '/images/historical/marine_serre_portrait.jpg',
-        caption: 'Marine Serre (née en 1991), pionnière de l\'upcycling couture et de la mode régénérée.',
-        type: 'patrimoine'
-      }
-    ],
+    images: [],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
@@ -841,14 +870,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_LANVIN',
-        title: 'Portrait officiel de Jeanne Lanvin par Clémentine-Hélène Dufau',
+        title: 'Portrait de Jeanne Lanvin par Clémentine-Hélène Dufau',
         author: 'Clémentine-Hélène Dufau',
-        year: '1925',
-        institution: 'Musée des Arts Décoratifs de Paris / BnF',
+        year: 'vers 1925',
+        institution: 'Musée des Arts Décoratifs de Paris / Wikimedia Commons',
         license: 'Domaine Public',
-        sourceUrl: 'https://gallica.bnf.fr',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Dufau_portrait_de_Jeanne_Lanvin.jpg',
         imageUrl: '/images/historical/jeanne_lanvin_portrait.jpg',
-        caption: 'Jeanne Lanvin (1867-1946), fondatrice de la plus ancienne maison de haute couture française toujours en activité.',
+        caption: 'Jeanne Lanvin (1867–1946) peinte par Clémentine-Hélène Dufau, fondatrice de la plus ancienne maison de haute couture française toujours en activité.',
         type: 'patrimoine'
       }
     ],
@@ -879,14 +908,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_GRES',
-        title: 'Robe du soir drapée en jersey de soie par Madame Grès',
-        author: 'Maison Grès / Paris Musées',
-        year: '1975',
-        institution: 'Palais Galliera, musée de la Mode de Paris',
-        license: 'CC BY-SA 4.0 / Paris Musées',
-        sourceUrl: 'https://www.parismuseescollections.paris.fr',
+        title: 'Robe du soir drapée par Madame Grès (1975, Palais Galliera)',
+        author: 'Jean-Pierre Dalbéra (photographie) / Madame Grès',
+        year: '1975 (photo 2022)',
+        institution: 'Palais Galliera, musée de la Mode de la Ville de Paris',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:1975_Robe_du_soir_de_Gr%C3%A8s_(Palais_Galliera,_Paris).jpg',
         imageUrl: '/images/historical/madame_gres_creation.jpg',
-        caption: 'Robe du soir sculptée par Madame Grès (1903-1993), chef-d\'œuvre de plissé en jersey de soie sans armature.',
+        caption: 'Robe du soir sculptée par Madame Grès (1903–1993), chef-d\'œuvre de drapé sans armature exposé au Palais Galliera.',
         type: 'patrimoine'
       }
     ],
@@ -919,14 +948,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_BALENCIAGA',
-        title: 'Création architecturale en faille de soie par Cristóbal Balenciaga',
-        author: 'Maison Balenciaga / Cristóbal Balenciaga Museoa',
-        year: '1958',
-        institution: 'Cristóbal Balenciaga Museoa / Palais Galliera',
-        license: 'CC BY-SA 3.0 / Wikimedia Commons',
-        sourceUrl: 'https://www.cristobalbalenciagamuseoa.com',
+        title: 'Création de Cristóbal Balenciaga exposée au Cristóbal Balenciaga Museoa',
+        author: 'Kippelboy (photographie) / Cristóbal Balenciaga',
+        year: 'années 1950 (photo 2012)',
+        institution: 'Cristóbal Balenciaga Museoa (Getaria)',
+        license: 'CC BY 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Balenciaga_Museoa_exhibit_04.JPG',
         imageUrl: '/images/historical/cristobal_balenciaga_creation.jpg',
-        caption: 'Création haute couture de Cristóbal Balenciaga (1895-1972), « le maître de nous tous » selon Christian Dior.',
+        caption: 'Création haute couture de Cristóbal Balenciaga (1895–1972) exposée au musée de Getaria.',
         type: 'patrimoine'
       }
     ],
@@ -985,14 +1014,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_CARDIN',
-        title: 'Portrait photographique de Pierre Cardin',
-        author: 'ProstoSasha / Wikimedia Commons',
+        title: 'Portrait photographique de Pierre Cardin (2010)',
+        author: 'Terentiyeva',
         year: '2010',
-        institution: 'Archives Pierre Cardin / Wikimedia Commons',
-        license: 'CC BY-SA 3.0',
-        sourceUrl: 'https://commons.wikimedia.org',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pierre_Cardin_2010.jpg',
         imageUrl: '/images/historical/pierre_cardin_portrait.jpg',
-        caption: 'Pierre Cardin (1922-2020), visionnaire de l\'ère spatiale et pionnier du prêt-à-porter moderne.',
+        caption: 'Pierre Cardin (1922–2020) en 2010, visionnaire de l\'ère spatiale et pionnier du prêt-à-porter moderne.',
         type: 'patrimoine'
       }
     ],
@@ -1017,7 +1046,7 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     iconicCreations: [
       'La robe en pastilles de rhodoïd fluorescent et anneaux d\'acier (1966)',
       'La robe cotte de mailles en plaques d\'or et diamants portée par Françoise Hardy (1968)',
-      'Le costume vertigineux de Jane Fonda dans le film culte Barbarella (1968)',
+      'Participation remarquée aux costumes futuristes de Jane Fonda pour le film Barbarella (sous la direction de Jacques Fonteray, 1968)',
       'Le parfum Calandre (1969) dans son flacon cerclé de métal chromé'
     ],
     historicalInfluence: 'Révolutionnaire matériel du vêtement, il a aboli la frontière entre mode, sculpture cinétique et architecture moderne.',
@@ -1025,14 +1054,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_RABANNE',
-        title: 'Paco Rabanne lors d\'une rétrospective de ses créations métalliques',
-        author: 'Victor Korostoyashevsky / Wikimedia Commons',
+        title: 'Paco Rabanne lors de son séjour à Kyiv en 2006',
+        author: 'Olena Golub (Paintgol)',
         year: '2006',
-        institution: 'Archives Paco Rabanne / Wikimedia Commons',
-        license: 'CC BY-SA 3.0',
-        sourceUrl: 'https://commons.wikimedia.org',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:French_couturier_Paco_Rabanne_visited_Kyiv_in_2006.jpg',
         imageUrl: '/images/historical/paco_rabanne_portrait.jpg',
-        caption: 'Paco Rabanne (1934-2023), le métallurgiste de la mode et architecte des matières industrielles.',
+        caption: 'Paco Rabanne (1934–2023) en 2006, le métallurgiste de la mode et architecte des matières industrielles.',
         type: 'patrimoine'
       }
     ],
@@ -1065,14 +1094,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_ALAIA',
-        title: 'Azzedine Alaïa jeune sculpteur aux Beaux-Arts de Tunis',
-        author: 'Archives Fondation Azzedine Alaïa / Wikimedia Commons',
+        title: 'Azzedine Alaïa aux Beaux-Arts de Tunis (vers 1955)',
+        author: 'Photographe anonyme',
         year: 'vers 1955',
-        institution: 'Fondation Azzedine Alaïa / Palais Galliera',
+        institution: 'Fondation Azzedine Alaïa / Wikimedia Commons',
         license: 'Domaine Public',
-        sourceUrl: 'https://fondationazzedinealaia.org',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:AzzedineAlaia_Beaux_Arts_Tunis.jpg',
         imageUrl: '/images/historical/azzedine_alaia_portrait.jpg',
-        caption: 'Azzedine Alaïa (1935-2017), le sculpteur virtuose du corps féminin et maître de la coupe directe.',
+        caption: 'Azzedine Alaïa (1935–2017) durant ses études aux Beaux-Arts de Tunis vers 1955.',
         type: 'patrimoine'
       }
     ],
@@ -1103,14 +1132,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_LACROIX',
-        title: 'Portrait de Christian Lacroix saluant lors d\'une présentation couture',
-        author: 'Georges Biard / Wikimedia Commons',
+        title: 'Portrait de Christian Lacroix au Salon du livre de Paris (2018)',
+        author: 'ActuaLitté',
         year: '2018',
-        institution: 'Palais Galliera / BnF',
+        institution: 'Wikimedia Commons',
         license: 'CC BY-SA 2.0',
-        sourceUrl: 'https://commons.wikimedia.org',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Christian_Lacroix_-_2018_(cropped).jpg',
         imageUrl: '/images/historical/christian_lacroix_portrait.jpg',
-        caption: 'Christian Lacroix (né en 1951), le magicien arlésien de la couleur baroque et de la jupe pouf.',
+        caption: 'Christian Lacroix (né en 1951) en 2018, le magicien arlésien de la couleur baroque et de la jupe pouf.',
         type: 'patrimoine'
       }
     ],
@@ -1141,12 +1170,12 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_THOMASS',
-        title: 'Portrait photographique de Chantal Thomass',
-        author: 'Georges Biard / Wikimedia Commons',
-        year: '2011',
-        institution: 'Archives Chantal Thomass / Wikimedia Commons',
+        title: 'Portrait photographique de Chantal Thomass (2010)',
+        author: 'Laruedubac',
+        year: '2010',
+        institution: 'Wikimedia Commons',
         license: 'CC BY-SA 3.0',
-        sourceUrl: 'https://commons.wikimedia.org',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Chantal_Thomas_en_novembre_2011.jpg',
         imageUrl: '/images/historical/chantal_thomass_portrait.jpg',
         caption: 'Chantal Thomass (née en 1947), créatrice iconique qui a fait de la lingerie un vêtement de mode émancipateur.',
         type: 'patrimoine'
@@ -1187,7 +1216,7 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     fashionHouse: 'Miyake Design Studio (défilant à Paris dès 1973)',
     activeDecades: ['1970s', '1980s', '1990s', '2000s'],
     periodIds: ['PER_XX_1970_1980', 'PER_XX_1980_1990', 'PER_XX_1990_2000'],
-    biography: 'Survivant du bombardement d\'Hiroshima à l\'âge de sept ans, formé aux arts graphiques à Tokyo puis à l\'École de la Chambre Syndicale à Paris, il travaille comme assistant chez Guy Laroche et Hubert de Givenchy. En 1970, il fonde le Miyake Design Studio et commence à présenter ses collections à Paris dès 1973. Créateur d\'une synthèse révolutionnaire entre tradition ancestrale nippone (origami, papier washi, tissages sashimi) et haute technologie industrielle, il invente en 1993 la ligne universelle « Pleats Please » et en 1998 le procédé révolutionnaire « A-POC » (A Piece of Cloth), redéfinissant à jamais la relation entre le corps et le textile.',
+    biography: 'Survivant du bombardement d\'Hiroshima à l\'âge de sept ans, formé aux arts graphiques à Tokyo puis à l\'École de la Chambre Syndicale à Paris, il travaille comme assistant chez Guy Laroche et Hubert de Givenchy. En 1970, il fonde le Miyake Design Studio et commence à présenter ses collections à Paris dès 1973. Créateur d\'une synthèse révolutionnaire entre tradition ancestrale nippone (origami, papier washi, broderies sashiko) et haute technologie industrielle, il invente en 1993 la ligne universelle « Pleats Please » et en 1998 le procédé révolutionnaire « A-POC » (A Piece of Cloth), redéfinissant à jamais la relation entre le corps et le textile.',
     innovations: [
       'Révolution technologique du plissé permanent « Pleats Please » (1993) : vêtement d\'abord taillé et cousu à 2,5 fois sa taille puis plissé à chaud sous presse',
       'Invention du procédé révolutionnaire « A-POC » (A Piece of Cloth, 1998) générant un vêtement fini d\'un seul tenant à partir d\'un fil informatique continu',
@@ -1205,14 +1234,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_MIYAKE',
-        title: 'Issey Miyake lors de son exposition rétrospective à Tokyo',
-        author: 'Archives Miyake / Wikimedia Commons',
+        title: 'Issey Miyake lors de son exposition rétrospective à Tokyo (2016)',
+        author: 'Hsinhuei Chiou',
         year: '2016',
-        institution: 'The National Art Center Tokyo / Palais Galliera',
+        institution: 'The National Art Center Tokyo / Wikimedia Commons',
         license: 'CC BY-SA 4.0',
-        sourceUrl: 'https://commons.wikimedia.org',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Issey_Miyake_Tokyo_2016.jpg',
         imageUrl: '/images/historical/issey_miyake_portrait.jpg',
-        caption: 'Issey Miyake (1938-2022), le génie japonais qui a révolutionné la mode parisienne avec Pleats Please et A-POC.',
+        caption: 'Issey Miyake (1938–2022) à Tokyo en 2016, pionnier de Pleats Please et A-POC.',
         type: 'patrimoine'
       }
     ],
@@ -1244,14 +1273,14 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     images: [
       {
         id: 'IMG_DES_CASTELBAJAC',
-        title: 'Portrait de Jean-Charles de Castelbajac par Nicola Pianalto',
-        author: 'Nicola Pianalto / Wikimedia Commons',
-        year: '2015',
-        institution: 'Archives Castelbajac / Wikimedia Commons',
+        title: 'Portrait de Jean-Charles de Castelbajac par Nicola Pianalto (2019)',
+        author: 'Nicola Pianalto',
+        year: '2019',
+        institution: 'Wikimedia Commons',
         license: 'CC BY-SA 4.0',
-        sourceUrl: 'https://commons.wikimedia.org',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Portrait_Jean-Charles_de_Castelbajac_by_Nicola_Pianalto.jpg',
         imageUrl: '/images/historical/jean_charles_de_castelbajac_portrait.jpg',
-        caption: 'Jean-Charles de Castelbajac (né en 1949), le pionnier du Pop Art vestimentaire et du manteau en peluches.',
+        caption: 'Jean-Charles de Castelbajac (né en 1949) photographié par Nicola Pianalto en 2019.',
         type: 'patrimoine'
       }
     ],

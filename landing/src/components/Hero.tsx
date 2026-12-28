@@ -69,7 +69,7 @@ export const Hero: React.FC = () => {
                 <span>Édition patrimoniale libre & gratuite</span>
               </div>
               <span className="hidden sm:inline text-[#D9CBB7]" aria-hidden="true">•</span>
-              <span>22 époques (1515 – 2026)</span>
+              <span>22 époques (1500 – 2026)</span>
               <span className="hidden sm:inline text-[#D9CBB7]" aria-hidden="true">•</span>
               <span>34 pièces analysées</span>
               <span className="hidden sm:inline text-[#D9CBB7]" aria-hidden="true">•</span>
@@ -120,7 +120,7 @@ export const Hero: React.FC = () => {
 
                 {/* Floating caption under card */}
                 <div className="mt-3 flex items-center justify-between text-xs text-[#77736D]">
-                  <span className="italic font-serif">Modor — v1.0 Production</span>
+                  <span className="italic font-serif">Modor — v1.5 Production</span>
                   <a
                     href={METRICS.appUrl}
                     className="text-[#9A3412] hover:underline font-semibold flex items-center gap-1"
@@ -137,7 +137,7 @@ export const Hero: React.FC = () => {
                   Anatomie du costume
                 </p>
                 <p className="text-xs font-serif text-[#242321] mt-0.5 leading-snug">
-                  Calques superposés : dessous, armatures, jupons & parures.
+                  Points interactifs : corsage, corset, armatures, jupe &amp; souliers.
                 </p>
               </div>
             </div>

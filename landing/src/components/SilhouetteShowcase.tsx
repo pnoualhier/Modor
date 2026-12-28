@@ -42,7 +42,7 @@ export const SilhouetteShowcase: React.FC = () => {
     {
       id: 'new-look',
       name: 'Silhouette New Look (Ligne Corolle)',
-      era: 'Après-Guerre (1947)',
+      era: 'Après-Guerre (1947–1948)',
       shape: 'Poitrine haute, taille fine & jupe corolle ample',
       shoulderHipRatio: 'Épaules douces et arrondies, hanches rembourrées',
       waistCircumference: 'Guêpière resserrant la taille à ~50 cm',
@@ -59,7 +59,7 @@ export const SilhouetteShowcase: React.FC = () => {
       waistCircumference: 'Taille ceinturée large, sans compression osseuse',
       understructure: 'Épaulettes de mousse synthétique thermoformée',
       keyInnovation: 'Appropriation de l’autorité masculine dans le monde du travail',
-      image: '/images/historical/ysl_smoking_1966.jpg',
+      image: '/images/historical/montana_power_suit_1984.jpg',
     },
   ];
 
@@ -230,7 +230,7 @@ export const SilhouetteShowcase: React.FC = () => {
 
               <div className="pt-2">
                 <a
-                  href={METRICS.appUrl}
+                  href={`${METRICS.appUrl}#comparator`}
                   className="inline-flex items-center gap-2 text-sm font-semibold text-[#9A3412] hover:text-[#7C2D12] group"
                 >
                   <Compass className="w-4 h-4" />

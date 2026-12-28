@@ -43,7 +43,6 @@ export const QuizView: React.FC = () => {
       setIsAnswerSubmitted(false);
     } else {
       setIsQuizCompleted(true);
-      const finalScore = score + (selectedAnswer === currentQ.correctIndex ? 0 : 0);
       StorageService.saveQuizScore(`century_${selectedCentury}`, score, questions.length);
     }
   };

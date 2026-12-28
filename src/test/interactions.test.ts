@@ -115,7 +115,7 @@ describe('Interactions & Parcours Utilisateur', () => {
       expect(HISTORICAL_PERIODS.length).toBe(22);
       expect(HISTORICAL_GARMENTS.length).toBe(34);
       expect(HISTORICAL_DESIGNERS.length).toBe(35);
-      expect(HISTORICAL_SOURCES.length).toBe(9);
+      expect(HISTORICAL_SOURCES.length).toBe(13);
       expect(SILHOUETTE_DEFINITIONS.length).toBe(13);
       expect(ANATOMY_MODELS.length).toBe(4);
     });

@@ -11,6 +11,9 @@ import {
   ArrowLeft,
   Smartphone
 } from 'lucide-react';
+import { HISTORICAL_PERIODS } from '../../data/periods';
+import { HISTORICAL_GARMENTS } from '../../data/garments';
+import { HISTORICAL_DESIGNERS } from '../../data/designers';
 
 interface OnboardingModalProps {
   isOpen: boolean;
@@ -50,6 +53,11 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
     onClose();
   };
 
+  const totalImagesCount =
+    HISTORICAL_PERIODS.reduce((acc, p) => acc + p.images.length, 0) +
+    HISTORICAL_GARMENTS.reduce((acc, g) => acc + g.images.length, 0) +
+    HISTORICAL_DESIGNERS.reduce((acc, d) => acc + d.images.length, 0);
+
   const steps = [
     {
       title: 'Bienvenue sur Modor — Mode & Mémoire',
@@ -63,7 +71,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
             <div className="p-3 bg-[#F7F4ED] rounded-xl border border-[#D9CBB7]/60 space-y-1">
               <span className="font-serif font-bold text-[#9A3412] text-xs block">
-                22 Périodes &amp; 19 Rubriques
+                {HISTORICAL_PERIODS.length} Périodes &amp; 19 Rubriques
               </span>
               <p className="text-[11px] text-[#77736D]">
                 Du vertugadin Renaissance aux robes contemporaines, découvrez les contextes sociaux, techniques et morphologiques.
@@ -74,7 +82,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                 100% Hors-Ligne &amp; Autonome
               </span>
               <p className="text-[11px] text-[#77736D]">
-                Toutes les données, fiches et 67 planches d'archives sont embarquées localement pour une consultation fluide sans réseau.
+                Toutes les données, fiches et {totalImagesCount} ressources iconographiques d'archives sont embarquées localement pour une consultation fluide sans réseau.
               </p>
             </div>
           </div>

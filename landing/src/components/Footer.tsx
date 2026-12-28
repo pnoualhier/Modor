@@ -7,11 +7,11 @@ export const Footer: React.FC = () => {
 
   const universLinks = [
     { label: 'Chronologie des 22 époques', href: `${METRICS.appUrl}#timeline` },
-    { label: 'Comparateur de silhouettes', href: `${METRICS.appUrl}#silhouettes` },
-    { label: 'Anatomie du costume en calques', href: `${METRICS.appUrl}#anatomy` },
+    { label: 'Comparateur de silhouettes', href: `${METRICS.appUrl}#comparator` },
+    { label: 'Anatomie interactive du costume', href: `${METRICS.appUrl}#anatomy` },
     { label: 'Catalogue des 34 vêtements', href: `${METRICS.appUrl}#garments` },
     { label: 'Panthéon des 35 créateurs', href: `${METRICS.appUrl}#designers` },
-    { label: 'Galerie iconographique (89 œuvres)', href: `${METRICS.appUrl}#gallery` },
+    { label: 'Galerie iconographique (89 ressources)', href: `${METRICS.appUrl}#gallery` },
     { label: 'Grand Quiz culturel (18 questions)', href: `${METRICS.appUrl}#quiz` },
     { label: 'Carnet de favoris & notes', href: `${METRICS.appUrl}#favorites` },
   ];
@@ -59,7 +59,7 @@ export const Footer: React.FC = () => {
             <div className="pt-2 flex items-center gap-3 text-xs text-[#D9CBB7]">
               <span className="inline-flex items-center gap-1">
                 <Shield className="w-3.5 h-3.5 text-[#5F6B58]" />
-                <span>Domaine Public</span>
+                <span>Domaine Public, CC0 &amp; CC</span>
               </span>
               <span>•</span>
               <span className="inline-flex items-center gap-1">

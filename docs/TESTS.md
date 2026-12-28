@@ -4,11 +4,13 @@
 
 La qualité et l'intégrité de **Modor** sont garanties par une suite complète de tests automatisés exécutés via **Vitest** en environnement Node.js / TypeScript.
 
-La suite couvre :
-1. **L'intégrité référentielle bidirectionnelle** (`src/test/integrity.test.ts`) ;
+La suite couvre notamment :
+1. **L'intégrité référentielle bidirectionnelle et l'anatomie UI** (`src/test/integrity.test.ts`) ;
 2. **La normalisation et le moteur de recherche historique** (`src/test/search.test.ts`) ;
-3. **Le moteur d'audit et les statistiques documentaires** (`src/test/validation.test.ts`) ;
-4. **La cohérence des coordonnées et des modèles vectoriels** (`src/test/anatomy.test.ts`).
+3. **Le moteur d'audit, les statistiques et la liste blanche de licences** (`src/test/validation.test.ts`) ;
+4. **La provenance, la déduplication SHA-256 et la validité SVG des 89 visuels** (`src/test/images-integrity.test.ts`) ;
+5. **La cohérence de la landing page et des routes par hash** (`src/test/landing.test.ts`) ;
+6. **Les modèles anatomiques, la navigation, les mises à jour et le stockage local** (`anatomy`, `quick-nav`, `updates-and-onboarding`, `storage`, `interactions`, `ui-states`).
 
 ---
 
@@ -40,7 +42,7 @@ npm run build
   - Chaque période référencée dans la fiche d'un vêtement existe dans `HISTORICAL_PERIODS` ;
   - Chaque créateur référencé dans une période existe dans `HISTORICAL_DESIGNERS` ;
   - Chaque source bibliographique existe dans `HISTORICAL_SOURCES`.
-- **Ressources iconographiques locales** : Vérification que l'intégralité des 62 chemins d'images commence par `/images/historical/` et dispose d'un fichier local correspondant dans `public/images/historical/`.
+- **Ressources iconographiques locales** : Vérification que l'intégralité des 89 ressources locales commence par `/images/historical/`, correspond exactement aux fichiers présents sur disque (zéro fichier orphelin, zéro doublon SHA-256) et respecte `VALID_IMAGE_LICENSES`, `author`, `year` et `sourceUrl`.
 
 ### 3.2. Moteur de Recherche et Synonymes
 - Test de stripping des accents (`é`, `è`, `ê`, `à`, `ç` normalisés sans diacritiques) ;
@@ -57,12 +59,15 @@ npm run build
 
 | Suite de Tests | Nombre de Tests | Statut |
 | :--- | :--- | :--- |
-| `src/test/integrity.test.ts` | 9 tests | **PASSÉ (0 erreur)** |
-| `src/test/search.test.ts` | 5 tests | **PASSÉ (0 erreur)** |
-| `src/test/validation.test.ts` | 3 tests | **PASSÉ (0 erreur)** |
-| `src/test/anatomy.test.ts` | 2 tests | **PASSÉ (0 erreur)** |
-| `src/test/images-integrity.test.ts` | 5 tests | **PASSÉ (0 erreur)** |
 | `src/test/storage.test.ts` | 15 tests | **PASSÉ (0 erreur)** |
+| `src/test/integrity.test.ts` | 12 tests | **PASSÉ (0 erreur)** |
+| `src/test/landing.test.ts` | 11 tests | **PASSÉ (0 erreur)** |
 | `src/test/interactions.test.ts` | 10 tests | **PASSÉ (0 erreur)** |
 | `src/test/ui-states.test.ts` | 9 tests | **PASSÉ (0 erreur)** |
-| **Total Global** | **58 tests** | **100% SUCCÈS** |
+| `src/test/images-integrity.test.ts` | 6 tests | **PASSÉ (0 erreur)** |
+| `src/test/search.test.ts` | 5 tests | **PASSÉ (0 erreur)** |
+| `src/test/updates-and-onboarding.test.ts` | 5 tests | **PASSÉ (0 erreur)** |
+| `src/test/quick-nav.test.ts` | 4 tests | **PASSÉ (0 erreur)** |
+| `src/test/validation.test.ts` | 3 tests | **PASSÉ (0 erreur)** |
+| `src/test/anatomy.test.ts` | 2 tests | **PASSÉ (0 erreur)** |
+| **Total Global** | **82 tests** | **100% SUCCÈS** |

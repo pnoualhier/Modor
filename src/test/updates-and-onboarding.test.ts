@@ -45,8 +45,8 @@ describe('UpdateService & System Settings', () => {
   });
 
   it('provides official app version and release date', () => {
-    expect(APP_VERSION).toBe('1.1.0');
-    expect(RELEASE_DATE).toBe('5 Novembre 2026');
+    expect(APP_VERSION).toBe('1.5.0');
+    expect(RELEASE_DATE).toBe('11 Décembre 2026');
   });
 
   it('records and retrieves the last update check date', () => {

@@ -113,4 +113,68 @@ describe('Modor — Intégrité des données historiques', () => {
     const resPanier = searchEncyclopedia('panier');
     expect(resPanier.length).toBeGreaterThan(0);
   });
+
+  it('doit garantir une symétrie bidirectionnelle stricte Period <-> Garment et Period <-> Designer', () => {
+    const periodMap = new Map(HISTORICAL_PERIODS.map((p) => [p.id, p]));
+    const garmentMap = new Map(HISTORICAL_GARMENTS.map((g) => [g.id, g]));
+    const designerMap = new Map(HISTORICAL_DESIGNERS.map((d) => [d.id, d]));
+
+    HISTORICAL_PERIODS.forEach((p) => {
+      p.garmentIds.forEach((gId) => {
+        const g = garmentMap.get(gId);
+        expect(g, `Garment ${gId} référencé par ${p.id} doit exister`).toBeDefined();
+        expect(g!.periodIds).toContain(p.id);
+      });
+      p.designerIds.forEach((dId) => {
+        const d = designerMap.get(dId);
+        expect(d, `Designer ${dId} référencé par ${p.id} doit exister`).toBeDefined();
+        expect(d!.periodIds).toContain(p.id);
+      });
+    });
+
+    HISTORICAL_GARMENTS.forEach((g) => {
+      g.periodIds.forEach((pId) => {
+        const p = periodMap.get(pId);
+        expect(p, `Period ${pId} référencée par ${g.id} doit exister`).toBeDefined();
+        expect(p!.garmentIds).toContain(g.id);
+      });
+    });
+
+    HISTORICAL_DESIGNERS.forEach((d) => {
+      d.periodIds.forEach((pId) => {
+        const p = periodMap.get(pId);
+        expect(p, `Period ${pId} référencée par ${d.id} doit exister`).toBeDefined();
+        expect(p!.designerIds).toContain(d.id);
+      });
+    });
+  });
+
+  it('doit couvrir toutes les zones anatomiques dans les surlignages vectoriels de SilhouetteFigure', () => {
+    const supportedHighlightZones = new Set([
+      'coiffure',
+      'col',
+      'manches',
+      'corsage',
+      'corset',
+      'taille',
+      'structure',
+      'jupe',
+      'chaussures',
+    ]);
+    ANATOMY_MODELS.forEach((model) => {
+      model.hotspots.forEach((spot) => {
+        expect(
+          supportedHighlightZones.has(spot.zone),
+          `Zone ${spot.zone} non couverte dans SilhouetteFigure`
+        ).toBe(true);
+      });
+    });
+  });
+
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 34 vêtements, 35 créateurs, 13 silhouettes)', () => {
+    expect(HISTORICAL_PERIODS).toHaveLength(22);
+    expect(HISTORICAL_GARMENTS).toHaveLength(34);
+    expect(HISTORICAL_DESIGNERS).toHaveLength(35);
+    expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
+  });
 });

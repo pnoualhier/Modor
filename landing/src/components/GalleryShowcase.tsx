@@ -7,30 +7,30 @@ export const GalleryShowcase: React.FC = () => {
   const sampleArchives = [
     {
       title: 'Marguerite de Valois en robe de cour',
-      source: 'Musée Carnavalet / BnF',
-      date: 'vers 1572',
-      type: 'Peinture de cour — Époque Renaissance',
+      source: 'Collections patrimoniales (Chantilly)',
+      date: 'XVIe siècle',
+      type: 'Portrait de cour — Époque Renaissance',
       image: '/images/historical/marguerite_valois.jpg',
     },
     {
-      title: 'Planche de robe à la française en soie façonnée',
-      source: 'Palais Galliera, musée de la Mode de la Ville de Paris',
-      date: 'vers 1765',
-      type: 'Textile d’apparat — Siècle des Lumières',
+      title: 'Portrait de Madame de Pompadour en robe à la française',
+      source: 'Alte Pinakothek, Munich (François Boucher)',
+      date: '1756',
+      type: 'Peinture de cour — Siècle des Lumières',
       image: '/images/historical/robe_francaise_met.jpg',
     },
     {
-      title: 'Brevet technique de la crinoline cage',
-      source: 'INPI / Archives nationales',
-      date: '1856',
-      type: 'Schéma industriel & brevet métallurgique',
+      title: 'Crinoline cage d’acier flexible',
+      source: 'The Metropolitan Museum of Art (Costume Institute)',
+      date: 'Années 1860',
+      type: 'Sous-structure métallique — Second Empire',
       image: '/images/historical/crinoline_cage_archive.jpg',
     },
     {
-      title: 'Silhouette New Look — Tailleur Bar de Christian Dior',
-      source: 'Fonds Dior Héritage / Palais Galliera',
-      date: '1947',
-      type: 'Photographie d’archive de haute couture',
+      title: 'Robe en soie rose de Christian Dior',
+      source: 'Philadelphia Museum of Art',
+      date: 'Printemps 1948',
+      type: 'Haute couture — Ligne New Look',
       image: '/images/historical/dior_bar_archive.jpg',
     },
   ];
@@ -126,10 +126,10 @@ export const GalleryShowcase: React.FC = () => {
 
           <div className="mt-6 text-center">
             <a
-              href={METRICS.appUrl}
+              href={`${METRICS.appUrl}#gallery`}
               className="inline-flex items-center gap-2 text-xs font-semibold text-[#9A3412] hover:text-[#7C2D12]"
             >
-              <span>Explorer la galerie iconographique complète (89 reproductions)</span>
+              <span>Explorer la galerie iconographique complète (89 ressources)</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>

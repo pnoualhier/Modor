@@ -14,6 +14,8 @@ import { HISTORICAL_DESIGNERS } from '../data/designers';
 import { QUIZ_QUESTIONS } from '../data/quizzes';
 import { SILHOUETTE_DEFINITIONS } from '../data/silhouettes';
 import { ANATOMY_MODELS } from '../data/anatomy';
+import { HISTORICAL_SOURCES } from '../data/sources';
+import { HASH_TO_TAB } from '../App';
 
 describe('Landing Page Metrics & Integrity', () => {
   it('should match exact counts of historical periods', () => {
@@ -31,13 +33,15 @@ describe('Landing Page Metrics & Integrity', () => {
     expect(HISTORICAL_DESIGNERS.length).toBe(35);
   });
 
-  it('should match exact counts of quizzes, silhouettes and anatomy models', () => {
+  it('should match exact counts of quizzes, silhouettes, anatomy models and museum sources', () => {
     expect(METRICS.quizQuestionsCount).toBe(18);
     expect(QUIZ_QUESTIONS.length).toBe(18);
     expect(METRICS.silhouettesCount).toBe(13);
     expect(SILHOUETTE_DEFINITIONS.length).toBe(13);
     expect(METRICS.anatomyModelsCount).toBe(4);
     expect(ANATOMY_MODELS.length).toBe(4);
+    expect(METRICS.museumSourcesCount).toBe(HISTORICAL_SOURCES.length);
+    expect(METRICS.yearRange).toBe('1500 – 2026');
   });
 
   it('should list all 8 interactive univers modules', () => {
@@ -104,5 +108,21 @@ describe('Landing Page Metrics & Integrity', () => {
       const fullPath = path.join(process.cwd(), 'public', imgPath);
       expect(fs.existsSync(fullPath), `Image file must exist: ${imgPath}`).toBe(true);
     }
+  });
+
+  it('should expose valid hash routes matching App HASH_TO_TAB and exclude fictional anatomy layer claims', async () => {
+    const fs = await import('fs');
+    const path = await import('path');
+
+    for (const u of UNIVERS_MODULES) {
+      const hashKey = u.path.replace(/^#\/?/, '').toLowerCase();
+      expect(HASH_TO_TAB[hashKey], `Hash ${u.path} must map in HASH_TO_TAB`).toBeDefined();
+    }
+
+    const landingDataRaw = fs.readFileSync(
+      path.join(process.cwd(), 'landing', 'src', 'data', 'landingData.ts'),
+      'utf-8'
+    );
+    expect(landingDataRaw).not.toMatch(/5 calques|effeuillage/i);
   });
 });

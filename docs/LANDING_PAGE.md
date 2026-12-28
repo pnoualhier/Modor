@@ -1,6 +1,6 @@
 # Documentation Officielle — Landing Page de Modor
 
-> **MODOR — La mémoire de la mode féminine en France (1515 – 2026)**  
+> **MODOR — La mémoire de la mode féminine en France (1500 – 2026)**  
 > Application officielle : [https://modor.pages.dev/](https://modor.pages.dev/)  
 > Dépôt de code : [https://github.com/pnoualhier/Modor](https://github.com/pnoualhier/Modor)
 
@@ -92,14 +92,14 @@ Le projet supporte **deux modes de déploiement complémentaires** :
 
 Toutes les métriques figurant sur la landing page sont strictement vérifiées avec les données de code source :
 
-- **22 époques historiques** documentées (1515 à 2026)
+- **22 époques historiques** documentées (1500 à 2026)
 - **34 pièces de vestiaire et structures** analysées
 - **35 créateurs et modistes** de haute couture
 - **13 silhouettes** morphologiquement normalisées
-- **4 modèles d'anatomie du costume** par calques
+- **4 modèles d'anatomie du costume** interactifs (zones cliquables)
 - **18 questions de grand quiz** culturel
-- **89 images et gravures** d'archives patrimoniales
-- **9 institutions muséales** de référence
+- **89 images, gravures et schémas SVG** d'archives patrimoniales
+- **13 sources institutionnelles et bibliographiques** de référence
 
 ---
 
@@ -146,7 +146,7 @@ Toutes les métriques figurant sur la landing page sont strictement vérifiées 
 # Vérification TypeScript
 npm run typecheck
 
-# Exécution de l'ensemble des 77 tests Vitest
+# Exécution de l'ensemble des 82 tests Vitest
 npm test -- --run
 
 # Compilation multi-page (application principale + landing page)

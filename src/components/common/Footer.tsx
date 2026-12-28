@@ -139,7 +139,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         {/* Bottom Hairline & Legal */}
         <div className="pt-8 border-t border-[#3A3835] flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#A6AA99] gap-4">
           <div>
-            © {new Date().getFullYear()} Modor — Projet encyclopédique sous licences libres (Domaine Public &amp; CC0).
+            © {new Date().getFullYear()} Modor — Projet encyclopédique sous licences ouvertes (Domaine Public, CC0 &amp; Creative Commons).
           </div>
           <div className="flex items-center gap-4">
             <a href="/landing/" className="hover:text-white underline transition-colors">

@@ -18,15 +18,30 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_VERTUGADIN',
-        title: 'Anne de Danemark au vertugadin en tambour (XVIe siècle)',
-        institution: 'Wikipédia / Wikimedia Commons',
+        title: 'Anne de Danemark en vertugadin en tambour (vers 1611–1614)',
+        author: 'Marcus Gheeraerts le Jeune',
+        year: 'vers 1611–1614',
+        institution: 'Royal Collection / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Anne_of_Denmark_Gheeraerts.jpg',
         imageUrl: '/images/historical/vertugadin_wiki.jpg',
-        caption: 'Portrait d\'époque montrant l\'ampleur cylindrique du vertugadin en tambour de la Renaissance.',
+        caption: 'Portrait attribué à Marcus Gheeraerts le Jeune montrant l\'ampleur en tambour du vertugadin hérité de la Renaissance.',
         type: 'patrimoine'
+      },
+      {
+        id: 'IMG_GAR_VERTUGADIN_SCHEMA',
+        title: 'Schéma anatomique du vertugadin espagnol et français',
+        author: 'Modor (modèle pédagogique d\'après sources patrimoniales)',
+        year: '2026',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/vertugadin_schema.svg',
+        caption: 'Coupe pédagogique comparant l\'armature conique (vertugadin espagnol) et le plateau horizontal (vertugadin en tambour).',
+        type: 'schema'
       }
     ],
-    sourceIds: ['SRC_BOCHER', 'SRC_PAUPER', 'SRC_LELOIR']
+    sourceIds: ['SRC_RACINET', 'SRC_BRUNA_DESSOUS', 'SRC_LELOIR']
   },
   {
     id: 'GAR_FRAISE',
@@ -45,11 +60,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_FRAISE',
-        title: 'Fraise tuyautée à godrons en fine batiste',
-        institution: 'Wikipédia / Wikimedia Commons (Musée Carnavalet)',
+        title: 'Élisabeth d\'Autriche portant une fraise tuyautée (vers 1571)',
+        author: 'François Clouet',
+        year: 'vers 1571',
+        institution: 'Musée du Louvre / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Clouet_-_Elisabeth_of_Austria_(ca._1571)_-_Google_Art_Project.jpg',
         imageUrl: '/images/historical/fraise_renaissance.jpg',
-        caption: 'Fraise tuyautée à tuyaux réguliers empesés à l\'amidon, fin du XVIe siècle.',
+        caption: 'Portrait d\'Élisabeth d\'Autriche par François Clouet montrant la fraise tuyautée à godrons empesés vers 1571.',
         type: 'patrimoine'
       }
     ],
@@ -73,14 +91,17 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       {
         id: 'IMG_GAR_CORPS',
         title: 'Corps à baleines en soie brochée et coutil armé',
-        institution: 'Wikipédia / Wikimedia Commons (MAD Paris)',
-        license: 'Domaine Public / Données documentaires',
+        author: 'Anonyme (atelier parisien)',
+        year: '1700–1750',
+        institution: 'Musée Carnavalet / Paris Musées',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Corps_d%27habit_de_cour,_1920.1.1870(1).jpg',
         imageUrl: '/images/historical/corps_baleine_mad.jpg',
-        caption: 'Corps à baleines du XVIIIe siècle présentant les coulisses à fanons et les œillets de laçage décalés.',
+        caption: 'Corps à baleines de la première moitié du XVIIIe siècle présentant les coulisses à fanons et les œillets de laçage.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_PAUPER', 'SRC_MAD_PARIS', 'SRC_GALLIERA']
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_GALLIERA']
   },
   {
     id: 'GAR_ROBE_FRANCAISE',
@@ -100,10 +121,13 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       {
         id: 'IMG_GAR_ROBE_FR',
         title: 'Robe à la française en soie peinte aux motifs floraux',
-        institution: 'Wikipédia / Wikimedia Commons (The MET)',
-        license: 'Domaine Public / Open Access CCO',
+        author: 'Atelier européen (cliché The MET)',
+        year: 'vers 1770',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Robe_%C3%A0_la_Fran%C3%A7aise_MET_DT4364.jpg',
         imageUrl: '/images/historical/robe_francaise_detail.jpg',
-        caption: 'Vue dorsale des plis Watteau et des manchettes à pagode d\'une robe à la française d\'époque Louis XV.',
+        caption: 'Vue dorsale des plis Watteau et des manchettes à pagode d\'une robe à la française vers 1770.',
         type: 'patrimoine'
       }
     ],
@@ -126,11 +150,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_ROBE_ANG',
-        title: 'Robe à l\'anglaise en satin vert et fleurs brodées',
-        institution: 'Wikipédia / Wikimedia Commons (Palais Galliera)',
-        license: 'Domaine Public',
+        title: 'Robe à l\'anglaise (vers 1785)',
+        author: 'Claire H. (photographie)',
+        year: 'vers 1785 (photo 2008)',
+        institution: 'Exposition patrimoniale / Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Robe_%C3%A0_l%27Anglaise.jpg',
         imageUrl: '/images/historical/robe_anglaise_galliera.jpg',
-        caption: 'Dos plaqué à découpes cintrées caractéristique de la robe à l\'anglaise vers 1780.',
+        caption: 'Dos ajusté et découpes cintrées caractéristiques de la robe à l\'anglaise vers 1785.',
         type: 'patrimoine'
       }
     ],
@@ -153,15 +180,30 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_PANIER',
-        title: 'Robe de cour à grands paniers latéraux du XVIIIe siècle',
-        institution: 'Wikipédia / Wikimedia Commons',
-        license: 'Domaine Public',
+        title: 'Paniers à coudes du XVIIIe siècle (vers 1750)',
+        author: 'The Metropolitan Museum of Art',
+        year: 'vers 1750',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Panniers_1.jpg',
         imageUrl: '/images/historical/panier_wiki.jpg',
-        caption: 'Silhouette du XVIIIe siècle projetée latéralement par une structure de paniers à coudes.',
+        caption: 'Armature de paniers du XVIIIe siècle projetant latéralement les hanches sous la robe à la française.',
         type: 'patrimoine'
+      },
+      {
+        id: 'IMG_GAR_PANIER_SCHEMA',
+        title: 'Schéma géométrique des paniers à coudes et de cour',
+        author: 'Modor (modèle pédagogique d\'après sources patrimoniales)',
+        year: '2026',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/panier_schema.svg',
+        caption: 'Comparaison structurelle de face et de profil mettant en évidence la projection latérale et la finesse antéro-postérieure.',
+        type: 'schema'
       }
     ],
-    sourceIds: ['SRC_PAUPER', 'SRC_BOCHER', 'SRC_GALLIERA']
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_RACINET', 'SRC_GALLIERA']
   },
   {
     id: 'GAR_ROBE_EMPIRE',
@@ -180,15 +222,18 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_ROBE_EMP',
-        title: 'Robe Empire en mousseline de coton brodée au point de chaînette',
-        institution: 'Wikipédia / Wikimedia Commons (The MET)',
-        license: 'Domaine Public / Open Access CCO',
+        title: 'Portrait de Félicité-Louise de Durfort en robe Empire (1808)',
+        author: 'Merry-Joseph Blondel',
+        year: '1808',
+        institution: 'Collections publiques / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Merry-Joseph_Blondel_-_Felicite-Louise-Julie-Constance_de_Durfort.jpg',
         imageUrl: '/images/historical/robe_empire_met.jpg',
-        caption: 'Robe taille haute en mousseline blanche portée vers 1805 avec manches ballon.',
+        caption: 'Portrait peint par Merry-Joseph Blondel en 1808 illustrant la robe taille haute à petites manches ballon du Premier Empire.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_BOCHER']
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_RACINET']
   },
   {
     id: 'GAR_MANCHE_GIGOT',
@@ -207,15 +252,18 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_GIGOT',
-        title: 'Gravure de manche gigot sous la Restauration',
-        institution: 'Wikipédia / Wikimedia Commons (BnF / Gallica)',
+        title: 'Portrait familial montrant les manches gigot de 1835',
+        author: 'Ferdinand Georg Waldmüller',
+        year: '1835',
+        institution: 'Österreichische Galerie Belvedere (Vienne)',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ferdinand_Georg_Waldm%C3%BCller_-_Der_Notar_Dr._Josef_August_Eltz_mit_seiner_Gattin_Caroline,_geb._Schaumburg,_und_den_acht_Kindern_in_Ischl_-_2567_-_%C3%96sterreichische_Galerie_Belvedere.jpg',
         imageUrl: '/images/historical/manche_gigot_detail.jpg',
-        caption: 'Volume sphérique de la manche gigot romantique soutenu par armature de crin.',
+        caption: 'Peinture de Ferdinand Georg Waldmüller (1835) documentant le volume sphérique des manches gigot romantiques.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_BOCHER', 'SRC_GALLIERA', 'SRC_BNF_GALLICA']
+    sourceIds: ['SRC_RACINET', 'SRC_GALLIERA', 'SRC_BNF_GALLICA']
   },
   {
     id: 'GAR_CRINOLINE',
@@ -226,7 +274,7 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     eraDates: '1856 – 1868',
     definition: 'Jupon-cage composé de lames d\'acier flexibles suspendues par des rubans de tresse, conférant à la jupe du Second Empire son volume en dôme géant.',
     anatomicalRole: 'Soutient des jupes de 2 à 3 mètres de circonférence sans peser sur les hanches, laissant les jambes libres de bouger à l\'intérieur de la cloche.',
-    constructionDetails: 'Brevetée par Tavernier et popularisée par Charles Frederick Worth en 1856. Entre 10 et 30 cercles d\'acier laminé à ressorts, reliés verticalement par des bandes de coutil rivetées.',
+    constructionDetails: 'Brevetée dès avril 1856 par R. C. Milliet à Besançon puis perfectionnée par Auguste Person (dit Tavernier) et industrialisée par W. S. Thomson, tandis que Charles Frederick Worth en consacre l\'usage dans la haute couture. Entre 10 et 30 cercles d\'acier laminé à ressorts, reliés verticalement par des bandes de coutil.',
     materials: ['Acier trempé laminé', 'Rubans de coton fort', 'Rivets métalliques', 'Toile de coutil'],
     socialContext: 'Triomphe de la métallurgie industrielle appliquée à la mode. Objet d\'un engouement mondial et de milliers de caricatures raillant les difficultés d\'accès aux calèches.',
     evolution: 'Remplace les lourds jupons de crin (crinoline primitive) en 1856. Devient circulaire géante vers 1860, puis s\'aplatit devant pour rejeter le volume en arrière vers 1867, enfantant la tournure.',
@@ -234,15 +282,18 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_CRINOLINE',
-        title: 'Crinoline cage métallique brevetée Tavernier',
-        institution: 'Wikipédia / Wikimedia Commons (Musée des Arts Décoratifs)',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Crinoline cage en acier flexible (années 1860)',
+        author: 'Atelier non identifié (cliché The MET)',
+        year: 'années 1860',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cage_crinoline_MET_1976.208.9_S.jpg',
         imageUrl: '/images/historical/crinoline_cage_archive.jpg',
-        caption: 'La crinoline cage d\'acier flexible (vers 1860), chef-d\'œuvre d\'ingénierie textile du Second Empire.',
+        caption: 'Crinoline cage d\'acier flexible conservée au Metropolitan Museum of Art (années 1860), chef-d\'œuvre d\'ingénierie textile du Second Empire.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_GALLIERA', 'SRC_PAUPER', 'SRC_MET_COSTUME']
+    sourceIds: ['SRC_GALLIERA', 'SRC_BRUNA_DESSOUS', 'SRC_MET_COSTUME']
   },
   {
     id: 'GAR_TOURNURE',
@@ -262,20 +313,35 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       {
         id: 'IMG_GAR_TOURNURE',
         title: 'Structure de tournure et robe à faux-cul (vers 1885)',
-        institution: 'Wikipédia / Wikimedia Commons',
+        author: 'Auteur anonyme',
+        year: 'vers 1885',
+        institution: 'Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bustle_c._1885.jpg',
         imageUrl: '/images/historical/tournure_wiki.jpg',
-        caption: 'La tournure à demi-arceaux d\'acier projetant le volume du drapé en arrière.',
+        caption: 'La tournure à demi-arceaux d\'acier projetant le volume du drapé en arrière (vers 1885).',
         type: 'patrimoine'
+      },
+      {
+        id: 'IMG_GAR_TOURNURE_SCHEMA',
+        title: 'Schéma mécanique de la tournure et de la cambrure en S',
+        author: 'Modor (modèle pédagogique d\'après sources patrimoniales)',
+        year: '2026',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/tournure_schema.svg',
+        caption: 'Vue de profil montrant la projection dorsale en demi-arceaux d\'acier et la ligne frontale droite des années 1880.',
+        type: 'schema'
       }
     ],
-    sourceIds: ['SRC_GALLIERA', 'SRC_PAUPER', 'SRC_BOCHER']
+    sourceIds: ['SRC_GALLIERA', 'SRC_BRUNA_DESSOUS', 'SRC_RACINET']
   },
   {
     id: 'GAR_CORSET',
     name: 'Corset',
     category: 'corsets',
-    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1940_1950', 'PER_XX_1950_1960', 'PER_XX_1980_1990'],
     century: 19,
     eraDates: 'vers 1820 – 1910 (puis réinterprétations)',
     definition: 'Sous-vêtement féminin armé de baleines et fermé par un laçage dorsal, destiné à affiner la taille, soutenir la gorge et sculpter les contours du tronc.',
@@ -283,26 +349,29 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     constructionDetails: 'Panneaux de coutil assemblés en biais pour épouser les formes, baleines d\'acier ou fanons insérés dans chaque couture, busc avant muni de crochets métalliques (invention de 1829) et œillets renforcés au dos.',
     materials: ['Coutil anglais', 'Baleines d\'acier trempé', 'Busc métallique à pitons', 'Soie satinée', 'Lacet de tresse'],
     socialContext: 'Objet d\'intenses débats médicaux et moraux au XIXe siècle, accusé de comprimer le foie et la rate tout en étant exigé par la bienséance bourgeoise la plus rigide.',
-    evolution: 'Corset court Empire, corset romantique en sablier, corset Second Empire, corset cuirasse, puis corset droitier de la Belle Époque supprimé par Paul Poiret en 1906.',
+    evolution: 'Corset court Empire, corset romantique en sablier, corset Second Empire, corset cuirasse, puis corset droitier de la Belle Époque supprimé par Paul Poiret en 1906, avant d\'être réinterprété en guêpière et bustier au XXe siècle.',
     silhouetteEffect: 'Affine impitoyablement la taille naturelle et redresse le buste.',
     images: [
       {
         id: 'IMG_GAR_CORSET',
-        title: 'Corset taille de guêpe en satin noir brodé de soie',
-        institution: 'Wikipédia / Wikimedia Commons (Palais Galliera)',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Corset taille de guêpe en satin noir brodé de la Maison Léoty (1891)',
+        author: 'Maison Léoty',
+        year: '1891',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Corset_MET_DT200606.jpg',
         imageUrl: '/images/historical/corset_1890_galliera.jpg',
-        caption: 'Corset fin de siècle vers 1895 en satin brodé, busc métallique avant et laçage au dos.',
+        caption: 'Corset de 1891 en satin noir brodé (Maison Léoty), busc métallique avant et laçage au dos.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_PAUPER', 'SRC_GALLIERA', 'SRC_MAD_PARIS']
+    sourceIds: ['SRC_STEELE', 'SRC_BRUNA_DESSOUS', 'SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
   {
     id: 'GAR_JUPON',
     name: 'Jupon',
     category: 'jupons',
-    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_XIX_CRINOLINE', 'PER_XX_1950_1960'],
+    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XX_1940_1950', 'PER_XX_1950_1960'],
     century: 19,
     eraDates: 'Tous siècles (apogée XIXe et années 1950)',
     definition: 'Jupe de dessous en tissu souple ou empesé portée sous la robe pour lui donner du gonflant, la préserver et réchauffer le corps.',
@@ -315,11 +384,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_JUPON',
-        title: 'Jupon d\'organdi à volants brodés',
-        institution: 'Wikipédia / Wikimedia Commons (Palais Galliera)',
-        license: 'Domaine Public',
+        title: 'Jupon à volants brodés en coton (1855–1865)',
+        author: 'Atelier du XIXe siècle (cliché The MET)',
+        year: '1855–1865',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Petticoat_MET_50.10.17_CP4.jpg',
         imageUrl: '/images/historical/jupon_dentelle.jpg',
-        caption: 'Jupon en batiste et broderie anglaise de la fin du XIXe siècle.',
+        caption: 'Jupon en coton et broderie anglaise (1855–1865) conservé au Metropolitan Museum of Art.',
         type: 'patrimoine'
       }
     ],
@@ -342,11 +414,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_BELLE_EP',
-        title: 'Robe d\'après-midi Belle Époque en mousseline et dentelle',
-        institution: 'Wikipédia / Wikimedia Commons (Palais Galliera)',
-        license: 'Domaine Public',
+        title: 'Robe de bal Belle Époque par Jacques Doucet (vers 1902)',
+        author: 'Jacques Doucet',
+        year: 'vers 1902',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ball_gown_MET_67.110.182a-b_threequarter_front_CP4.jpg',
         imageUrl: '/images/historical/robe_belle_epoque_detail.jpg',
-        caption: 'Robe Belle Époque ornée de guipures et de dentelles d\'Irlande vers 1904.',
+        caption: 'Robe de bal de la Maison Jacques Doucet (vers 1902) ornée de dentelles et applications Belle Époque.',
         type: 'patrimoine'
       }
     ],
@@ -369,11 +444,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_GARCONNE',
-        title: 'Robe droite à taille basse des Années Folles',
-        institution: 'Wikipédia / Wikimedia Commons (Palais Galliera)',
+        title: 'Louise Brooks en robe droite des Années Folles (vers 1925)',
+        author: 'George Grantham Bain (Studio Bain)',
+        year: 'vers 1925',
+        institution: 'Library of Congress / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Louise_Brooks_ggbain_32453u_crop.jpg',
         imageUrl: '/images/historical/robe_garconne_1925.jpg',
-        caption: 'Robe droite en crêpe de soie des Années Folles avec taille basse ceinturée.',
+        caption: 'Portrait de Louise Brooks (vers 1925) incarnant la silhouette garçonne à coupe droite et carré court.',
         type: 'patrimoine'
       }
     ],
@@ -396,11 +474,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_CHARLESTON',
-        title: 'Robe de bal à franges perlées style Charleston',
-        institution: 'Wikipédia / Wikimedia Commons (Musée des Arts Décoratifs)',
-        license: 'Domaine Public',
+        title: 'Robe du soir en dentelle dorée et lamé à taille basse (1927–1929)',
+        author: 'Museum Rotterdam',
+        year: '1927–1929',
+        institution: 'Museum Rotterdam',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Halflange_mouwloze_avondjapon_van_goudkant_en_lam%C3%A9_in_de_rok_uitlopend_tot_een_koperrode_kleur,_met_een_verlaagde_taille,_objectnr_20846(1).JPG',
         imageUrl: '/images/historical/robe_charleston_perles.jpg',
-        caption: 'Robe du soir couverte de perles de verre et de franges dansantes vers 1926.',
+        caption: 'Robe de cocktail sans manches à taille abaissée et dégradé cuivré de la fin des Années Folles (1927–1929).',
         type: 'patrimoine'
       }
     ],
@@ -423,11 +504,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_BIAIS',
-        title: 'Robe du soir en crêpe de soie coupée en biais par Madeleine Vionnet',
-        institution: 'Wikipédia / Wikimedia Commons (MAD Paris)',
-        license: 'Domaine Public',
+        title: 'Robe du soir en tulle de soie brodé par Madeleine Vionnet (1931)',
+        author: 'Mabalu (photographie) / Madeleine Vionnet',
+        year: '1931 (photo 2015)',
+        institution: 'Archives exposition / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Vionnet_evening_gown,_embroidered_silk_net,_1931.jpg',
         imageUrl: '/images/historical/robe_biais_vionnet.jpg',
-        caption: 'Robe coupée en plein biais par Madeleine Vionnet vers 1934, épousant le buste avec fluidité.',
+        caption: 'Robe du soir de Madeleine Vionnet (1931) révélant le drapé fluide en plein biais et le travail de broderie.',
         type: 'patrimoine'
       }
     ],
@@ -442,7 +526,7 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     eraDates: '1947 – 1957',
     definition: 'Ensemble révolutionnaire créé par Christian Dior le 12 février 1947 : veste cintrée à basques capitonnées et jupe corolle ultra-ample descendant à mi-mollet.',
     anatomicalRole: 'Sculpte une silhouette d\'une féminité triomphante : taille minuscule, poitrine haute et hanches généreuses.',
-    constructionDetails: 'Veste Bar en shantung de soie avec rembourrage de crin et coutil aux basques pour créer les hanches, jupe plissée circulaire consommant jusqu\'à 12 mètres de lainage noir.',
+    constructionDetails: 'Veste Bar en shantung de soie avec rembourrage aux basques pour modeler les hanches, associée à une jupe plissée circulaire pouvant mobiliser jusqu\'à 12 mètres de lainage noir ou davantage selon les modèles.',
     materials: ['Shantung de soie grège', 'Drap de laine peignée noir', 'Taffetas de soie', 'Tulle raide'],
     socialContext: 'Choc esthétique mondial salué par Carmel Snow (« It\'s quite a revolution, dear Christian, your dresses have such a new look ! »). Réponse joyeuse et fastueuse à l\'austérité de la guerre.',
     evolution: 'Définit toute la décennie 1950 avant que la jeunesse des années 1960 ne rejette son carcan corset.',
@@ -450,11 +534,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_NEWLOOK',
-        title: 'Le Tailleur Bar de Christian Dior, 1947',
-        institution: 'Wikipédia / Wikimedia Commons (Archives Dior)',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Robe en soie rose de Christian Dior illustrant la silhouette New Look (printemps 1948)',
+        author: 'Laura Blanchard (photographie) / Christian Dior',
+        year: '1948 (exposition 2018)',
+        institution: 'Philadelphia Museum of Art / Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pink_silk_dress_by_Christian_Dior,_Paris,_Spring_1948.jpg',
         imageUrl: '/images/historical/dior_bar_archive.jpg',
-        caption: 'Le Tailleur Bar original de 1947 : veste en soie crème et jupe plissée noire corolle.',
+        caption: 'Création de Christian Dior (printemps 1948) illustrant les volumes New Look : épaules adoucies, taille cintrée et ampleur corolle.',
         type: 'patrimoine'
       }
     ],
@@ -464,7 +551,7 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     id: 'GAR_TAILLEUR_FEMININ',
     name: 'Tailleur féminin',
     category: 'vestes',
-    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1920_1930', 'PER_XX_1950_1960'],
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1920_1930', 'PER_XX_1930_1940', 'PER_XX_1940_1950', 'PER_XX_1950_1960', 'PER_XX_1960_1970', 'PER_XX_1970_1980', 'PER_XX_1980_1990', 'PER_XX_1990_2000', 'PER_XXI_2000_2010', 'PER_XXI_2010_2020', 'PER_XXI_2020_PRESENT'],
     century: 19,
     eraDates: '1885 à nos jours',
     definition: 'Ensemble coordonné comprenant une veste de coupe tailleur et une jupe (puis un pantalon), adapté de la tradition sartoriale masculine pour les femmes.',
@@ -477,11 +564,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_TAILLEUR',
-        title: 'Tailleur féminin en tweed gansé par Gabrielle Chanel',
-        institution: 'Wikipédia / Wikimedia Commons (Palais Galliera)',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Tailleur féminin en laine et soie par Gabrielle Chanel (vers 1955)',
+        author: 'Daderot (photographie) / Gabrielle Chanel',
+        year: 'vers 1955 (photo 2016)',
+        institution: 'Musée de la mode (Montréal) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Suit_by_Coco_Chanel,_c._1955,_wool,_silk_-_Mus%C3%A9e_de_la_mode_-_Montreal,_Canada_-_DSC07028.jpg',
         imageUrl: '/images/historical/tailleur_chanel_1954.jpg',
-        caption: 'Le tailleur en tweed gansé de 1954 par Coco Chanel : chaîne d\'or cousue dans l\'ourlet pour un tombé parfait.',
+        caption: 'Tailleur Chanel vers 1955 conservé au Musée de la mode de Montréal : coupe droite souple et ganse structurant l\'ensemble.',
         type: 'patrimoine'
       }
     ],
@@ -504,11 +594,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_SMOKING',
-        title: 'Le premier smoking pour femme par Yves Saint Laurent',
-        institution: 'Wikipédia / Wikimedia Commons (de Young Museum)',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Le Smoking pour femme par Yves Saint Laurent (exposé au de Young Museum)',
+        author: 'David Hilowitz (photographie) / Yves Saint Laurent',
+        year: '1966 (photo 2011)',
+        institution: 'Fine Arts Museums of San Francisco (de Young Museum)',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yves_St_Laurent_le_smoking_at_deYoung_Museum_San_Francisco.jpg',
         imageUrl: '/images/historical/ysl_smoking_1966.jpg',
-        caption: 'Smoking Haute Couture Automne-Hiver 1966 par Yves Saint Laurent, photographié par Helmut Newton rue Aubriot.',
+        caption: 'Ensemble smoking féminin d\'Yves Saint Laurent (1966) présenté en exposition au de Young Museum de San Francisco.',
         type: 'patrimoine'
       }
     ],
@@ -518,7 +611,7 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     id: 'GAR_MINI_JUPE',
     name: 'Mini-jupe',
     category: 'jupes',
-    periodIds: ['PER_XX_1960_1970'],
+    periodIds: ['PER_XX_1960_1970', 'PER_XXI_2000_2010'],
     century: 20,
     eraDates: '1962 à nos jours',
     definition: 'Jupe très courte s\'arrêtant au moins 15 centimètres au-dessus des genoux, symbole éclatant de la révolution des mœurs des années 1960.',
@@ -526,16 +619,19 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     constructionDetails: 'Coupe droite ou légèrement trapèze, montée sur une ceinture simple ou taille basse, portée obligatoirement avec des collants opaques.',
     materials: ['Gabardine de laine', 'Vinyle ciré brillant', 'Denim', 'Jersey synthétique', 'Cuir suédé'],
     socialContext: 'Créée par Mary Quant à Londres et propulsée en haute couture par André Courrèges à Paris en 1964. Elle incarne l\'émancipation corporelle et sexuelle de la jeunesse.',
-    evolution: 'Scandale planétaire à ses débuts, puis adoptée universellement. Concurrencée par la maxi-jupe dans les années 70 avant de revenir comme classique permanent.',
+    evolution: 'Scandale planétaire à ses débuts, puis adoptée universellement. Concurrencée par la maxi-jupe dans les années 70 avant de revenir dans la pop culture des années 2000.',
     silhouetteEffect: 'Silhouette juvénile, élancée et énergique.',
     images: [
       {
         id: 'IMG_GAR_MINIJUPE',
-        title: 'Mini-jupe trapèze en gabardine blanche par André Courrèges',
-        institution: 'Wikipédia / Wikimedia Commons (Musée des Arts Décoratifs)',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Robe courte et manteau par André Courrèges (vers 1966)',
+        author: 'RISD Museum / André Courrèges',
+        year: 'vers 1966',
+        institution: 'Rhode Island School of Design (RISD) Museum',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Courr%C3%A8ges_dress_and_coat,_c.1966.jpg',
         imageUrl: '/images/historical/courreges_minijupe_1965.jpg',
-        caption: 'La mini-jupe trapèze blanche et bottes vinyle d\'André Courrèges, révolution spatiale de 1965.',
+        caption: 'Silhouette courte architecturale d\'André Courrèges (vers 1966) illustrant la ligne géométrique au-dessus du genou.',
         type: 'patrimoine'
       }
     ],
@@ -545,7 +641,7 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     id: 'GAR_PANTALON_PATTE_ELEPHANT',
     name: 'Pantalon pattes d\'éléphant (flare)',
     category: 'pantalons',
-    periodIds: ['PER_XX_1970_1980'],
+    periodIds: ['PER_XX_1970_1980', 'PER_XXI_2000_2010'],
     century: 20,
     eraDates: '1968 – 1978 (puis revivals)',
     definition: 'Pantalon ajusté sur les hanches et les cuisses, s\'évasant largement en trompette à partir du genou jusqu\'à dissimuler les chaussures.',
@@ -558,11 +654,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_PATTE_ELEPH',
-        title: 'Pantalon flare pattes d\'éléphant en denim des années 1970',
-        institution: 'Wikipédia / Wikimedia Commons (Archives Mode)',
-        license: 'Domaine Public',
+        title: 'Pantalon flare pattes d\'éléphant en denim Wrangler (1970–1990)',
+        author: 'Museum Rotterdam / Wrangler',
+        year: '1970–1990',
+        institution: 'Museum Rotterdam',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Spijkerbroek_van_blauw_katoenen_denim_met_wijd_uitlopende_pijpen,_%E2%80%9CWrangler%E2%80%9D,_objectnr_25676.JPG',
         imageUrl: '/images/historical/flare_pants_70s.jpg',
-        caption: 'Pantalon évasé pattes d\'éléphant en denim avec surpiqûres orange vers 1974.',
+        caption: 'Jean en denim bleu à jambes largement évasées conservé au Museum Rotterdam.',
         type: 'patrimoine'
       }
     ],
@@ -585,11 +684,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_TAILLEUR_80S',
-        title: 'Tailleur aux épaules structurées par Claude Montana',
-        institution: 'Wikipédia / Wikimedia Commons (Musée des Arts Décoratifs)',
-        license: 'Domaine Public / Données documentaires',
+        title: 'Tailleur-pantalon structuré par Yves Saint Laurent Rive Gauche (1980)',
+        author: 'RISD Museum / Yves Saint Laurent Rive Gauche',
+        year: '1980',
+        institution: 'Rhode Island School of Design (RISD) Museum',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:1980_Yves_Saint_Laurent_RIve_Gauche_black_satin_pantsuit,_gold_guipure_lace_trim_02.jpg',
         imageUrl: '/images/historical/montana_power_suit_1984.jpg',
-        caption: 'Tailleur d\'affaires aux épaules XXL et taille cintrée par Claude Montana en 1984.',
+        caption: 'Tailleur-pantalon noir structuré d\'Yves Saint Laurent Rive Gauche (1980), témoin de l\'affirmation de la carrure dès l\'ouverture de la décennie.',
         type: 'patrimoine'
       }
     ],
@@ -613,14 +715,17 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       {
         id: 'IMG_GAR_ROBE_VOLANTE',
         title: 'Robe volante en damas de soie jaune broché (vers 1730)',
+        author: 'Atelier européen (cliché The MET)',
+        year: 'vers 1730',
         institution: 'The Metropolitan Museum of Art (Costume Institute)',
-        license: 'Domaine Public / Open Access CC0',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Robe_Volante_MET_DP230975.jpg',
         imageUrl: '/images/historical/robe_volante_met.jpg',
         caption: 'Robe volante du début du règne de Louis XV présentant les plis d\'aisance flottant depuis l\'encolure jusqu\'au sol.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_LELOIR', 'SRC_PAUPER']
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_LELOIR', 'SRC_QUICHERAT']
   },
   {
     id: 'GAR_CASAQUIN',
@@ -640,8 +745,11 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       {
         id: 'IMG_GAR_CASAQUIN',
         title: 'Casaquin français en soie brochée à ramages et basques évasées (vers 1765)',
-        institution: 'Rhode Island School of Design Museum',
-        license: 'Domaine Public / Open Access',
+        author: 'RISD Museum',
+        year: 'vers 1765 (photo 2017)',
+        institution: 'Rhode Island School of Design (RISD) Museum',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:French_Casaquin_-_RISD_Museum.jpg',
         imageUrl: '/images/historical/casaquin_xviii_risd.jpg',
         caption: 'Casaquin du XVIIIe siècle à basques ouvertes sur les hanches et corsage ajusté sur corps à baleines.',
         type: 'patrimoine'
@@ -667,14 +775,17 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       {
         id: 'IMG_GAR_ROBE_CHEMISE',
         title: 'Marie-Antoinette en gaulle ou robe-chemise par Élisabeth Vigée Le Brun (1783)',
+        author: 'Élisabeth Louise Vigée Le Brun',
+        year: '1783',
         institution: 'Hessisches Landesmuseum Darmstadt / Wikimedia Commons',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:MA-Lebrun.jpg',
         imageUrl: '/images/historical/chemise_a_la_reine_vigee.jpg',
-        caption: 'Portrait iconique de Marie-Antoinette vêtue de la chemise à la reine en mousseline blanche de coton ceinturée d\'un ruban doré.',
+        caption: 'Portrait iconique de Marie-Antoinette vêtue de la chemise à la reine en mousseline blanche de coton ceinturée d\'un ruban.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_BNF_GALLICA', 'SRC_PAUPER']
+    sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_BNF_GALLICA', 'SRC_BRUNA_DEMEY']
   },
   {
     id: 'GAR_REDINGOTE_FEMININE',
@@ -693,15 +804,18 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_REDINGOTE_FEMININE',
-        title: 'Redingote de promenade féminine en drap de laine et collets étagés (vers 1790)',
+        title: 'Redingote de promenade féminine en drap de laine et collets étagés (vers 1790–1797)',
+        author: 'Atelier européen (LACMA)',
+        year: 'vers 1790–1797',
         institution: 'Los Angeles County Museum of Art (LACMA)',
-        license: 'Domaine Public / Open Access',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Woman%27s_Coat_(redingote)_LACMA_M.57.24.9.jpg',
         imageUrl: '/images/historical/redingote_feminine_1790.jpg',
-        caption: 'Redingote féminine de la fin du XVIIIe siècle inspirée du vestiaire équestre masculin, boutonnée devant à revers d\'étoffe contrastée.',
+        caption: 'Redingote féminine de la fin du XVIIIe siècle inspirée du vestiaire équestre masculin, boutonnée devant à revers contrastés.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_GALLIERA', 'SRC_BOCHER', 'SRC_LELOIR']
+    sourceIds: ['SRC_GALLIERA', 'SRC_RACINET', 'SRC_LELOIR']
   },
   {
     id: 'GAR_SPENCER',
@@ -720,15 +834,18 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_SPENCER',
-        title: 'Spencer féminin court en velours de soie brodé (vers 1805)',
+        title: 'Spencer féminin court en soie et passementerie (vers 1818)',
+        author: 'Atelier européen (cliché The MET)',
+        year: 'vers 1818',
         institution: 'The Metropolitan Museum of Art (Costume Institute)',
-        license: 'Domaine Public / Open Access CC0',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Spencer_MET_1983.84_F.jpg',
         imageUrl: '/images/historical/spencer_empire_met.jpg',
-        caption: 'Spencer court Empire coupé immédiatement sous la poitrine pour accompagner la robe en mousseline fine.',
+        caption: 'Spencer court de la fin de l\'Empire / Restauration coupé immédiatement sous la poitrine (vers 1818).',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_BOCHER']
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_RACINET']
   },
   {
     id: 'GAR_TEA_GOWN',
@@ -747,11 +864,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_TEA_GOWN',
-        title: 'Tea-gown de réception d\'après-midi en mousseline de soie et dentelles (vers 1898)',
+        title: 'Tea-gown de réception d\'après-midi en soie et dentelles (1890)',
+        author: 'Atelier de la fin du XIXe siècle (cliché The MET)',
+        year: '1890',
         institution: 'The Metropolitan Museum of Art (Costume Institute)',
-        license: 'Domaine Public / Open Access CC0',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Tea_gown_MET_CI44.122dig.jpg',
         imageUrl: '/images/historical/tea_gown_1900_met.jpg',
-        caption: 'Tea-gown fin de siècle à ligne vaporeuse et traîne souple portée dans l\'intimité du boudoir sans corset contraignant.',
+        caption: 'Tea-gown fin de siècle (1890) à ligne souple et traîne fluide portée dans l\'intimité du foyer sans corset contraignant.',
         type: 'patrimoine'
       }
     ],
@@ -774,15 +894,18 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_PELISSE',
-        title: 'Pelisse féminine d\'hiver en satin de soie et passementerie (vers 1820)',
+        title: 'Pelisse féminine d\'hiver en soie et passementerie (vers 1820)',
+        author: 'Atelier européen (cliché The MET)',
+        year: 'vers 1820',
         institution: 'The Metropolitan Museum of Art (Costume Institute)',
-        license: 'Domaine Public / Open Access CC0',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pelisse_MET_2002.249_F.jpg',
         imageUrl: '/images/historical/pelisse_empire_met.jpg',
-        caption: 'Pelisse de la Restauration en soie doublée et bordée, col montant protecteur et brandebourgs de passementerie.',
+        caption: 'Pelisse de la Restauration (vers 1820) en soie doublée à col montant protecteur et ornements de passementerie.',
         type: 'patrimoine'
       }
     ],
-    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_BOCHER']
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_RACINET']
   },
   {
     id: 'GAR_COSTUME_CYCLISTE',
@@ -801,11 +924,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_COSTUME_CYCLISTE',
-        title: 'Jeune femme en costume de cycliste complet à culotte bouffante (1895)',
-        institution: 'Muséum de Toulouse (Fonds Photographique Eugène Trutat)',
+        title: 'Jeune femme en costume de cycliste à culotte bouffante à Luchon (vers 1895)',
+        author: 'Eugène Trutat (Bibliothèque de Toulouse)',
+        year: 'vers 1895',
+        institution: 'Bibliothèque municipale de Toulouse (Fonds Eugène Trutat)',
         license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Courses_et_bicyclettes,_Luchon,_TRU_C_35_-_Fonds_Trutat.jpg',
         imageUrl: '/images/historical/costume_cycliste_1895.jpg',
-        caption: 'Costume de cycliste féminin de 1895 : culotte bouffante knickerbockers sous le genou, veste cintrée en cheviotte et canotier.',
+        caption: 'Costume de cycliste féminin photographié par Eugène Trutat (vers 1895) : culotte bouffante sous le genou, veste cintrée et canotier.',
         type: 'patrimoine'
       }
     ],
@@ -829,10 +955,13 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       {
         id: 'IMG_GAR_JUPE_CULOTTE',
         title: 'Présentation de la jupe-culotte aux courses d\'Auteuil le 19 février 1911',
+        author: 'Agence Rol',
+        year: '1911',
         institution: 'Bibliothèque nationale de France (Gallica / Agence Rol)',
         license: 'Domaine Public (Gallica BnF)',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Auteuil,_19-2-11,_les_jupes-culottes_(nouvelle_mode_pour_les_femmes)_-_btv1b53111301q.jpg',
         imageUrl: '/images/historical/jupe_culotte_1911_auteuil.jpg',
-        caption: 'Mannequins arborant la jupe-culotte à jambes bifurquées dissimulées sous un pli creux lors du scandale d\'Auteuil en février 1911.',
+        caption: 'Mannequins arborant la jupe-culotte aux courses d\'Auteuil en février 1911, reportage photographique de l\'Agence Rol.',
         type: 'patrimoine'
       }
     ],
@@ -855,11 +984,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_ROBE_FOURREAU',
-        title: 'Robe fourreau du soir en crêpe de laine noire (vers 1955)',
+        title: 'Robe fourreau de cocktail drapée par Ceil Chapman (1955–1959)',
+        author: 'Ceil Chapman',
+        year: '1955–1959',
         institution: 'The Metropolitan Museum of Art (Costume Institute)',
-        license: 'Domaine Public / Open Access CC0',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cocktail_dress_MET_1979.424.4_F.jpg',
         imageUrl: '/images/historical/robe_fourreau_1955.jpg',
-        caption: 'Robe fourreau à la coupe fuselée architecturée par des pinces verticales et un bustier ajusté des années 1950.',
+        caption: 'Robe fourreau de cocktail en soie noire drapée (1955–1959), modèle structuré près du corps emblématique des années 1950.',
         type: 'patrimoine'
       }
     ],
@@ -882,11 +1014,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_TRAPEZE',
-        title: 'Robe de cocktail de la ligne Trapèze par Yves Saint Laurent (1958)',
+        title: 'Robe de la ligne Trapèze par Yves Saint Laurent pour Dior (1958)',
+        author: 'David Hilowitz (photographie) / Yves Saint Laurent',
+        year: '1958 (photo 2011)',
         institution: 'Fine Arts Museums of San Francisco (de Young Museum)',
-        license: 'Domaine Public / Données documentaires',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yves_St_Laurent_early_gown_deYoung_Museum_San_Francisco.jpg',
         imageUrl: '/images/historical/robe_trapeze_1958.jpg',
-        caption: 'Robe trapèze de la première collection Haute Couture d\'Yves Saint Laurent chez Christian Dior au printemps 1958.',
+        caption: 'Robe de la collection inaugurale Trapèze d\'Yves Saint Laurent pour Christian Dior (1958), exposée au de Young Museum.',
         type: 'patrimoine'
       }
     ],
@@ -909,11 +1044,14 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     images: [
       {
         id: 'IMG_GAR_PORTEFEUILLE',
-        title: 'Robe portefeuille en jersey de rayonne imprimé par Diane von Fürstenberg (1974)',
+        title: 'Robe portefeuille en jersey imprimé par Diane von Fürstenberg (1974)',
+        author: 'Bruce Monroe (photographie) / Diane von Fürstenberg',
+        year: '1974 (exposition 2014)',
         institution: 'Los Angeles County Museum of Art (LACMA)',
-        license: 'Domaine Public / Données documentaires LACMA',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Diane_von_F%C3%BCrstenberg_wrap_dress_display_at_LACMA_04.jpg',
         imageUrl: '/images/historical/robe_portefeuille_dvf.jpg',
-        caption: 'Robe portefeuille (wrap dress) en jersey fluide nouée à la taille par des liens coordonnés sans boutonnière.',
+        caption: 'Robe portefeuille (wrap dress) de Diane von Fürstenberg présentée en exposition au LACMA (modèle de 1974).',
         type: 'patrimoine'
       }
     ],

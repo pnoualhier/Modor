@@ -10,11 +10,11 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Version-1.5.0-9A3412?style=flat-square" alt="Version 1.5.0" />
   <img src="https://img.shields.io/badge/PWA-100%25%20Hors--Ligne-242321?style=flat-square" alt="PWA Hors-Ligne" />
-  <img src="https://img.shields.io/badge/Tests-68%20passed-10B981?style=flat-square" alt="Tests Vitest" />
+  <img src="https://img.shields.io/badge/Tests-82%20passed-10B981?style=flat-square" alt="Tests Vitest" />
   <img src="https://img.shields.io/badge/Vestiaire-34%20pièces-9A3412?style=flat-square" alt="34 Vêtements" />
   <img src="https://img.shields.io/badge/Créateurs-35%20fiches-242321?style=flat-square" alt="35 Créateurs" />
   <img src="https://img.shields.io/badge/Confidentialité-Zéro%20Tracking-242321?style=flat-square" alt="Confidentialité" />
-  <img src="https://img.shields.io/badge/Licence-Domaine%20Public%20%2F%20CC0-77736D?style=flat-square" alt="Licence Patrimoniale" />
+  <img src="https://img.shields.io/badge/Licence-MIT%20%2F%20Open%20Access-77736D?style=flat-square" alt="Licence MIT & Open Access" />
 </p>
 
 ---
@@ -38,7 +38,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **2. Comparateur de Silhouettes** | [![Comparateur Morphologique](./docs/screenshots/02_silhouettes_comparateur.jpg)](./docs/screenshots/02_silhouettes_comparateur.png) | • Mannequin vectoriel à échelle constante (8,5 têtes)<br />• Mode Duo et mode Galerie comparative<br />• Calques de sous-structures (vertugadin, panier, crinoline)<br />• Tableau morphologique différentiel automatisé |
 | **3. Anatomie du Costume** | [![Anatomie du Costume](./docs/screenshots/03_anatomie_costume.jpg)](./docs/screenshots/03_anatomie_costume.png) | • Dissection interactive strate par strate<br />• Hotspots tactiles sur le corps féminin<br />• Analyse de la mécanique des dessous<br />• Fiches techniques : coupe, matières et fonction |
 | **4. Catalogue du Vestiaire (34 pièces)** | [![Catalogue du Vestiaire](./docs/screenshots/04_catalogue_vestiaire.jpg)](./docs/screenshots/04_catalogue_vestiaire.png) | • 34 pièces historiques de référence<br />• Filtres : *Robes*, *Corsages & Casaquins*, *Manteaux & Redingotes*, *Structures*, *Pantalons & Jupe-culottes*<br />• Clichés muséaux haute définition et modales de détails |
-| **5. Panthéon des Créateurs (35 fiches)** | [![Panthéon des Créateurs](./docs/screenshots/05_pantheon_createurs.jpg)](./docs/screenshots/05_pantheon_createurs.png) | • 35 créateurs et modistes de Rose Bertin à Jacquemus<br />• Filtres par nationalité (*France, Espagne, Italie, Japon, Tunisie, etc.*)<br />• Citations historiques authentifiées<br />• Innovations stylistiques majeures |
+| **5. Panthéon des Créateurs (35 fiches)** | [![Panthéon des Créateurs](./docs/screenshots/05_pantheon_createurs.jpg)](./docs/screenshots/05_pantheon_createurs.png) | • 35 créateurs et modistes de Rose Bertin à Marine Serre<br />• Filtres par nationalité (*France, Espagne, Italie, Japon, Tunisie, Belgique, etc.*)<br />• Citations historiques authentifiées<br />• Innovations stylistiques majeures |
 | **6. Grand Quiz de la Mode** | [![Grand Quiz Historique](./docs/screenshots/06_grand_quiz.jpg)](./docs/screenshots/06_grand_quiz.png) | • 18 questions d'érudition par niveau et par siècle<br />• Validation immédiate avec justification historique<br />• Encadré didactique *« Le saviez-vous ? »*<br />• Score mémorisé localement |
 | **7. Menu Hamburger & Système PWA** | [![Menu Hamburger](./docs/screenshots/07_menu_navigation.jpg)](./docs/screenshots/07_menu_navigation.png) | • Menu latéral catégorisé en 6 univers<br />• Bouton d'installation PWA en 1 clic<br />• Mises à jour automatiques en arrière-plan<br />• Paramètres système et purge sécurisée des caches |
 | **8. Accueil & Mentions Légales** | [![Onboarding Mentions Légales](./docs/screenshots/08_onboarding_mentions.jpg)](./docs/screenshots/08_onboarding_mentions.png) | • Parcours d'accueil didactique en 3 étapes<br />• **Clause exonératoire de responsabilité explicite**<br />• Engagement de stricte confidentialité (zéro pistage)<br />• Infobulles d'aide contextuelle pour novices |
@@ -114,8 +114,8 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 </p>
 
 - Dissection visuelle par points d'intérêt interactifs (*hotspots*) répartis sur le corps.
-- Analyse couche par couche des ruptures historiques majeures (Rococo 1750, Crinoline 1860, New Look 1947, Minimalisme 1990).
-- Fiches techniques pour chaque couche : rôle anatomique, architecture de coupe, matières textiles et évolutions d'usage.
+- Analyse couche par couche de quatre repères historiques majeurs (Valois XVIe s., Cour de Louis XV 1765, Crinoline 1860, New Look 1947).
+- Fiches techniques pour chaque zone : rôle anatomique, architecture de coupe, matières textiles et évolutions d'usage.
 
 ### 4. ✂️ Catalogue Raisonné des Vêtements & Structures
 
@@ -137,7 +137,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
   <img src="./docs/screenshots/05_pantheon_createurs.png" alt="Panthéon des Créateurs Modor" width="90%" />
 </p>
 
-- **35 fiches biographiques complètes** de Rose Bertin (1770) à Simon Porte Jacquemus (2026).
+- **35 fiches biographiques complètes** de Rose Bertin (1747–1813) à Marine Serre et Simon Porte Jacquemus (2026).
 - Présence des maîtres internationaux ayant façonné Paris : Cristóbal Balenciaga, Paco Rabanne, Azzedine Alaïa, Issey Miyake.
 - Clichés photographiques et portraits patrimoniaux d'époque.
 - Citations historiques vérifiées, innovations de coupe et créations emblématiques.
@@ -177,11 +177,11 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 
 | Domaine | Technologies |
 | :--- | :--- |
-| **Langage & Framework** | TypeScript (mode strict), React 18, Vite |
+| **Langage & Framework** | TypeScript (mode strict), React 19, Vite 8 |
 | **Design & Stylisme** | Tailwind CSS v4, Cormorant Garamond (titres), Plus Jakarta Sans (corps de texte) |
 | **Composants & Icônes** | Lucide React |
 | **Architecture PWA** | Web App Manifest, Service Worker avec stratégies de mise en cache intelligentes (CacheFirst + StaleWhileRevalidate) |
-| **Qualité & Tests** | Vitest (68 tests automatisés : validation de schéma, intégrité d'images, interactions UI, navigation rapide), ESLint |
+| **Qualité & Tests** | Vitest (82 tests automatisés : validation bidirectionnelle de schéma, intégrité et déduplication SHA-256 des 89 images, parité landing page, interactions UI, navigation rapide), ESLint |
 | **Déploiement** | 100% statique (Cloudflare Pages, Vercel, Netlify, Nginx) |
 
 ---
@@ -199,14 +199,15 @@ npm install
 # 3. Démarrer le serveur de développement local (port 3000)
 npm run dev
 
-# 4. Exécuter l'ensemble des 68 tests automatisés
+# 4. Exécuter l'ensemble des 82 tests automatisés
 npm test -- --run
 
 # 5. Valider la qualité du code (linter ESLint)
 npm run lint
 
-# 6. Compiler l'application pour la production
+# 6. Compiler l'application et la landing page pour la production
 npm run build
+npm run build:landing
 ```
 
 ---
@@ -215,7 +216,7 @@ npm run build
 
 > **Clause de non-responsabilité :** L'auteur et éditeur de l'application Modor décline formellement toute responsabilité quant aux informations historiques, dates, attributions, descriptions techniques, reconstitutions et illustrations fournies. Ces contenus sont mis à disposition à titre purement culturel et informatif.
 > 
-> Toutes les illustrations et photographies d'archives proviennent des domaines publics ou de licences libres (Wikipédia, Wikimedia Commons, BnF Gallica, Palais Galliera, The Metropolitan Museum of Art, LACMA, RISD Museum). Aucune donnée personnelle n'est transmise ni collectée : vos favoris et vos notes demeurent exclusivement stockés sur votre terminal local.
+> Code source sous licence MIT ([`LICENSE`](./LICENSE)). Toutes les illustrations et photographies d'archives proviennent du domaine public ou de licences libres vérifiées (Wikimedia Commons, BnF Gallica, Palais Galliera, The Metropolitan Museum of Art, MAD Paris, LACMA, RISD Museum). Aucune donnée personnelle n'est transmise ni collectée : vos favoris et vos notes demeurent exclusivement stockés sur votre terminal local.
 
 ---
 

@@ -183,7 +183,7 @@ export const SILHOUETTE_DEFINITIONS: SilhouetteDefinition[] = [
       skirtBottomWidth: 135,
       skirtBottomY: 96,
       understructureShape: 'crinoline_dome',
-      structureName: 'Crinoline cage d\'acier flexible Tavernier',
+      structureName: 'Crinoline cage d\'acier flexible (brevets Milliet & Tavernier)',
       description: 'Lames d\'acier à ressorts reliées par des rubans formant un dôme sphérique.'
     },
     keyFeatures: [
@@ -290,7 +290,7 @@ export const SILHOUETTE_DEFINITIONS: SilhouetteDefinition[] = [
       'Taille basse positionnée sur les hanches par une ceinture souple',
       'Robe courte s\'arrêtant juste sous le genou (jambes découvertes)',
       'Cheveux très courts à la garçonne sous chapeau cloche',
-      'Souliers salomé à bride bride pour danser le charleston'
+      'Souliers salomé à bride pour danser le charleston'
     ],
     undergarmentStructures: [
       'Bandeau aplatisseur de poitrine en satin élastique',
@@ -305,7 +305,7 @@ export const SILHOUETTE_DEFINITIONS: SilhouetteDefinition[] = [
     eraName: 'New Look (1947)',
     century: 20,
     yearLabel: '1947',
-    summary: 'Retour magistral à la féminité corolle : épaules douces, taille étranglée par la guêpière, poitrine rehaussée et jupe épanouie de 12 mètres d\'ampleur à mi-mollet.',
+    summary: 'Retour magistral à la féminité corolle : épaules douces, taille étranglée par la guêpière, poitrine rehaussée et jupe épanouie pouvant atteindre 12 mètres d\'ampleur à mi-mollet.',
     svgModel: {
       headProfile: 'Chapeau tambourin ou capeline penchée et mise en plis soignée.',
       shouldersWidth: 58,
