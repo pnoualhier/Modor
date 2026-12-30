@@ -15,7 +15,33 @@
   <img src="https://img.shields.io/badge/Créateurs-35%20fiches-242321?style=flat-square" alt="35 Créateurs" />
   <img src="https://img.shields.io/badge/Confidentialité-Zéro%20Tracking-242321?style=flat-square" alt="Confidentialité" />
   <img src="https://img.shields.io/badge/Licence-MIT%20%2F%20Open%20Access-77736D?style=flat-square" alt="Licence MIT & Open Access" />
+  <img src="https://img.shields.io/badge/Roadmap-Lot%201A%20en%20cours-B45309?style=flat-square" alt="Roadmap : lot 1A en cours" />
 </p>
+
+---
+
+## 🚧 État d'avancement (30 décembre 2026)
+
+> [!NOTE]
+> Le développement est **en pause** au début du **sous-lot éditorial 1A** (vêtements masculins XVIe–XVIIIe). Aucune donnée applicative n'a encore été modifiée : la version publiée reste la **v1.5.1** (34 vêtements, 35 créateurs, 89 images).
+> Le point de reprise détaillé, étape par étape, est consigné dans [`CONTEXT.md`](./CONTEXT.md#7--journal-davancement--point-de-reprise).
+
+| | Étape | Statut |
+| :---: | --- | :---: |
+| 🔍 | Audit exhaustif du catalogue (Phase 1/2 — 429 candidats inventoriés) | ✅ Terminé |
+| 🧭 | Stratégie d'enrichissement & priorités P1–P4 (Phase 2/2) | ✅ Terminé |
+| 🗺️ | Feuille de route en 15 sous-lots ([`docs/EDITORIAL_CATALOGUE_ROADMAP.md`](./docs/EDITORIAL_CATALOGUE_ROADMAP.md)) | ✅ Terminé |
+| 👔 | **Sous-lot 1A** — Masculin XVIe–XVIIIe (8 fiches + 3 enrichissements) | 🟡 Démarré (anti-doublon validé, recherche iconographique entamée) |
+| 🎩 | Sous-lots 1B → 6C (Jalons 1, 2 et 3) | ⏳ À faire |
+
+### 🎯 Jalons éditoriaux
+
+| Jalon | 👗 Vêtements | 👑 Créateurs | Ouverture principale |
+| --- | ---: | ---: | --- |
+| **Actuel (v1.5.1)** | 34 | 35 | Base encyclopédique féminine XVIe–XXe |
+| **Jalon 1** (`1A` + `1B` + `2A`) | 58 | 35 | Vestiaire masculin XVIe–XIXe, onglet `coiffures` |
+| **Jalon 2** (cible principale) | 70 | 50 | `chaussures`, `sous-vetements`, populaire/sport, métiers d'art |
+| **Jalon 3** (longue traîne) | 133 | 58 | XXIe siècle (`21e`), régional, enfantin, professionnel |
 
 ---
 
@@ -229,3 +255,8 @@ Retrouvez les dossiers méthodologiques détaillés dans le répertoire [`docs/`
 - [`docs/SOURCES_ET_LICENCES.md`](./docs/SOURCES_ET_LICENCES.md) : Inventaire patrimonial des fonds et licences.
 - [`docs/ACCESSIBILITE.md`](./docs/ACCESSIBILITE.md) : Conformité WCAG 2.2 AA.
 - [`docs/TESTS.md`](./docs/TESTS.md) : Matrice de couverture des tests Vitest.
+- 📘 [`docs/GUIDE_EDITORIAL.md`](./docs/GUIDE_EDITORIAL.md) : Règles de rédaction des fiches.
+- 🗂️ [`docs/EDITORIAL_CATALOGUE_EXPANSION_PLAN.md`](./docs/EDITORIAL_CATALOGUE_EXPANSION_PLAN.md) : Audit exhaustif, inventaire des 429 candidats, priorités P1–P4, standard éditorial (Partie L) et protocole iconographique (Partie M).
+- 🗺️ [`docs/EDITORIAL_CATALOGUE_ROADMAP.md`](./docs/EDITORIAL_CATALOGUE_ROADMAP.md) : Feuille de route opérationnelle des 15 sous-lots, protocole d'exécution et critères d'acceptation.
+- 🧠 [`CONTEXT.md`](./CONTEXT.md) : Contexte du projet, journal d'avancement et point de reprise détaillé.
+- 📝 [`CHANGELOG.md`](./CHANGELOG.md) : Journal des modifications.

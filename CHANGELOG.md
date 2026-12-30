@@ -4,6 +4,25 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [Non publié] — 2026-12-30
+
+### 👔 Sous-lot éditorial 1A (masculin XVIe–XVIIIe) — démarré, en pause
+- Contrôle anti-doublon réalisé : aucune des 8 pièces prévues (*Pourpoint*, *Haut-de-chausses*, *Justaucorps*, *Culotte à la française*, *Habit à la française*, *Gilet brodé*, *Redingote masculine*, *Pantalon de sans-culotte*) n'existe dans le catalogue ni dans les synonymes de recherche.
+- Recherche iconographique entamée sur Wikimedia Commons (pistes CC0 / domaine public : The Met, Rijksmuseum, Livrustkammaren), non encore intégrée.
+- Aucune donnée applicative modifiée : le catalogue reste à 34 vêtements, 35 créateurs et 89 images.
+
+### 📚 Documentation
+- `docs/EDITORIAL_CATALOGUE_EXPANSION_PLAN.md` : audit exhaustif (429 candidats), priorités P1–P4, standard éditorial et protocole iconographique.
+- `docs/EDITORIAL_CATALOGUE_ROADMAP.md` : feuille de route en 15 sous-lots et 3 jalons (58 → 70 → 133 vêtements).
+- `CONTEXT.md` : historique du développement et point de reprise détaillé (§6 et §7).
+- `README.md` : section « État d'avancement », tableau des jalons, badge de roadmap et liens vers les documents éditoriaux.
+
+### ♿ Accessibilité & qualité (commit `7c9891d`)
+- Contrastes des textes gris corrigés, `aria-label` et attributs `title` dynamiques ajoutés aux boutons, gestion des raccourcis clavier revue.
+- Tests d'accessibilité automatisés Playwright + axe-core (`npm run test:e2e`) et workflow d'intégration continue GitHub (`.github/workflows/ci.yml`).
+
+---
+
 ## [1.5.1] — 2026-12-11
 
 ### 🛡️ Audit Documentaire, Iconographique & Graphique (Plan de Corrections)
