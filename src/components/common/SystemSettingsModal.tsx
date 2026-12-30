@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { useAppUpdates } from '../../hooks/useAppUpdates';
 import {
   X,
@@ -33,6 +33,15 @@ export const SystemSettingsModal: React.FC<SystemSettingsModalProps> = ({
     forceUpdate
   } = useAppUpdates();
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isOpen, onClose]);
+
   if (!isOpen) return null;
 
   return (
@@ -66,6 +75,7 @@ export const SystemSettingsModal: React.FC<SystemSettingsModalProps> = ({
             onClick={onClose}
             className="p-1.5 text-[#77736D] hover:text-[#242321] rounded-full hover:bg-[#F7F4ED] transition-colors"
             title="Fermer"
+            aria-label="Fermer les paramètres"
           >
             <X className="w-5 h-5" />
           </button>

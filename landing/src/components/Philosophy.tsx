@@ -57,7 +57,7 @@ export const Philosophy: React.FC = () => {
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
-                    <span className="font-serif text-3xl font-bold text-[#D9CBB7] group-hover:text-[#9A3412] transition-colors">
+                    <span className="font-serif text-3xl font-bold text-[#7A6F62] group-hover:text-[#9A3412] transition-colors">
                       {p.number}
                     </span>
                     <div className="w-10 h-10 rounded-sm bg-[#EFE9DF] border border-[#D9CBB7] flex items-center justify-center text-[#9A3412]">

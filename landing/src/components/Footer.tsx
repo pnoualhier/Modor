@@ -125,7 +125,7 @@ export const Footer: React.FC = () => {
                     className="hover:text-white transition-colors inline-flex items-center gap-1 py-0.5"
                   >
                     <span>{link.label}</span>
-                    <ExternalLink className="w-3 h-3 text-[#77736D]" />
+                    <ExternalLink className="w-3 h-3 text-[#B8B0A4]" />
                   </a>
                 </li>
               ))}
@@ -134,7 +134,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#77736D]">
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#B8B0A4]">
           <p>
             © {currentYear} Modor. Conçu avec rigueur et passion pour l'histoire du costume français.
           </p>

@@ -74,6 +74,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
             <button
               onClick={() => setQuery('')}
               className="text-xs text-[#77736D] hover:text-[#242321] p-1"
+              aria-label="Effacer la recherche"
             >
               ✕
             </button>

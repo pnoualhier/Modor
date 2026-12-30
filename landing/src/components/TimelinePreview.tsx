@@ -26,7 +26,11 @@ export const TimelinePreview: React.FC = () => {
 
         {/* Period Selector Tabs */}
         <div className="mt-12 overflow-x-auto pb-4 no-scrollbar">
-          <div className="flex sm:justify-center items-center gap-2 min-w-max px-2">
+          <div
+            className="flex sm:justify-center items-center gap-2 min-w-max px-2"
+            role="tablist"
+            aria-label="Périodes historiques phares"
+          >
             {PERIOD_HIGHLIGHTS.map((era, index) => {
               const isSelected = index === selectedEraIndex;
               return (
@@ -41,7 +45,7 @@ export const TimelinePreview: React.FC = () => {
                   aria-selected={isSelected}
                   role="tab"
                 >
-                  <span className="block text-[11px] uppercase tracking-wider opacity-70">
+                  <span className="block text-[11px] uppercase tracking-wider opacity-90">
                     {era.century}
                   </span>
                   <span className="font-serif font-semibold text-base block mt-0.5">

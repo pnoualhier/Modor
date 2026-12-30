@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.5.0-9A3412?style=flat-square" alt="Version 1.5.0" />
+  <img src="https://img.shields.io/badge/Version-1.5.1-9A3412?style=flat-square" alt="Version 1.5.1" />
   <img src="https://img.shields.io/badge/PWA-100%25%20Hors--Ligne-242321?style=flat-square" alt="PWA Hors-Ligne" />
   <img src="https://img.shields.io/badge/Tests-82%20passed-10B981?style=flat-square" alt="Tests Vitest" />
   <img src="https://img.shields.io/badge/Vestiaire-34%20pièces-9A3412?style=flat-square" alt="34 Vêtements" />
@@ -45,7 +45,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 
 ---
 
-## 🌟 Nouveautés Récentes (v1.5.0)
+## 🌟 Nouveautés Récentes (v1.5.1)
 
 - ✂️ **Catalogue Raisonné Étendu à 34 Pièces Historiques** :
   - Conservation rigoureuse et inchangée des 22 pièces patrimoniales d'origine.

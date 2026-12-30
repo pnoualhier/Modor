@@ -131,6 +131,7 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
               <button
                 onClick={() => setSearchQuery('')}
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-[#77736D] hover:text-[#242321]"
+                aria-label="Effacer la recherche"
               >
                 ✕
               </button>
@@ -325,7 +326,8 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
                       ? 'bg-[#9A3412] text-white border-[#9A3412]'
                       : 'bg-[#F7F4ED] text-[#77736D] border-[#D9CBB7] hover:text-[#242321]'
                   }`}
-                  title="Ajouter aux favoris"
+                  title={favorites.includes(selectedGarment.id) ? 'Retirer des favoris' : 'Ajouter aux favoris'}
+                  aria-label={favorites.includes(selectedGarment.id) ? 'Retirer des favoris' : 'Ajouter aux favoris'}
                 >
                   <Heart
                     className={`w-4 h-4 ${
@@ -336,6 +338,8 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
                 <button
                   onClick={() => setSelectedGarment(null)}
                   className="p-2 text-[#77736D] hover:text-[#242321] rounded-full hover:bg-[#F7F4ED]"
+                  title="Fermer la fiche"
+                  aria-label="Fermer la fiche"
                 >
                   <X className="w-5 h-5" />
                 </button>
@@ -577,6 +581,7 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
           onClick={() => setZoomedImage(null)}
           role="dialog"
           aria-modal="true"
+          aria-label={`Agrandissement : ${zoomedImage.title}`}
         >
           <div
             className="max-w-4xl w-full max-h-[95vh] flex flex-col items-center gap-3"
@@ -593,6 +598,7 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
                 onClick={() => setZoomedImage(null)}
                 className="absolute top-2 right-2 p-2 rounded-full bg-black/60 text-white hover:bg-black transition-colors"
                 title="Fermer"
+                aria-label="Fermer l'image agrandie"
               >
                 <X className="w-5 h-5" />
               </button>

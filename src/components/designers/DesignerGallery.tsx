@@ -261,6 +261,7 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
                       : 'bg-[#F7F4ED] text-[#77736D] border-[#D9CBB7] hover:text-[#242321]'
                   }`}
                   title={favorites.includes(selectedDesigner.id) ? "Retirer des favoris" : "Ajouter aux favoris"}
+                  aria-label={favorites.includes(selectedDesigner.id) ? "Retirer des favoris" : "Ajouter aux favoris"}
                 >
                   <Heart
                     className={`w-4 h-4 ${
@@ -272,6 +273,7 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
                   onClick={() => setSelectedDesigner(null)}
                   className="p-2 text-[#77736D] hover:text-[#242321] rounded-full hover:bg-[#F7F4ED]"
                   title="Fermer la fiche"
+                  aria-label="Fermer la fiche"
                 >
                   <X className="w-5 h-5" />
                 </button>
@@ -500,6 +502,7 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
           onClick={() => setZoomedImage(null)}
           role="dialog"
           aria-modal="true"
+          aria-label={`Agrandissement : ${zoomedImage.title}`}
         >
           <div
             className="max-w-2xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl border border-[#D9CBB7]"
@@ -528,6 +531,8 @@ export const DesignerGallery: React.FC<DesignerGalleryProps> = ({
               <button
                 onClick={() => setZoomedImage(null)}
                 className="p-1.5 rounded-full hover:bg-[#F7F4ED] text-[#77736D] hover:text-[#242321]"
+                title="Fermer"
+                aria-label="Fermer l'image agrandie"
               >
                 <X className="w-5 h-5" />
               </button>

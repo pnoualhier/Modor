@@ -6,7 +6,7 @@
   --color-beige: #D9CBB7;
   --color-rose: #D9B8B3;
   --color-sauge: #A6AA99;
-  --color-gris: #77736D;
+  --color-gris: #5F5B55;
 }
 
 body {
@@ -23,6 +23,12 @@ h1, h2, h3, .font-serif, .editorial-heading {
 :focus-visible {
   outline: 2px solid #242321;
   outline-offset: 2px;
+}
+
+/* Accessibility: WCAG AA contrast (6.1:1 on #F7F4ED, 5.6:1 on #EFE9DF) */
+.text-\[\#77736D\],
+.text-\[\#77736d\] {
+  color: #5F5B55;
 }
 
 /* Accessibility: WCAG 2.2 AA Reduced Motion */

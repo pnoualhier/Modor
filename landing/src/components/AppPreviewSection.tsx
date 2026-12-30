@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   ZoomIn,
   X,
@@ -24,6 +24,21 @@ export const AppPreviewSection: React.FC = () => {
   const handleNext = () => {
     setActiveTab((prev) => (prev < APPLICATION_SCREENSHOTS.length - 1 ? prev + 1 : 0));
   };
+
+  useEffect(() => {
+    if (!lightboxOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setLightboxOpen(false);
+      } else if (e.key === 'ArrowLeft') {
+        setActiveTab((prev) => (prev > 0 ? prev - 1 : APPLICATION_SCREENSHOTS.length - 1));
+      } else if (e.key === 'ArrowRight') {
+        setActiveTab((prev) => (prev < APPLICATION_SCREENSHOTS.length - 1 ? prev + 1 : 0));
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [lightboxOpen]);
 
   return (
     <section id="interface" className="py-24 bg-[#F7F4ED]">
@@ -57,7 +72,7 @@ export const AppPreviewSection: React.FC = () => {
                       : 'bg-[#FAF6F0] text-[#77736D] border border-[#D9CBB7] hover:text-[#242321]'
                   }`}
                 >
-                  <span className="font-mono text-[10px] opacity-60 mr-1.5">0{idx + 1}</span>
+                  <span className="font-mono text-[10px] opacity-90 mr-1.5">0{idx + 1}</span>
                   <span>{screen.title.split(' ')[0]}</span>
                 </button>
               );

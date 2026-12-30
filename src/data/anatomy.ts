@@ -387,7 +387,7 @@ export const ANATOMY_MODELS: AnatomyEraModel[] = [
       },
       {
         id: 'HOT_NEW_JUPE',
-        name: 'Jupe corolle plissée de 12 mètres',
+        name: 'Jupe corolle plissée à grand métrage',
         zone: 'jupe',
         xPercent: 32,
         yPercent: 72,
