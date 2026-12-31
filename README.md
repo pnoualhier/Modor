@@ -24,6 +24,7 @@
 
 > [!NOTE]
 > Le **Jalon 1** est atteint (v1.8.0) et le **sous-lot 2B** (chaussures & bottes, nouvel onglet `chaussures`) est livré en **v1.9.0**. Le catalogue compte **66 vêtements**, 35 créateurs et **121 images**. Prochaine étape : **sous-lot 3A** (sous-vêtements & lingerie).
+> ⏸️ **Pause du 31 décembre 2026** : quatre sous-lots livrés dans la journée (1A, 1B, 2A, 2B ; v1.6.0 → v1.9.0, de 34 à 66 vêtements). À la reprise, priorité à un **outil pour accélérer la recherche d'images libres**, puis au sous-lot 3A.
 > Le point de reprise détaillé, étape par étape, est consigné dans [`CONTEXT.md`](./CONTEXT.md#7--journal-davancement--point-de-reprise).
 
 | | Étape | Statut |
@@ -35,6 +36,7 @@
 | 🎩 | **Sous-lot 1B** — Masculin XIXe & grandes robes féminines (8 fiches + 2 enrichissements) | ✅ Livré (v1.7.0) |
 | 🎀 | **Sous-lot 2A** — Coiffures & chapeaux (+ onglet `coiffures`) | ✅ Livré (v1.8.0) — **Jalon 1 atteint** |
 | 👞 | **Sous-lot 2B** — Chaussures & bottes (+ onglet `chaussures`) | ✅ Livré (v1.9.0) |
+| ⚡ | **Outil de recherche d'images** — réduire le temps passé à trouver et vérifier les images libres | ⏭️ À la reprise |
 | 🩱 | **Sous-lot 3A** — Sous-vêtements & lingerie (+ onglet `sous-vetements`) | ⏭️ Prochain |
 | 🗂️ | Sous-lots 3B → 6C (Jalons 2 et 3) | ⏳ À faire |
 

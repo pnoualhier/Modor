@@ -4,6 +4,14 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [Non publié]
+
+### 📝 Documentation (pause du 31 décembre 2026)
+- `CONTEXT.md` : nouveau chantier prioritaire **« réduire le temps de recherche des images »** (§7.14 : analyse du temps perdu — erreurs 429 de Wikimedia Commons, double téléchargement, scripts temporaires perdus au redémarrage — et pistes : outil permanent `scripts/images/`, URL de vignettes directes, API Open Access du Met, banque d'images préparée à l'avance, liste des collections et mots-clés efficaces) ; bilan complet de la journée (§7.15) ; programme restant mis à jour (§7.16) ; point de reprise déplacé.
+- `README.md` : encart de pause et ligne « Outil de recherche d'images » dans l'état d'avancement.
+
+---
+
 ## [1.9.0] — 2026-12-31
 
 ### 👞 Sous-lot éditorial 2B — Chaussures & bottes (+8 fiches, total 66 pièces)

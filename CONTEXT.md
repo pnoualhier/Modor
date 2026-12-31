@@ -104,7 +104,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 ## 7. 📍 Journal d'avancement & point de reprise
 
 > [!IMPORTANT]
-> **Point de reprise actuel : sous-lot 3A** (voir §7.13). Le **Jalon 1** est atteint (1A v1.6.0, 1B v1.7.0, 2A v1.8.0) et le sous-lot 2B est livré en v1.9.0 (§7.12). Les §7.1 à 7.3 sont conservés comme historique de la session du 30 décembre.
+> **Point de reprise actuel (session du 1er janvier 2027)** : **d'abord le chantier « accélérer la recherche d'images » (§7.14)**, demandé par l'auteur, **puis le sous-lot 3A** (§7.13). Le **Jalon 1** est atteint (1A v1.6.0, 1B v1.7.0, 2A v1.8.0) et le sous-lot 2B est livré en v1.9.0 (§7.12). Bilan complet de la journée : §7.15 ; programme restant : §7.16. Les §7.1 à 7.3 sont conservés comme historique de la session du 30 décembre.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -158,7 +158,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 9. Valider : `npm run lint`, `npm run typecheck`, `npm test`, `npm run check:links` (nouvelles URLs), `npm run build`, `npm run test:e2e` (si `GarmentCatalog.tsx` modifié).
 10. Cocher `1A` dans `docs/EDITORIAL_CATALOGUE_ROADMAP.md`, ajouter l'entrée de version au `CHANGELOG.md` (proposition : **v1.6.0**, avec `package.json` et `APP_VERSION` / `src/test/updates-and-onboarding.test.ts` à aligner), commit puis push.
 
-### 7.4. Suite du programme après 1A (ordre recommandé de la roadmap)
+### 7.4. Suite du programme après 1A (ordre recommandé de la roadmap) — état à jour en §7.16
 
 | Ordre | Sous-lot | Contenu | Prérequis technique |
 | :---: | --- | --- | --- |
@@ -298,4 +298,68 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 3. Anti-doublon : `GAR_CORSET`, `GAR_JUPON`, `GAR_CORPS_BALEINE` existent déjà (catégories `corsets` / `jupons`) ; la *Guêpière* doit rester distincte du corset (le corset en mentionne déjà le terme). Liens : *Guêpière* ↔ `GAR_NEW_LOOK` ; *Cache-corset* ↔ `GAR_CORSET` ; *Pantalette* ↔ `GAR_ROBE_EMPIRE` ; *Bas Nylon* / *Collant* ↔ `GAR_MINI_JUPE`.
 4. Images : The Met (`Drawers MET`, `Chemise MET`, `Corset cover MET`, `Brassiere MET`, `Girdle MET`, `Stockings MET`), Paris Musées (*Pantalon de femme*, *Cache-corset*, *Soutien-gorge*), Rijksmuseum (*onderbroek*, *hemd*) — en une commande groupée puis une planche-contact. Vérifier que les photos ne montrent pas de personnes en sous-vêtements identifiables sous licence douteuse.
 5. Compteurs : 66 → 74 vêtements, 121 → 129 images ; version **v1.10.0** ; valider, cocher `3A`, CHANGELOG, commit et push.
+
+### 7.14. ⚠️ Chantier prioritaire à la reprise — réduire le temps de recherche des images
+
+**Constat de l'auteur** : la recherche d'images reste trop lente (environ 16 minutes pour les 8 images du 1B, puis environ 8 minutes pour celles du 2B). L'objectif est de trouver une méthode qui ne fasse pas passer autant de temps à chercher quelques images, **si c'est possible**.
+
+**Où part le temps (analyse du lot 2B)** :
+- Les requêtes à l'API de Wikimedia Commons renvoient souvent des erreurs **429 (trop de requêtes)** ou « too busy » ; chaque erreur coûte 10 à 15 secondes d'attente, et une pause de 4 secondes est faite entre deux recherches.
+- Les téléchargements passent par `Special:FilePath`, une redirection elle aussi limitée (429), et chaque image est téléchargée **deux fois** (une fois en 1200 px pour la planche-contact, une fois en 2000 px pour l'enregistrement).
+- Deux séries de 10 recherches, car certains termes ne donnent rien (Galliera « Paire de souliers », « Escarpins »…) ou des faux résultats (Rigaud pour « Oxford », livres numérisés).
+- Les petits scripts d'aide (`cs.py`, `fetch2b.py`, `save2b.py`) vivent dans le dossier temporaire de session : **ils sont perdus à chaque redémarrage** et doivent être réécrits.
+- Une part incompressible : la vérification humaine de la licence et du contenu (fausses correspondances : veste féminine, vêtement de poupée, robe en deux pièces…).
+
+**Pistes à évaluer en début de session (par ordre d'intérêt supposé)** :
+1. **Outil permanent dans le dépôt** — créer `scripts/images/` (Python, sans dépendance hors Pillow) avec trois commandes : `search` (recherches groupées → JSON de candidats avec licence, auteur, date, dimensions), `sheet` (planche-contact numérotée) et `save` (compression 1600 px / JPEG q80, URL `sourceUrl` encodée, contrôle SHA-256, sortie du bloc `images: [...]` et de la ligne du manifeste). Fini la réécriture des scripts à chaque session.
+2. **Moins de requêtes, moins de 429** — demander directement `iiprop=url&iiurlwidth=1600` dans la même requête de recherche pour obtenir l'URL de vignette sur `upload.wikimedia.org` (pas de redirection `Special:FilePath`), réutiliser ce fichier pour la planche **et** pour l'enregistrement (un seul téléchargement), utiliser `gsrlimit=20` au lieu de multiplier les requêtes, et respecter `Retry-After`.
+3. **API muséales directes** — l'API Open Access du Met (`collectionapi.metmuseum.org`, sans clé, champ `isPublicDomain`) couvre une grande partie des besoins en CC0 et donne des métadonnées fiables ; Paris Musées et le Rijksmuseum ont des API, mais demandent une clé (à demander à l'auteur s'il souhaite en créer une — ne jamais en créer sans son accord).
+4. **Constituer à l'avance une « banque d'images »** — lancer en une fois (en arrière-plan) les recherches de **tous** les lots restants et enregistrer les candidats dans un fichier JSON par lot (`docs/image-candidates/` ou dossier non publié), puis ne faire à chaque lot que la vérification visuelle.
+5. **Liste de collections et de mots-clés qui marchent** (à garder à jour) : The Met (`<Objet> MET` en anglais : *Shoes, Boots, Oxfords, Hat, Bonnet, Top hat, Tricorne, Cloche, Wig, Mantua, Ball gown*), Paris Musées / Galliera (titres français : *Chapeau, Chapeau melon, Bottine, Paire de bottines, Paire de ballerines*), Rijksmuseum (néerlandais : *fontange, japon, vest, schoen, laars, modeprent*), Hallwylska museet (suédois : *KOSTYM, kavaj*), Museum Rotterdam (néerlandais, CC BY-SA 3.0 : *pumps, schoenen*), photos du V&A par Mabalu (CC BY-SA 4.0).
+6. **Limite connue** : une image est obligatoire pour chaque vêtement (`validation.ts`, ligne ~216, et `interactions.test.ts`) ; il n'est donc pas possible de publier une fiche sans image. Pour les créations récentes protégées, il faut accepter des photos amateurs sous licence libre ou proposer à l'auteur un **schéma pédagogique original** (licence `Schéma Pédagogique Original`, déjà prévue).
+
+**Critère de réussite proposé** : pour un lot de 8 fiches, moins de 3 minutes entre le lancement des recherches et la planche-contact prête à valider, sans perte de rigueur sur les licences.
+
+### 7.15. Bilan complet de la journée du 31 décembre 2026
+
+| Version | Commit | Contenu |
+| --- | --- | --- |
+| `1.6.0` | `6414dc9` | Sous-lot 1A : 8 fiches masculines XVIe–XVIIIe, 3 fiches enrichies (vertugadin, corps à baleines, fraise), filtres renommés |
+| — | `cbcf09f` | Correctif du test e2e d'accessibilité (attente des transitions CSS avant axe-core) |
+| `1.7.0` | `65affe3` | Sous-lot 1B : frac, trois-pièces, jaquette, smoking masculin, robe mantoue, grand habit, robe de bal à crinoline, robe princesse ; corset et jupon enrichis |
+| `1.8.0` | `6f01e17` | Sous-lot 2A : 8 coiffures & chapeaux, onglet « Coiffures & Chapeaux » — **Jalon 1 atteint (58)** |
+| `1.9.0` | `9f697cd` | Sous-lot 2B : 8 chaussures & bottes, onglet « Chaussures & Bottes » |
+
+- **Chiffres** : 34 → **66 vêtements** (+32), 89 → **121 images** (+32), 35 créateurs (inchangé), 22 périodes, 82 tests Vitest et 9 tests e2e au vert.
+- **Onglets actifs du catalogue** : robes, corsages, manteaux, structures, corsets, vestes, jupes, pantalons, accessoires, **coiffures**, **chaussures**, jupons. Restent vides et masqués : `sous-vetements` (lot 3A).
+- **Méthode par lot** (identique pour 1A → 2B) : anti-doublon → recherche d'images → planche-contact → fiches dans `src/data/garments.ts` → liens symétriques dans `src/data/periods.ts` → synonymes dans `src/services/search.ts` → compteurs (tests `integrity`, `interactions`, `validation`, `images-integrity`, `landing` ; `landing/src/data/landingData.ts` et composants ; `landing/index.html` ; badge Galerie de `QuickNavBar.tsx`) → manifeste `scripts/download_all_wiki_images.mjs` → `docs/SOURCES_ET_LICENCES.md` (table 4.2 et totaux), `docs/GUIDE_EDITORIAL.md`, `docs/TESTS.md`, `docs/ARCHITECTURE.md` → version (`package.json`, `landing/package.json`, `package-lock.json`, `updateService.ts`, test `updates-and-onboarding`, `Hero.tsx`, SVG d'aperçu) → lint, typecheck, vitest, build, `check:links`, e2e → roadmap, CHANGELOG, README, CONTEXT → nettoyage `test-results/` → commit et push.
+- **Points restés ouverts** (rien n'est bloquant) :
+  - Les nouveaux onglets « Coiffures & Chapeaux » et « Chaussures & Bottes » n'ont **pas été vérifiés visuellement** (bureau et mobile) ; les tests e2e passent.
+  - La capture `docs/screenshots/04_catalogue_vestiaire.*` montre encore l'ancien catalogue : à régénérer.
+  - Le slogan « mode **féminine** en France » (CONTEXT §1, README, `landing/index.html`) ne correspond plus au contenu (masculin, chapeaux, chaussures) : formulation à choisir par l'auteur.
+  - Images faibles à remplacer si une meilleure source libre apparaît : robe princesse (720×960), bottes go-go (530×530), Tabi (photo amateur), stiletto (modèle de 2008–2009, pas des années 1950).
+  - Plusieurs images ne sont pas françaises (mantua britannique, smoking jacket, haut-de-forme et oxfords américains, tricorne italien, costumes suédois Hallwyl) ; c'est dit dans chaque légende.
+  - Le manifeste `scripts/download_all_wiki_images.mjs` télécharge des originaux en 2000 px sans recompression : à harmoniser avec le traitement réel (1600 px, JPEG q80) si on veut pouvoir reconstruire les images à l'identique.
+  - « Capeline romantique » a été livrée comme `GAR_CAPOTE_ROMANTIQUE` ; une vraie capeline pourra être ajoutée plus tard si l'auteur le souhaite.
+  - Le Jalon 2 de la roadmap prévoyait 4 fiches par lot pour 2B, 3A et 3B ; 2B en a reçu 8. Il faut recalculer les cibles du Jalon 2 (70 vêtements) : avec 3A et 3B complets, on dépassera 70 (66 + 8 + 8 = 82).
+
+### 7.16. Programme restant (ordre de la roadmap, à jour)
+
+| Ordre | Sous-lot | Contenu | Prérequis / vigilance | État |
+| :---: | --- | --- | --- | :---: |
+| 0 | **Outil images** | §7.14 | Demande de l'auteur, à faire avant 3A | ⏭️ |
+| 5 | **3A** | Pantalette, chemise de jour, cache-corset, soutien-gorge moderne, gaine élastique, guêpière, bas Nylon, collant | Onglet `sous-vetements` ; détails en §7.13 | ⏭️ |
+| 6 | **3B** | Carmagnole, blouse ouvrière, bleus de travail, casquette ouvrière, marinière, costume de bain en laine, tenue de tennis, polo Lacoste | Dates (polo 1933, congés payés 1936) ; `GAR_PANTALON_SANS_CULOTTE` existe déjà : la carmagnole est la **veste**, à ne pas doublonner | ⏳ |
+| 7 | **6A** | Doucet, Callot Sœurs, Redfern, Fortuny, Lelong, Rochas, Nina Ricci, Piguet, Fath | Créateurs (`src/data/designers.ts`) : symétrie `designerIds` ; portraits DP/CC | ⏳ |
+| 8 | **6B** | Caroline Reboux, Roger Vivier, Christian Louboutin, Maison Lesage, René Gruau, Hedi Slimane | Droits d'auteur stricts ; liens avec `GAR_CHAPEAU_CLOCHE`, `GAR_STILETTO`, `GAR_TALONS_ROUGES` → **fin du Jalon 2** | ⏳ |
+| 9 | **5A** | Jean baggy, pantalon cargo, jean taille basse, costume slim, streetwear de luxe, Le Chiquito, pièce upcyclée, costume fluide non genré | Exposer le filtre siècle `21e` | ⏳ |
+| 10 | **4A** | Jupe entravée, trench-coat, robe en jersey, petite robe noire, robe de style, pyjama de plage, blouson aviateur, costume zazou, bikini + enrichir `GAR_TAILLEUR_FEMININ` | Ne pas recréer la robe corolle (= `GAR_NEW_LOOK`) | ⏳ |
+| 11 | **4B** | Tailleur Chanel, robe-sac, jupe crayon, jean denim, caban, robe en disques, saharienne, robe bohème, robe bandage, veste déconstruite | Images souvent protégées | ⏳ |
+| 12 | **2C** | Éventail, châle en cachemire, réticule, ombrelle, carré de soie, sac 2.55, sac Kelly, gants glacés | Sources muséales uniquement | ⏳ |
+| 13 | **3C** | Coiffe bigoudène, costume d'Arlésienne, coiffe alsacienne, veste de cuisinier, blouse blanche, robe d'avocat, costume marin, tablier d'écolier | Terminologie ethnographique | ⏳ |
+| 14 | **1C** | Robe à la polonaise, robe à la lévite, robe de bal romantique, chemise Garibaldi, robe de visite, robe de promenade, chemisier Gibson, robe Delphos | Distinguer de `GAR_ROBE_BAL_CRINOLINE` | ⏳ |
+| 15 | **6C** | Molyneux, Heim, Griffe, Dessès, Laroche, Ungaro, Ghesquière, Phoebe Philo | Optionnel → **Jalon 3** | ⏳ |
+
+- Les éléments gelés (P4) de §7.5 restent gelés.
+- Les règles permanentes de §7.6 s'appliquent à chaque lot ; les versions continuent en mineure (`1.10.0` pour 3A, puis `1.11.0`…).
 
