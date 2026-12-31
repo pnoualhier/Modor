@@ -11,6 +11,18 @@ test.describe('Accessibilité (axe-core, clavier & reduced-motion)', () => {
       await page.goto(`/${hash}`);
       await page.waitForLoadState('networkidle');
 
+      // Le changement de hash ne recharge pas la page : l'onglet actif de la
+      // QuickNavBar anime ses couleurs (transition-all). On attend la fin des
+      // transitions CSS pour que axe-core mesure les contrastes de l'état final
+      // et non des couleurs intermédiaires.
+      // Les animations infinies (pulsations décoratives) sont ignorées.
+      await page.waitForFunction(() =>
+        document
+          .getAnimations()
+          .filter((animation) => animation.effect?.getTiming().iterations !== Infinity)
+          .every((animation) => animation.playState !== 'running'),
+      );
+
       const results = await new AxeBuilder({ page })
         .withTags(['wcag2a', 'wcag2aa'])
         .analyze();

@@ -32,7 +32,8 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 - Compteurs mis à jour (42 vêtements, 97 images) dans les tests Vitest, la landing page (`landing/`), `docs/` et le README ; contrôles de recherche ajoutés pour `pourpoint`, `trousses` et `riding coat`.
 - Version portée à **1.6.0** (`package.json`, `APP_VERSION`, `RELEASE_DATE`, landing).
 - `docs/EDITORIAL_CATALOGUE_ROADMAP.md` : sous-lot 1A coché.
-- Validation : lint, typecheck, 82 tests Vitest, build et vérification des liens au vert ; `test:e2e` à 8/9 (audit axe-core de `#garments` en échec sur un contraste de la `QuickNavBar` pendant l'animation, **problème antérieur** à cette version).
+- Validation : lint, typecheck, 82 tests Vitest, build et vérification des liens au vert ; `test:e2e` à 9/9.
+- **Correctif du test d'accessibilité** (`tests/e2e/accessibility.spec.ts`) : l'audit axe-core de `#garments` échouait de façon antérieure à cette version, car il mesurait le contraste de l'onglet actif de la `QuickNavBar` pendant sa transition de couleurs (changement de hash sans rechargement). Le test attend désormais la fin des transitions CSS (animations infinies ignorées) ; l'état final respecte WCAG AA, sans changement de couleur dans l'application.
 
 ### 📚 Documentation et accessibilité préalables (30 décembre 2026)
 - `docs/EDITORIAL_CATALOGUE_EXPANSION_PLAN.md` et `docs/EDITORIAL_CATALOGUE_ROADMAP.md` : audit de 429 candidats, priorités P1–P4, standard éditorial, 15 sous-lots et 3 jalons.
