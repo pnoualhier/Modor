@@ -40,7 +40,7 @@ Les fonctionnalités sont réparties selon une arborescence claire, accessible d
    - *Comparateur de Silhouettes* : Canon de proportion normalisé (8,5 têtes), calques d'armature et métriques comparatives.
    - *Anatomie du Costume* : Dissection interactive par hotspots sur le corps du mannequin.
 3. **Vestiaire & Haute Couture** :
-   - *Catalogue des Vêtements & Structures* : Fiches illustrées des 34 pièces historiques avec planches et clichés issus de musées et collections publiques.
+   - *Catalogue des Vêtements & Structures* : Fiches illustrées des 42 pièces historiques avec planches et clichés issus de musées et collections publiques.
    - *Panthéon des Créateurs* : 35 biographies documentées des grands couturiers, couturières et modistes.
 4. **Pédagogie & Recherche** :
    - *Grand Quiz de la Mode* : 18 questions d'érudition réparties par siècles.
@@ -59,7 +59,7 @@ Les fonctionnalités sont réparties selon une arborescence claire, accessible d
 
 L'ensemble des données est centralisé dans des fichiers TypeScript typés de manière stricte dans `src/data/` :
 - `periods.ts` : 22 périodes historiques respectant l'interface `Period`.
-- `garments.ts` : 34 fiches de vêtements et structures avec photographies d'archives et notices techniques.
+- `garments.ts` : 42 fiches de vêtements (dont 8 pièces masculines XVIe–XVIIIe) et structures avec photographies d'archives et notices techniques.
 - `designers.ts` : 35 fiches de créateurs avec clichés d'époque et innovations stylistiques.
 - `silhouettes.ts` : Définitions vectorielles SVG paramétriques des silhouettes.
 - `anatomy.ts` : Modèles anatomiques et coordonnées des points tactiles.
@@ -90,13 +90,17 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 | 2026-12-28 | `eb03df5` | Routage par hash consolidé, version exposée depuis `package.json`, documentation mise à jour. |
 | 2026-12-30 | `7c9891d` | Accessibilité : contrastes corrigés, `aria-label` manquants, Playwright + axe-core (`npm run test:e2e`), workflow CI GitHub (`.github/workflows/ci.yml`). |
 | 2026-12-30 | `a34b6d8` | Plan d'extension éditoriale : `docs/EDITORIAL_CATALOGUE_EXPANSION_PLAN.md` (audit de 429 candidats, priorités P1–P4, standard éditorial Partie L, protocole iconographique Partie M) et `docs/EDITORIAL_CATALOGUE_ROADMAP.md` (15 sous-lots). |
-| 2026-12-30 | (ce commit) | Démarrage puis **mise en pause du sous-lot 1A** ; documentation de reprise (README, CONTEXT, CHANGELOG). |
+| 2026-12-30 | `1e701ee` | Démarrage puis mise en pause du sous-lot 1A ; documentation de reprise (README, CONTEXT, CHANGELOG). |
+| 2026-12-31 | `1.6.0` | **Sous-lot 1A livré** : 8 fiches masculines XVIe–XVIIIe, 3 fiches enrichies, 8 images, 12 synonymes, filtres renommés, compteurs et version mis à jour. |
 
-**État chiffré de référence (inchangé, v1.5.1)** : 22 périodes · 34 vêtements · 35 créateurs (30 portraits, 5 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · 89 images locales (dont 3 schémas SVG) · 82 tests Vitest.
+**État chiffré de référence (v1.6.0)** : 22 périodes · 42 vêtements (dont 8 masculins) · 35 créateurs (30 portraits, 5 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · 97 images locales (dont 3 schémas SVG) · 82 tests Vitest (assertions étendues).
 
 ---
 
 ## 7. 📍 Journal d'avancement & point de reprise
+
+> [!IMPORTANT]
+> **Point de reprise actuel : sous-lot 1B** (voir §7.7). Le sous-lot 1A est terminé et publié en v1.6.0 (§7.6 bis). Les §7.1 à 7.3 sont conservés comme historique de la session du 30 décembre.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -134,7 +138,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 - **Contrat éditorial** : `CONTEXT.md` (§1), le README et la landing parlent de « mode **féminine** en France ». L'ouverture au vestiaire masculin (souhaitée par la roadmap, titrée « La mode en France ») implique de reformuler ces accroches — à arbitrer avec l'auteur avant publication.
 - **Sources** : `SRC_QUICHERAT`, `SRC_LELOIR`, `SRC_RACINET`, `SRC_MET_COSTUME`, `SRC_BNF_GALLICA`, `SRC_BRUNA_DEMEY` couvrent le lot. Ajouter `SRC_VAM` (Victoria and Albert Museum, `https://collections.vam.ac.uk/`) **uniquement** si une notice V&A est réellement utilisée ; envisager aussi une source Rijksmuseum si ses clichés CC0 sont retenus.
 
-### 7.3. Reprise du sous-lot 1A — étapes restantes, dans l'ordre
+### 7.3. Reprise du sous-lot 1A — étapes (✅ toutes réalisées le 31 décembre 2026)
 
 1. Finaliser la recherche iconographique (1 image libre par fiche minimum) : vérifier sur la page Commons/musée l'auteur, la date, l'institution et la licence exacte (libellé de `VALID_IMAGE_LICENSES`), retenir un `sourceUrl` précis (jamais une racine générique).
 2. Télécharger dans `public/images/historical/` en noms `snake_case` explicites (ex. `pourpoint_livrustkammaren.jpg`), compresser (JPEG ≈ 1600 px de haut max, `sharp` est disponible en devDependency), vérifier l'unicité SHA-256. Mettre à jour le manifeste `scripts/download_all_wiki_images.mjs`. Si aucune image libre n'existe : schéma pédagogique SVG original (`type: 'schema'`, licence `Schéma Pédagogique Original`).
@@ -183,3 +187,33 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 - Symétrie stricte `period.garmentIds ↔ garment.periodIds` et `period.designerIds ↔ designer.periodIds`.
 - Images locales sous `/images/historical/`, licence en liste blanche, `sourceUrl` précis, SHA-256 unique, poids maîtrisé (cache PWA).
 - Critères d'acceptation : voir `docs/EDITORIAL_CATALOGUE_ROADMAP.md` §6.
+
+### 7.6 bis. Session du 31 décembre 2026 — sous-lot 1A livré (v1.6.0)
+
+- **Fiches créées** (avec `periodIds` miroirs dans `periods.ts`) :
+
+| ID | Catégorie | Siècle | Périodes | Image locale (licence) |
+| --- | --- | :---: | --- | --- |
+| `GAR_POURPOINT` | `vestes` | 16 | Renaissance, Baroque | `pourpoint_livrustkammaren_1620.jpg` (Livrustkammaren, DP — photo ancienne N&B) |
+| `GAR_HAUT_DE_CHAUSSES` | `pantalons` | 16 | Renaissance, Baroque | `haut_de_chausses_charles_ix_clouet.jpg` (KHM Vienne, DP) |
+| `GAR_JUSTAUCORPS` | `vestes` | 17 | Baroque, Rococo | `justaucorps_estampe_rijksmuseum.jpg` (Rijksmuseum, CC0) |
+| `GAR_CULOTTE` | `pantalons` | 18 | Baroque, Rococo, Révolution, Empire | `culotte_rijksmuseum_1750.jpg` (Rijksmuseum, CC0) |
+| `GAR_HABIT_FRANCAISE` | `vestes` | 18 | Rococo, Révolution | `habit_francaise_met.jpg` (The Met C.I.61.13.2a–c, CC0) |
+| `GAR_GILET_BRODE` | `vestes` | 18 | Rococo, Révolution | `gilet_brode_rijksmuseum_1770.jpg` (Rijksmuseum, CC0) |
+| `GAR_REDINGOTE_MASCULINE` | `manteaux` | 18 | Rococo, Révolution, Empire | `redingote_masculine_1791.jpg` (Rijksmuseum, CC0) |
+| `GAR_PANTALON_SANS_CULOTTE` | `pantalons` | 18 | Révolution | `sans_culotte_boilly_chenard.jpg` (Carnavalet, DP) |
+
+- **Choix effectués** : `GAR_CULOTTE` étendue à `PER_XIX_EMPIRE` (culotte encore portée en tenue habillée sous l'Empire) ; aucune nouvelle source `SRC_*` (pas de `SRC_VAM` : aucune notice V&A utilisée ; les clichés Rijksmuseum sont crédités dans `ImageCredit`, sans entrée bibliographique) ; libellés UI ajustés (*Vestes, Habits & Tailleurs*, *Culottes, Pantalons & Jupe-culottes*) sans nouvelle catégorie.
+- **Validations** : `npm run lint` ✅, `npm run typecheck` ✅, `npm test` ✅ (82/82), `npm run build` ✅, `npm run check:links` ✅ (106 OK, 2 avertissements anti-bot, 0 erreur), `npm run test:e2e` ⚠️ 8/9 — l'audit axe-core de `#garments` échoue sur un contraste de la barre de navigation rapide (`QuickNavBar`) mesuré pendant l'animation de l'onglet actif. **Échec antérieur au lot 1A** (reproduit sur le commit `1e701ee`) : correctif à prévoir (attendre la fin des transitions ou désactiver les animations dans le test, ou revoir les couleurs de transition).
+- **Outillage** : les dépendances avaient disparu (`node_modules` absent) → `npm ci` à relancer si besoin. L'API Commons renvoie parfois `429` / `cirrussearch-too-busy-error` : espacer les requêtes (4–15 s).
+- **Toujours en suspens (arbitrage de l'auteur)** : accroche « mode **féminine** en France » (CONTEXT §1, README, landing `index.html`) à reformuler maintenant que le vestiaire masculin est ouvert ; capture d'écran `docs/screenshots/04_catalogue_vestiaire.*` à régénérer (`scripts/capture_screenshots.cjs`) ; le manifeste `scripts/download_all_wiki_images.mjs` télécharge les originaux non redimensionnés (relancer la compression après usage).
+
+### 7.7. Prochaine reprise — sous-lot 1B (masculin XIXe & grandes robes féminines)
+
+1. Contrôle anti-doublon de : *Frac*, *Costume trois-pièces*, *Jaquette*, *Smoking masculin XIXe* (≠ `GAR_SMOKING_FEMININ`), *Manteau de cour (grand habit)*, *Robe mantoue*, *Robe de bal à crinoline* (≠ `GAR_CRINOLINE`, qui est la structure), *Robe princesse* ; plus enrichissement de `GAR_CORSET` et `GAR_JUPON`.
+2. Périodes probables : `PER_XIX_EMPIRE` → `PER_XIX_FIN_SIECLE` (frac, trois-pièces), `PER_XIX_TOURNURE`/`FIN_SIECLE` (jaquette, smoking vers 1880–1890), `PER_BAROQUE_LOUIS_XIV`/`ROCOCO` (mantoue, grand habit), `PER_XIX_CRINOLINE` (robe de bal), `PER_XIX_TOURNURE` (robe princesse, souvent attribuée à Worth vers 1870 — formulation prudente).
+3. Liens à créer avec les fiches 1A : `GAR_HABIT_FRANCAISE` → frac et habit de cour ; `GAR_GILET_BRODE` → gilet du trois-pièces ; `GAR_REDINGOTE_MASCULINE` → redingote de ville XIXe.
+4. Images : mêmes règles (Commons avec licence vérifiée, The Met / Rijksmuseum / Paris Musées CC0 très riches pour le XIXe ; recherche par l'API `generator=search` en espaçant les appels) ; compression 1600 px / q80 ; ajout au manifeste.
+5. Mettre à jour les compteurs : 42 → 50 vêtements, 97 → 105 images (tests `integrity`, `interactions`, `validation`, `images-integrity`, `landing` ; `landing/src/data/landingData.ts` et composants ; `QuickNavBar` badge ; README, CONTEXT, `docs/`).
+6. Valider (lint, typecheck, test, build, check:links, test:e2e), cocher `1B` dans la roadmap, CHANGELOG **v1.7.0**, commit et push. Après 1B puis 2A (onglet `coiffures` à exposer), le **Jalon 1 (58 vêtements)** sera atteint.
+

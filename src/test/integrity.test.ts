@@ -69,6 +69,15 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(garmentIds).toContain('GAR_ROBE_FOURREAU');
     expect(garmentIds).toContain('GAR_ROBE_TRAPEZE');
     expect(garmentIds).toContain('GAR_ROBE_PORTEFEUILLE');
+    // Sous-lot 1A — vestiaire masculin XVIe–XVIIIe
+    expect(garmentIds).toContain('GAR_POURPOINT');
+    expect(garmentIds).toContain('GAR_HAUT_DE_CHAUSSES');
+    expect(garmentIds).toContain('GAR_JUSTAUCORPS');
+    expect(garmentIds).toContain('GAR_CULOTTE');
+    expect(garmentIds).toContain('GAR_HABIT_FRANCAISE');
+    expect(garmentIds).toContain('GAR_GILET_BRODE');
+    expect(garmentIds).toContain('GAR_REDINGOTE_MASCULINE');
+    expect(garmentIds).toContain('GAR_PANTALON_SANS_CULOTTE');
   });
 
   it('doit inclure les créateurs majeurs de la mode française', () => {
@@ -112,6 +121,11 @@ describe('Modor — Intégrité des données historiques', () => {
 
     const resPanier = searchEncyclopedia('panier');
     expect(resPanier.length).toBeGreaterThan(0);
+
+    // Vestiaire masculin (sous-lot 1A) et synonymes d'époque
+    expect(searchEncyclopedia('pourpoint').some((r) => r.id === 'GAR_POURPOINT')).toBe(true);
+    expect(searchEncyclopedia('trousses').some((r) => r.id === 'GAR_HAUT_DE_CHAUSSES')).toBe(true);
+    expect(searchEncyclopedia('riding coat').some((r) => r.id === 'GAR_REDINGOTE_MASCULINE')).toBe(true);
   });
 
   it('doit garantir une symétrie bidirectionnelle stricte Period <-> Garment et Period <-> Designer', () => {
@@ -171,9 +185,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 34 vêtements, 35 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 42 vêtements, 35 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(34);
+    expect(HISTORICAL_GARMENTS).toHaveLength(42);
     expect(HISTORICAL_DESIGNERS).toHaveLength(35);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

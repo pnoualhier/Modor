@@ -12,8 +12,8 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     anatomicalRole: 'Élargit et projette la partie inférieure du corps en créant un contraste saisissant avec la finesse du buste conique.',
     constructionDetails: 'Constitué d\'une jupe de toile forte ou coutil renforcée de cerceaux concentriques en osier, canne de jonc, fil de laiton ou cordes de chanvre cousues dans des coulisses. Il existe le vertugadin espagnol (conique en entonnoir) et le vertugadin français en tambour (bourrelet horizontal formant plateau aux hanches).',
     materials: ['Toile de lin d\'Hollande', 'Coutils', 'Joncs', 'Osier', 'Fanons de baleine'],
-    socialContext: 'Symbole de prestige aristocratique et de majesté à la cour des Valois. Le port du vertugadin empêchait la femme de s\'asseoir sur des chaises ordinaires, imposant des plians ou carreaux au sol.',
-    evolution: 'Apparu en Espagne sous le nom de verdugado vers 1470, il gagne la France sous François Ier puis s\'hypertrophie sous Henri III avant de disparaître progressivement sous Louis XIII vers 1615 au profit de simples jupons superposés.',
+    socialContext: 'Symbole de prestige aristocratique et de majesté à la cour des Valois. Le port du vertugadin empêchait la femme de s\'asseoir sur des chaises ordinaires, imposant des plians ou carreaux au sol. Sa diffusion suscite des critiques morales et des satires imprimées, comme le Blason des basquines et vertugales publié à Lyon en 1563. Il se porte avec le corps piqué ou baleiné (voir Corps à baleines) qui donne au buste sa forme conique.',
+    evolution: 'Apparu en Espagne sous le nom de verdugado vers 1470, il gagne la France sous François Ier : c\'est une influence étrangère, adaptée par la cour de France. Il s\'hypertrophie sous Henri III ; dans les années 1580–1610 s\'impose une variante plus française, le vertugadin en tambour ou en roue, parfois complété d\'un simple bourrelet rembourré noué à la taille (le « hausse-cul »). Il disparaît progressivement sous Louis XIII vers 1615 au profit de simples jupons superposés.',
     silhouetteEffect: 'Crée une jupe conique rigide triangulaire ou un plateau horizontal en tambour soulignant la verticalité du torse.',
     images: [
       {
@@ -54,8 +54,8 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     anatomicalRole: 'Encadre et isole la tête comme sur un plateau, forçant un port de tête altier et hiératique.',
     constructionDetails: 'Ruban de fine batiste ou toile de lin plié en godrons réguliers en forme de huit (tuyaux d\'orgue), fixé sur un tour de cou rigide et gaufré au fer chaud après trempage dans l\'empoi (amidon de blé).',
     materials: ['Batiste de lin', 'Linon', 'Dentelle au fuseau', 'Amidon de blé'],
-    socialContext: 'Marqueur suprême de noblesse : son entretien exigeait un personnel spécialisé (les blanchisseuses empeseuses). Elle interdisait tout travail manuel et tout mouvement précipité.',
-    evolution: 'Petite ruche modeste froncée sous François Ier, elle croît démesurément sous Henri III et Catherine de Médicis pour devenir la « roue de meule » ou « fraise à confusion ». Remplacée vers 1625 par le col plat en dentelle rabattu sur les épaules (col Médicis ou rabat).',
+    socialContext: 'Marqueur suprême de noblesse, portée par les hommes comme par les femmes : Henri III et ses favoris en arborent de très larges, assorties au pourpoint et au haut-de-chausses (voir Pourpoint). Son entretien exigeait un personnel spécialisé (les blanchisseuses empeseuses). Elle interdisait tout travail manuel et tout mouvement précipité.',
+    evolution: 'Petite ruche modeste froncée sous François Ier, elle croît démesurément sous Henri III et Catherine de Médicis pour devenir la « roue de meule » ou « fraise à confusion ». Remplacée vers 1625 en France par le col plat en dentelle rabattu sur les épaules (col Médicis ou rabat). Elle se maintient plus longtemps ailleurs, notamment chez les notables âgés des Provinces-Unies, tandis qu\'en Espagne Philippe IV l\'interdit en 1623 au profit de la golilla, un col rigide plus simple.',
     silhouetteEffect: 'Élargit horizontalement la base du cou et met en valeur la blancheur du teint et les perles des coiffures.',
     images: [
       {
@@ -84,8 +84,8 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     anatomicalRole: 'Maintient la colonne vertébrale droite, aplatit le diaphragme et projette la gorge au-dessus d\'un décolleté plongeant.',
     constructionDetails: 'Deux ou trois épaisseurs de coutil et toile de lin cousues ensemble, percées de dizaines de coulisses verticales et obliques dans lesquelles sont insérés des fanons de baleine de quelques millimètres. Un busc d\'acier, d\'os gravé ou de buis est glissé au centre devant.',
     materials: ['Coutil fort', 'Fanons de baleine boréale', 'Busc d\'ivoire ou acier', 'Rubans de laçage de soie'],
-    socialContext: 'Imposé dès la plus tendre enfance aux jeunes filles de la noblesse pour leur « former la taille » et leur inculquer la tenue morale et corporelle requise à la cour.',
-    evolution: 'D\'abord corsage piqué rigide à la Renaissance, il devient le grand corps de cour baleiné sous Louis XIV, puis le corps à baleines rococo à laçage dorsal sous Louis XV. Balayé par la Révolution de 1789.',
+    socialContext: 'Imposé dès la plus tendre enfance aux jeunes filles de la noblesse pour leur « former la taille » et leur inculquer la tenue morale et corporelle requise à la cour ; les jeunes garçons portent eux aussi un corps dans leur première enfance. Sa confection relève des tailleurs de corps, un métier masculin, même après la création de la corporation des couturières en 1675. À Versailles, le « grand corps » baleiné est obligatoire avec le grand habit de cour. Il est critiqué dans la seconde moitié du XVIIIe siècle par les médecins et par Rousseau (Émile, 1762), au nom de la santé et de la nature.',
+    evolution: 'D\'abord corsage piqué rigide à la Renaissance, il devient le grand corps de cour baleiné sous Louis XIV, puis le corps à baleines rococo à laçage dorsal sous Louis XV. Au XVIIIe siècle, on dit « corps » pour la pièce fortement baleinée et « corset » pour un corsage plus léger, peu ou pas baleiné ; le mot « corset » ne désigne le sous-vêtement armé qu\'au XIXe siècle (voir Corset). Abandonné sous la Révolution de 1789, au profit des silhouettes libres du Directoire.',
     silhouetteEffect: 'Transforme le torse féminin en un cône parfait sans courbure naturelle, dégageant les clavicules.',
     images: [
       {
@@ -102,6 +102,96 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       }
     ],
     sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_POURPOINT',
+    name: 'Pourpoint',
+    category: 'vestes',
+    periodIds: ['PER_RENAISSANCE', 'PER_BAROQUE_LOUIS_XIV'],
+    century: 16,
+    eraDates: 'XIVe siècle – vers 1670 (apogée vers 1540 – 1650)',
+    definition: 'Vêtement masculin du buste, ajusté et rembourré, couvrant le torse jusqu’à la taille ou aux hanches ; son nom vient du verbe « pourpoindre » (piquer, matelasser), rappelant son origine de gambison porté sous l’armure.',
+    anatomicalRole: 'Moule et redresse le torse masculin, élargit la poitrine par le rembourrage et sert de point d’attache au haut-de-chausses, lacé à sa ceinture par des aiguillettes.',
+    constructionDetails: 'Corps doublé de toile et rembourré de bourre, de coton ou de crin, parfois raidi de buscs ou d’entoilages ; fermeture devant par une rangée serrée de petits boutons ou d’agrafes ; basques courtes à la taille ; manches souvent rapportées et attachées aux emmanchures par des aiguillettes ; étoffe de dessus fréquemment taillée de crevés ou de taillades laissant paraître la doublure.',
+    materials: ['Satin et taffetas de soie', 'Velours', 'Toile de lin (doublure)', 'Bourre de coton ou crin', 'Galons et broderies d’or'],
+    socialContext: 'Pièce maîtresse du costume masculin de la cour des Valois puis des premiers Bourbons, portée par toutes les classes sous des formes plus ou moins riches. Il se porte avec la fraise ou, au XVIIe siècle, avec le col rabattu (rabat). Sa forme dite « en cosse de pois », bombée et pointue sur le ventre, est caractéristique des années 1570–1590, sous Henri III.',
+    evolution: 'Vêtement d’origine militaire attesté dès le XIVe siècle, il devient au XVIe siècle un vêtement civil commun à l’Europe, dont les variations françaises suivent les modes espagnole puis française. Sous Louis XIII, il raccourcit, remonte la taille et s’ouvre de longues basques ; vers 1660, devenu très court au point de laisser voir la chemise, il est porté avec la rhingrave. Il est supplanté vers 1670 par l’association de la veste et du justaucorps.',
+    silhouetteEffect: 'Torse rigide et bombé, taille marquée en pointe sur le ventre, épaules élargies par les mancherons ou les bourrelets d’emmanchure.',
+    images: [
+      {
+        id: 'IMG_GAR_POURPOINT',
+        title: 'Pourpoint (tröja) à basques en soie brun-violet brodée d’or (années 1620)',
+        author: 'Baltzar Dinet (tailleur de la cour de Suède)',
+        year: 'années 1620',
+        institution: 'Livrustkammaren (Stockholm) / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Tr%C3%B6ja_-_Livrustkammaren_-_2673.tif',
+        imageUrl: '/images/historical/pourpoint_livrustkammaren_1620.jpg',
+        caption: 'Pourpoint conservé à la Livrustkammaren (photographie ancienne en noir et blanc) : boutonnage serré devant, courtes basques et galons obliques. Pièce suédoise représentative de la mode européenne du temps de Louis XIII.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_HAUT_DE_CHAUSSES',
+    name: 'Haut-de-chausses',
+    category: 'pantalons',
+    periodIds: ['PER_RENAISSANCE', 'PER_BAROQUE_LOUIS_XIV'],
+    century: 16,
+    eraDates: 'vers 1520 – 1670',
+    definition: 'Vêtement masculin couvrant le bas du corps de la taille jusqu’au haut des cuisses ou aux genoux, partie supérieure des anciennes chausses ; on le nomme aussi « trousses » (forme courte et bouffante) ou « grègues » (forme plus ample et plus longue).',
+    anatomicalRole: 'Arrondit les hanches et le haut des cuisses par un volume bouffant, tout en dégageant les jambes moulées par les bas-de-chausses, devenus les « bas ».',
+    constructionDetails: 'Culotte bouffante doublée et garnie de bourre, souvent recouverte de bandes d’étoffe verticales (taillades) laissant voir une doublure contrastée ; attachée à la ceinture du pourpoint par des aiguillettes ; braguette saillante jusque vers la fin du XVIe siècle ; les trousses courtes se prolongent parfois de canons ajustés jusqu’au genou.',
+    materials: ['Velours de soie', 'Satin', 'Taffetas (doublure)', 'Bourre ou crin', 'Galons d’or et d’argent'],
+    socialContext: 'Élément central de l’élégance de cour sous les derniers Valois : les trousses très courtes, portées avec des bas de soie, mettent en valeur la jambe, critère de beauté masculine. Les grègues plus longues et moins rembourrées sont préférées pour l’usage quotidien et dans les milieux moins fortunés.',
+    evolution: 'Né de la séparation des chausses médiévales en deux pièces (haut et bas), il suit au XVIe siècle des modes largement partagées en Europe, avec une forte influence espagnole. Il s’allonge et s’assouplit sous Henri IV et Louis XIII ; vers 1655–1670, la rhingrave, sorte de jupe-culotte très ample ornée de rubans, en est l’ultime avatar avant l’adoption de la culotte.',
+    silhouetteEffect: 'Volume sphérique ou en citrouille aux hanches, contrastant avec la finesse des jambes ; associé au pourpoint, il compose une silhouette masculine en sablier inversé.',
+    images: [
+      {
+        id: 'IMG_GAR_HAUT_DE_CHAUSSES',
+        title: 'Charles IX en pied, en pourpoint et trousses à taillades',
+        author: 'François Clouet',
+        year: 'inscription datée 1563 (à l’origine 1569)',
+        institution: 'Kunsthistorisches Museum (Vienne) / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Clouet_-_Portrait_of_King_Charles_IX_of_France,_full_portrait.jpg',
+        imageUrl: '/images/historical/haut_de_chausses_charles_ix_clouet.jpg',
+        caption: 'Portrait en pied de Charles IX par François Clouet : trousses courtes et bouffantes à bandes verticales, bas de soie blancs, pourpoint et petite fraise.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_JUSTAUCORPS',
+    name: 'Justaucorps',
+    category: 'vestes',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII'],
+    century: 17,
+    eraDates: 'vers 1665 – 1730',
+    definition: 'Habit masculin long, descendant jusqu’aux genoux et « juste au corps » au buste, porté sur la veste et la culotte ; il est l’ancêtre direct de l’habit à la française.',
+    anatomicalRole: 'Enveloppe le corps des épaules aux genoux en épousant le buste, puis s’évase en basques amples qui élargissent la silhouette sous la taille.',
+    constructionDetails: 'Coupe en quatre pans principaux, fendue au dos et sur les côtés pour monter à cheval ; plis rassemblés dans les coutures latérales et maintenus par un bouton ; boutonnage sur toute la hauteur du devant ; grandes poches basses à rabats ; manches terminées par de larges parements retroussés ; pas de col.',
+    materials: ['Drap de laine fin', 'Velours de soie', 'Brocart et soie façonnée', 'Boutons de passementerie ou de métal', 'Broderies d’or et d’argent'],
+    socialContext: 'Le « justaucorps à brevet », bleu doublé de rouge et brodé d’or et d’argent, est réservé vers les années 1660 à un cercle restreint de courtisans autorisés par un brevet royal : il illustre l’usage politique du vêtement par Louis XIV. Plus largement, le justaucorps devient la tenue de référence de l’homme de qualité à la cour comme à la ville.',
+    evolution: 'Issu en partie de la casaque militaire, il s’impose vers 1665–1670 au moment où le pourpoint disparaît ; un mouvement comparable, l’adoption de la veste longue, s’observe à la même époque en Angleterre. Diffusé dans toute l’Europe par l’influence de la cour de France, il s’allège et se resserre au XVIIIe siècle pour devenir l’habit à la française.',
+    silhouetteEffect: 'Silhouette masculine en trapèze : épaules naturelles, buste ajusté, basques évasées jusqu’aux genoux, laissant voir la culotte et les bas.',
+    images: [
+      {
+        id: 'IMG_GAR_JUSTAUCORPS',
+        title: 'Femme en manteau et homme en justaucorps (estampe de costume)',
+        author: 'Anonyme',
+        year: 'entre 1683 et 1733',
+        institution: 'Rijksmuseum (Amsterdam) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Vrouw_in_manteau_en_man_in_justaucorps,_RP-P-2009-2066.jpg',
+        imageUrl: '/images/historical/justaucorps_estampe_rijksmuseum.jpg',
+        caption: 'Estampe de mode : derrière la dame coiffée à la Fontange, l’homme en perruque in-folio porte un justaucorps boutonné, un jabot et des manchettes.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_BNF_GALLICA', 'SRC_LELOIR']
   },
   {
     id: 'GAR_ROBE_FRANCAISE',
@@ -204,6 +294,156 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       }
     ],
     sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_RACINET', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_CULOTTE',
+    name: 'Culotte à la française',
+    category: 'pantalons',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII', 'PER_REVOLUTION_DIRECTOIRE', 'PER_XIX_EMPIRE'],
+    century: 18,
+    eraDates: 'vers 1670 – 1830 (survivance dans le costume de cour et les livrées)',
+    definition: 'Vêtement masculin ajusté couvrant les jambes de la taille jusqu’aux genoux, où il se ferme par des boutons et une jarretière à boucle ; on dit aussi « culotte courte ». Portée avec des bas de soie, elle forme avec la veste et l’habit le costume masculin de l’Ancien Régime.',
+    anatomicalRole: 'Gaine les cuisses et s’arrête sous le genou pour mettre en valeur le mollet, gainé par le bas ; elle allonge visuellement la jambe sous les basques de l’habit.',
+    constructionDetails: 'Fond ample et taille haute fermée au dos par un laçage ou une patte réglable ; jambes étroites taillées en biais ou dans le droit-fil ; fermeture devant à braguette boutonnée, puis à pont (rabat boutonné) dans la seconde moitié du XVIIIe siècle ; fente latérale sous le genou close par des boutons et une bande à boucle.',
+    materials: ['Drap de laine', 'Soie façonnée assortie à l’habit', 'Velours', 'Daim ou peau (équitation)', 'Boucles d’argent ou de métal doré'],
+    socialContext: 'Signe distinctif de l’homme bien né, de la noblesse et de la bourgeoisie aisée, opposé aux longs pantalons des travailleurs et des marins. C’est en référence à ce vêtement que les militants révolutionnaires parisiens se désignent comme « sans-culottes » en 1792.',
+    evolution: 'Elle succède vers 1670 au haut-de-chausses et à la rhingrave et accompagne le justaucorps puis l’habit à la française. Contestée sous la Révolution, elle reste portée sous le Consulat et l’Empire dans les tenues habillées et de cour, avant que le pantalon long ne s’impose dans le vestiaire masculin des années 1820–1830. Elle subsiste ensuite dans le grand costume de cour, les livrées et certains uniformes.',
+    silhouetteEffect: 'Jambe masculine dévoilée sous le genou, mollet mis en valeur, contraste entre le volume des basques et la ligne étroite des jambes.',
+    images: [
+      {
+        id: 'IMG_GAR_CULOTTE',
+        title: 'Habit, culotte et veste à manches en soie façonnée à fond blanc (vers 1740–1765)',
+        author: 'Anonyme',
+        year: 'vers 1740 – 1765',
+        institution: 'Rijksmuseum (Amsterdam) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pak_jas,_kniebroek_en_mouwvest_Kniebroek,_nauwsluitend,_met_klepsluiting_en_bandjes_met_gespsluiting_onder_de_knie,_van_een_complex_zijden_weefsel_met_een_wit_fond_waarop_(oorspronkelijk)_zwarte_en_goudgele_bloemen_met_,_BK-NM-8553.jpg',
+        imageUrl: '/images/historical/culotte_rijksmuseum_1750.jpg',
+        caption: 'Ensemble masculin du milieu du XVIIIe siècle présenté sur mannequin : la culotte ajustée, fermée par un rabat et des pattes à boucle sous le genou, est taillée dans la même soie que l’habit.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_MET_COSTUME']
+  },
+  {
+    id: 'GAR_HABIT_FRANCAISE',
+    name: 'Habit à la française',
+    category: 'vestes',
+    periodIds: ['PER_ROCOCO_XVIII', 'PER_REVOLUTION_DIRECTOIRE'],
+    century: 18,
+    eraDates: 'vers 1730 – 1790 (puis habit de cour et habit de cérémonie)',
+    definition: 'Costume masculin en trois pièces — habit, veste (ou gilet) et culotte —, souvent taillés dans la même étoffe ; le mot « habit » désigne aussi la seule pièce de dessus, longue et boutonnée, qui succède au justaucorps.',
+    anatomicalRole: 'Dessine un buste étroit aux épaules effacées, ouvert sur la veste, et des basques qui s’écartent progressivement vers l’arrière pour dégager les cuisses.',
+    constructionDetails: 'Habit à dos fendu, plis rassemblés aux hanches derrière, poches à rabats et parements de manches ; devants de plus en plus coupés en biais à partir des années 1760–1770 ; col droit apparu vers 1760–1770 ; boutons garnissant toute la hauteur du devant mais rarement fermés. Les broderies, parfois réalisées « à disposition » avant la coupe, ornent les bords des devants, les rabats et les parements.',
+    materials: ['Soies façonnées de Lyon', 'Velours ciselé', 'Drap de laine fin', 'Fils d’or, d’argent et paillettes', 'Boutons brodés ou en métal'],
+    socialContext: 'Tenue de l’homme de qualité, de la cour de Versailles aux salons parisiens ; l’« habit habillé » de soie brodée est exigé à la cour, tandis que le drap uni est réservé à la ville. Les tailleurs parisiens et les fabriques lyonnaises en font un produit de luxe exporté dans toute l’Europe.',
+    evolution: 'Création française dérivée du justaucorps, l’habit s’affine tout au long du XVIIIe siècle sous l’influence croissante de l’anglomanie, qui impose des étoffes plus sobres. Après 1789, il se maintient comme tenue de cérémonie ; ses formes se figent ensuite dans l’habit de cour et dans des costumes officiels comme l’habit vert des académiciens.',
+    silhouetteEffect: 'Silhouette masculine verticale et élancée : épaules étroites et tombantes, poitrine bombée par la veste, basques en retrait laissant voir la culotte.',
+    images: [
+      {
+        id: 'IMG_GAR_HABIT_FRANCAISE',
+        title: 'Habit à la française : habit, veste et culotte en soie brodée (1774–1792)',
+        author: 'Anonyme (France)',
+        year: '1774 – 1792',
+        institution: 'The Metropolitan Museum of Art (Costume Institute, C.I.61.13.2a–c) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Suit_MET_DT207687.jpg',
+        imageUrl: '/images/historical/habit_francaise_met.jpg',
+        caption: 'Costume masculin français de la fin du règne de Louis XVI : habit à devants fuyants et col droit, veste brodée assortie et culotte de soie.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_QUICHERAT', 'SRC_BRUNA_DEMEY']
+  },
+  {
+    id: 'GAR_GILET_BRODE',
+    name: 'Gilet brodé',
+    category: 'vestes',
+    periodIds: ['PER_ROCOCO_XVIII', 'PER_REVOLUTION_DIRECTOIRE'],
+    century: 18,
+    eraDates: 'vers 1700 – 1800 (veste à manches, puis gilet sans manches à partir des années 1770)',
+    definition: 'Vêtement masculin porté sous l’habit, appelé « veste » au XVIIIe siècle tant qu’il garde ses manches et ses basques, puis « gilet » lorsqu’il se raccourcit à la taille et perd ses manches ; ses devants visibles sont souvent richement brodés.',
+    anatomicalRole: 'Couvre et galbe le buste entre la chemise et l’habit, bombe la poitrine et forme le seul panneau de couleur visible dans l’ouverture de l’habit.',
+    constructionDetails: 'Devants en étoffe précieuse, brodés aux bords, aux poches et aux rabats ; dos et, pour la veste, manches taillés dans une étoffe plus simple (toile ou flanelle), puisqu’ils sont cachés par l’habit ; dos réglé par des liens ; boutonnage serré sur le devant. La veste descend à mi-cuisse vers 1730 ; le gilet s’arrête à la taille à la fin du siècle.',
+    materials: ['Satin de soie', 'Soie façonnée ou brochée', 'Fils de soie polychromes', 'Toile de lin ou flanelle (dos et manches)', 'Boutons brodés'],
+    socialContext: 'Pièce de fantaisie du costume masculin, où s’exprime le goût personnel par la couleur et la broderie. Des devants brodés à disposition étaient vendus prêts à être assemblés par le tailleur. Sous la Révolution, certains gilets portent des motifs ou des devises politiques.',
+    evolution: 'La veste longue apparaît avec le justaucorps vers 1670 ; elle raccourcit progressivement au XVIIIe siècle et perd ses manches pour devenir le gilet, terme courant à la fin du siècle. Le gilet se maintient au XIXe siècle comme troisième pièce du costume masculin.',
+    silhouetteEffect: 'Accent décoratif vertical au centre du corps, buste bombé, taille allongée par les pointes des devants.',
+    images: [
+      {
+        id: 'IMG_GAR_GILET_BRODE',
+        title: 'Veste à manches en satin crème brodé de semis floraux (1770)',
+        author: 'Anonyme',
+        year: '1770',
+        institution: 'Rijksmuseum (Amsterdam) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Vest_van_cr%C3%A8me_satijn,_met_geborduurd_floraal_strooimotief_in_bruin,_cr%C3%A8me_en_groen_en_fijne_bloem-_en_bladranken_in_br,_BK-NM-4472.jpg',
+        imageUrl: '/images/historical/gilet_brode_rijksmuseum_1770.jpg',
+        caption: 'Veste masculine de 1770 : devants de satin brodés de fleurettes et de rinceaux, manches et dos en flanelle blanche, cachés sous l’habit.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_LELOIR', 'SRC_MAD_PARIS', 'SRC_MET_COSTUME']
+  },
+  {
+    id: 'GAR_REDINGOTE_MASCULINE',
+    name: 'Redingote masculine',
+    category: 'manteaux',
+    periodIds: ['PER_ROCOCO_XVIII', 'PER_REVOLUTION_DIRECTOIRE', 'PER_XIX_EMPIRE'],
+    century: 18,
+    eraDates: 'vers 1725 – 1820 (généralisée vers 1780)',
+    definition: 'Vêtement de dessus masculin, long et ample, à grand col rabattu et souvent croisé ; le mot est une francisation de l’anglais « riding coat » (habit pour monter à cheval).',
+    anatomicalRole: 'Protège tout le corps du froid et de la pluie, des épaules aux mollets, tout en permettant de monter à cheval grâce à sa fente arrière.',
+    constructionDetails: 'Taille légèrement marquée, longues basques fendues au dos, grand col rabattu, revers larges et double boutonnage ; certaines redingotes portent un ou plusieurs collets superposés sur les épaules. Elle est taillée dans un drap de laine épais et peu orné.',
+    materials: ['Drap de laine', 'Ratine', 'Velours (col)', 'Doublure de serge ou de soie', 'Boutons de métal ou de corne'],
+    socialContext: 'D’abord vêtement de voyage et d’équitation, elle devient avec l’anglomanie des années 1770–1780 une tenue de ville élégante et simple, associée aux idées libérales venues d’Angleterre. Les Incroyables du Directoire en portent des versions aux revers et aux cols démesurés.',
+    evolution: 'Influence anglaise adaptée en France vers 1725, elle se généralise dans les années 1780. Au XIXe siècle, elle devient la redingote de ville ajustée, distincte de l’habit à queue. Elle a inspiré la redingote féminine (voir Redingote féminine).',
+    silhouetteEffect: 'Silhouette masculine longue et sobre, épaules élargies par le col et les revers, volume tombant jusqu’aux mollets.',
+    images: [
+      {
+        id: 'IMG_GAR_REDINGOTE_MASCULINE',
+        title: 'Journal de la Mode et du Goût, 25 janvier 1791, planches 1 et 2',
+        author: 'Anonyme (gravure de mode)',
+        year: '1791',
+        institution: 'Rijksmuseum (Amsterdam) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Het_eerste_modetijdschrift_Journal_de_la_Mode_et_du_Go%C3%BBt,_25_janvier_1791,_34e_cahier,_pl._1_en_2,_RP-P-2009-2241.jpg',
+        imageUrl: '/images/historical/redingote_masculine_1791.jpg',
+        caption: 'Gravure de mode parisienne : à gauche, un homme vu de dos en redingote brun foncé à col de velours bleu ciel, culotte noire et chapeau haut.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BNF_GALLICA', 'SRC_QUICHERAT', 'SRC_LELOIR']
+  },
+  {
+    id: 'GAR_PANTALON_SANS_CULOTTE',
+    name: 'Pantalon de sans-culotte',
+    category: 'pantalons',
+    periodIds: ['PER_REVOLUTION_DIRECTOIRE'],
+    century: 18,
+    eraDates: 'vers 1792 – 1795',
+    definition: 'Pantalon masculin long et droit, emprunté au vêtement des travailleurs et des marins, revendiqué par les révolutionnaires parisiens qui se nomment « sans-culottes » parce qu’ils ne portent pas la culotte courte des classes aisées.',
+    anatomicalRole: 'Couvre la jambe entière jusqu’à la cheville, sans ajustement au genou, et laisse une liberté de mouvement propre au travail manuel.',
+    constructionDetails: 'Jambes droites et assez larges taillées dans une toile ou un drap ordinaire, souvent rayé ; ceinture simple à boutons ou à liens. Il se porte avec la carmagnole (veste courte), une chemise ouverte, le bonnet rouge et des sabots.',
+    materials: ['Toile de lin ou de chanvre', 'Coton rayé', 'Drap de laine grossier'],
+    socialContext: 'Pendant la Révolution, et surtout en 1792–1794, ce costume populaire devient un signe d’engagement politique dans les sections parisiennes. Il s’agit d’une revendication d’appartenance au peuple, plus que d’un vêtement dessiné : sa portée est d’abord symbolique.',
+    evolution: 'Le pantalon long existait bien avant 1789 chez les marins, les artisans et les paysans. Son usage politique décline après la chute de Robespierre (1794). Le pantalon long gagne ensuite tout le vestiaire masculin au début du XIXe siècle et remplace la culotte dans les années 1820–1830.',
+    silhouetteEffect: 'Ligne masculine continue de la taille aux chevilles, sans rupture au genou, en rupture visuelle avec la culotte et les bas.',
+    images: [
+      {
+        id: 'IMG_GAR_PANTALON_SANS_CULOTTE',
+        title: 'Le chanteur Simon Chenard en costume de sans-culotte (vers 1792)',
+        author: 'Louis-Léopold Boilly',
+        year: 'vers 1792',
+        institution: 'Musée Carnavalet — Histoire de Paris / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Louis-L%C3%A9opold_Boilly_Le_chanteur_Simon_Chenard_en_costume_de_sans-culotte.jpg',
+        imageUrl: '/images/historical/sans_culotte_boilly_chenard.jpg',
+        caption: 'Portrait peint par Boilly à l’occasion de la fête de la libération de la Savoie (14 octobre 1792) : pantalon long, carmagnole, gilet rayé, bonnet et sabots, drapeau « Liberté ou la mort ».',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_BRUNA_DEMEY', 'SRC_BNF_GALLICA']
   },
   {
     id: 'GAR_ROBE_EMPIRE',

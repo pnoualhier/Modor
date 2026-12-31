@@ -54,7 +54,19 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'mini': ['mini-jupe', 'courreges', 'quant'],
   'robe chemise': ['mousseline', 'empire', 'directoire'],
   'fourreau': ['belle epoque', 'poiret', 'sirene'],
-  'paniers': ['panier', 'siecle des lumieres', 'robe a la francaise']
+  'paniers': ['panier', 'siecle des lumieres', 'robe a la francaise'],
+  'trousses': ['haut-de-chausses', 'renaissance'],
+  'gregues': ['haut-de-chausses'],
+  'chausses': ['haut-de-chausses', 'culotte'],
+  'rhingrave': ['haut-de-chausses', 'culotte', 'louis xiv'],
+  'doublet': ['pourpoint'],
+  'justaucorps a brevet': ['justaucorps', 'louis xiv'],
+  'veste': ['gilet brode', 'habit a la francaise'],
+  'habit habille': ['habit a la francaise'],
+  'riding coat': ['redingote masculine', 'redingote'],
+  'culotte courte': ['culotte a la francaise'],
+  'sans-culottes': ['pantalon de sans-culotte', 'revolution'],
+  'carmagnole': ['pantalon de sans-culotte', 'revolution']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

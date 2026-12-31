@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 86 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 94 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -356,6 +356,39 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'jean_charles_de_castelbajac_portrait.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_Jean-Charles_de_Castelbajac_by_Nicola_Pianalto.jpg'
+  },
+  // === SOUS-LOT 1A — VESTIAIRE MASCULIN XVIe–XVIIIe (8 clichés, redimensionnés à 1600 px max, JPEG q80) ===
+  {
+    filename: 'pourpoint_livrustkammaren_1620.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tr%C3%B6ja_-_Livrustkammaren_-_2673.tif?width=2000'
+  },
+  {
+    filename: 'haut_de_chausses_charles_ix_clouet.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois_Clouet_-_Portrait_of_King_Charles_IX_of_France,_full_portrait.jpg?width=2000'
+  },
+  {
+    filename: 'justaucorps_estampe_rijksmuseum.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vrouw_in_manteau_en_man_in_justaucorps,_RP-P-2009-2066.jpg?width=2000'
+  },
+  {
+    filename: 'culotte_rijksmuseum_1750.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pak_jas,_kniebroek_en_mouwvest_Kniebroek,_nauwsluitend,_met_klepsluiting_en_bandjes_met_gespsluiting_onder_de_knie,_van_een_complex_zijden_weefsel_met_een_wit_fond_waarop_(oorspronkelijk)_zwarte_en_goudgele_bloemen_met_,_BK-NM-8553.jpg?width=2000'
+  },
+  {
+    filename: 'habit_francaise_met.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Suit_MET_DT207687.jpg?width=2000'
+  },
+  {
+    filename: 'gilet_brode_rijksmuseum_1770.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vest_van_cr%C3%A8me_satijn,_met_geborduurd_floraal_strooimotief_in_bruin,_cr%C3%A8me_en_groen_en_fijne_bloem-_en_bladranken_in_br,_BK-NM-4472.jpg?width=2000'
+  },
+  {
+    filename: 'redingote_masculine_1791.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Het_eerste_modetijdschrift_Journal_de_la_Mode_et_du_Go%C3%BBt,_25_janvier_1791,_34e_cahier,_pl._1_en_2,_RP-P-2009-2241.jpg?width=2000'
+  },
+  {
+    filename: 'sans_culotte_boilly_chenard.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Louis-L%C3%A9opold_Boilly_Le_chanteur_Simon_Chenard_en_costume_de_sans-culotte.jpg?width=2000'
   }
 ];
 

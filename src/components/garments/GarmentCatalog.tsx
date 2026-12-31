@@ -19,9 +19,9 @@ const CATEGORIES: { value: 'all' | GarmentCategory; label: string }[] = [
   { value: 'manteaux', label: 'Manteaux & Redingotes' },
   { value: 'structures', label: 'Structures & Cages' },
   { value: 'corsets', label: 'Corsets' },
-  { value: 'vestes', label: 'Vestes & Tailleurs' },
+  { value: 'vestes', label: 'Vestes, Habits & Tailleurs' },
   { value: 'jupes', label: 'Jupes' },
-  { value: 'pantalons', label: 'Pantalons & Jupe-culottes' },
+  { value: 'pantalons', label: 'Culottes, Pantalons & Jupe-culottes' },
   { value: 'accessoires', label: 'Accessoires & Fraises' },
   { value: 'jupons', label: 'Jupons' },
 ];

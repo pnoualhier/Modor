@@ -4,22 +4,40 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
-## [Non publié] — 2026-12-30
+## [1.6.0] — 2026-12-31
 
-### 👔 Sous-lot éditorial 1A (masculin XVIe–XVIIIe) — démarré, en pause
-- Contrôle anti-doublon réalisé : aucune des 8 pièces prévues (*Pourpoint*, *Haut-de-chausses*, *Justaucorps*, *Culotte à la française*, *Habit à la française*, *Gilet brodé*, *Redingote masculine*, *Pantalon de sans-culotte*) n'existe dans le catalogue ni dans les synonymes de recherche.
-- Recherche iconographique entamée sur Wikimedia Commons (pistes CC0 / domaine public : The Met, Rijksmuseum, Livrustkammaren), non encore intégrée.
-- Aucune donnée applicative modifiée : le catalogue reste à 34 vêtements, 35 créateurs et 89 images.
+### 👔 Sous-lot éditorial 1A — Vestiaire masculin XVIe–XVIIIe (+8 fiches, total 42 pièces)
+- **8 nouvelles fiches documentées** (`src/data/garments.ts`) :
+  - **Pourpoint (`GAR_POURPOINT`)** : buste masculin rembourré, de l'origine militaire au pourpoint « en cosse de pois » d'Henri III, supplanté vers 1670.
+  - **Haut-de-chausses (`GAR_HAUT_DE_CHAUSSES`)** : trousses, grègues et rhingrave, de 1520 à 1670.
+  - **Justaucorps (`GAR_JUSTAUCORPS`)** : habit long de Louis XIV, justaucorps à brevet, ancêtre de l'habit.
+  - **Culotte à la française (`GAR_CULOTTE`)** : culotte courte fermée sous le genou, signe social de l'Ancien Régime, survivance à la cour.
+  - **Habit à la française (`GAR_HABIT_FRANCAISE`)** : costume trois-pièces habit-veste-culotte, création française du XVIIIe siècle.
+  - **Gilet brodé (`GAR_GILET_BRODE`)** : de la veste à manches au gilet sans manches, devants brodés à disposition.
+  - **Redingote masculine (`GAR_REDINGOTE_MASCULINE`)** : du *riding coat* anglais à la tenue de ville, distincte de `GAR_REDINGOTE_FEMININE`.
+  - **Pantalon de sans-culotte (`GAR_PANTALON_SANS_CULOTTE`)** : pantalon populaire devenu signe politique en 1792–1794.
+- **3 fiches enrichies** sans changement d'identifiant : `GAR_VERTUGADIN` (satire de 1563, vertugadin en tambour, hausse-cul), `GAR_CORPS_BALEINE` (corps d'enfants, tailleurs de corps, grand corps de cour, distinction corps / corset, critique de Rousseau), `GAR_FRAISE` (port masculin, golilla espagnole de 1623).
+- **Périodes** (`src/data/periods.ts`) : liens bidirectionnels ajoutés pour 5 périodes (Renaissance → Premier Empire) et phrase sur le vestiaire masculin dans les descriptions de 4 périodes.
 
-### 📚 Documentation
-- `docs/EDITORIAL_CATALOGUE_EXPANSION_PLAN.md` : audit exhaustif (429 candidats), priorités P1–P4, standard éditorial et protocole iconographique.
-- `docs/EDITORIAL_CATALOGUE_ROADMAP.md` : feuille de route en 15 sous-lots et 3 jalons (58 → 70 → 133 vêtements).
-- `CONTEXT.md` : historique du développement et point de reprise détaillé (§6 et §7).
-- `README.md` : section « État d'avancement », tableau des jalons, badge de roadmap et liens vers les documents éditoriaux.
+### 🖼️ Iconographie (+8 images, total 97)
+- 8 clichés libres de droits, licence vérifiée notice par notice sur Wikimedia Commons : The Met (CC0), Rijksmuseum (CC0 ×4), Kunsthistorisches Museum (domaine public), Livrustkammaren (domaine public), Musée Carnavalet (domaine public).
+- Images redimensionnées à 1600 px maximum (JPEG qualité 80, 130 à 400 Ko) pour le cache hors-ligne ; manifeste `scripts/download_all_wiki_images.mjs` mis à jour.
 
-### ♿ Accessibilité & qualité (commit `7c9891d`)
-- Contrastes des textes gris corrigés, `aria-label` et attributs `title` dynamiques ajoutés aux boutons, gestion des raccourcis clavier revue.
-- Tests d'accessibilité automatisés Playwright + axe-core (`npm run test:e2e`) et workflow d'intégration continue GitHub (`.github/workflows/ci.yml`).
+### 🔎 Recherche & interface
+- 12 synonymes historiques ajoutés à `HISTORICAL_SYNONYMS` (`trousses`, `grègues`, `chausses`, `rhingrave`, `doublet`, `justaucorps à brevet`, `veste`, `habit habillé`, `riding coat`, `culotte courte`, `sans-culottes`, `carmagnole`).
+- Filtres du catalogue renommés : *Vestes, Habits & Tailleurs* et *Culottes, Pantalons & Jupe-culottes* (catégories inchangées).
+- Badge « Galerie » de la barre rapide : 97 ressources.
+
+### ✅ Tests & documentation
+- Compteurs mis à jour (42 vêtements, 97 images) dans les tests Vitest, la landing page (`landing/`), `docs/` et le README ; contrôles de recherche ajoutés pour `pourpoint`, `trousses` et `riding coat`.
+- Version portée à **1.6.0** (`package.json`, `APP_VERSION`, `RELEASE_DATE`, landing).
+- `docs/EDITORIAL_CATALOGUE_ROADMAP.md` : sous-lot 1A coché.
+- Validation : lint, typecheck, 82 tests Vitest, build et vérification des liens au vert ; `test:e2e` à 8/9 (audit axe-core de `#garments` en échec sur un contraste de la `QuickNavBar` pendant l'animation, **problème antérieur** à cette version).
+
+### 📚 Documentation et accessibilité préalables (30 décembre 2026)
+- `docs/EDITORIAL_CATALOGUE_EXPANSION_PLAN.md` et `docs/EDITORIAL_CATALOGUE_ROADMAP.md` : audit de 429 candidats, priorités P1–P4, standard éditorial, 15 sous-lots et 3 jalons.
+- `CONTEXT.md` : historique du développement et point de reprise (§6 et §7) ; `README.md` : section « État d'avancement ».
+- Accessibilité (commit `7c9891d`) : contrastes corrigés, `aria-label` et `title` dynamiques, tests Playwright + axe-core (`npm run test:e2e`) et workflow CI GitHub.
 
 ---
 

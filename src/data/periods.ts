@@ -22,7 +22,7 @@ export const HISTORICAL_PERIODS: Period[] = [
       internalStructures: ['Vertugadin conique (espagnol)', 'Vertugadin en tambour (français)', 'Corps baleiné rigide']
     },
     dressesDescription: 'La robe se compose généralement d\'une cotte (jupe visible de dessous) et d\'une robe ouverte sur le devant en triangle (la robe à la française de l\'époque). Le corsage se termine en pointe aiguë sur l\'abdomen (la pièce d\'estomac) richement rehaussée de pierreries.',
-    clothingDescription: 'Les manches sont amovibles, fixées aux épaules par des aiguillettes et des rubans. Elles arborent des crevés (balafres taillées dans le tissu laissant jaillir la doublure de toile blanche fine ou de satin contrasté). La chemise de lin blanc dépasse délicatement aux poignets et à l\'encolure.',
+    clothingDescription: 'Les manches sont amovibles, fixées aux épaules par des aiguillettes et des rubans. Elles arborent des crevés (balafres taillées dans le tissu laissant jaillir la doublure de toile blanche fine ou de satin contrasté). La chemise de lin blanc dépasse délicatement aux poignets et à l\'encolure. Côté masculin, le pourpoint rembourré, lacé par des aiguillettes au haut-de-chausses bouffant (trousses ou grègues), compose avec la fraise et les bas de soie la silhouette de cour des Valois.',
     undergarmentsDescription: 'Apparition du corps piqué puis du busc d\'acier ou de bois inséré dans le corselet pour maintenir le buste droit et plat. Sous la jupe, le vertugadin (de l\'espagnol verdugado) en cerceaux d\'osier, de rotin ou de cordes rigidifie la jupe conique, relayé à la fin du siècle par le vertugadin en tambour créant un plateau horizontal aux hanches.',
     accessoriesDescription: 'La fraise (collerette tuyautée empesée à l\'amidon) croît tout au long du siècle, de la fine ruche discrète sous François Ier à la gigantesque roue de meule sous Henri III. Éventails en plumes ou en soie pliée, ceintures d\'orfèvrerie pendantes avec pomme d\'ambre (pomander), gants parfumés.',
     hairstylesDescription: 'Coiffure en bandeau surélevé sur des armatures (l\'escoffion ou la coiffure en raquette), puis bonnet français en cœur laissant voir le front épilé et les tempes. Vers la fin du siècle, petits rouleaux de cheveux relevés sur des arceaux métalliques, poudrés ou ornés de perles.',
@@ -48,7 +48,7 @@ export const HISTORICAL_PERIODS: Period[] = [
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_VERTUGADIN', 'GAR_FRAISE', 'GAR_CORPS_BALEINE'],
+    garmentIds: ['GAR_VERTUGADIN', 'GAR_FRAISE', 'GAR_CORPS_BALEINE', 'GAR_POURPOINT', 'GAR_HAUT_DE_CHAUSSES'],
     designerIds: [],
     sourceIds: ['SRC_BNF_GALLICA', 'SRC_GALLIERA', 'SRC_RACINET', 'SRC_BRUNA_DESSOUS']
   },
@@ -73,7 +73,7 @@ export const HISTORICAL_PERIODS: Period[] = [
       internalStructures: ['Grand corps baleiné', 'Jupon de taffetas piqué', 'Busc d\'ivoire gravé']
     },
     dressesDescription: 'Le grand habit de cour se compose de trois pièces : le corps baleiné rigide, la jupe et la queue (traîne amovible attachée à la taille). En fin de siècle apparaît la mantua (ou manteau de robe), vêtement plus confortable drapé et retroussé sur les hanches par des attaches pour laisser voir la jupe de dessous.',
-    clothingDescription: 'Les manches descendent jusqu\'au coude, garnies d\'engageantes (volants étagés de fine dentelle d\'Alençon ou de Bruxelles). Les corsages s\'ornent sur le devant d\'une échelle de rubans ou de pierreries.',
+    clothingDescription: 'Les manches descendent jusqu\'au coude, garnies d\'engageantes (volants étagés de fine dentelle d\'Alençon ou de Bruxelles). Les corsages s\'ornent sur le devant d\'une échelle de rubans ou de pierreries. Côté masculin, le pourpoint court et la rhingrave cèdent la place vers 1665–1670 au justaucorps porté sur la veste et la culotte, trio fondateur du costume masculin moderne.',
     undergarmentsDescription: 'Chemise fine de batiste de lin blanc, recouverte du grand corps rigide armé de dizaines de fanons de baleine. Des jupons successifs (la modeste, la friponne et la secrète) procurent l\'ampleur sans armature métallique.',
     accessoriesDescription: 'Mouches de taffetas noir appliquées sur le visage pour signifier l\'humeur (l\'assassine au coin de l\'œil, la galante sur la joue), manchons en fourrure d\'hermine en hiver, masques de velours pour préserver le teint diaphane du soleil.',
     hairstylesDescription: 'La coiffure « Hurluberlu » sous Madame de Sévigné fait place vers 1680 à la coiffure à la Fontange : une architecture verticale de dentelle plissée et amidonnée montée sur une armature de fil de laiton (le commode), étirant la silhouette vers le ciel.',
@@ -99,7 +99,7 @@ export const HISTORICAL_PERIODS: Period[] = [
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_CORPS_BALEINE', 'GAR_JUPON'],
+    garmentIds: ['GAR_CORPS_BALEINE', 'GAR_JUPON', 'GAR_POURPOINT', 'GAR_HAUT_DE_CHAUSSES', 'GAR_JUSTAUCORPS', 'GAR_CULOTTE'],
     designerIds: [],
     sourceIds: ['SRC_BNF_GALLICA', 'SRC_GALLIERA', 'SRC_RACINET']
   },
@@ -124,7 +124,7 @@ export const HISTORICAL_PERIODS: Period[] = [
       internalStructures: ['Panier à coudes', 'Panier à coupole', 'Corps à baleines (corps piqué)']
     },
     dressesDescription: 'Triomphe de la robe à la française (robe battante) caractérisée par son grand pli double au dos (pli Watteau) coulant librement des épaules jusqu\'à la traîne. Vers 1775, la robe à l\'anglaise plaque le dos à la taille, tandis que la robe à la polonaise relève la jupe en trois festons grâce à des coulisses intérieures.',
-    clothingDescription: 'Pièce d\'estomac amovible en triangle épinglée au corps baleiné, ornée de brandebourgs ou de nœuds d\'amour. Manches couvrantes au coude achevées par des manchettes en pagode garnies de dentelles étagées.',
+    clothingDescription: 'Pièce d\'estomac amovible en triangle épinglée au corps baleiné, ornée de brandebourgs ou de nœuds d\'amour. Manches couvrantes au coude achevées par des manchettes en pagode garnies de dentelles étagées. Côté masculin, l\'habit à la française en trois pièces (habit, veste brodée, culotte) règne à la cour, tandis que la redingote d\'inspiration anglaise s\'impose en ville à partir des années 1770–1780.',
     undergarmentsDescription: 'Le corps baleiné modèle le buste et redresse la colonne vertébrale. Les paniers (faits d\'arceaux de saule ou de fanons cousus dans du coutil) passent de la forme cloche (panier à coupole) aux paniers doubles articulés (panier à coudes) permettant de passer les portes étroites.',
     accessoriesDescription: 'L\'éventail peint est un instrument de langage codé dans les salons galants. Boîtes à mouches en écaille et or, tabatières précieuses, fichus de gaze légère (menteurs) jetés négligemment sur les décolletés.',
     hairstylesDescription: 'Des coiffures poudrées modestes du début du siècle succèdent, sous Marie-Antoinette et Léonard Autié, les célèbres poufs : échafaudages de crin et de faux cheveux atteignant parfois un mètre de hauteur, supportant des maquettes de vaisseaux (Pouf à la Belle Poule) ou des compositions florales.',
@@ -150,7 +150,7 @@ export const HISTORICAL_PERIODS: Period[] = [
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_ROBE_FRANCAISE', 'GAR_PANIER', 'GAR_ROBE_ANGLAISE', 'GAR_CORPS_BALEINE', 'GAR_ROBE_VOLANTE', 'GAR_CASAQUIN', 'GAR_ROBE_CHEMISE', 'GAR_REDINGOTE_FEMININE'],
+    garmentIds: ['GAR_ROBE_FRANCAISE', 'GAR_PANIER', 'GAR_ROBE_ANGLAISE', 'GAR_CORPS_BALEINE', 'GAR_ROBE_VOLANTE', 'GAR_CASAQUIN', 'GAR_ROBE_CHEMISE', 'GAR_REDINGOTE_FEMININE', 'GAR_JUSTAUCORPS', 'GAR_CULOTTE', 'GAR_HABIT_FRANCAISE', 'GAR_GILET_BRODE', 'GAR_REDINGOTE_MASCULINE'],
     designerIds: ['DES_ROSE_BERTIN'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
   },
@@ -175,7 +175,7 @@ export const HISTORICAL_PERIODS: Period[] = [
       internalStructures: ['Brassière légère sans baleines', 'Chemise de linon', 'Collant couleur chair']
     },
     dressesDescription: 'La robe-chemise à l\'antique en mousseline de coton blanche immaculée règne en maîtresse. Drapée sur le corps, elle possède souvent une petite traîne que les élégantes relèvent avec grâce.',
-    clothingDescription: 'En raison de la légèreté des robes, les femmes se couvrent de spencers (courtes vestes de velours coupées sous la poitrine) ou s\'enveloppent dans d\'immenses châles de cachemire importés d\'Orient lors de l\'expédition d\'Égypte.',
+    clothingDescription: 'En raison de la légèreté des robes, les femmes se couvrent de spencers (courtes vestes de velours coupées sous la poitrine) ou s\'enveloppent dans d\'immenses châles de cachemire importés d\'Orient lors de l\'expédition d\'Égypte. Côté masculin, le pantalon long des sans-culottes s\'oppose politiquement à la culotte de l\'Ancien Régime, et la redingote à grand col devient l\'emblème des Incroyables.',
     undergarmentsDescription: 'Disparition complète des paniers et des corps à baleines étouffants. Les femmes ne portent sous leur robe qu\'une simple chemise de corps ou un maillot couleur chair, donnant l\'illusion de la nudité des statues antiques.',
     accessoriesDescription: 'Réticules (petits sacs à main à cordon, ancêtres du sac féminin moderne, nécessaires puisque les robes n\'ont plus de poches), ombrelles, éventails miniatures républicains.',
     hairstylesDescription: 'Coiffures courtes inspirées de l\'Antiquité : coiffure « à la Titus » ou « à la victime » (nuque tondue rappelant le passage sous le couperet de la guillotine), diadèmes dorés et rubans spartiates.',
@@ -201,7 +201,7 @@ export const HISTORICAL_PERIODS: Period[] = [
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_ROBE_EMPIRE', 'GAR_ROBE_CHEMISE', 'GAR_REDINGOTE_FEMININE', 'GAR_SPENCER', 'GAR_PELISSE'],
+    garmentIds: ['GAR_ROBE_EMPIRE', 'GAR_ROBE_CHEMISE', 'GAR_REDINGOTE_FEMININE', 'GAR_SPENCER', 'GAR_PELISSE', 'GAR_CULOTTE', 'GAR_HABIT_FRANCAISE', 'GAR_GILET_BRODE', 'GAR_REDINGOTE_MASCULINE', 'GAR_PANTALON_SANS_CULOTTE'],
     designerIds: [],
     sourceIds: ['SRC_GALLIERA', 'SRC_BNF_GALLICA', 'SRC_QUICHERAT']
   },
@@ -252,7 +252,7 @@ export const HISTORICAL_PERIODS: Period[] = [
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_ROBE_EMPIRE', 'GAR_REDINGOTE_FEMININE', 'GAR_SPENCER', 'GAR_PELISSE'],
+    garmentIds: ['GAR_ROBE_EMPIRE', 'GAR_REDINGOTE_FEMININE', 'GAR_SPENCER', 'GAR_PELISSE', 'GAR_CULOTTE', 'GAR_REDINGOTE_MASCULINE'],
     designerIds: ['DES_LEROY'],
     sourceIds: ['SRC_GALLIERA', 'SRC_RACINET', 'SRC_MET_COSTUME']
   },
