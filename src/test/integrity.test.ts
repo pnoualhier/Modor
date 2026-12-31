@@ -92,6 +92,11 @@ describe('Modor — Intégrité des données historiques', () => {
       expect(garmentIds).toContain(id);
     }
     expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'coiffures')).toHaveLength(8);
+    // Sous-lot 2B — chaussures & bottes (catégorie `chaussures`)
+    for (const id of ['GAR_TALONS_ROUGES', 'GAR_BOTTINES', 'GAR_RICHELIEU_DERBY', 'GAR_STILETTO', 'GAR_BALLERINE', 'GAR_BOTTES_GO_GO', 'GAR_BASKETS', 'GAR_TABI']) {
+      expect(garmentIds).toContain(id);
+    }
+    expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'chaussures')).toHaveLength(8);
   });
 
   it('doit inclure les créateurs majeurs de la mode française', () => {
@@ -145,6 +150,8 @@ describe('Modor — Intégrité des données historiques', () => {
     // Le smoking masculin reste distinct du Smoking féminin d'YSL
     expect(searchEncyclopedia('tuxedo').some((r) => r.id === 'GAR_SMOKING_MASCULIN')).toBe(true);
     expect(searchEncyclopedia('bowler').some((r) => r.id === 'GAR_CHAPEAU_MELON')).toBe(true);
+    expect(searchEncyclopedia('stiletto').some((r) => r.id === 'GAR_STILETTO')).toBe(true);
+    expect(searchEncyclopedia('sneakers').some((r) => r.id === 'GAR_BASKETS')).toBe(true);
     expect(searchEncyclopedia('tuyau de poele').some((r) => r.id === 'GAR_HAUT_DE_FORME')).toBe(true);
   });
 
@@ -205,9 +212,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 58 vêtements, 35 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 66 vêtements, 35 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(58);
+    expect(HISTORICAL_GARMENTS).toHaveLength(66);
     expect(HISTORICAL_DESIGNERS).toHaveLength(35);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

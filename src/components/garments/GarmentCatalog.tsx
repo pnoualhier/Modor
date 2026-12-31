@@ -24,6 +24,7 @@ const CATEGORIES: { value: 'all' | GarmentCategory; label: string }[] = [
   { value: 'pantalons', label: 'Culottes, Pantalons & Jupe-culottes' },
   { value: 'accessoires', label: 'Accessoires & Fraises' },
   { value: 'coiffures', label: 'Coiffures & Chapeaux' },
+  { value: 'chaussures', label: 'Chaussures & Bottes' },
   { value: 'jupons', label: 'Jupons' },
 ];
 

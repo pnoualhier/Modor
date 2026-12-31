@@ -25,6 +25,7 @@
 | **Après `1A` (v1.6.0)** | **42** (+8) | 35 | Vestiaire masculin XVIe–XVIIIe ouvert |
 | **Après `1B` (v1.7.0)** | **50** (+16) | 35 | Masculin XIXe, robes de cour et du Second Empire |
 | **Jalon 1 (`1A` + `1B` + `2A`) — ✅ atteint en v1.8.0** | **58** (+24) | 35 | Ouverture du masculin XVIe–XIXe et activation de `coiffures` |
+| **Après `2B` (v1.9.0)** | **66** (+32) | 35 | Activation de `chaussures` (8 fiches, au-delà des 4 prévues pour le Jalon 2) |
 | **Jalon 2 — Cible principale (+ sélections `2B` [4], `3A` [4], `3B` [4] + `6A` [9] + `6B` [6])** | **70** (+36) | **50** (+15) | Activation de `chaussures`, `sous-vetements`, populaire/sport, métiers d’art & grands couturiers absents |
 | **Jalon 3 — Longue traîne (tous sous-lots `1A`–`5A` & `6A`–`6C`)** | **133** (+99) | **58** (+23) | Couverture complète XXe, XXIe (`21e`), régional, enfantin, professionnel & créateurs 2e vague |
 
@@ -39,7 +40,7 @@
 | 1 | **1A** | Masculin XVIe–XVIIIe (`Pourpoint`, `Haut-de-chausses`, `Justaucorps`, `Culotte`, `Habit à la française`, `Gilet brodé`, `Redingote masculine`, `Pantalon de sans-culotte`) + enrichissement `GAR_VERTUGADIN`, `GAR_CORPS_BALEINE`, `GAR_FRAISE` | 8 | P1 | Ajouter `SRC_VAM` si nécessaire *(non requis : aucune notice V&A utilisée)* | `[x]` v1.6.0 |
 | 2 | **1B** | Masculin XIXe & féminin majeur (`Frac`, `Costume trois-pièces`, `Jaquette`, `Smoking masculin XIXe`, `Manteau de cour`, `Robe mantoue`, `Robe de bal à crinoline`, `Robe princesse`) + enrichissement `GAR_CORSET`, `GAR_JUPON` | 8 | P1 | Vérifier distinction avec `GAR_SMOKING_FEMININ` *(fait : `GAR_SMOKING_MASCULIN` distinct)* | `[x]` v1.7.0 |
 | 3 | **2A** | Coiffures & chapeaux (`Perruque in-folio`, `Fontange`, `Tricorne`, `Haut-de-forme`, `Capeline romantique` *(livrée comme `Capote romantique`)*, `Chapeau melon`, `Chapeau cloche`, `Chapeau géant Belle Époque`) | 8 | P1 | Exposer l’onglet **`coiffures`** dans `GarmentCatalog.tsx` *(fait)* | `[x]` v1.8.0 |
-| 4 | **2B** | Chaussures & bottes (`Talons rouges`, `Bottines`, `Richelieu/Derby`, `Stiletto`, `Ballerine`, `Bottes go-go`, `Baskets/sneakers`, `Tabi`) | 8 | P1 | Exposer l’onglet **`chaussures`** dans `GarmentCatalog.tsx` | `[ ]` |
+| 4 | **2B** | Chaussures & bottes (`Talons rouges`, `Bottines`, `Richelieu/Derby`, `Stiletto`, `Ballerine`, `Bottes go-go`, `Baskets/sneakers`, `Tabi`) | 8 | P1 | Exposer l’onglet **`chaussures`** dans `GarmentCatalog.tsx` *(fait ; les 8 fiches livrées)* | `[x]` v1.9.0 |
 | 5 | **3A** | Sous-vêtements & lingerie (`Pantalette`, `Chemise de jour`, `Cache-corset`, `Soutien-gorge moderne`, `Gaine élastique`, `Guêpière`, `Bas Nylon`, `Collant`) | 8 | P1 | Exposer l’onglet **`sous-vetements`** dans `GarmentCatalog.tsx` | `[ ]` |
 | 6 | **3B** | Populaire, travail & sport (`Carmagnole`, `Blouse ouvrière`, `Bleus de travail`, `Casquette ouvrière`, `Marinière`, `Costume de bain en laine`, `Tenue de tennis`, `Polo Lacoste`) | 8 | P1 | Vérifier dates exactes et origines | `[ ]` |
 | 7 | **6A** | Grands créateurs absents XIXe–mi-XXe (`Doucet`, `Callot Sœurs`, `Redfern`, `Fortuny`, `Lelong`, `Rochas`, `Nina Ricci`, `Piguet`, `Fath`) | 9 | P1 | Portraits DP/CC vérifiés ou `images: []` | `[ ]` |

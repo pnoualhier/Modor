@@ -4,6 +4,24 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.9.0] — 2026-12-31
+
+### 👞 Sous-lot éditorial 2B — Chaussures & bottes (+8 fiches, total 66 pièces)
+- **Nouvel onglet « Chaussures & Bottes »** dans le filtre du catalogue, pour la catégorie `chaussures` jusqu'ici vide.
+- **8 fiches** : Souliers à talons rouges (`GAR_TALONS_ROUGES`), Bottines (`GAR_BOTTINES`), Richelieu et derby (`GAR_RICHELIEU_DERBY`), Escarpin à talon aiguille (`GAR_STILETTO`), Ballerine (`GAR_BALLERINE`), Bottes go-go (`GAR_BOTTES_GO_GO`), Baskets (`GAR_BASKETS`), Bottines Tabi (`GAR_TABI`). Les 8 fiches de la feuille de route sont livrées, et non les 4 retenues pour le Jalon 2.
+- Les points discutés sont présentés comme tels : invention du talon aiguille (Vivier ou fabricants italiens), origine du nom « richelieu », première botte go-go, empreintes rouges du premier défilé Margiela.
+- **Périodes** : 23 liens bidirectionnels ajoutés sur 15 périodes (Grand Siècle → années 2010).
+
+### 🖼️ Iconographie (+8 images, total 121)
+- The Met (CC0 ×2 : souliers à talons rouges 1690–1700, oxfords vers 1890), Palais Galliera / Paris Musées (CC0 ×2 : bottine vers 1869, ballerines vers 1842), Museum Rotterdam (CC BY-SA 3.0 : escarpins 2008–2009), Victoria and Albert Museum (photo Mabalu, CC BY-SA 4.0 : bottes Courrèges 1965), photos Commons (CC BY 2.0 : Converse ; CC BY-SA 4.0 : Tabi). Champ `credit` renseigné pour chaque licence CC BY / CC BY-SA.
+
+### 🔎 Recherche, tests & version
+- 12 synonymes ajoutés (`talon rouge`, `soulier`, `souliers`, `oxford`, `blucher`, `stiletto`, `talon aiguille`, `escarpin`, `repetto`, `courreges`, `sneakers`, `margiela`).
+- Compteurs mis à jour (66 vêtements, 121 images) ; tests : présence des 8 IDs, 8 fiches `chaussures`, recherches `stiletto` et `sneakers`.
+- Version **1.9.0**. Validation : lint, typecheck, 82 tests Vitest, build, liens (130 OK, 0 erreur) et `test:e2e` (9/9) au vert.
+
+---
+
 ## [1.8.0] — 2026-12-31
 
 ### 🎀 Sous-lot éditorial 2A — Coiffures & chapeaux (+8 fiches, total 58 pièces) — Jalon 1 atteint

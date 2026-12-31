@@ -78,11 +78,11 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ---
 
-## 4. Répertoire des 113 Ressources Visuelles Locales
+## 4. Répertoire des 121 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **113 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **121 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **61 ressources de vêtements & structures** (`src/data/garments.ts`, soit **58** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
+- **69 ressources de vêtements & structures** (`src/data/garments.ts`, soit **66** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
 - **30 portraits et œuvres de créateurs** (`src/data/designers.ts`). Cinq créateurs contemporains ou soumis à droits réservés (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (30 ressources)
@@ -106,7 +106,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **113 ressources 
 | **Jean Paul Gaultier** (né en 1952) | `jean_paul_gaultier_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
 | *(et 15 autres portraits documentés)* | `src/data/designers.ts` | Institutions patrimoniales & Wikimedia Commons | Liste blanche validée |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (61 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (69 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -138,6 +138,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **113 ressources 
 | `chapeau_melon_besson_galliera_1865.jpg` | Chapeau melon, Besson Frères (vers 1865) | Patrimoine | Palais Galliera / Paris Musées / CC0 |
 | `chapeau_belle_epoque_demay_galliera_1910.jpg` | Grand chapeau à plumes, Marcelle Demay (1910–1914) | Patrimoine | Palais Galliera / Paris Musées / CC0 |
 | `chapeau_cloche_poiret_met_1923.jpg` | Chapeau cloche de Paul Poiret (vers 1923) | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `talons_rouges_met_1690.jpg` | Souliers français à talons rouges (1690–1700) | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `bottine_galliera_1869.jpg` | Bottine en faille bleue à boutons (vers 1869) | Patrimoine | Palais Galliera / Paris Musées / CC0 |
+| `richelieu_oxfords_met_1890.jpg` | Oxfords (richelieus), A. Alexander (vers 1890) | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `stiletto_corbeau_museum_rotterdam.jpg` | Escarpins à talon aiguille « Corbeau » (2008–2009) | Patrimoine | Museum Rotterdam / CC BY-SA 3.0 |
+| `ballerines_galliera_1842.jpg` | Ballerines À la Providence (vers 1842) | Patrimoine | Palais Galliera / Paris Musées / CC0 |
+| `bottes_go_go_courreges_1965.jpg` | Bottes go-go d'André Courrèges (1965) | Patrimoine | Victoria and Albert Museum, photo Mabalu / CC BY-SA 4.0 |
+| `baskets_converse_all_star.jpg` | Baskets montantes en toile (Converse All Star) | Patrimoine | Photo Magnus D (Flickr) / CC BY 2.0 |
+| `tabi_margiela.jpg` | Bottines Tabi de Maison Margiela | Patrimoine | Photo Hajinishere / CC BY-SA 4.0 |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |

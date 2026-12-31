@@ -40,7 +40,7 @@ Les fonctionnalités sont réparties selon une arborescence claire, accessible d
    - *Comparateur de Silhouettes* : Canon de proportion normalisé (8,5 têtes), calques d'armature et métriques comparatives.
    - *Anatomie du Costume* : Dissection interactive par hotspots sur le corps du mannequin.
 3. **Vestiaire & Haute Couture** :
-   - *Catalogue des Vêtements & Structures* : Fiches illustrées des 58 pièces historiques avec planches et clichés issus de musées et collections publiques.
+   - *Catalogue des Vêtements & Structures* : Fiches illustrées des 66 pièces historiques avec planches et clichés issus de musées et collections publiques.
    - *Panthéon des Créateurs* : 35 biographies documentées des grands couturiers, couturières et modistes.
 4. **Pédagogie & Recherche** :
    - *Grand Quiz de la Mode* : 18 questions d'érudition réparties par siècles.
@@ -59,7 +59,7 @@ Les fonctionnalités sont réparties selon une arborescence claire, accessible d
 
 L'ensemble des données est centralisé dans des fichiers TypeScript typés de manière stricte dans `src/data/` :
 - `periods.ts` : 22 périodes historiques respectant l'interface `Period`.
-- `garments.ts` : 58 fiches de vêtements (dont 12 pièces masculines XVIe–XIXe et 8 coiffures) et structures avec photographies d'archives et notices techniques.
+- `garments.ts` : 66 fiches de vêtements (dont 12 pièces masculines XVIe–XIXe, 8 coiffures et 8 chaussures) et structures avec photographies d'archives et notices techniques.
 - `designers.ts` : 35 fiches de créateurs avec clichés d'époque et innovations stylistiques.
 - `silhouettes.ts` : Définitions vectorielles SVG paramétriques des silhouettes.
 - `anatomy.ts` : Modèles anatomiques et coordonnées des points tactiles.
@@ -94,16 +94,17 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 | 2026-12-31 | `1.6.0` | Sous-lot 1A livré : 8 fiches masculines XVIe–XVIIIe, 3 fiches enrichies, 8 images, 12 synonymes, filtres renommés, compteurs et version mis à jour. |
 | 2026-12-31 | `cbcf09f` | Correctif du test e2e d'accessibilité (attente de la fin des transitions CSS avant l'audit axe-core) : 9/9. |
 | 2026-12-31 | `1.7.0` | Sous-lot 1B livré : frac, costume trois-pièces, jaquette, smoking masculin, robe mantoue, grand habit de cour, robe de bal à crinoline, robe princesse ; corset et jupon enrichis ; 8 images ; 12 synonymes. |
-| 2026-12-31 | `1.8.0` | **Sous-lot 2A livré — Jalon 1 atteint** : 8 coiffures & chapeaux, onglet « Coiffures & Chapeaux », 8 images, 12 synonymes. |
+| 2026-12-31 | `1.8.0` | Sous-lot 2A livré — Jalon 1 atteint : 8 coiffures & chapeaux, onglet « Coiffures & Chapeaux », 8 images, 12 synonymes. |
+| 2026-12-31 | `1.9.0` | **Sous-lot 2B livré** : 8 chaussures & bottes, onglet « Chaussures & Bottes », 8 images, 12 synonymes. |
 
-**État chiffré de référence (v1.8.0)** : 22 périodes · 58 vêtements (dont 12 masculins et 8 coiffures) · 35 créateurs (30 portraits, 5 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · 113 images locales (dont 3 schémas SVG) · 82 tests Vitest (assertions étendues).
+**État chiffré de référence (v1.9.0)** : 22 périodes · 66 vêtements (dont 12 masculins, 8 coiffures et 8 chaussures) · 35 créateurs (30 portraits, 5 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · 121 images locales (dont 3 schémas SVG) · 82 tests Vitest (assertions étendues).
 
 ---
 
 ## 7. 📍 Journal d'avancement & point de reprise
 
 > [!IMPORTANT]
-> **Point de reprise actuel : sous-lot 2B** (voir §7.11). Le **Jalon 1** est atteint : sous-lots 1A (v1.6.0, §7.6 bis), 1B (v1.7.0, §7.8) et 2A (v1.8.0, §7.10) terminés et publiés. Les §7.1 à 7.3 sont conservés comme historique de la session du 30 décembre.
+> **Point de reprise actuel : sous-lot 3A** (voir §7.13). Le **Jalon 1** est atteint (1A v1.6.0, 1B v1.7.0, 2A v1.8.0) et le sous-lot 2B est livré en v1.9.0 (§7.12). Les §7.1 à 7.3 sont conservés comme historique de la session du 30 décembre.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -265,11 +266,36 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 - **Non vérifié** : rendu visuel de l'onglet sur mobile (les tests e2e passent, mais pas de capture). La capture `docs/screenshots/04_catalogue_vestiaire.*` reste à régénérer.
 - **Validations** : lint ✅, typecheck ✅, 82 tests ✅, build ✅, liens ✅ (122 OK), e2e ✅ 9/9.
 
-### 7.11. Prochaine reprise — sous-lot 2B (chaussures & bottes), vers le Jalon 2
+### 7.11. Sous-lot 2B — plan initial (✅ réalisé le 31 décembre 2026, voir §7.12)
 
 1. Fiches prévues : *Talons rouges*, *Bottines*, *Richelieu/Derby*, *Stiletto*, *Ballerine*, *Bottes go-go*, *Baskets/sneakers*, *Tabi* (catégorie `chaussures`, déjà définie et vide). Le Jalon 2 n'en retient que 4 (voir la roadmap) : décider avec l'auteur s'il faut faire les 8.
 2. **Prérequis UI** : ajouter `{ value: 'chaussures', label: 'Chaussures & Bottes' }` dans `CATEGORIES` de `GarmentCatalog.tsx`.
 3. Liens : *Talons rouges* ↔ `GAR_JUSTAUCORPS`, `GAR_PERRUQUE_IN_FOLIO` (le portrait de Rigaud montre les talons rouges) ; *Stiletto* ↔ `GAR_NEW_LOOK` ; *Bottes go-go* ↔ `GAR_MINI_JUPE`. Vérifier les droits pour *Tabi* (Margiela, 1988) et *Stiletto* (Roger Vivier) : pas d'image de création récente sans licence libre.
 4. Images : commencer par The Met (`Shoes MET`, `Boots MET`), Rijksmuseum (*schoen*, *laars*) et Paris Musées (*Paire de chaussures*, *Bottines*), en une commande groupée puis une planche-contact.
 5. Compteurs : 58 → 66 vêtements, 113 → 121 images (mêmes fichiers que pour 2A) ; version **v1.9.0** ; valider, cocher `2B`, CHANGELOG, commit et push.
+
+### 7.12. Session du 31 décembre 2026 (suite) — sous-lot 2B livré (v1.9.0)
+
+| ID | Siècle | Périodes | Image locale (licence) |
+| --- | :---: | --- | --- |
+| `GAR_TALONS_ROUGES` | 17 | Baroque, Rococo | `talons_rouges_met_1690.jpg` (The Met, CC0 — souliers **féminins** français) |
+| `GAR_BOTTINES` | 19 | Romantisme → 1900–1910 | `bottine_galliera_1869.jpg` (Galliera, CC0) |
+| `GAR_RICHELIEU_DERBY` | 19 | Tournure → années 1920 | `richelieu_oxfords_met_1890.jpg` (The Met, CC0 — paire **américaine** usée) |
+| `GAR_STILETTO` | 20 | 1950–1960, 1980–1990 | `stiletto_corbeau_museum_rotterdam.jpg` (Museum Rotterdam, **CC BY-SA 3.0** — modèle de 2008–2009) |
+| `GAR_BALLERINE` | 20 | Romantisme, 1950–1960 | `ballerines_galliera_1842.jpg` (Galliera, CC0 — ancêtre romantique) |
+| `GAR_BOTTES_GO_GO` | 20 | 1960–1970 | `bottes_go_go_courreges_1965.jpg` (V&A, photo Mabalu **CC BY-SA 4.0**, 530 px seulement) |
+| `GAR_BASKETS` | 20 | 1970–1980 → 2010–2020 | `baskets_converse_all_star.jpg` (photo Magnus D, **CC BY 2.0**) |
+| `GAR_TABI` | 20 | 1980–1990, 1990–2000, 2010–2020 | `tabi_margiela.jpg` (photo Hajinishere, **CC BY-SA 4.0**, 682×886, vue portée) |
+
+- **Choix effectués** : les 8 fiches de la roadmap livrées (pas seulement les 4 du Jalon 2) ; onglet « Chaussures & Bottes » ajouté après « Coiffures & Chapeaux » ; aucune nouvelle source `SRC_*`.
+- **Images à remplacer si possible** : le stiletto (aucun modèle Vivier/Dior des années 1950 en licence libre trouvé ; un escarpin Dior 1960–1970 à petit talon Louis a été écarté), les bottes go-go (petite photo) et les Tabi (photo amateur portée). Ce sont des créations récentes : pas d'image CC0 de musée disponible sur Commons.
+- **Validations** : lint ✅, typecheck ✅, 82 tests ✅, build ✅, liens ✅ (130 OK), e2e ✅ 9/9. Rendu visuel des nouveaux onglets non vérifié à l'écran.
+
+### 7.13. Prochaine reprise — sous-lot 3A (sous-vêtements & lingerie)
+
+1. Fiches prévues : *Pantalette*, *Chemise de jour*, *Cache-corset*, *Soutien-gorge moderne*, *Gaine élastique*, *Guêpière*, *Bas Nylon*, *Collant* (catégorie `sous-vetements`, déjà définie et vide). Le Jalon 2 en retient 4 ; faire les 8 par défaut, comme pour 2B.
+2. **Prérequis UI** : ajouter `{ value: 'sous-vetements', label: 'Sous-vêtements & Lingerie' }` dans `CATEGORIES` de `GarmentCatalog.tsx`.
+3. Anti-doublon : `GAR_CORSET`, `GAR_JUPON`, `GAR_CORPS_BALEINE` existent déjà (catégories `corsets` / `jupons`) ; la *Guêpière* doit rester distincte du corset (le corset en mentionne déjà le terme). Liens : *Guêpière* ↔ `GAR_NEW_LOOK` ; *Cache-corset* ↔ `GAR_CORSET` ; *Pantalette* ↔ `GAR_ROBE_EMPIRE` ; *Bas Nylon* / *Collant* ↔ `GAR_MINI_JUPE`.
+4. Images : The Met (`Drawers MET`, `Chemise MET`, `Corset cover MET`, `Brassiere MET`, `Girdle MET`, `Stockings MET`), Paris Musées (*Pantalon de femme*, *Cache-corset*, *Soutien-gorge*), Rijksmuseum (*onderbroek*, *hemd*) — en une commande groupée puis une planche-contact. Vérifier que les photos ne montrent pas de personnes en sous-vêtements identifiables sous licence douteuse.
+5. Compteurs : 66 → 74 vêtements, 121 → 129 images ; version **v1.10.0** ; valider, cocher `3A`, CHANGELOG, commit et push.
 

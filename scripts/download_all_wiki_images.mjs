@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 110 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 118 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -455,6 +455,39 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'chapeau_cloche_poiret_met_1923.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cloche_MET_67.110.26_CP3.jpg?width=2000'
+  },
+  // === SOUS-LOT 2B — CHAUSSURES & BOTTES (8 clichés, 1600 px max, JPEG q80) ===
+  {
+    filename: 'talons_rouges_met_1690.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shoes_MET_DT2630.jpg?width=2000'
+  },
+  {
+    filename: 'bottine_galliera_1869.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bottine,_1969.91.12.jpg?width=2000'
+  },
+  {
+    filename: 'richelieu_oxfords_met_1890.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Oxfords_MET_71.34.14a-b_CP2.jpg?width=2000'
+  },
+  {
+    filename: 'stiletto_corbeau_museum_rotterdam.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Paar_rode_pumps,_hoge_stiletto_hak,_%E2%80%9CCorbeau%E2%80%9D,_objectnr_87057-1-2.JPG?width=2000'
+  },
+  {
+    filename: 'ballerines_galliera_1842.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Paire_de_ballerines,_Paris_Mus%C3%A9es_20230903114530.jpg?width=2000'
+  },
+  {
+    filename: 'bottes_go_go_courreges_1965.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Go-go_boots_by_Andre_Courreges,_1965.jpg?width=2000'
+  },
+  {
+    filename: 'baskets_converse_all_star.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Converse_All_Star_High_White_(4649858686).jpg?width=2000'
+  },
+  {
+    filename: 'tabi_margiela.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tabi_shoes_modern_(margiela).png?width=2000'
   }
 ];
 

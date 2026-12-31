@@ -29,7 +29,7 @@ export const WardrobeShowcase: React.FC = () => {
             Le patrimoine du vestiaire féminin
           </h2>
           <p className="text-lg text-[#77736D] leading-relaxed font-light">
-            58 pièces et armatures emblématiques disséquées : matériaux d’époque, patrons, étymologie
+            66 pièces et armatures emblématiques disséquées : matériaux d’époque, patrons, étymologie
             et impact sur les gestes et la démarche quotidienne des femmes.
           </p>
         </div>
@@ -115,13 +115,13 @@ export const WardrobeShowcase: React.FC = () => {
           ))}
         </div>
 
-        {/* Callout box to visit full 58 garments */}
+        {/* Callout box to visit full 66 garments */}
         <div className="mt-14 p-6 bg-[#EFE9DF] border border-[#D9CBB7] rounded-sm flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <Sparkles className="w-6 h-6 text-[#9A3412] shrink-0" />
             <div>
               <p className="font-serif text-lg font-semibold text-[#242321]">
-                58 notices patrimoniales complètes dans l'application
+                66 notices patrimoniales complètes dans l'application
               </p>
               <p className="text-xs text-[#77736D]">
                 Fraises, manches gigots, jupons, corsets, mini-jupes Courrèges, tailleurs Power Dressing...

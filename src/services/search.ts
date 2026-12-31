@@ -90,7 +90,19 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'bonnet': ['capote romantique'],
   'capeline': ['capote romantique'],
   'cloche': ['chapeau cloche'],
-  'modiste': ['chapeau', 'coiffures']
+  'modiste': ['chapeau', 'coiffures'],
+  'talon rouge': ['souliers a talons rouges'],
+  'soulier': ['chaussures'],
+  'souliers': ['chaussures'],
+  'oxford': ['richelieu et derby'],
+  'blucher': ['richelieu et derby'],
+  'stiletto': ['escarpin a talon aiguille'],
+  'talon aiguille': ['escarpin a talon aiguille'],
+  'escarpin': ['escarpin a talon aiguille', 'ballerine'],
+  'repetto': ['ballerine'],
+  'courreges': ['bottes go-go'],
+  'sneakers': ['baskets'],
+  'margiela': ['bottines tabi']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {
