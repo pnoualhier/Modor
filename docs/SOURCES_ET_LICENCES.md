@@ -78,11 +78,11 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ---
 
-## 4. Répertoire des 97 Ressources Visuelles Locales
+## 4. Répertoire des 105 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **97 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **105 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **45 ressources de vêtements & structures** (`src/data/garments.ts`, soit **42** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
+- **53 ressources de vêtements & structures** (`src/data/garments.ts`, soit **50** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
 - **30 portraits et œuvres de créateurs** (`src/data/designers.ts`). Cinq créateurs contemporains ou soumis à droits réservés (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (30 ressources)
@@ -106,7 +106,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **97 ressources u
 | **Jean Paul Gaultier** (né en 1952) | `jean_paul_gaultier_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
 | *(et 15 autres portraits documentés)* | `src/data/designers.ts` | Institutions patrimoniales & Wikimedia Commons | Liste blanche validée |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (45 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (53 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -122,6 +122,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **97 ressources u
 | `gilet_brode_rijksmuseum_1770.jpg` | Veste à manches brodée (1770) | Patrimoine | Rijksmuseum / CC0 |
 | `redingote_masculine_1791.jpg` | Redingote masculine (Journal de la Mode et du Goût, 1791) | Patrimoine | Rijksmuseum / CC0 |
 | `sans_culotte_boilly_chenard.jpg` | Simon Chenard en sans-culotte, par Boilly (vers 1792) | Patrimoine | Musée Carnavalet / Domaine Public |
+| `robe_mantoue_met_1708.jpg` | Manteau / mantua (vers 1708) | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `grand_habit_marie_antoinette_gautier_dagoty.jpg` | Marie-Antoinette en grand habit, par Gautier-Dagoty (1775) | Patrimoine | Château de Versailles / Domaine Public |
+| `frac_costume_parisien_1810.jpg` | Frac, gilet croisé et pantalon (Costume Parisien, 1810) | Patrimoine | Rijksmuseum / CC0 |
+| `robe_bal_crinoline_pingat_met.jpg` | Robe de bal d'Émile Pingat (vers 1860) | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `robe_princesse_vam_1878.jpg` | Robe de coupe princesse (1878–1880) | Patrimoine | Victoria and Albert Museum, photo Mabalu / CC BY-SA 4.0 |
+| `costume_trois_pieces_hallwyl_1912.jpg` | Complet trois-pièces en cheviotte (1912–1915) | Patrimoine | Hallwylska museet (Stockholm) / Domaine Public |
+| `jaquette_hallwyl.jpg` | Costume à jaquette (fin XIXe – début XXe s.) | Patrimoine | Hallwylska museet (Stockholm) / Domaine Public |
+| `smoking_jacket_met_1855.jpg` | Smoking jacket, ancêtre du smoking (1854–1857) | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |

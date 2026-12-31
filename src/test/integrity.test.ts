@@ -78,6 +78,15 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(garmentIds).toContain('GAR_GILET_BRODE');
     expect(garmentIds).toContain('GAR_REDINGOTE_MASCULINE');
     expect(garmentIds).toContain('GAR_PANTALON_SANS_CULOTTE');
+    // Sous-lot 1B — masculin XIXe & grandes robes féminines
+    expect(garmentIds).toContain('GAR_FRAC');
+    expect(garmentIds).toContain('GAR_COSTUME_TROIS_PIECES');
+    expect(garmentIds).toContain('GAR_JAQUETTE');
+    expect(garmentIds).toContain('GAR_SMOKING_MASCULIN');
+    expect(garmentIds).toContain('GAR_GRAND_HABIT');
+    expect(garmentIds).toContain('GAR_ROBE_MANTOUE');
+    expect(garmentIds).toContain('GAR_ROBE_BAL_CRINOLINE');
+    expect(garmentIds).toContain('GAR_ROBE_PRINCESSE');
   });
 
   it('doit inclure les créateurs majeurs de la mode française', () => {
@@ -126,6 +135,10 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(searchEncyclopedia('pourpoint').some((r) => r.id === 'GAR_POURPOINT')).toBe(true);
     expect(searchEncyclopedia('trousses').some((r) => r.id === 'GAR_HAUT_DE_CHAUSSES')).toBe(true);
     expect(searchEncyclopedia('riding coat').some((r) => r.id === 'GAR_REDINGOTE_MASCULINE')).toBe(true);
+    expect(searchEncyclopedia('morning coat').some((r) => r.id === 'GAR_JAQUETTE')).toBe(true);
+    expect(searchEncyclopedia('mantua').some((r) => r.id === 'GAR_ROBE_MANTOUE')).toBe(true);
+    // Le smoking masculin reste distinct du Smoking féminin d'YSL
+    expect(searchEncyclopedia('tuxedo').some((r) => r.id === 'GAR_SMOKING_MASCULIN')).toBe(true);
   });
 
   it('doit garantir une symétrie bidirectionnelle stricte Period <-> Garment et Period <-> Designer', () => {
@@ -185,9 +198,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 42 vêtements, 35 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 50 vêtements, 35 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(42);
+    expect(HISTORICAL_GARMENTS).toHaveLength(50);
     expect(HISTORICAL_DESIGNERS).toHaveLength(35);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

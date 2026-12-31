@@ -194,6 +194,66 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_QUICHERAT', 'SRC_BNF_GALLICA', 'SRC_LELOIR']
   },
   {
+    id: 'GAR_ROBE_MANTOUE',
+    name: 'Robe mantoue',
+    category: 'robes',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII'],
+    century: 17,
+    eraDates: 'vers 1675 – 1720 (survivance en Angleterre comme robe de cour)',
+    definition: 'Robe féminine de dessus, ouverte devant et drapée sur le corps, appelée « manteau » dans les sources françaises de la fin du XVIIe siècle et « mantua » en anglais ; le terme « mantoue » en est la forme francisée moderne.',
+    anatomicalRole: 'Couvre le buste et les épaules en s’ouvrant sur une pièce d’estomac et une jupe visible devant, tandis que l’arrière se relève en drapé et en traîne.',
+    constructionDetails: 'Taillée d’un seul tenant des épaules à l’ourlet, sans couture de taille ; ajustée au dos par des plis cousus ou épinglés ; pans de devant ouverts et retroussés en arrière pour former un drapé qui laisse voir la doublure ; portée sur un corps baleiné, une pièce d’estomac et un jupon assorti ou contrasté.',
+    materials: ['Soies brochées et lampas', 'Fils d’argent et d’or', 'Taffetas (doublure)', 'Dentelle (engageantes)'],
+    socialContext: 'D’abord tenue de déshabillé plus confortable que le grand habit, elle devient la robe de ville et de réception de l’élite dans les dernières décennies du règne de Louis XIV, tandis que le grand habit reste exigé pour les cérémonies de Versailles.',
+    evolution: 'Création française de la fin du XVIIe siècle, rapidement adoptée en Angleterre où elle prend le nom de mantua, l’origine de ce mot étant discutée (francisation probable de « manteau » plutôt que référence aux soieries de Mantoue). En France, elle cède la place vers 1715–1720 à la robe volante puis à la robe à la française ; en Angleterre, une version très codifiée reste la robe de cour jusqu’au milieu du XVIIIe siècle.',
+    silhouetteEffect: 'Silhouette pyramidale : buste conique, drapé relevé sur les hanches à l’arrière, traîne au sol ; volumes concentrés derrière, annonçant les paniers.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_MANTOUE',
+        title: 'Manteau (mantua) en soie brochée de fils métalliques (vers 1708)',
+        author: 'Anonyme (Grande-Bretagne)',
+        year: 'vers 1708',
+        institution: 'The Metropolitan Museum of Art (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Mantua_MET_DT6539.jpg',
+        imageUrl: '/images/historical/robe_mantoue_met_1708.jpg',
+        caption: 'Mantua britannique conservée au Met : pans ouverts sur la jupe, manches courtes à revers et longue traîne, forme directement issue du « manteau » parisien de la fin du XVIIe siècle.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_QUICHERAT', 'SRC_BRUNA_DEMEY']
+  },
+  {
+    id: 'GAR_GRAND_HABIT',
+    name: 'Grand habit de cour',
+    category: 'robes',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII'],
+    century: 17,
+    eraDates: 'vers 1670 – 1789',
+    definition: 'Tenue de cérémonie féminine obligatoire à la cour de France pour les présentations, bals et grandes réceptions, composée d’un corps baleiné visible, d’une jupe sur paniers et d’une longue traîne détachable (la queue ou bas de robe).',
+    anatomicalRole: 'Enserre le buste dans un corps rigide à large décolleté qui dégage les épaules, puis élargit démesurément les hanches par le panier de cour.',
+    constructionDetails: 'Le grand corps, fortement baleiné et lacé au dos, est recouvert de la même étoffe que la jupe et non porté dessous comme sous-vêtement ; manches courtes garnies de plusieurs rangs de dentelle (engageantes) ; jupe très ample sur un grand panier ; traîne indépendante attachée à la taille, dont la longueur suit le rang de la personne.',
+    materials: ['Soies brochées de Lyon', 'Drap d’or et d’argent', 'Dentelles d’Alençon et de Bruxelles', 'Fanons de baleine', 'Pierreries et broderies'],
+    socialContext: 'Instrument de l’étiquette versaillaise : son port est imposé lors des présentations à la cour et des cérémonies, et la longueur de la traîne traduit la hiérarchie. Coûteux et contraignant, il est critiqué dès le XVIIIe siècle ; on ne le porte plus qu’aux occasions officielles, les robes à la française et à l’anglaise servant au quotidien.',
+    evolution: 'Fixé sous Louis XIV, il conserve jusqu’en 1789 un corps baleiné à l’ancienne alors que la mode évolue, ce qui le rend de plus en plus archaïque. La Révolution le fait disparaître ; le « grand habit de cour » rétabli sous le Premier Empire est une tenue différente, à taille haute et manteau de cour attaché aux épaules.',
+    silhouetteEffect: 'Buste conique très plat, épaules dégagées, hanches projetées latéralement par le grand panier, traîne étirée au sol.',
+    images: [
+      {
+        id: 'IMG_GAR_GRAND_HABIT',
+        title: 'Marie-Antoinette en grand habit de cour (1775)',
+        author: 'Jean-Baptiste André Gautier-Dagoty',
+        year: '1775',
+        institution: 'Château de Versailles / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Marie-Antoinette%3B_koningin_der_Fransen.jpg',
+        imageUrl: '/images/historical/grand_habit_marie_antoinette_gautier_dagoty.jpg',
+        caption: 'La reine en grand habit de soie bleue semée de fleurs de lys : corps baleiné à large décolleté, engageantes de dentelle, jupe sur grand panier et manteau royal doublé d’hermine.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_GALLIERA', 'SRC_BRUNA_DESSOUS']
+  },
+  {
     id: 'GAR_ROBE_FRANCAISE',
     name: 'Robe à la française',
     category: 'robes',
@@ -446,6 +506,36 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_QUICHERAT', 'SRC_BRUNA_DEMEY', 'SRC_BNF_GALLICA']
   },
   {
+    id: 'GAR_FRAC',
+    name: 'Frac',
+    category: 'vestes',
+    periodIds: ['PER_REVOLUTION_DIRECTOIRE', 'PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE'],
+    century: 19,
+    eraDates: 'vers 1785 – 1850 (tenue de jour), puis habit de soirée',
+    definition: 'Habit masculin court devant et prolongé derrière par deux basques étroites (les « queues ») ; le mot, attesté en français à la fin du XVIIIe siècle, vient de l’anglais « frock ». On l’appelle aussi habit à queue.',
+    anatomicalRole: 'Dégage le ventre et les cuisses par des devants coupés à la taille, tout en allongeant la silhouette au dos par les basques qui descendent jusqu’aux genoux.',
+    constructionDetails: 'Devants coupés horizontalement ou en biais à hauteur de taille ; dos étroit prolongé de deux basques fendues ; haut col montant rabattu et larges revers ; boutonnage croisé ou droit, souvent porté ouvert sur le gilet ; manches longues et ajustées.',
+    materials: ['Drap de laine fin', 'Velours (col)', 'Boutons de métal doré ou recouverts', 'Doublure de soie'],
+    socialContext: 'Vêtement de l’homme élégant du Directoire à la monarchie de Juillet, porté avec gilet, cravate et culotte puis pantalon. La couleur reste admise jusque vers 1830–1840 ; ensuite, le frac noir devient l’« habit noir » de soirée, uniforme de la bourgeoisie et des dandys.',
+    evolution: 'Né en Angleterre de l’habit de cheval et adopté en France avec l’anglomanie des années 1780, il remplace l’habit à la française comme tenue de jour. Peu à peu supplanté le jour par la redingote puis la jaquette, il devient au milieu du XIXe siècle la tenue de cérémonie du soir, encore portée aujourd’hui avec le nœud papillon blanc.',
+    silhouetteEffect: 'Torse court et bombé, taille marquée, jambes allongées : silhouette masculine en V, verticalité accentuée par les basques.',
+    images: [
+      {
+        id: 'IMG_GAR_FRAC',
+        title: 'Costume Parisien, 10 août 1810 : gilet croisé et pantalon de nankin rayé',
+        author: 'Anonyme (Journal des Dames et des Modes)',
+        year: '1810',
+        institution: 'Rijksmuseum (Amsterdam) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Journal_des_Dames_et_des_Modes,_Costume_Parisien,_10_ao%C3%BBt_1810,_(1079)_Gilet_crois%C3%A9_(..),_RP-P-2009-2411.jpg',
+        imageUrl: '/images/historical/frac_costume_parisien_1810.jpg',
+        caption: 'Gravure de mode parisienne du Premier Empire : homme en frac à haut col, gilet croisé à revers et pantalon rayé de nankin.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BNF_GALLICA', 'SRC_RACINET', 'SRC_LELOIR']
+  },
+  {
     id: 'GAR_ROBE_EMPIRE',
     name: 'Robe Empire',
     category: 'robes',
@@ -536,6 +626,36 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_GALLIERA', 'SRC_BRUNA_DESSOUS', 'SRC_MET_COSTUME']
   },
   {
+    id: 'GAR_ROBE_BAL_CRINOLINE',
+    name: 'Robe de bal à crinoline',
+    category: 'robes',
+    periodIds: ['PER_XIX_CRINOLINE'],
+    century: 19,
+    eraDates: 'vers 1855 – 1868',
+    definition: 'Toilette féminine du soir du Second Empire, à corsage décolleté sur les épaules et jupe immense portée sur la crinoline cage (voir Crinoline, qui désigne la structure et non la robe).',
+    anatomicalRole: 'Dégage largement les épaules et la gorge, affine la taille par un corsage pointu et donne à la jupe un volume en dôme qui peut dépasser plusieurs mètres de circonférence.',
+    constructionDetails: 'Corsage baleiné à pointe devant, encolure bateau garnie d’une berthe de dentelle ou de tulle, manches très courtes ; jupe montée à fronces ou à plis sur la taille, recouverte de volants étagés de tulle, de tarlatane ou de gaze, parsemés de nœuds et de fleurs artificielles ; souvent livrée avec un second corsage montant pour le jour.',
+    materials: ['Tulle de soie', 'Tarlatane', 'Taffetas et moire', 'Dentelle de Chantilly ou d’Alençon', 'Fleurs artificielles'],
+    socialContext: 'Emblème des bals des Tuileries et de la « fête impériale » autour de l’impératrice Eugénie. Les couturiers parisiens comme Charles Frederick Worth et Émile Pingat en font des pièces de prestige ; les teintes claires sont choisies pour briller à la lumière du gaz et des bougies.',
+    evolution: 'Elle naît de la superposition de jupons des années 1840 et atteint son ampleur maximale avec la crinoline cage brevetée en 1856–1857. À partir de 1865–1868, le volume se déplace vers l’arrière et annonce la tournure.',
+    silhouetteEffect: 'Silhouette en sablier extrême : épaules nues, taille fine, jupe en coupole sphérique au sol.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_BAL_CRINOLINE',
+        title: 'Robe de bal par Émile Pingat (vers 1860)',
+        author: 'Émile Pingat',
+        year: 'vers 1860',
+        institution: 'The Metropolitan Museum of Art (Costume Institute, C.I.69.33.1a, b) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ball_gown_MET_260130.jpg',
+        imageUrl: '/images/historical/robe_bal_crinoline_pingat_met.jpg',
+        caption: 'Robe de bal parisienne du couturier Émile Pingat : corsage décolleté à berthe, jupe en dôme couverte de volants de tulle sur crinoline.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_BRUNA_DESSOUS']
+  },
+  {
     id: 'GAR_TOURNURE',
     name: 'Tournure (ou faux-cul)',
     category: 'structures',
@@ -578,6 +698,37 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_GALLIERA', 'SRC_BRUNA_DESSOUS', 'SRC_RACINET']
   },
   {
+    id: 'GAR_ROBE_PRINCESSE',
+    name: 'Robe princesse',
+    category: 'robes',
+    periodIds: ['PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    eraDates: 'vers 1870 – 1910 (apogée vers 1878 – 1882)',
+    definition: 'Robe féminine coupée d’une seule pièce des épaules à l’ourlet, sans couture à la taille, grâce à de longues découpes verticales ; on parle aussi de « ligne princesse » ou de coupe princesse.',
+    anatomicalRole: 'Moule le buste, la taille et les hanches d’un seul jet et allonge le corps, en suivant étroitement le corset cuirasse.',
+    constructionDetails: 'Panneaux verticaux cousus des épaules ou des emmanchures jusqu’à l’ourlet (coutures dites princesse), qui assurent l’ajustement sans pinces ni couture de taille ; fermeture devant ou dos à boutons ; jupe étroite prolongée d’une traîne, garnie de plissés, de ruchés et de volants dans le bas.',
+    materials: ['Faille et satin de soie', 'Soie brochée', 'Cachemire de laine', 'Dentelle (garnitures)'],
+    socialContext: 'Toilette de jour, de réception ou de dîner de la bourgeoisie aisée. Sa coupe exige un corset long et un tailleur ou une couturière expérimentés : elle est un signe d’élégance moderne autour de 1880.',
+    evolution: 'Création parisienne souvent attribuée à Charles Frederick Worth ; son nom est traditionnellement associé à Alexandra, princesse de Galles, sans que ce lien soit établi avec certitude. Elle domine la mode autour de 1878–1882, au moment du corset cuirasse, puis survit comme principe de coupe dans les robes de la Belle Époque et dans la couture du XXe siècle.',
+    silhouetteEffect: 'Silhouette longue et fuselée, sans rupture à la taille, ventre plat, volume rejeté vers le bas et l’arrière de la jupe.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_PRINCESSE',
+        title: 'Robe de réception de coupe princesse (1878–1880)',
+        author: 'Mabalu (photographie) ; anonyme (robe)',
+        year: '1878 – 1880 (robe) ; 2014 (photographie)',
+        institution: 'Victoria and Albert Museum (Londres) / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Princess_line_dress,_1878.jpg',
+        imageUrl: '/images/historical/robe_princesse_vam_1878.jpg',
+        caption: 'Robe de coupe princesse exposée au Victoria and Albert Museum : panneaux continus des épaules aux hanches, devant plissé et ruché, garnitures de dentelle.',
+        credit: 'Photographie : Mabalu, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_BRUNA_DEMEY']
+  },
+  {
     id: 'GAR_CORSET',
     name: 'Corset',
     category: 'corsets',
@@ -588,8 +739,8 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     anatomicalRole: 'Modèle artificiellement la taille anatomique, affine le tour de taille jusqu\'à 45 cm et soutient la poitrine selon les canons de chaque décennie.',
     constructionDetails: 'Panneaux de coutil assemblés en biais pour épouser les formes, baleines d\'acier ou fanons insérés dans chaque couture, busc avant muni de crochets métalliques (invention de 1829) et œillets renforcés au dos.',
     materials: ['Coutil anglais', 'Baleines d\'acier trempé', 'Busc métallique à pitons', 'Soie satinée', 'Lacet de tresse'],
-    socialContext: 'Objet d\'intenses débats médicaux et moraux au XIXe siècle, accusé de comprimer le foie et la rate tout en étant exigé par la bienséance bourgeoise la plus rigide.',
-    evolution: 'Corset court Empire, corset romantique en sablier, corset Second Empire, corset cuirasse, puis corset droitier de la Belle Époque supprimé par Paul Poiret en 1906, avant d\'être réinterprété en guêpière et bustier au XXe siècle.',
+    socialContext: 'Objet d\'intenses débats médicaux et moraux au XIXe siècle, accusé de comprimer le foie et la rate tout en étant exigé par la bienséance bourgeoise la plus rigide. Sa fabrication s\'industrialise : le corset tissé sans couture breveté par Jean Werly à Bar-le-Duc en 1839 et la confection en série le mettent à la portée des classes moyennes et populaires.',
+    evolution: 'Corset court Empire, corset romantique en sablier, corset Second Empire, corset cuirasse, puis corset droitier de la Belle Époque supprimé par Paul Poiret en 1906, avant d\'être réinterprété en guêpière et bustier au XXe siècle. Le terme « corset » succède au XIXe siècle au « corps » de l\'Ancien Régime (voir Corps à baleines). Le corset long dit cuirasse (vers 1875–1885) accompagne la robe princesse, et le corset droit devant de 1900, souvent attribué à la corsetière Inès Gaches-Sarraute, impose la silhouette en S.',
     silhouetteEffect: 'Affine impitoyablement la taille naturelle et redresse le buste.',
     images: [
       {
@@ -618,8 +769,8 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     anatomicalRole: 'Amortit les angles des armatures métalliques ou procure seul une ampleur vaporeuse.',
     constructionDetails: 'Composé de plusieurs volants froncés ou plissés superposés, garnis d\'entre-deux de broderie anglaise ou de dentelle, taille coulissée à cordon.',
     materials: ['Batiste de lin', 'Taffetas de soie froufroutant', 'Nylon', 'Organdi de coton'],
-    socialContext: 'Objet érotique et poétique de la littérature du XIXe siècle (le « frou-frou » du jupon de soie célébré par Maupassant).',
-    evolution: 'Superposé par dizaines sous Louis XIV et dans les années 1840, réduit à un rôle protecteur sous la crinoline, il renaît en nylon sous le New Look des années 1950.',
+    socialContext: 'Objet érotique et poétique de la littérature du XIXe siècle (le « frou-frou » du jupon de soie célébré par Maupassant). Dans les milieux populaires, le jupon de laine ou de futaine, souvent visible sous une jupe relevée pour le travail, sert d\'abord à tenir chaud.',
+    evolution: 'Superposé par dizaines sous Louis XIV et dans les années 1840, il est alors raidi par une étoffe de crin et de lin, la « crinoline », qui donne son nom à la cage d\'acier de 1856. Réduit à un rôle protecteur sous la crinoline cage, où il masque les cerceaux sous la robe de bal (voir Robe de bal à crinoline), il renaît en nylon sous le New Look des années 1950.',
     silhouetteEffect: 'Donne une silhouette vaporeuse et une démarche musicale rythmée par le froissement de la soie.',
     images: [
       {
@@ -636,6 +787,96 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       }
     ],
     sourceIds: ['SRC_GALLIERA', 'SRC_LELOIR']
+  },
+  {
+    id: 'GAR_COSTUME_TROIS_PIECES',
+    name: 'Costume trois-pièces',
+    category: 'vestes',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    eraDates: 'vers 1860 – 1910 (puis costume masculin standard du XXe siècle)',
+    definition: 'Costume masculin composé d’un veston, d’un gilet et d’un pantalon taillés dans la même étoffe, appelé en français « complet » ou « complet-veston ».',
+    anatomicalRole: 'Habille le corps de façon continue et uniforme des épaules aux chevilles, sans basques, en effaçant la taille au profit d’une ligne droite.',
+    constructionDetails: 'Veston court sans couture de taille, s’arrêtant aux hanches, à revers crantés et trois ou quatre boutons ; gilet droit à boutons, dos en doublure ; pantalon droit à pont puis à braguette boutonnée ; poches plaquées ou passepoilées.',
+    materials: ['Cheviotte et tweed de laine', 'Drap peigné', 'Flanelle', 'Doublure de serge ou de satin', 'Boutons de corne'],
+    socialContext: 'D’abord tenue de campagne, de voyage ou de matinée, jugée trop familière pour les visites, il gagne la ville chez les jeunes hommes et les employés à la fin du XIXe siècle. Les maisons de confection et les grands magasins en font le vêtement de la bourgeoisie et des classes moyennes.',
+    evolution: 'Le veston dérive de la veste ample anglaise (lounge ou sack coat) des années 1850–1860 : c’est une influence anglaise adaptée par les tailleurs parisiens. L’assortiment des trois pièces se généralise dans les années 1870–1880 ; après 1918, le complet supplante la jaquette et la redingote et devient le costume masculin de référence.',
+    silhouetteEffect: 'Silhouette masculine rectangulaire et sobre, épaules naturelles, taille peu marquée, verticalité continue de la veste au pantalon.',
+    images: [
+      {
+        id: 'IMG_GAR_COSTUME_TROIS_PIECES',
+        title: 'Complet en cheviotte grise : veston, gilet et pantalon (1912–1915)',
+        author: 'Jens Mohr (photographie) ; tailleur anonyme',
+        year: '1912 – 1915',
+        institution: 'Hallwylska museet (Stockholm) / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:KOSTYM_(kavaj-)_Best%C3%A5ende_av_kavaj,_v%C3%A4st_och_byxor_-_Hallwylska_museet_-_89323.tif',
+        imageUrl: '/images/historical/costume_trois_pieces_hallwyl_1912.jpg',
+        caption: 'Costume trois-pièces en cheviotte gris chiné ayant appartenu à Walther von Hallwyl : veston à revers crantés, gilet assorti et pantalon droit, coupe européenne du début du XXe siècle.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DEMEY', 'SRC_LELOIR', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_JAQUETTE',
+    name: 'Jaquette',
+    category: 'vestes',
+    periodIds: ['PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    eraDates: 'vers 1870 – 1914 (puis tenue de cérémonie)',
+    definition: 'Habit masculin de jour, boutonné à la taille, dont les devants s’arrondissent en s’écartant vers deux basques arrière ; c’est l’équivalent de l’anglais « morning coat ».',
+    anatomicalRole: 'Marque la taille par un seul point de boutonnage, puis dégage les cuisses par une courbe continue des devants vers les basques.',
+    constructionDetails: 'Veste ajustée à couture de taille, un à trois boutons ; devants taillés en arrondi fuyant ; dos à deux basques avec boutons décoratifs à la taille ; revers crantés ou châle ; portée avec un gilet droit ou croisé et un pantalon rayé ou assorti.',
+    materials: ['Drap et cheviotte de laine', 'Vigogne', 'Doublure de soie', 'Boutons de corne ou recouverts'],
+    socialContext: 'Tenue habillée de la journée pour les visites, les affaires, les courses ou les mariages ; elle se porte avec le haut-de-forme. Elle remplace la redingote comme vêtement de jour élégant à la fin du XIXe siècle.',
+    evolution: 'Issue de l’habit de cheval anglais aux devants coupés en biais, elle s’impose en France sous la IIIe République. Concurrencée après 1918 par le complet-veston, elle reste la tenue de cérémonie de jour (mariages, courses hippiques, réceptions officielles).',
+    silhouetteEffect: 'Silhouette masculine élancée en ogive : taille marquée, devants fuyants en courbe et basques allongeant la jambe.',
+    images: [
+      {
+        id: 'IMG_GAR_JAQUETTE',
+        title: 'Jaquette, gilet et pantalon en cheviotte peignée bleu-vert sombre',
+        author: 'Jens Mohr (photographie) ; tailleur anonyme',
+        year: 'fin XIXe – début XXe siècle (date non précisée par le musée)',
+        institution: 'Hallwylska museet (Stockholm) / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:KOSTYM_(jaquette-)_Best%C3%A5ende_av_jaquette,_v%C3%A4st_och_byxor_-_Hallwylska_museet_-_89322.tif',
+        imageUrl: '/images/historical/jaquette_hallwyl.jpg',
+        caption: 'Costume à jaquette ayant appartenu à Walther von Hallwyl : devants arrondis fuyant vers les basques, gilet et pantalon assortis, boutons de corne.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DEMEY', 'SRC_LELOIR', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_SMOKING_MASCULIN',
+    name: 'Smoking masculin',
+    category: 'vestes',
+    periodIds: ['PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    eraDates: 'vers 1850 (veste d’intérieur) – vers 1890 (veste de dîner)',
+    definition: 'Veste masculine du soir sans basques, à revers de soie, portée avec un pantalon à galon ; le mot français « smoking » est un emprunt tronqué à l’anglais « smoking jacket », la veste d’intérieur dans laquelle on fumait. À ne pas confondre avec Le Smoking féminin d’Yves Saint Laurent (1966).',
+    anatomicalRole: 'Offre une alternative courte et plus libre à l’habit à queue, en couvrant le buste jusqu’aux hanches.',
+    constructionDetails: 'Veste coupée comme un veston, à un bouton ; revers en châle ou en pointe parementés de satin ou de gros-grain ; pantalon assorti à galon de soie sur la couture extérieure ; porté avec chemise à plastron, nœud papillon noir et gilet ou ceinture. La veste d’intérieur qui l’a précédé, en velours ou en laine, était souvent ornée de brandebourgs et doublée ou ouatinée.',
+    materials: ['Drap de laine noir ou bleu nuit', 'Satin ou gros-grain de soie (revers)', 'Velours (veste d’intérieur)', 'Galons de soie'],
+    socialContext: 'D’abord vêtement privé, porté au fumoir pour protéger l’habit de l’odeur du tabac, il devient pour les dîners entre hommes ou en petit comité une tenue du soir moins solennelle que l’habit noir, réservé aux bals et aux soirées officielles.',
+    evolution: 'Influence anglaise : la veste d’intérieur apparaît au milieu du XIXe siècle ; selon une tradition souvent citée, le prince de Galles aurait commandé une veste de dîner sans basques à son tailleur londonien vers 1865, mais cette datation reste discutée. Le mot « smoking » désigne en France la tenue de dîner à la fin du XIXe siècle, et elle se diffuse largement au XXe siècle.',
+    silhouetteEffect: 'Silhouette masculine nocturne courte et nette, contraste du noir et du blanc, revers brillants accrochant la lumière.',
+    images: [
+      {
+        id: 'IMG_GAR_SMOKING_MASCULIN',
+        title: 'Veste d’intérieur (smoking jacket) en laine bordée de soie (1854–1857)',
+        author: 'Anonyme (États-Unis)',
+        year: '1854 – 1857',
+        institution: 'The Metropolitan Museum of Art (Costume Institute, C.I.63.7.1) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Smoking_jacket_MET_C.I.63.7.1_F.jpg',
+        imageUrl: '/images/historical/smoking_jacket_met_1855.jpg',
+        caption: 'Smoking jacket américaine du milieu du XIXe siècle, ancêtre direct du smoking : veste d’intérieur en laine bleue bordée de soie, doublure matelassée rouge.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_BRUNA_DEMEY', 'SRC_LELOIR']
   },
   {
     id: 'GAR_ROBE_BELLE_EPOQUE',

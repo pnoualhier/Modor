@@ -36,7 +36,7 @@ export const App: React.FC = () => {
         {/* Section 5: Comprendre la silhouette (Architecture & armatures) */}
         <SilhouetteShowcase />
 
-        {/* Section 6: Le patrimoine du vestiaire (42 pièces décryptées) */}
+        {/* Section 6: Le patrimoine du vestiaire (50 pièces décryptées) */}
         <WardrobeShowcase />
 
         {/* Section 7: Créateurs et maisons de mode (35 grands couturiers) */}

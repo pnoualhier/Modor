@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 94 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 102 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -389,6 +389,39 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'sans_culotte_boilly_chenard.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Louis-L%C3%A9opold_Boilly_Le_chanteur_Simon_Chenard_en_costume_de_sans-culotte.jpg?width=2000'
+  },
+  // === SOUS-LOT 1B — MASCULIN XIXe & GRANDES ROBES FÉMININES (8 clichés, 1600 px max, JPEG q80) ===
+  {
+    filename: 'frac_costume_parisien_1810.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Journal_des_Dames_et_des_Modes,_Costume_Parisien,_10_ao%C3%BBt_1810,_(1079)_Gilet_crois%C3%A9_(..),_RP-P-2009-2411.jpg?width=2000'
+  },
+  {
+    filename: 'costume_trois_pieces_hallwyl_1912.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/KOSTYM_(kavaj-)_Best%C3%A5ende_av_kavaj,_v%C3%A4st_och_byxor_-_Hallwylska_museet_-_89323.tif?width=2000'
+  },
+  {
+    filename: 'jaquette_hallwyl.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/KOSTYM_(jaquette-)_Best%C3%A5ende_av_jaquette,_v%C3%A4st_och_byxor_-_Hallwylska_museet_-_89322.tif?width=2000'
+  },
+  {
+    filename: 'smoking_jacket_met_1855.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Smoking_jacket_MET_C.I.63.7.1_F.jpg?width=2000'
+  },
+  {
+    filename: 'grand_habit_marie_antoinette_gautier_dagoty.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Marie-Antoinette%3B_koningin_der_Fransen.jpg?width=2000'
+  },
+  {
+    filename: 'robe_mantoue_met_1708.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mantua_MET_DT6539.jpg?width=2000'
+  },
+  {
+    filename: 'robe_bal_crinoline_pingat_met.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ball_gown_MET_260130.jpg?width=2000'
+  },
+  {
+    filename: 'robe_princesse_vam_1878.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Princess_line_dress,_1878.jpg?width=2000'
   }
 ];
 

@@ -4,6 +4,33 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.7.0] — 2026-12-31
+
+### 🎩 Sous-lot éditorial 1B — Masculin XIXe & grandes robes féminines (+8 fiches, total 50 pièces)
+- **4 fiches masculines** (`src/data/garments.ts`) :
+  - **Frac (`GAR_FRAC`)** : habit à queue venu de l'anglais *frock*, tenue de jour du Directoire à la monarchie de Juillet puis « habit noir » du soir.
+  - **Costume trois-pièces (`GAR_COSTUME_TROIS_PIECES`)** : complet-veston (veston, gilet, pantalon assortis), adaptation du *lounge coat* anglais.
+  - **Jaquette (`GAR_JAQUETTE`)** : *morning coat* à devants arrondis, tenue habillée de jour de la IIIe République.
+  - **Smoking masculin (`GAR_SMOKING_MASCULIN`)** : de la *smoking jacket* d'intérieur à la veste de dîner, strictement distinct de `GAR_SMOKING_FEMININ`.
+- **4 fiches féminines** :
+  - **Robe mantoue (`GAR_ROBE_MANTOUE`)** : « manteau » de la fin du XVIIe siècle, devenu *mantua* en Angleterre (étymologie présentée comme discutée).
+  - **Grand habit de cour (`GAR_GRAND_HABIT`)** : tenue d'étiquette de Versailles (grand corps, panier de cour, traîne), distincte du grand habit du Premier Empire.
+  - **Robe de bal à crinoline (`GAR_ROBE_BAL_CRINOLINE`)** : toilette des bals des Tuileries, distincte de la structure `GAR_CRINOLINE`.
+  - **Robe princesse (`GAR_ROBE_PRINCESSE`)** : coupe d'une seule pièce sans couture de taille (attribution à Worth et lien avec la princesse de Galles présentés avec prudence).
+- **2 fiches enrichies** sans changement d'identifiant : `GAR_CORSET` (corset tissé de Jean Werly, 1839 ; corset cuirasse ; corset droit devant ; lien corps / corset) et `GAR_JUPON` (étoffe de crin et de lin à l'origine du mot « crinoline », jupon populaire).
+- **Périodes** : liens bidirectionnels ajoutés pour 9 périodes (Grand Siècle → Belle Époque).
+
+### 🖼️ Iconographie (+8 images, total 105)
+- The Met (CC0 ×3 : mantua vers 1708, robe de bal d'Émile Pingat vers 1860, smoking jacket 1854–1857), Rijksmuseum (CC0 : *Costume Parisien* 1810), château de Versailles (domaine public : Marie-Antoinette par Gautier-Dagoty, 1775), Victoria and Albert Museum (photo CC BY-SA 4.0, auteur crédité), Hallwylska museet (domaine public ×2).
+- Trois résultats écartés après vérification visuelle : une « jaquette » du Palais Galliera (veste féminine), une « robe princesse » (vêtement de poupée) et une robe de Worth en deux pièces.
+
+### 🔎 Recherche, tests & version
+- 12 synonymes ajoutés (`habit à queue`, `habit noir`, `complet`, `complet-veston`, `morning coat`, `smoking jacket`, `tuxedo`, `dinner jacket`, `mantua`, `manteau de cour`, `ligne princesse`, `robe de bal`).
+- Compteurs mis à jour (50 vêtements, 105 images) dans les tests, la landing, `docs/`, le README et la barre rapide ; contrôles de recherche ajoutés (`morning coat`, `mantua`, `tuxedo`).
+- Version **1.7.0**. Validation : lint, typecheck, 82 tests Vitest, build, liens (114 OK, 0 erreur) et `test:e2e` (9/9) au vert.
+
+---
+
 ## [1.6.0] — 2026-12-31
 
 ### 👔 Sous-lot éditorial 1A — Vestiaire masculin XVIe–XVIIIe (+8 fiches, total 42 pièces)

@@ -40,7 +40,7 @@ Les fonctionnalités sont réparties selon une arborescence claire, accessible d
    - *Comparateur de Silhouettes* : Canon de proportion normalisé (8,5 têtes), calques d'armature et métriques comparatives.
    - *Anatomie du Costume* : Dissection interactive par hotspots sur le corps du mannequin.
 3. **Vestiaire & Haute Couture** :
-   - *Catalogue des Vêtements & Structures* : Fiches illustrées des 42 pièces historiques avec planches et clichés issus de musées et collections publiques.
+   - *Catalogue des Vêtements & Structures* : Fiches illustrées des 50 pièces historiques avec planches et clichés issus de musées et collections publiques.
    - *Panthéon des Créateurs* : 35 biographies documentées des grands couturiers, couturières et modistes.
 4. **Pédagogie & Recherche** :
    - *Grand Quiz de la Mode* : 18 questions d'érudition réparties par siècles.
@@ -59,7 +59,7 @@ Les fonctionnalités sont réparties selon une arborescence claire, accessible d
 
 L'ensemble des données est centralisé dans des fichiers TypeScript typés de manière stricte dans `src/data/` :
 - `periods.ts` : 22 périodes historiques respectant l'interface `Period`.
-- `garments.ts` : 42 fiches de vêtements (dont 8 pièces masculines XVIe–XVIIIe) et structures avec photographies d'archives et notices techniques.
+- `garments.ts` : 50 fiches de vêtements (dont 12 pièces masculines XVIe–XIXe) et structures avec photographies d'archives et notices techniques.
 - `designers.ts` : 35 fiches de créateurs avec clichés d'époque et innovations stylistiques.
 - `silhouettes.ts` : Définitions vectorielles SVG paramétriques des silhouettes.
 - `anatomy.ts` : Modèles anatomiques et coordonnées des points tactiles.
@@ -91,16 +91,18 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 | 2026-12-30 | `7c9891d` | Accessibilité : contrastes corrigés, `aria-label` manquants, Playwright + axe-core (`npm run test:e2e`), workflow CI GitHub (`.github/workflows/ci.yml`). |
 | 2026-12-30 | `a34b6d8` | Plan d'extension éditoriale : `docs/EDITORIAL_CATALOGUE_EXPANSION_PLAN.md` (audit de 429 candidats, priorités P1–P4, standard éditorial Partie L, protocole iconographique Partie M) et `docs/EDITORIAL_CATALOGUE_ROADMAP.md` (15 sous-lots). |
 | 2026-12-30 | `1e701ee` | Démarrage puis mise en pause du sous-lot 1A ; documentation de reprise (README, CONTEXT, CHANGELOG). |
-| 2026-12-31 | `1.6.0` | **Sous-lot 1A livré** : 8 fiches masculines XVIe–XVIIIe, 3 fiches enrichies, 8 images, 12 synonymes, filtres renommés, compteurs et version mis à jour. |
+| 2026-12-31 | `1.6.0` | Sous-lot 1A livré : 8 fiches masculines XVIe–XVIIIe, 3 fiches enrichies, 8 images, 12 synonymes, filtres renommés, compteurs et version mis à jour. |
+| 2026-12-31 | `cbcf09f` | Correctif du test e2e d'accessibilité (attente de la fin des transitions CSS avant l'audit axe-core) : 9/9. |
+| 2026-12-31 | `1.7.0` | **Sous-lot 1B livré** : frac, costume trois-pièces, jaquette, smoking masculin, robe mantoue, grand habit de cour, robe de bal à crinoline, robe princesse ; corset et jupon enrichis ; 8 images ; 12 synonymes. |
 
-**État chiffré de référence (v1.6.0)** : 22 périodes · 42 vêtements (dont 8 masculins) · 35 créateurs (30 portraits, 5 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · 97 images locales (dont 3 schémas SVG) · 82 tests Vitest (assertions étendues).
+**État chiffré de référence (v1.7.0)** : 22 périodes · 50 vêtements (dont 12 masculins) · 35 créateurs (30 portraits, 5 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · 105 images locales (dont 3 schémas SVG) · 82 tests Vitest (assertions étendues).
 
 ---
 
 ## 7. 📍 Journal d'avancement & point de reprise
 
 > [!IMPORTANT]
-> **Point de reprise actuel : sous-lot 1B** (voir §7.7). Le sous-lot 1A est terminé et publié en v1.6.0 (§7.6 bis). Les §7.1 à 7.3 sont conservés comme historique de la session du 30 décembre.
+> **Point de reprise actuel : sous-lot 2A** (voir §7.9). Les sous-lots 1A (v1.6.0, §7.6 bis) et 1B (v1.7.0, §7.8) sont terminés et publiés. Les §7.1 à 7.3 sont conservés comme historique de la session du 30 décembre.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -208,7 +210,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 - **Outillage** : les dépendances avaient disparu (`node_modules` absent) → `npm ci` à relancer si besoin. L'API Commons renvoie parfois `429` / `cirrussearch-too-busy-error` : espacer les requêtes (4–15 s).
 - **Toujours en suspens (arbitrage de l'auteur)** : accroche « mode **féminine** en France » (CONTEXT §1, README, landing `index.html`) à reformuler maintenant que le vestiaire masculin est ouvert ; capture d'écran `docs/screenshots/04_catalogue_vestiaire.*` à régénérer (`scripts/capture_screenshots.cjs`) ; le manifeste `scripts/download_all_wiki_images.mjs` télécharge les originaux non redimensionnés (relancer la compression après usage).
 
-### 7.7. Prochaine reprise — sous-lot 1B (masculin XIXe & grandes robes féminines)
+### 7.7. Sous-lot 1B — plan initial (✅ réalisé le 31 décembre 2026, voir §7.8)
 
 1. Contrôle anti-doublon de : *Frac*, *Costume trois-pièces*, *Jaquette*, *Smoking masculin XIXe* (≠ `GAR_SMOKING_FEMININ`), *Manteau de cour (grand habit)*, *Robe mantoue*, *Robe de bal à crinoline* (≠ `GAR_CRINOLINE`, qui est la structure), *Robe princesse* ; plus enrichissement de `GAR_CORSET` et `GAR_JUPON`.
 2. Périodes probables : `PER_XIX_EMPIRE` → `PER_XIX_FIN_SIECLE` (frac, trois-pièces), `PER_XIX_TOURNURE`/`FIN_SIECLE` (jaquette, smoking vers 1880–1890), `PER_BAROQUE_LOUIS_XIV`/`ROCOCO` (mantoue, grand habit), `PER_XIX_CRINOLINE` (robe de bal), `PER_XIX_TOURNURE` (robe princesse, souvent attribuée à Worth vers 1870 — formulation prudente).
@@ -216,4 +218,31 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 4. Images : mêmes règles (Commons avec licence vérifiée, The Met / Rijksmuseum / Paris Musées CC0 très riches pour le XIXe ; recherche par l'API `generator=search` en espaçant les appels) ; compression 1600 px / q80 ; ajout au manifeste.
 5. Mettre à jour les compteurs : 42 → 50 vêtements, 97 → 105 images (tests `integrity`, `interactions`, `validation`, `images-integrity`, `landing` ; `landing/src/data/landingData.ts` et composants ; `QuickNavBar` badge ; README, CONTEXT, `docs/`).
 6. Valider (lint, typecheck, test, build, check:links, test:e2e), cocher `1B` dans la roadmap, CHANGELOG **v1.7.0**, commit et push. Après 1B puis 2A (onglet `coiffures` à exposer), le **Jalon 1 (58 vêtements)** sera atteint.
+
+### 7.8. Session du 31 décembre 2026 (suite) — sous-lot 1B livré (v1.7.0)
+
+| ID | Catégorie | Siècle | Périodes | Image locale (licence) |
+| --- | --- | :---: | --- | --- |
+| `GAR_ROBE_MANTOUE` | `robes` | 17 | Baroque, Rococo | `robe_mantoue_met_1708.jpg` (The Met, CC0 — pièce **britannique**, dit dans la légende) |
+| `GAR_GRAND_HABIT` | `robes` | 17 | Baroque, Rococo | `grand_habit_marie_antoinette_gautier_dagoty.jpg` (Versailles, DP) |
+| `GAR_FRAC` | `vestes` | 19 | Révolution, Empire, Romantisme, Crinoline | `frac_costume_parisien_1810.jpg` (Rijksmuseum, CC0) |
+| `GAR_ROBE_BAL_CRINOLINE` | `robes` | 19 | Crinoline | `robe_bal_crinoline_pingat_met.jpg` (The Met, CC0) |
+| `GAR_ROBE_PRINCESSE` | `robes` | 19 | Tournure, Fin de siècle, 1900–1910 | `robe_princesse_vam_1878.jpg` (V&A, photo Mabalu **CC BY-SA 4.0** — champ `credit` renseigné ; 720×960 px seulement) |
+| `GAR_COSTUME_TROIS_PIECES` | `vestes` | 19 | Crinoline, Tournure, Fin de siècle, 1900–1910 | `costume_trois_pieces_hallwyl_1912.jpg` (Hallwylska museet, DP) |
+| `GAR_JAQUETTE` | `vestes` | 19 | Tournure, Fin de siècle, 1900–1910 | `jaquette_hallwyl.jpg` (Hallwylska museet, DP — date non précisée par le musée) |
+| `GAR_SMOKING_MASCULIN` | `vestes` | 19 | Tournure, Fin de siècle, 1900–1910 | `smoking_jacket_met_1855.jpg` (The Met, CC0 — veste d'intérieur **américaine**, ancêtre du smoking) |
+
+- **Choix effectués** : `GAR_GRAND_HABIT` et `GAR_ROBE_MANTOUE` en `century: 17` (fixés sous Louis XIV) ; le grand habit du Premier Empire est signalé comme une tenue différente (déjà illustrée dans `PER_XIX_EMPIRE`) ; aucune nouvelle source `SRC_*`.
+- **Points à surveiller** : 3 des 8 images ne sont pas françaises (mantua britannique, smoking jacket américaine, costumes suédois Hallwyl) — c'est dit dans chaque légende ; la photo de la robe princesse est petite (à remplacer si un cliché CC0 de meilleure qualité est trouvé).
+- **Méthode d'images plus rapide** (retour de l'auteur : la recherche du 1B a pris environ 16 minutes, jugé trop long) : interroger en priorité les collections fiables déjà repérées — The Met (`<objet> MET`), Rijksmuseum (titres en néerlandais : *japon*, *vest*, *pak*, *kniebroek*, *modeprent*), Paris Musées (Galliera, Carnavalet : titres en français, attention aux pièces féminines homonymes), Hallwylska museet (*KOSTYM*, *kavaj*, *jaquette*) — et lancer toutes les recherches d'un lot en une seule commande, puis vérifier licence et contenu sur une planche-contact unique.
+- **Validations** : lint ✅, typecheck ✅, 82 tests ✅, build ✅, liens ✅ (114 OK), e2e ✅ 9/9.
+
+### 7.9. Prochaine reprise — sous-lot 2A (coiffures & chapeaux) → fin du Jalon 1 (58 vêtements)
+
+1. Anti-doublon de : *Perruque in-folio*, *Coiffure à la Fontange*, *Tricorne*, *Chapeau haut-de-forme*, *Capeline romantique*, *Chapeau melon*, *Chapeau cloche*, *Chapeau géant Belle Époque*. Catégorie `coiffures` (déjà définie dans `GarmentCategory`, encore vide).
+2. **Prérequis UI** : ajouter `{ value: 'coiffures', label: 'Coiffures & Chapeaux' }` dans `CATEGORIES` de `src/components/garments/GarmentCatalog.tsx` (lignes 15–27) ; vérifier l'affichage mobile et relancer `test:e2e`.
+3. Liens attendus : *Perruque in-folio* ↔ `GAR_JUSTAUCORPS` (l'estampe du justaucorps montre déjà une perruque) ; *Fontange* ↔ `GAR_ROBE_MANTOUE` ; *Tricorne* ↔ `GAR_HABIT_FRANCAISE` ; *Haut-de-forme* ↔ `GAR_FRAC`, `GAR_JAQUETTE` ; *Melon* ↔ `GAR_COSTUME_TROIS_PIECES` ; *Cloche* ↔ `GAR_ROBE_GARCONNE`.
+4. Attention : `public/images/historical/baroque_fontange.jpg` (Madame de Montespan) est déjà utilisée par `PER_BAROQUE_LOUIS_XIV` — choisir une autre image pour la Fontange (unicité SHA-256).
+5. Compteurs : 50 → 58 vêtements, 105 → 113 images (mêmes fichiers que pour 1A/1B : tests `integrity`, `interactions`, `validation`, `images-integrity`, `landing` ; `landing/` ; badge `QuickNavBar` ; README ; `CONTEXT.md` ; `docs/`).
+6. Valider, cocher `2A`, CHANGELOG **v1.8.0**, commit et push. Le **Jalon 1** sera alors atteint ; mettre à jour le tableau des jalons du README et de la roadmap.
 

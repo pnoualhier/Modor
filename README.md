@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.6.0-9A3412?style=flat-square" alt="Version 1.6.0" />
+  <img src="https://img.shields.io/badge/Version-1.7.0-9A3412?style=flat-square" alt="Version 1.7.0" />
   <img src="https://img.shields.io/badge/PWA-100%25%20Hors--Ligne-242321?style=flat-square" alt="PWA Hors-Ligne" />
   <img src="https://img.shields.io/badge/Tests-82%20passed-10B981?style=flat-square" alt="Tests Vitest" />
-  <img src="https://img.shields.io/badge/Vestiaire-42%20pièces-9A3412?style=flat-square" alt="42 Vêtements" />
+  <img src="https://img.shields.io/badge/Vestiaire-50%20pièces-9A3412?style=flat-square" alt="50 Vêtements" />
   <img src="https://img.shields.io/badge/Créateurs-35%20fiches-242321?style=flat-square" alt="35 Créateurs" />
   <img src="https://img.shields.io/badge/Confidentialité-Zéro%20Tracking-242321?style=flat-square" alt="Confidentialité" />
   <img src="https://img.shields.io/badge/Licence-MIT%20%2F%20Open%20Access-77736D?style=flat-square" alt="Licence MIT & Open Access" />
-  <img src="https://img.shields.io/badge/Roadmap-Lot%201A%20livré%20·%20prochain%201B-B45309?style=flat-square" alt="Roadmap : lot 1A livré, prochain 1B" />
+  <img src="https://img.shields.io/badge/Roadmap-Lots%201A%2B1B%20livrés%20·%20prochain%202A-B45309?style=flat-square" alt="Roadmap : lots 1A et 1B livrés, prochain 2A" />
 </p>
 
 ---
@@ -23,7 +23,7 @@
 ## 🚧 État d'avancement (31 décembre 2026)
 
 > [!NOTE]
-> Le **sous-lot éditorial 1A** (vestiaire masculin XVIe–XVIIIe) est **livré en v1.6.0** : le catalogue compte désormais **42 vêtements**, 35 créateurs et **97 images**. Prochaine étape : **sous-lot 1B** (masculin XIXe & grandes robes féminines).
+> Les **sous-lots éditoriaux 1A** (masculin XVIe–XVIIIe, v1.6.0) et **1B** (masculin XIXe & grandes robes féminines, **v1.7.0**) sont livrés : le catalogue compte désormais **50 vêtements**, 35 créateurs et **105 images**. Prochaine étape : **sous-lot 2A** (coiffures & chapeaux), qui achèvera le Jalon 1.
 > Le point de reprise détaillé, étape par étape, est consigné dans [`CONTEXT.md`](./CONTEXT.md#7--journal-davancement--point-de-reprise).
 
 | | Étape | Statut |
@@ -32,15 +32,17 @@
 | 🧭 | Stratégie d'enrichissement & priorités P1–P4 (Phase 2/2) | ✅ Terminé |
 | 🗺️ | Feuille de route en 15 sous-lots ([`docs/EDITORIAL_CATALOGUE_ROADMAP.md`](./docs/EDITORIAL_CATALOGUE_ROADMAP.md)) | ✅ Terminé |
 | 👔 | **Sous-lot 1A** — Masculin XVIe–XVIIIe (8 fiches + 3 enrichissements) | ✅ Livré (v1.6.0) |
-| 🎩 | **Sous-lot 1B** — Masculin XIXe & grandes robes féminines | ⏭️ Prochain |
-| 🗂️ | Sous-lots 2A → 6C (Jalons 1, 2 et 3) | ⏳ À faire |
+| 🎩 | **Sous-lot 1B** — Masculin XIXe & grandes robes féminines (8 fiches + 2 enrichissements) | ✅ Livré (v1.7.0) |
+| 🎀 | **Sous-lot 2A** — Coiffures & chapeaux (+ onglet `coiffures`) | ⏭️ Prochain |
+| 🗂️ | Sous-lots 2B → 6C (Jalons 2 et 3) | ⏳ À faire |
 
 ### 🎯 Jalons éditoriaux
 
 | Jalon | 👗 Vêtements | 👑 Créateurs | Ouverture principale |
 | --- | ---: | ---: | --- |
 | Départ (v1.5.1) | 34 | 35 | Base encyclopédique féminine XVIe–XXe |
-| **Actuel (v1.6.0, après 1A)** | **42** | 35 | Ouverture du vestiaire masculin XVIe–XVIIIe |
+| Après 1A (v1.6.0) | 42 | 35 | Ouverture du vestiaire masculin XVIe–XVIIIe |
+| **Actuel (v1.7.0, après 1B)** | **50** | 35 | Masculin XIXe, robes de cour et du Second Empire |
 | **Jalon 1** (`1A` + `1B` + `2A`) | 58 | 35 | Vestiaire masculin XVIe–XIXe, onglet `coiffures` |
 | **Jalon 2** (cible principale) | 70 | 50 | `chaussures`, `sous-vetements`, populaire/sport, métiers d'art |
 | **Jalon 3** (longue traîne) | 133 | 58 | XXIe siècle (`21e`), régional, enfantin, professionnel |
@@ -65,7 +67,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **1. Frise Chronologique** | [![Frise Chronologique](./docs/screenshots/01_chronologie_frise.jpg)](./docs/screenshots/01_chronologie_frise.png) | • 22 périodes historiques de 1500 à 2026<br />• Filtre par siècle (XVIe au XXIe siècle)<br />• Barre d'accès rapide sticky (QuickNavBar)<br />• Raccourcis clavier `Alt+1` à `Alt+8` |
 | **2. Comparateur de Silhouettes** | [![Comparateur Morphologique](./docs/screenshots/02_silhouettes_comparateur.jpg)](./docs/screenshots/02_silhouettes_comparateur.png) | • Mannequin vectoriel à échelle constante (8,5 têtes)<br />• Mode Duo et mode Galerie comparative<br />• Calques de sous-structures (vertugadin, panier, crinoline)<br />• Tableau morphologique différentiel automatisé |
 | **3. Anatomie du Costume** | [![Anatomie du Costume](./docs/screenshots/03_anatomie_costume.jpg)](./docs/screenshots/03_anatomie_costume.png) | • Dissection interactive strate par strate<br />• Hotspots tactiles sur le corps féminin<br />• Analyse de la mécanique des dessous<br />• Fiches techniques : coupe, matières et fonction |
-| **4. Catalogue du Vestiaire (42 pièces)** | [![Catalogue du Vestiaire](./docs/screenshots/04_catalogue_vestiaire.jpg)](./docs/screenshots/04_catalogue_vestiaire.png) | • 42 pièces historiques de référence, dont 8 pièces masculines XVIe–XVIIIe<br />• Filtres : *Robes*, *Corsages & Casaquins*, *Manteaux & Redingotes*, *Structures*, *Vestes, Habits & Tailleurs*, *Culottes, Pantalons & Jupe-culottes*<br />• Clichés muséaux haute définition et modales de détails |
+| **4. Catalogue du Vestiaire (50 pièces)** | [![Catalogue du Vestiaire](./docs/screenshots/04_catalogue_vestiaire.jpg)](./docs/screenshots/04_catalogue_vestiaire.png) | • 50 pièces historiques de référence, dont 12 pièces masculines XVIe–XIXe<br />• Filtres : *Robes*, *Corsages & Casaquins*, *Manteaux & Redingotes*, *Structures*, *Vestes, Habits & Tailleurs*, *Culottes, Pantalons & Jupe-culottes*<br />• Clichés muséaux haute définition et modales de détails |
 | **5. Panthéon des Créateurs (35 fiches)** | [![Panthéon des Créateurs](./docs/screenshots/05_pantheon_createurs.jpg)](./docs/screenshots/05_pantheon_createurs.png) | • 35 créateurs et modistes de Rose Bertin à Marine Serre<br />• Filtres par nationalité (*France, Espagne, Italie, Japon, Tunisie, Belgique, etc.*)<br />• Citations historiques authentifiées<br />• Innovations stylistiques majeures |
 | **6. Grand Quiz de la Mode** | [![Grand Quiz Historique](./docs/screenshots/06_grand_quiz.jpg)](./docs/screenshots/06_grand_quiz.png) | • 18 questions d'érudition par niveau et par siècle<br />• Validation immédiate avec justification historique<br />• Encadré didactique *« Le saviez-vous ? »*<br />• Score mémorisé localement |
 | **7. Menu Hamburger & Système PWA** | [![Menu Hamburger](./docs/screenshots/07_menu_navigation.jpg)](./docs/screenshots/07_menu_navigation.png) | • Menu latéral catégorisé en 6 univers<br />• Bouton d'installation PWA en 1 clic<br />• Mises à jour automatiques en arrière-plan<br />• Paramètres système et purge sécurisée des caches |
@@ -73,11 +75,20 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 
 ---
 
-## 🌟 Nouveautés Récentes (v1.6.0)
+## 🌟 Nouveautés Récentes (v1.7.0)
+
+- 🎩 **Sous-lot 1B — Masculin XIXe & grandes robes féminines** — 8 nouvelles fiches illustrées :
+  - Côté masculin : *Frac*, *Costume trois-pièces* (complet-veston), *Jaquette* et *Smoking masculin* (strictement distinct du Smoking féminin d'YSL).
+  - Côté féminin : *Robe mantoue*, *Grand habit de cour*, *Robe de bal à crinoline* (Émile Pingat) et *Robe princesse*.
+  - 🖼️ 8 images libres vérifiées (The Met, Rijksmuseum, château de Versailles, Victoria and Albert Museum, Hallwylska museet).
+  - ✍️ Fiches *Corset* (corset tissé Werly 1839, corset cuirasse, corset droit devant) et *Jupon* (étoffe de crin à l'origine du mot « crinoline », jupon populaire) enrichies.
+  - 🔎 12 nouveaux synonymes (*habit noir*, *complet*, *morning coat*, *tuxedo*, *mantua*, *ligne princesse*…).
+
+## 🗃️ Nouveautés de la v1.6.0
 
 - 👔 **Ouverture du vestiaire masculin XVIe–XVIIIe (sous-lot 1A)** — 8 nouvelles fiches illustrées :
   - *Pourpoint*, *Haut-de-chausses* (trousses, grègues, rhingrave), *Justaucorps*, *Culotte à la française*, *Habit à la française*, *Gilet brodé* (veste puis gilet), *Redingote masculine* et *Pantalon de sans-culotte*.
-  - 🖼️ 8 images libres vérifiées notice par notice (The Met, Rijksmuseum, Kunsthistorisches Museum, Livrustkammaren, Musée Carnavalet), compressées pour le cache hors-ligne.
+  - 🖼️ 8 images libres vérifiées notice par notice (The Met, Rijksmuseum, Kunsthistorisches Museum, Livrustkammaren, Musée Carnavalet, château de Versailles, Victoria and Albert Museum, Hallwylska museet), compressées pour le cache hors-ligne.
   - ✍️ Fiches *Vertugadin*, *Corps à baleines* et *Fraise* enrichies (satires de 1563, distinction corps / corset, port masculin de la fraise, golilla espagnole).
   - 🔎 12 nouveaux synonymes de recherche (*trousses*, *grègues*, *rhingrave*, *doublet*, *riding coat*, *carmagnole*…).
   - 🏷️ Filtres renommés : *Vestes, Habits & Tailleurs* et *Culottes, Pantalons & Jupe-culottes*.
@@ -96,14 +107,14 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
     - *Chronologie* (22 époques de 1500 à 2026)
     - *Silhouettes* (Comparateur vectoriel morphologique)
     - *Anatomie* (Dissection par strates et points tactiles)
-    - *Vestiaire* (Catalogue des 42 pièces et structures)
+    - *Vestiaire* (Catalogue des 50 pièces et structures)
     - *Créateurs* (Panthéon des 35 maisons et modistes)
-    - *Galerie* (97 œuvres et photographies d'archives)
+    - *Galerie* (105 œuvres et photographies d'archives)
     - *Quiz* (Grand test d'érudition de 18 questions)
     - *Favoris & Notes* (Espace privé sauvegardé localement)
   - Défilement tactile fluide sur mobile, chevrons d'assistance, fil d'Ariane contextuel, menu déroulant « Saut rapide » et raccourcis clavier `Alt+1` à `Alt+8`.
 - 🎨 **Visuels Historiques Authentiques du Domaine Public** :
-  - 97 photographies d'archives et chefs-d'œuvre patrimoniaux issus des collections ouvertes (The Met, BnF Gallica, Palais Galliera, Muséum de Toulouse, LACMA, RISD Museum, MAD Paris, Rijksmuseum, Kunsthistorisches Museum, Livrustkammaren, Musée Carnavalet).
+  - 105 photographies d'archives et chefs-d'œuvre patrimoniaux issus des collections ouvertes (The Met, BnF Gallica, Palais Galliera, Muséum de Toulouse, LACMA, RISD Museum, MAD Paris, Rijksmuseum, Kunsthistorisches Museum, Livrustkammaren, Musée Carnavalet).
   - Optimisation haute définition et mise en cache PWA hors-ligne.
 - 🍔 **Menu Hamburger Catégorisé** :
   - Regroupement méthodique en 6 univers : *Histoire & Époques*, *Morphologie & Silhouettes*, *Vestiaire & Haute Couture*, *Pédagogie & Recherche*, *Espace Personnel*, et *Système & Application*.
@@ -160,13 +171,14 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
   <img src="./docs/screenshots/04_catalogue_vestiaire.png" alt="Catalogue du Vestiaire Modor" width="90%" />
 </p>
 
-- **42 pièces emblématiques répertoriées** :
+- **50 pièces emblématiques répertoriées** :
   - *Robes* : Robe volante, Robe à la française, Robe à l'anglaise, Robe-chemise, Robe Empire, Robe Belle Époque, Robe garçonne, Robe charleston, Robe en biais, Robe fourreau, Robe trapèze, Robe portefeuille, Tea-gown.
   - *Corsages & Vestes* : Casaquin, Spencer, Tailleur féminin, Smoking féminin, Tailleur Power Dressing (années 1980).
   - *Manteaux* : Redingote féminine, Pelisse d'hiver.
   - *Structures & Dessous* : Vertugadin, Fraise, Corps à baleines, Paniers, Crinoline cage, Tournure, Corset sablier, Jupon d'apparat.
   - *Bifurcations & Émancipation* : Costume de cycliste (1895), Jupe-culotte (1911), Mini-jupe (1965), Pantalon flare (1970).
   - 👔 *Vestiaire masculin XVIe–XVIIIe (sous-lot 1A)* : Pourpoint, Haut-de-chausses, Justaucorps, Culotte à la française, Habit à la française, Gilet brodé, Redingote masculine, Pantalon de sans-culotte.
+  - 🎩 *Masculin XIXe & grandes robes (sous-lot 1B)* : Frac, Costume trois-pièces, Jaquette, Smoking masculin, Robe mantoue, Grand habit de cour, Robe de bal à crinoline, Robe princesse.
 - Photographies muséales haute résolution issues des collections ouvertes (The Met, BnF Gallica, Palais Galliera, MAD Paris, LACMA).
 
 ### 5. 👑 Panthéon des Grands Créateurs
@@ -219,7 +231,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **Design & Stylisme** | Tailwind CSS v4, Cormorant Garamond (titres), Plus Jakarta Sans (corps de texte) |
 | **Composants & Icônes** | Lucide React |
 | **Architecture PWA** | Web App Manifest, Service Worker avec stratégies de mise en cache intelligentes (CacheFirst + StaleWhileRevalidate) |
-| **Qualité & Tests** | Vitest (82 tests automatisés : validation bidirectionnelle de schéma, intégrité et déduplication SHA-256 des 97 images, parité landing page, interactions UI, navigation rapide), ESLint |
+| **Qualité & Tests** | Vitest (82 tests automatisés : validation bidirectionnelle de schéma, intégrité et déduplication SHA-256 des 105 images, parité landing page, interactions UI, navigation rapide), ESLint |
 | **Déploiement** | 100% statique (Cloudflare Pages, Vercel, Netlify, Nginx) |
 
 ---

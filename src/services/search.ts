@@ -66,7 +66,19 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'riding coat': ['redingote masculine', 'redingote'],
   'culotte courte': ['culotte a la francaise'],
   'sans-culottes': ['pantalon de sans-culotte', 'revolution'],
-  'carmagnole': ['pantalon de sans-culotte', 'revolution']
+  'carmagnole': ['pantalon de sans-culotte', 'revolution'],
+  'habit a queue': ['frac'],
+  'habit noir': ['frac', 'soiree'],
+  'complet': ['costume trois-pieces'],
+  'complet-veston': ['costume trois-pieces'],
+  'morning coat': ['jaquette'],
+  'smoking jacket': ['smoking masculin'],
+  'tuxedo': ['smoking masculin'],
+  'dinner jacket': ['smoking masculin'],
+  'mantua': ['robe mantoue'],
+  'manteau de cour': ['grand habit de cour'],
+  'ligne princesse': ['robe princesse'],
+  'robe de bal': ['robe de bal a crinoline']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {
