@@ -40,7 +40,7 @@ Les fonctionnalités sont réparties selon une arborescence claire, accessible d
    - *Comparateur de Silhouettes* : Canon de proportion normalisé (8,5 têtes), calques d'armature et métriques comparatives.
    - *Anatomie du Costume* : Dissection interactive par hotspots sur le corps du mannequin.
 3. **Vestiaire & Haute Couture** :
-   - *Catalogue des Vêtements & Structures* : Fiches illustrées des 50 pièces historiques avec planches et clichés issus de musées et collections publiques.
+   - *Catalogue des Vêtements & Structures* : Fiches illustrées des 58 pièces historiques avec planches et clichés issus de musées et collections publiques.
    - *Panthéon des Créateurs* : 35 biographies documentées des grands couturiers, couturières et modistes.
 4. **Pédagogie & Recherche** :
    - *Grand Quiz de la Mode* : 18 questions d'érudition réparties par siècles.
@@ -59,7 +59,7 @@ Les fonctionnalités sont réparties selon une arborescence claire, accessible d
 
 L'ensemble des données est centralisé dans des fichiers TypeScript typés de manière stricte dans `src/data/` :
 - `periods.ts` : 22 périodes historiques respectant l'interface `Period`.
-- `garments.ts` : 50 fiches de vêtements (dont 12 pièces masculines XVIe–XIXe) et structures avec photographies d'archives et notices techniques.
+- `garments.ts` : 58 fiches de vêtements (dont 12 pièces masculines XVIe–XIXe et 8 coiffures) et structures avec photographies d'archives et notices techniques.
 - `designers.ts` : 35 fiches de créateurs avec clichés d'époque et innovations stylistiques.
 - `silhouettes.ts` : Définitions vectorielles SVG paramétriques des silhouettes.
 - `anatomy.ts` : Modèles anatomiques et coordonnées des points tactiles.
@@ -93,16 +93,17 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 | 2026-12-30 | `1e701ee` | Démarrage puis mise en pause du sous-lot 1A ; documentation de reprise (README, CONTEXT, CHANGELOG). |
 | 2026-12-31 | `1.6.0` | Sous-lot 1A livré : 8 fiches masculines XVIe–XVIIIe, 3 fiches enrichies, 8 images, 12 synonymes, filtres renommés, compteurs et version mis à jour. |
 | 2026-12-31 | `cbcf09f` | Correctif du test e2e d'accessibilité (attente de la fin des transitions CSS avant l'audit axe-core) : 9/9. |
-| 2026-12-31 | `1.7.0` | **Sous-lot 1B livré** : frac, costume trois-pièces, jaquette, smoking masculin, robe mantoue, grand habit de cour, robe de bal à crinoline, robe princesse ; corset et jupon enrichis ; 8 images ; 12 synonymes. |
+| 2026-12-31 | `1.7.0` | Sous-lot 1B livré : frac, costume trois-pièces, jaquette, smoking masculin, robe mantoue, grand habit de cour, robe de bal à crinoline, robe princesse ; corset et jupon enrichis ; 8 images ; 12 synonymes. |
+| 2026-12-31 | `1.8.0` | **Sous-lot 2A livré — Jalon 1 atteint** : 8 coiffures & chapeaux, onglet « Coiffures & Chapeaux », 8 images, 12 synonymes. |
 
-**État chiffré de référence (v1.7.0)** : 22 périodes · 50 vêtements (dont 12 masculins) · 35 créateurs (30 portraits, 5 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · 105 images locales (dont 3 schémas SVG) · 82 tests Vitest (assertions étendues).
+**État chiffré de référence (v1.8.0)** : 22 périodes · 58 vêtements (dont 12 masculins et 8 coiffures) · 35 créateurs (30 portraits, 5 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · 113 images locales (dont 3 schémas SVG) · 82 tests Vitest (assertions étendues).
 
 ---
 
 ## 7. 📍 Journal d'avancement & point de reprise
 
 > [!IMPORTANT]
-> **Point de reprise actuel : sous-lot 2A** (voir §7.9). Les sous-lots 1A (v1.6.0, §7.6 bis) et 1B (v1.7.0, §7.8) sont terminés et publiés. Les §7.1 à 7.3 sont conservés comme historique de la session du 30 décembre.
+> **Point de reprise actuel : sous-lot 2B** (voir §7.11). Le **Jalon 1** est atteint : sous-lots 1A (v1.6.0, §7.6 bis), 1B (v1.7.0, §7.8) et 2A (v1.8.0, §7.10) terminés et publiés. Les §7.1 à 7.3 sont conservés comme historique de la session du 30 décembre.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -237,7 +238,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 - **Méthode d'images plus rapide** (retour de l'auteur : la recherche du 1B a pris environ 16 minutes, jugé trop long) : interroger en priorité les collections fiables déjà repérées — The Met (`<objet> MET`), Rijksmuseum (titres en néerlandais : *japon*, *vest*, *pak*, *kniebroek*, *modeprent*), Paris Musées (Galliera, Carnavalet : titres en français, attention aux pièces féminines homonymes), Hallwylska museet (*KOSTYM*, *kavaj*, *jaquette*) — et lancer toutes les recherches d'un lot en une seule commande, puis vérifier licence et contenu sur une planche-contact unique.
 - **Validations** : lint ✅, typecheck ✅, 82 tests ✅, build ✅, liens ✅ (114 OK), e2e ✅ 9/9.
 
-### 7.9. Prochaine reprise — sous-lot 2A (coiffures & chapeaux) → fin du Jalon 1 (58 vêtements)
+### 7.9. Sous-lot 2A — plan initial (✅ réalisé le 31 décembre 2026, voir §7.10)
 
 1. Anti-doublon de : *Perruque in-folio*, *Coiffure à la Fontange*, *Tricorne*, *Chapeau haut-de-forme*, *Capeline romantique*, *Chapeau melon*, *Chapeau cloche*, *Chapeau géant Belle Époque*. Catégorie `coiffures` (déjà définie dans `GarmentCategory`, encore vide).
 2. **Prérequis UI** : ajouter `{ value: 'coiffures', label: 'Coiffures & Chapeaux' }` dans `CATEGORIES` de `src/components/garments/GarmentCatalog.tsx` (lignes 15–27) ; vérifier l'affichage mobile et relancer `test:e2e`.
@@ -245,4 +246,30 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 4. Attention : `public/images/historical/baroque_fontange.jpg` (Madame de Montespan) est déjà utilisée par `PER_BAROQUE_LOUIS_XIV` — choisir une autre image pour la Fontange (unicité SHA-256).
 5. Compteurs : 50 → 58 vêtements, 105 → 113 images (mêmes fichiers que pour 1A/1B : tests `integrity`, `interactions`, `validation`, `images-integrity`, `landing` ; `landing/` ; badge `QuickNavBar` ; README ; `CONTEXT.md` ; `docs/`).
 6. Valider, cocher `2A`, CHANGELOG **v1.8.0**, commit et push. Le **Jalon 1** sera alors atteint ; mettre à jour le tableau des jalons du README et de la roadmap.
+
+### 7.10. Session du 31 décembre 2026 (suite) — sous-lot 2A livré (v1.8.0), Jalon 1 atteint
+
+| ID | Siècle | Périodes | Image locale (licence) |
+| --- | :---: | --- | --- |
+| `GAR_PERRUQUE_IN_FOLIO` | 17 | Baroque | `perruque_in_folio_rigaud_1701.jpg` (Louvre, DP) |
+| `GAR_FONTANGE` | 17 | Baroque | `fontange_rijksmuseum_1703.jpg` (Rijksmuseum, CC0 — planche de Bernard Picart ; `baroque_fontange.jpg` laissée à la période) |
+| `GAR_TRICORNE` | 18 | Baroque, Rococo, Révolution | `tricorne_met_xviiie.jpg` (The Met, CC0 — pièce **italienne**, dit dans la légende) |
+| `GAR_HAUT_DE_FORME` | 19 | Révolution → Fin de siècle | `haut_de_forme_met_1835.jpg` (The Met, CC0 — pièce **américaine**) |
+| `GAR_CAPOTE_ROMANTIQUE` | 19 | Romantisme, Crinoline | `capote_romantique_met_1830.jpg` (The Met, CC0 — « American or European ») |
+| `GAR_CHAPEAU_MELON` | 19 | Crinoline → années 1920 | `chapeau_melon_besson_galliera_1865.jpg` (Galliera, CC0) |
+| `GAR_CHAPEAU_BELLE_EPOQUE` | 20 | Fin de siècle, 1900–1910 | `chapeau_belle_epoque_demay_galliera_1910.jpg` (Galliera, CC0) |
+| `GAR_CHAPEAU_CLOCHE` | 20 | 1920–1930 | `chapeau_cloche_poiret_met_1923.jpg` (The Met, CC0 — Paul Poiret) |
+
+- **Choix effectués** : catégorie `coiffures` ; onglet « Coiffures & Chapeaux » ajouté après « Accessoires & Fraises » ; la « capeline romantique » de la roadmap devient **capote romantique** (forme dominante vers 1830 et seule image fiable trouvée), la fiche distingue capote et capeline ; aucune nouvelle source `SRC_*`.
+- **Méthode** : 2 requêtes groupées sur Commons (The Met, Rijksmuseum, Paris Musées), une planche-contact de 10 candidats, 8 retenus (écartés : un chapeau 1830 très abîmé et un chapeau Demay en fourrure moins représentatif).
+- **Non vérifié** : rendu visuel de l'onglet sur mobile (les tests e2e passent, mais pas de capture). La capture `docs/screenshots/04_catalogue_vestiaire.*` reste à régénérer.
+- **Validations** : lint ✅, typecheck ✅, 82 tests ✅, build ✅, liens ✅ (122 OK), e2e ✅ 9/9.
+
+### 7.11. Prochaine reprise — sous-lot 2B (chaussures & bottes), vers le Jalon 2
+
+1. Fiches prévues : *Talons rouges*, *Bottines*, *Richelieu/Derby*, *Stiletto*, *Ballerine*, *Bottes go-go*, *Baskets/sneakers*, *Tabi* (catégorie `chaussures`, déjà définie et vide). Le Jalon 2 n'en retient que 4 (voir la roadmap) : décider avec l'auteur s'il faut faire les 8.
+2. **Prérequis UI** : ajouter `{ value: 'chaussures', label: 'Chaussures & Bottes' }` dans `CATEGORIES` de `GarmentCatalog.tsx`.
+3. Liens : *Talons rouges* ↔ `GAR_JUSTAUCORPS`, `GAR_PERRUQUE_IN_FOLIO` (le portrait de Rigaud montre les talons rouges) ; *Stiletto* ↔ `GAR_NEW_LOOK` ; *Bottes go-go* ↔ `GAR_MINI_JUPE`. Vérifier les droits pour *Tabi* (Margiela, 1988) et *Stiletto* (Roger Vivier) : pas d'image de création récente sans licence libre.
+4. Images : commencer par The Met (`Shoes MET`, `Boots MET`), Rijksmuseum (*schoen*, *laars*) et Paris Musées (*Paire de chaussures*, *Bottines*), en une commande groupée puis une planche-contact.
+5. Compteurs : 58 → 66 vêtements, 113 → 121 images (mêmes fichiers que pour 2A) ; version **v1.9.0** ; valider, cocher `2B`, CHANGELOG, commit et push.
 

@@ -4,6 +4,26 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.8.0] — 2026-12-31
+
+### 🎀 Sous-lot éditorial 2A — Coiffures & chapeaux (+8 fiches, total 58 pièces) — Jalon 1 atteint
+- **Nouvel onglet « Coiffures & Chapeaux »** dans le filtre du catalogue (`GarmentCatalog.tsx`), pour la catégorie `coiffures` jusqu'ici vide.
+- **8 fiches** (`src/data/garments.ts`) : Perruque in-folio (`GAR_PERRUQUE_IN_FOLIO`), Coiffure à la Fontange (`GAR_FONTANGE`), Tricorne (`GAR_TRICORNE`), Chapeau haut-de-forme (`GAR_HAUT_DE_FORME`), Capote romantique (`GAR_CAPOTE_ROMANTIQUE`), Chapeau melon (`GAR_CHAPEAU_MELON`), Chapeau géant Belle Époque (`GAR_CHAPEAU_BELLE_EPOQUE`), Chapeau cloche (`GAR_CHAPEAU_CLOCHE`).
+- La « capeline romantique » de la feuille de route est livrée comme **capote romantique**, plus exacte pour les années 1830 et conforme à l'image disponible ; la fiche explique la différence entre capote et capeline.
+- Les anecdotes incertaines (jarretière de Mlle de Fontanges, invention du melon par les frères Bowler) sont présentées comme des traditions.
+- **Périodes** : liens bidirectionnels ajoutés pour 10 périodes (Grand Siècle → années 1920).
+
+### 🖼️ Iconographie (+8 images, total 113)
+- Musée du Louvre (domaine public : Louis XIV par Rigaud, 1701), Rijksmuseum (CC0 : planche de Bernard Picart, 1703), The Met (CC0 ×4 : tricorne, haut-de-forme vers 1835, capote 1830–1835, cloche de Paul Poiret vers 1923), Palais Galliera / Paris Musées (CC0 ×2 : melon Besson Frères vers 1865, chapeau de Marcelle Demay 1910–1914).
+- Recherche menée en deux requêtes groupées et une planche-contact unique (méthode notée dans CONTEXT §7.8).
+
+### 🔎 Recherche, tests & version
+- 12 synonymes ajoutés (`perruque`, `chapeau à trois cornes`, `tuyau de poêle`, `huit-reflets`, `gibus`, `top hat`, `bowler`, `derby`, `bonnet`, `capeline`, `cloche`, `modiste`).
+- Compteurs mis à jour (58 vêtements, 113 images) ; tests : présence des 8 IDs, 8 fiches `coiffures`, recherches `bowler` et `tuyau de poêle`.
+- Version **1.8.0**. Validation : lint, typecheck, 82 tests Vitest, build, liens (122 OK, 0 erreur) et `test:e2e` (9/9) au vert.
+
+---
+
 ## [1.7.0] — 2026-12-31
 
 ### 🎩 Sous-lot éditorial 1B — Masculin XIXe & grandes robes féminines (+8 fiches, total 50 pièces)

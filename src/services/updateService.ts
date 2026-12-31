@@ -1,4 +1,4 @@
-export const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : '1.7.0';
+export const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : '1.8.0';
 export const RELEASE_DATE = '31 Décembre 2026';
 
 const LAST_CHECK_KEY = 'modor_last_update_check';

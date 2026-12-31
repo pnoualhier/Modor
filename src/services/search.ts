@@ -78,7 +78,19 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'mantua': ['robe mantoue'],
   'manteau de cour': ['grand habit de cour'],
   'ligne princesse': ['robe princesse'],
-  'robe de bal': ['robe de bal a crinoline']
+  'robe de bal': ['robe de bal a crinoline'],
+  'perruque': ['perruque in-folio'],
+  'chapeau a trois cornes': ['tricorne'],
+  'tuyau de poele': ['chapeau haut-de-forme'],
+  'huit-reflets': ['chapeau haut-de-forme'],
+  'gibus': ['chapeau haut-de-forme'],
+  'top hat': ['chapeau haut-de-forme'],
+  'bowler': ['chapeau melon'],
+  'derby': ['chapeau melon'],
+  'bonnet': ['capote romantique'],
+  'capeline': ['capote romantique'],
+  'cloche': ['chapeau cloche'],
+  'modiste': ['chapeau', 'coiffures']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

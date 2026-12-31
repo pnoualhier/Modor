@@ -78,11 +78,11 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ---
 
-## 4. Répertoire des 105 Ressources Visuelles Locales
+## 4. Répertoire des 113 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **105 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **113 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **53 ressources de vêtements & structures** (`src/data/garments.ts`, soit **50** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
+- **61 ressources de vêtements & structures** (`src/data/garments.ts`, soit **58** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
 - **30 portraits et œuvres de créateurs** (`src/data/designers.ts`). Cinq créateurs contemporains ou soumis à droits réservés (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (30 ressources)
@@ -106,7 +106,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **105 ressources 
 | **Jean Paul Gaultier** (né en 1952) | `jean_paul_gaultier_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
 | *(et 15 autres portraits documentés)* | `src/data/designers.ts` | Institutions patrimoniales & Wikimedia Commons | Liste blanche validée |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (53 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (61 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -130,6 +130,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **105 ressources 
 | `costume_trois_pieces_hallwyl_1912.jpg` | Complet trois-pièces en cheviotte (1912–1915) | Patrimoine | Hallwylska museet (Stockholm) / Domaine Public |
 | `jaquette_hallwyl.jpg` | Costume à jaquette (fin XIXe – début XXe s.) | Patrimoine | Hallwylska museet (Stockholm) / Domaine Public |
 | `smoking_jacket_met_1855.jpg` | Smoking jacket, ancêtre du smoking (1854–1857) | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `perruque_in_folio_rigaud_1701.jpg` | Louis XIV en perruque in-folio, par Rigaud (1701) | Patrimoine | Musée du Louvre / Domaine Public |
+| `fontange_rijksmuseum_1703.jpg` | Quatre têtes coiffées à la Fontange, par Bernard Picart (1703) | Patrimoine | Rijksmuseum / CC0 |
+| `tricorne_met_xviiie.jpg` | Tricorne galonné (milieu du XVIIIe s.) | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `haut_de_forme_met_1835.jpg` | Chapeau haut-de-forme (vers 1835) | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `capote_romantique_met_1830.jpg` | Capote en soie (1830–1835) | Patrimoine | The Metropolitan Museum of Art / CC0 |
+| `chapeau_melon_besson_galliera_1865.jpg` | Chapeau melon, Besson Frères (vers 1865) | Patrimoine | Palais Galliera / Paris Musées / CC0 |
+| `chapeau_belle_epoque_demay_galliera_1910.jpg` | Grand chapeau à plumes, Marcelle Demay (1910–1914) | Patrimoine | Palais Galliera / Paris Musées / CC0 |
+| `chapeau_cloche_poiret_met_1923.jpg` | Chapeau cloche de Paul Poiret (vers 1923) | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |

@@ -87,6 +87,11 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(garmentIds).toContain('GAR_ROBE_MANTOUE');
     expect(garmentIds).toContain('GAR_ROBE_BAL_CRINOLINE');
     expect(garmentIds).toContain('GAR_ROBE_PRINCESSE');
+    // Sous-lot 2A — coiffures & chapeaux (catégorie `coiffures`)
+    for (const id of ['GAR_PERRUQUE_IN_FOLIO', 'GAR_FONTANGE', 'GAR_TRICORNE', 'GAR_HAUT_DE_FORME', 'GAR_CAPOTE_ROMANTIQUE', 'GAR_CHAPEAU_MELON', 'GAR_CHAPEAU_BELLE_EPOQUE', 'GAR_CHAPEAU_CLOCHE']) {
+      expect(garmentIds).toContain(id);
+    }
+    expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'coiffures')).toHaveLength(8);
   });
 
   it('doit inclure les créateurs majeurs de la mode française', () => {
@@ -139,6 +144,8 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(searchEncyclopedia('mantua').some((r) => r.id === 'GAR_ROBE_MANTOUE')).toBe(true);
     // Le smoking masculin reste distinct du Smoking féminin d'YSL
     expect(searchEncyclopedia('tuxedo').some((r) => r.id === 'GAR_SMOKING_MASCULIN')).toBe(true);
+    expect(searchEncyclopedia('bowler').some((r) => r.id === 'GAR_CHAPEAU_MELON')).toBe(true);
+    expect(searchEncyclopedia('tuyau de poele').some((r) => r.id === 'GAR_HAUT_DE_FORME')).toBe(true);
   });
 
   it('doit garantir une symétrie bidirectionnelle stricte Period <-> Garment et Period <-> Designer', () => {
@@ -198,9 +205,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 50 vêtements, 35 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 58 vêtements, 35 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(50);
+    expect(HISTORICAL_GARMENTS).toHaveLength(58);
     expect(HISTORICAL_DESIGNERS).toHaveLength(35);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

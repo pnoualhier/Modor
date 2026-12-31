@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 102 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 110 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -422,6 +422,39 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'robe_princesse_vam_1878.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Princess_line_dress,_1878.jpg?width=2000'
+  },
+  // === SOUS-LOT 2A — COIFFURES & CHAPEAUX (8 clichés, 1600 px max, JPEG q80) ===
+  {
+    filename: 'perruque_in_folio_rigaud_1701.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hyacinthe_Rigaud_-_Louis_XIV,_roi_de_France_(1638-1715).jpg?width=2000'
+  },
+  {
+    filename: 'fontange_rijksmuseum_1703.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vier_vrouwenhoofden_in_verschillende_standen,_met_fontange_Studiebladen_met_modeverschijnselen_(serietitel),_RP-P-1944-436.jpg?width=2000'
+  },
+  {
+    filename: 'tricorne_met_xviiie.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tricorne_MET_260003.jpg?width=2000'
+  },
+  {
+    filename: 'haut_de_forme_met_1835.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Top_hat_MET_21.387_CP1.jpg?width=2000'
+  },
+  {
+    filename: 'capote_romantique_met_1830.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bonnet_MET_DT1696.jpg?width=2000'
+  },
+  {
+    filename: 'chapeau_melon_besson_galliera_1865.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chapeau_melon,_1987.119.15.jpg?width=2000'
+  },
+  {
+    filename: 'chapeau_belle_epoque_demay_galliera_1910.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chapeau,_2008.29.80.jpg?width=2000'
+  },
+  {
+    filename: 'chapeau_cloche_poiret_met_1923.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cloche_MET_67.110.26_CP3.jpg?width=2000'
   }
 ];
 

@@ -254,6 +254,66 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_QUICHERAT', 'SRC_GALLIERA', 'SRC_BRUNA_DESSOUS']
   },
   {
+    id: 'GAR_PERRUQUE_IN_FOLIO',
+    name: 'Perruque in-folio',
+    category: 'coiffures',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV'],
+    century: 17,
+    eraDates: 'vers 1670 – 1715',
+    definition: 'Grande perruque masculine à longues boucles qui tombent sur les épaules et la poitrine, avec deux masses hautes au-dessus du front ; son surnom vient du plus grand format de livre, l’in-folio.',
+    anatomicalRole: 'Encadre et grandit le visage, élargit les épaules et cache entièrement les cheveux naturels, souvent coupés court ou rasés en dessous.',
+    constructionDetails: 'Mèches de cheveux humains, parfois mêlées de crin ou de poil de chèvre, nouées une à une sur une coiffe de toile ou de filet (la monture) ; boucles frisées au fer et fixées par cuisson ; hauteur accentuée sur le devant par deux touffes séparées par une raie ; l’ensemble peut peser plus d’un kilogramme.',
+    materials: ['Cheveux humains', 'Crin et poil de chèvre', 'Toile ou filet (monture)', 'Pommade et poudre'],
+    socialContext: 'Signe de rang adopté par Louis XIV et imposé par l’exemple à la cour, aux magistrats et aux bourgeois aisés. Les perruquiers forment à Paris une corporation reconnue en 1673, et le commerce des cheveux devient une véritable industrie.',
+    evolution: 'Venue des perruques de Louis XIII et de la jeunesse de Louis XIV, qui compensent une calvitie ou imitent une chevelure abondante, elle atteint son volume maximal vers 1690–1710. Sous la Régence, elle se raccourcit, se poudre en blanc et cède la place à la perruque nouée en catogan ou à bourse du XVIIIe siècle.',
+    silhouetteEffect: 'Tête et épaules monumentales, verticalité solennelle de la silhouette masculine, effet de majesté accentué par les talons rouges et le justaucorps.',
+    images: [
+      {
+        id: 'IMG_GAR_PERRUQUE_IN_FOLIO',
+        title: 'Louis XIV, roi de France, par Hyacinthe Rigaud (1701)',
+        author: 'Hyacinthe Rigaud',
+        year: '1701',
+        institution: 'Musée du Louvre / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Hyacinthe_Rigaud_-_Louis_XIV,_roi_de_France_(1638-1715).jpg',
+        imageUrl: '/images/historical/perruque_in_folio_rigaud_1701.jpg',
+        caption: 'Le portrait officiel du roi en grand costume royal : la perruque in-folio brune, haute sur le front et déployée en boucles sur les épaules, couronne la figure du souverain.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_FONTANGE',
+    name: 'Coiffure à la Fontange',
+    category: 'coiffures',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV'],
+    century: 17,
+    eraDates: 'vers 1680 – 1710',
+    definition: 'Coiffure féminine haute formée d’un bonnet à plusieurs rangs de dentelle ou de mousseline empesée dressés en éventail au-dessus du front ; elle porte le nom de la duchesse de Fontanges, favorite de Louis XIV.',
+    anatomicalRole: 'Allonge la tête et le cou vers le haut, en contrepoint de la robe mantoue et de sa traîne.',
+    constructionDetails: 'Petit bonnet ajusté sur le chignon, prolongé devant par des rangs de dentelle plissés et soutenus par une armature de fil de laiton (la « commode ») ; longs pans de dentelle (barbes) retombant sur la nuque ou les épaules ; boucles de cheveux disposées sur le front.',
+    materials: ['Dentelle de Valenciennes ou de Malines', 'Mousseline et linon empesés', 'Fil de laiton', 'Rubans'],
+    socialContext: 'Selon le récit traditionnel, rapporté avec des variantes, Mlle de Fontanges aurait improvisé la coiffure en nouant ses cheveux d’une jarretière lors d’une chasse en 1680, et le roi l’aurait trouvée à son goût. La mode gagne toutes les classes aisées d’Europe et devient l’objet des satires des moralistes.',
+    evolution: 'D’abord simple nœud de rubans, elle s’élève progressivement jusqu’à de hauts échafaudages de dentelle vers 1700. Louis XIV aurait exprimé son déplaisir à plusieurs reprises, mais c’est la mode venue d’Angleterre qui la fait abandonner vers 1710–1715 au profit des coiffures basses de la Régence.',
+    silhouetteEffect: 'Silhouette féminine verticale et pyramidale, la tête prolongée par une crête de dentelle qui répond aux volumes rejetés à l’arrière de la robe.',
+    images: [
+      {
+        id: 'IMG_GAR_FONTANGE',
+        title: 'Quatre têtes de femmes coiffées à la Fontange (1703)',
+        author: 'Bernard Picart',
+        year: '1703',
+        institution: 'Rijksmuseum (Amsterdam, RP-P-1944-436) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Vier_vrouwenhoofden_in_verschillende_standen,_met_fontange_Studiebladen_met_modeverschijnselen_(serietitel),_RP-P-1944-436.jpg',
+        imageUrl: '/images/historical/fontange_rijksmuseum_1703.jpg',
+        caption: 'Planche d’études de mode : quatre têtes vues sous des angles différents montrent les rangs de dentelle dressés au-dessus du front et les barbes tombant sur les épaules.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_RACINET', 'SRC_BNF_GALLICA']
+  },
+  {
     id: 'GAR_ROBE_FRANCAISE',
     name: 'Robe à la française',
     category: 'robes',
@@ -354,6 +414,36 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       }
     ],
     sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_RACINET', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_TRICORNE',
+    name: 'Tricorne',
+    category: 'coiffures',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII', 'PER_REVOLUTION_DIRECTOIRE'],
+    century: 18,
+    eraDates: 'vers 1690 – 1790',
+    definition: 'Chapeau masculin dont le large bord est relevé et fixé en trois côtés, formant un triangle vu de dessus ; on disait à l’époque simplement « chapeau » ou chapeau à trois cornes, le mot « tricorne » étant plus tardif.',
+    anatomicalRole: 'Protège la tête tout en dégageant le visage et la perruque ; porté bas sur le front ou, à la cour, souvent tenu sous le bras pour ne pas déranger la coiffure poudrée.',
+    constructionDetails: 'Calotte ronde basse en feutre de castor ou de laine ; bord large relevé en trois pans retenus par des ganses, des boutons ou des agrafes ; bordure de galon d’or ou d’argent, parfois de plumes ; cocarde ou bouton sur le côté gauche.',
+    materials: ['Feutre de castor', 'Feutre de laine', 'Galons d’or ou d’argent', 'Plumes d’autruche (bordure)', 'Ganses de soie'],
+    socialContext: 'Couvre-chef universel des hommes au XVIIIe siècle, du gentilhomme au paysan, et des soldats. La matière (castor ou laine) et la richesse du galon distinguent les rangs. Le geste de le porter sous le bras, appelé chapeau « bras », fait partie du savoir-vivre de cour.',
+    evolution: 'Né vers la fin du XVIIe siècle du chapeau à larges bords dont on relève les côtés, il domine tout le XVIIIe siècle. À partir des années 1780, il est concurrencé par le bicorne et par le chapeau rond à l’anglaise, ancêtre du haut-de-forme, et disparaît avec la Révolution, sauf dans les uniformes.',
+    silhouetteEffect: 'Silhouette masculine horizontale et anguleuse au sommet, qui répond aux basques évasées de l’habit à la française.',
+    images: [
+      {
+        id: 'IMG_GAR_TRICORNE',
+        title: 'Tricorne en feutre bordé de galon (milieu du XVIIIe siècle)',
+        author: 'Anonyme (Italie)',
+        year: 'milieu du XVIIIe siècle',
+        institution: 'The Metropolitan Museum of Art (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Tricorne_MET_260003.jpg',
+        imageUrl: '/images/historical/tricorne_met_xviiie.jpg',
+        caption: 'Tricorne italien conservé au Met : bord de feutre noir relevé en trois cornes et bordé d’un galon argenté, forme commune à toute l’Europe du XVIIIe siècle.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_RACINET']
   },
   {
     id: 'GAR_CULOTTE',
@@ -536,6 +626,36 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_BNF_GALLICA', 'SRC_RACINET', 'SRC_LELOIR']
   },
   {
+    id: 'GAR_HAUT_DE_FORME',
+    name: 'Chapeau haut-de-forme',
+    category: 'coiffures',
+    periodIds: ['PER_REVOLUTION_DIRECTOIRE', 'PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE'],
+    century: 19,
+    eraDates: 'vers 1790 – 1914 (puis tenue de cérémonie)',
+    definition: 'Chapeau masculin à haute calotte cylindrique et à bord étroit légèrement relevé sur les côtés ; appelé aussi « tuyau de poêle » ou, en soie, « huit-reflets ».',
+    anatomicalRole: 'Allonge considérablement la silhouette et donne à l’homme une stature verticale et rigide.',
+    constructionDetails: 'Carcasse de feutre ou de toile gommée, couverte de feutre de castor puis, à partir des années 1840, de peluche de soie lustrée ; bord étroit relevé et cintré ; ruban de gros-grain à la base de la calotte ; coiffe intérieure de soie et cuir de tour de tête. Le chapeau claque, repliable par un ressort, est breveté par Antoine Gibus dans les années 1830–1840.',
+    materials: ['Feutre de castor', 'Peluche de soie', 'Gros-grain', 'Cuir (tour de tête)', 'Gomme laque'],
+    socialContext: 'Emblème de la bourgeoisie du XIXe siècle et de la respectabilité masculine, porté le jour avec la redingote ou la jaquette et le soir avec l’habit noir. Il est aussi le chapeau du dandy, du banquier et du politicien dans la caricature.',
+    evolution: 'Il dérive du chapeau rond à haute calotte porté en Angleterre et en France à la fin du XVIIIe siècle (les Incroyables du Directoire en exagèrent la forme). La peluche de soie remplace le castor vers 1840. Après 1918, il est réservé aux cérémonies et à l’équitation.',
+    silhouetteEffect: 'Verticalité extrême de la silhouette masculine, prolongée de la tête aux pieds par la ligne sombre de la redingote et du pantalon.',
+    images: [
+      {
+        id: 'IMG_GAR_HAUT_DE_FORME',
+        title: 'Chapeau haut-de-forme en feutre (vers 1835)',
+        author: 'Anonyme (États-Unis)',
+        year: 'vers 1835',
+        institution: 'The Metropolitan Museum of Art (Costume Institute, 21.387) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Top_hat_MET_21.387_CP1.jpg',
+        imageUrl: '/images/historical/haut_de_forme_met_1835.jpg',
+        caption: 'Haut-de-forme américain des années 1830 en feutre à poil long : calotte haute légèrement évasée et bord étroit, forme portée alors des deux côtés de l’Atlantique.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_BRUNA_DEMEY']
+  },
+  {
     id: 'GAR_ROBE_EMPIRE',
     name: 'Robe Empire',
     category: 'robes',
@@ -594,6 +714,36 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       }
     ],
     sourceIds: ['SRC_RACINET', 'SRC_GALLIERA', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_CAPOTE_ROMANTIQUE',
+    name: 'Capote romantique',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE'],
+    century: 19,
+    eraDates: 'vers 1820 – 1860',
+    definition: 'Chapeau féminin à passe (bord avant) très profonde qui encadre le visage, noué sous le menton par de larges rubans ; la capote se distingue de la capeline, chapeau à bord large et souple porté surtout à la campagne et au bord de la mer.',
+    anatomicalRole: 'Entoure et protège le visage comme un écrin, limite la vue de côté et met en valeur l’ovale du visage et la coiffure à bandeaux.',
+    constructionDetails: 'Carcasse de sparterie, de carton ou de fil de laiton couverte de soie, de paille tressée ou de crêpe ; passe allongée vers l’avant ; fond (calotte) rejeté en arrière au-dessus du chignon ; bavolet, volant de tissu qui couvre la nuque ; rubans larges et fleurs artificielles.',
+    materials: ['Paille d’Italie tressée', 'Soie et satin', 'Sparterie', 'Fil de laiton', 'Rubans de soie', 'Fleurs artificielles'],
+    socialContext: 'Chapeau de la femme respectable et pudique de la monarchie de Juillet et du Second Empire, porté dehors en toutes saisons. Les modistes parisiennes, installées notamment rue de la Paix et rue Richelieu, en font une spécialité recherchée dans toute l’Europe.',
+    evolution: 'La capote naît sous l’Empire et prend sa forme la plus profonde vers 1830–1845. Sous la crinoline, elle se réduit et recule sur l’arrière de la tête, avant d’être remplacée vers 1865–1870 par de petits chapeaux posés en avant sur des chignons élevés.',
+    silhouetteEffect: 'Visage enfermé dans une ellipse de tissu, tête petite et inclinée, en accord avec les épaules tombantes et la manche à gigot romantiques.',
+    images: [
+      {
+        id: 'IMG_GAR_CAPOTE_ROMANTIQUE',
+        title: 'Capote en soie (1830–1835)',
+        author: 'Anonyme (États-Unis ou Europe)',
+        year: '1830 – 1835',
+        institution: 'The Metropolitan Museum of Art (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bonnet_MET_DT1696.jpg',
+        imageUrl: '/images/historical/capote_romantique_met_1830.jpg',
+        caption: 'Capote des années 1830, d’origine américaine ou européenne selon le Met : passe profonde tendue de soie à nervures et calotte cylindrique rejetée en arrière.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_BNF_GALLICA']
   },
   {
     id: 'GAR_CRINOLINE',
@@ -879,6 +1029,66 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_MET_COSTUME', 'SRC_BRUNA_DEMEY', 'SRC_LELOIR']
   },
   {
+    id: 'GAR_CHAPEAU_MELON',
+    name: 'Chapeau melon',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1920_1930'],
+    century: 19,
+    eraDates: 'vers 1850 – 1950',
+    definition: 'Chapeau masculin de feutre rigide à calotte arrondie en demi-sphère et à bord étroit roulé ; appelé « bowler » ou « derby » dans le monde anglophone.',
+    anatomicalRole: 'Protège la tête des chocs et des intempéries par une coque dure, plus bas et plus stable que le haut-de-forme.',
+    constructionDetails: 'Feutre de laine ou de poil de lapin durci à la gomme laque et moulé sur une forme ronde ; bord étroit relevé sur les côtés ; ruban et nœud de gros-grain ; coiffe de soie ou de satin à l’intérieur et cuir de tour de tête.',
+    materials: ['Feutre de poil', 'Gomme laque', 'Gros-grain', 'Taffetas de soie (coiffe)', 'Cuir'],
+    socialContext: 'D’abord chapeau de travail, de chasse ou de campagne, il devient au tournant du siècle le chapeau de ville de l’employé, du commerçant et du bourgeois en complet-veston. Moins solennel que le haut-de-forme, il est un marqueur des classes moyennes urbaines.',
+    evolution: 'Selon la tradition, il aurait été conçu à Londres vers 1849 par les chapeliers Thomas et William Bowler pour la maison Lock & Co., afin de protéger la tête des gardes-chasse. Adopté en France sous le Second Empire, il est omniprésent de 1880 aux années 1930, puis recule devant le feutre mou et la tête nue.',
+    silhouetteEffect: 'Silhouette masculine trapue et ronde au sommet, en accord avec la ligne droite et sans basques du costume trois-pièces.',
+    images: [
+      {
+        id: 'IMG_GAR_CHAPEAU_MELON',
+        title: 'Chapeau melon de la maison Besson Frères (vers 1865)',
+        author: 'Besson Frères, chapeliers',
+        year: 'vers 1865',
+        institution: 'Palais Galliera, musée de la Mode de la Ville de Paris (1987.119.15) / Paris Musées / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Chapeau_melon,_1987.119.15.jpg',
+        imageUrl: '/images/historical/chapeau_melon_besson_galliera_1865.jpg',
+        caption: 'Chapeau melon français du Second Empire en feutre brun, ruban et nœud de gros-grain : calotte en demi-sphère et bord étroit roulé.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_LELOIR', 'SRC_BRUNA_DEMEY']
+  },
+  {
+    id: 'GAR_CHAPEAU_BELLE_EPOQUE',
+    name: 'Chapeau géant Belle Époque',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 20,
+    eraDates: 'vers 1900 – 1914 (apogée vers 1908 – 1912)',
+    definition: 'Très grand chapeau féminin à large bord, posé sur une coiffure gonflée et chargé de plumes d’autruche, d’aigrettes, de fleurs ou parfois d’oiseaux entiers.',
+    anatomicalRole: 'Élargit considérablement la tête et équilibre la poitrine projetée vers l’avant par le corset droit et la silhouette en S.',
+    constructionDetails: 'Carcasse de sparterie ou de fil de laiton couverte de velours, de feutre ou de paille ; bord de 40 à 60 cm de diamètre, parfois plus ; garniture abondante de plumes d’autruche frisées, d’aigrettes ou de fleurs ; tenu par de longues épingles à chapeau plantées à travers le chignon.',
+    materials: ['Velours et taffetas de soie', 'Sparterie et fil de laiton', 'Plumes d’autruche', 'Aigrettes', 'Épingles à chapeau'],
+    socialContext: 'Pièce maîtresse des grandes modistes parisiennes (Caroline Reboux, Marcelle Demay, Lewis), il s’affiche aux courses de Longchamp et dans les salons. Son commerce de plumes alimente la chasse massive d’oiseaux sauvages, ce qui suscite dès cette époque des campagnes de protection des oiseaux.',
+    evolution: 'Le bord s’élargit à partir de 1900 et atteint son ampleur maximale vers 1908–1912, en même temps que la ligne plus droite de Paul Poiret. La Première Guerre mondiale, les cheveux courts puis le chapeau cloche des années 1920 le font disparaître.',
+    silhouetteEffect: 'Silhouette en entonnoir renversé : tête immense, taille fine et jupe étroite vers le bas, ou équilibre de la silhouette en S.',
+    images: [
+      {
+        id: 'IMG_GAR_CHAPEAU_BELLE_EPOQUE',
+        title: 'Grand chapeau à plumes d’autruche de Marcelle Demay (1910–1914)',
+        author: 'Marcelle Demay, modiste',
+        year: '1910 – 1914',
+        institution: 'Palais Galliera, musée de la Mode de la Ville de Paris (2008.29.80) / Paris Musées / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Chapeau,_2008.29.80.jpg',
+        imageUrl: '/images/historical/chapeau_belle_epoque_demay_galliera_1910.jpg',
+        caption: 'Chapeau parisien de la modiste Marcelle Demay : large bord de velours noir entièrement couvert de plumes d’autruche frisées.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_BRUNA_DEMEY', 'SRC_STEELE']
+  },
+  {
     id: 'GAR_ROBE_BELLE_EPOQUE',
     name: 'Robe Belle Époque',
     category: 'robes',
@@ -937,6 +1147,36 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       }
     ],
     sourceIds: ['SRC_GALLIERA', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_CHAPEAU_CLOCHE',
+    name: 'Chapeau cloche',
+    category: 'coiffures',
+    periodIds: ['PER_XX_1920_1930'],
+    century: 20,
+    eraDates: 'vers 1920 – 1932',
+    definition: 'Chapeau féminin de feutre ou de paille à calotte profonde et arrondie qui emboîte la tête jusqu’aux sourcils, avec un bord très étroit ou rabattu ; son nom vient de sa forme de cloche.',
+    anatomicalRole: 'Enveloppe étroitement le crâne et la nuque, couvre le front et oblige à baisser légèrement le menton pour voir.',
+    constructionDetails: 'Feutre souple moulé sur une forme ou paille cousue en spirale ; calotte haute et ronde, bord étroit plongeant ou relevé d’un côté ; décor plat de ruban, d’applications de feutre découpé, de broderie ou d’une broche ; conçu pour être porté sur des cheveux coupés court.',
+    materials: ['Feutre de laine ou de poil', 'Paille', 'Ruban de gros-grain', 'Applications de feutre', 'Broches'],
+    socialContext: 'Inséparable de la coupe à la garçonne et de la femme moderne des années folles, qui travaille, conduit et fait du sport. Les maisons parisiennes comme Caroline Reboux, Jeanne Lanvin ou Paul Poiret en font un accessoire de couture.',
+    evolution: 'Annoncé dès la fin des années 1900 par des modistes comme Caroline Reboux, il s’impose après 1920 avec les cheveux courts et atteint sa forme la plus enveloppante vers 1925–1928. Au début des années 1930, il cède la place à de petits chapeaux inclinés posés sur des cheveux plus longs.',
+    silhouetteEffect: 'Tête petite et ronde, presque casquée, prolongeant la ligne tubulaire et sans taille de la robe garçonne.',
+    images: [
+      {
+        id: 'IMG_GAR_CHAPEAU_CLOCHE',
+        title: 'Chapeau cloche de Paul Poiret (vers 1923)',
+        author: 'Paul Poiret',
+        year: 'vers 1923',
+        institution: 'The Metropolitan Museum of Art (Costume Institute, 67.110.26) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cloche_MET_67.110.26_CP3.jpg',
+        imageUrl: '/images/historical/chapeau_cloche_poiret_met_1923.jpg',
+        caption: 'Cloche parisienne de Paul Poiret en feutre brun, calotte profonde et bord étroit, décorée d’une frise en zigzag de feutre clair appliqué.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_BRUNA_DEMEY']
   },
   {
     id: 'GAR_ROBE_CHARLESTON',
