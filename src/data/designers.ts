@@ -1763,5 +1763,235 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
       }
     ],
     sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
+    id: 'DES_MOLYNEUX',
+    name: 'Edward Molyneux',
+    birthYear: 1891,
+    deathYear: 1974,
+    nationality: 'Britannique',
+    fashionHouse: 'Molyneux (rue Royale, Paris)',
+    activeDecades: ['1920s', '1930s', '1940s'],
+    periodIds: ['PER_XX_1920_1930', 'PER_XX_1930_1940', 'PER_XX_1940_1950'],
+    biography: 'Formé à Londres chez la couturière Lucile, officier blessé pendant la Grande Guerre (d’où son surnom de « Captain Molyneux »), il ouvre sa maison à Paris en 1919. Son élégance sobre et raffinée séduit les actrices et la haute société ; il dessine la robe de mariage de la princesse Marina de Grèce en 1934. Pierre Balmain et Marc Bohan se forment chez lui.',
+    innovations: [
+      'Élégance épurée : lignes droites, couleurs discrètes, absence d’ornement superflu',
+      'Tailleurs et robes du soir en crêpe et satin coupés avec une grande précision',
+      'Succursales à Londres, Monte-Carlo, Cannes et Biarritz'
+    ],
+    iconicCreations: [
+      'La robe de mariage de la princesse Marina (1934)',
+      'Les robes du soir en satin et lamé des années 1930',
+      'Les costumes de scène de Gertrude Lawrence'
+    ],
+    historicalInfluence: 'Maître de la simplicité chic de l’entre-deux-guerres, il a formé Pierre Balmain.',
+    images: [
+      {
+        id: 'IMG_DES_MOLYNEUX',
+        title: 'Edward Molyneux photographié par James Abbe à Paris (1922)',
+        author: 'James Abbe',
+        year: '1922',
+        institution: 'Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Molyneux-ByAbbe-1922.jpg',
+        imageUrl: '/images/historical/edward_molyneux_abbe_1922.jpg',
+        caption: 'Le « Captain » Edward Molyneux (1891–1974) à Paris, trois ans après l’ouverture de sa maison.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_STEELE']
+  },
+  {
+    id: 'DES_HEIM',
+    name: 'Jacques Heim',
+    birthYear: 1899,
+    deathYear: 1967,
+    nationality: 'Française',
+    fashionHouse: 'Heim (avenue Matignon, Paris)',
+    activeDecades: ['1920s', '1930s', '1940s', '1950s', '1960s'],
+    periodIds: ['PER_XX_1930_1940', 'PER_XX_1940_1950', 'PER_XX_1950_1960'],
+    biography: 'Fils de fourreurs installés à Paris, Jacques Heim transforme la maison familiale en maison de couture dans les années 1920–1930. Il crée une ligne pour les jeunes filles (« Heim Jeunes Filles », 1936) et lance en 1946 un maillot deux-pièces très réduit, l’« Atome », présenté comme le plus petit maillot du monde, quelques semaines avant le bikini de Louis Réard. Il préside la Chambre syndicale de la couture parisienne de 1958 à 1962.',
+    innovations: [
+      'Ligne de mode destinée aux jeunes filles (1936)',
+      'Le maillot deux-pièces « Atome » (1946)',
+      'Boutiques de plage et de sport dans les stations balnéaires'
+    ],
+    iconicCreations: [
+      'Le maillot de bain « Atome » (1946)',
+      'Les manteaux de fourrure et robes en cotonnade imprimée des années 1930',
+      'Les robes de plage et ensembles de loisirs vendus dans ses boutiques balnéaires'
+    ],
+    historicalInfluence: 'Il a ouvert la couture à la jeunesse et aux loisirs balnéaires.',
+    images: [],
+    sourceIds: ['SRC_GALLIERA', 'SRC_FHCM', 'SRC_STEELE']
+  },
+  {
+    id: 'DES_GRIFFE',
+    name: 'Jacques Griffe',
+    birthYear: 1909,
+    deathYear: 1996,
+    nationality: 'Française',
+    fashionHouse: 'Jacques Griffe (rue du Faubourg-Saint-Honoré, Paris)',
+    activeDecades: ['1940s', '1950s', '1960s'],
+    periodIds: ['PER_XX_1940_1950', 'PER_XX_1950_1960'],
+    biography: 'Fils d’une couturière de Carcassonne, Jacques Griffe entre chez Madeleine Vionnet au milieu des années 1930 et y apprend le drapé sur mannequin réduit. Après la guerre, il ouvre sa maison et devient l’un des couturiers les plus respectés des années 1950 pour ses robes drapées et ses coupes architecturées.',
+    innovations: [
+      'Drapé direct sur le mannequin, hérité de Vionnet',
+      'Manteaux et robes aux volumes sculptés sans artifice',
+      'Tailleurs et manteaux d’une grande précision de coupe'
+    ],
+    iconicCreations: [
+      'Robes du soir drapées en mousseline de soie',
+      'Manteaux amples des années 1950',
+      'Robes de cocktail plissées'
+    ],
+    historicalInfluence: 'Héritier direct de Vionnet, il a transmis la tradition du drapé à la couture d’après-guerre.',
+    images: [],
+    sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_MET_COSTUME']
+  },
+  {
+    id: 'DES_DESSES',
+    name: 'Jean Dessès',
+    birthYear: 1904,
+    deathYear: 1970,
+    nationality: 'Grecque (né en Égypte)',
+    fashionHouse: 'Jean Dessès (avenue Matignon, Paris)',
+    activeDecades: ['1930s', '1940s', '1950s', '1960s'],
+    periodIds: ['PER_XX_1940_1950', 'PER_XX_1950_1960'],
+    biography: 'Né à Alexandrie dans une famille grecque, Jean Dessès renonce au droit pour la mode et ouvre sa maison à Paris en 1937. Célèbre pour ses robes du soir drapées et plissées en mousseline, inspirées des vêtements antiques et des costumes grecs, il habille les reines de Grèce et de nombreuses actrices. Valentino et Guy Laroche travaillent à ses côtés ; il ferme sa maison en 1965.',
+    innovations: [
+      'Drapés et plissés de mousseline inspirés de l’Antiquité grecque',
+      'Dégradés de couleurs dans les voiles superposés',
+      'Ligne de prêt-à-porter lancée au milieu des années 1950'
+    ],
+    iconicCreations: [
+      'Robes du soir drapées en mousseline de soie des années 1950',
+      'Robes de cocktail à décolleté drapé',
+      'Tenues de la princesse Margaret et de la reine Frederika de Grèce'
+    ],
+    historicalInfluence: 'Maître du drapé des années 1950, il a formé Valentino et Guy Laroche.',
+    images: [
+      {
+        id: 'IMG_DES_DESSES',
+        title: 'Jean Dessès félicitant une lauréate à la Sainte-Catherine, fête des maisons de couture',
+        author: 'Willem van de Poll',
+        year: 'date non précisée (reportage de Willem van de Poll)',
+        institution: 'Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Patron_Jean_Dess%C3%A8s_feliciteert_Mademoiselle_Colette,_de_winnares_van_de_mooiste_,_Bestanddeelnr_254-0167.jpg',
+        imageUrl: '/images/historical/jean_desses_van_de_poll.jpg',
+        caption: 'Jean Dessès (1904–1970) lors de la fête de la Sainte-Catherine, célébrée le 25 novembre dans les maisons de couture parisiennes.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_FHCM', 'SRC_MET_COSTUME']
+  },
+  {
+    id: 'DES_LAROCHE',
+    name: 'Guy Laroche',
+    birthYear: 1921,
+    deathYear: 1989,
+    nationality: 'Française',
+    fashionHouse: 'Guy Laroche (avenue Montaigne, Paris)',
+    activeDecades: ['1950s', '1960s', '1970s', '1980s'],
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1960_1970', 'PER_XX_1970_1980'],
+    biography: 'Venu de La Rochelle, Guy Laroche travaille chez Jean Dessès, puis ouvre sa maison en 1957. Il développe rapidement le prêt-à-porter et les parfums, avec une mode jeune, nette et féminine. Valentino a été son assistant. Ses parfums, Fidji (1966) et Drakkar Noir (1982), connaissent un succès mondial.',
+    innovations: [
+      'Prêt-à-porter de créateur développé dès 1961',
+      'Lignes nettes et robes courtes des années 1960',
+      'Parfums à grande diffusion associés à la maison de couture'
+    ],
+    iconicCreations: [
+      'Robes courtes et tailleurs colorés des années 1960',
+      'Le parfum Fidji (1966)',
+      'Le parfum Drakkar Noir (1982)'
+    ],
+    historicalInfluence: 'Il incarne le passage de la haute couture au prêt-à-porter de créateur.',
+    images: [],
+    sourceIds: ['SRC_FHCM', 'SRC_GALLIERA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'DES_UNGARO',
+    name: 'Emanuel Ungaro',
+    birthYear: 1933,
+    deathYear: 2019,
+    nationality: 'Française',
+    fashionHouse: 'Emanuel Ungaro (avenue Montaigne, Paris)',
+    activeDecades: ['1960s', '1970s', '1980s', '1990s'],
+    periodIds: ['PER_XX_1960_1970', 'PER_XX_1970_1980', 'PER_XX_1980_1990'],
+    biography: 'Né à Aix-en-Provence de parents italiens, fils d’un tailleur, Emanuel Ungaro travaille six ans chez Cristóbal Balenciaga puis chez André Courrèges avant d’ouvrir sa maison en 1965. D’abord proche de l’esthétique géométrique des années 1960, il devient dans les années 1970–1980 le couturier des imprimés mêlés, des couleurs vives et des drapés sensuels.',
+    innovations: [
+      'Mélange audacieux d’imprimés (fleurs, pois, rayures) dans une même tenue',
+      'Drapés froncés et robes près du corps des années 1980',
+      'Collaboration avec la créatrice textile Sonja Knapp'
+    ],
+    iconicCreations: [
+      'Mini-robes géométriques de 1968',
+      'Robes drapées imprimées des années 1980',
+      'Tailleurs du soir colorés'
+    ],
+    historicalInfluence: 'Élève de Balenciaga et de Courrèges, il a donné à la couture des années 1980 sa sensualité colorée.',
+    images: [
+      {
+        id: 'IMG_DES_UNGARO',
+        title: 'Emanuel Ungaro au festival de Taormina (2009)',
+        author: 'Sailko (photographie)',
+        year: '2009',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY 2.5',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Emanuel_Ungaro_2009.JPG',
+        imageUrl: '/images/historical/emanuel_ungaro_2009.jpg',
+        caption: 'Emanuel Ungaro (1933–2019) en 2009.',
+        credit: 'Photographie : Sailko, CC BY 2.5, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_FHCM', 'SRC_GALLIERA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'DES_GHESQUIERE',
+    name: 'Nicolas Ghesquière',
+    birthYear: 1971,
+    nationality: 'Française',
+    fashionHouse: 'Balenciaga (1997–2012), Louis Vuitton (depuis 2013)',
+    activeDecades: ['1990s', '2000s', '2010s', '2020s'],
+    periodIds: ['PER_XX_1990_2000', 'PER_XXI_2000_2010', 'PER_XXI_2010_2020'],
+    biography: 'Formé chez Agnès b. et Jean Paul Gaultier, Nicolas Ghesquière devient directeur artistique de Balenciaga en 1997 et relance la maison endormie en mêlant ses archives à une vision futuriste. Depuis 2013, il dirige les collections féminines de Louis Vuitton.',
+    innovations: [
+      'Relecture des archives de Balenciaga avec des matériaux techniques',
+      'Silhouettes futuristes et architecturées (pantalons cigarette, vestes structurées)',
+      'Dialogue entre sportswear et couture'
+    ],
+    iconicCreations: [
+      'Le sac « Motorcycle » (Le City) de Balenciaga (2001)',
+      'Les leggings robotiques dorés de Balenciaga (2007)',
+      'Les collections futuristes de Louis Vuitton femme'
+    ],
+    historicalInfluence: 'Il a montré comment réveiller une maison historique par une vision contemporaine.',
+    images: [],
+    sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
+    id: 'DES_PHILO',
+    name: 'Phoebe Philo',
+    birthYear: 1973,
+    nationality: 'Britannique',
+    fashionHouse: 'Chloé (2001–2006), Céline (2008–2018), Phoebe Philo (depuis 2023)',
+    activeDecades: ['2000s', '2010s', '2020s'],
+    periodIds: ['PER_XXI_2000_2010', 'PER_XXI_2010_2020'],
+    biography: 'Née à Paris et formée à Central Saint Martins, Phoebe Philo est l’assistante de Stella McCartney chez Chloé, dont elle prend la direction en 2001. Chez Céline, de 2008 à 2018, elle impose un vestiaire minimaliste, pratique et pensé pour les femmes actives, très copié. Elle lance sa propre marque en 2023.',
+    innovations: [
+      'Minimalisme fonctionnel : manteaux amples, pantalons larges, matières nobles',
+      'Mode pensée du point de vue des femmes qui la portent',
+      'Retour de la chaussure plate et de la sandale de confort dans le luxe'
+    ],
+    iconicCreations: [
+      'Le sac Paddington de Chloé (2005)',
+      'Le sac Luggage de Céline (2010)',
+      'Les manteaux oversize et chemises blanches de Céline'
+    ],
+    historicalInfluence: 'Son « minimalisme intellectuel » chez Céline a défini l’élégance féminine des années 2010.',
+    images: [],
+    sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_STEELE']
   }
 ];

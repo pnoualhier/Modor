@@ -51,7 +51,7 @@
 | 12 | **2C** | Sacs, gants & accessoires (`Éventail`, `Châle en cachemire`, `Réticule`, `Ombrelle`, `Carré de soie`, `Sac 2.55`, `Sac Kelly`, `Gants glacés`) | 8 | P1/P2 | Sources muséales uniquement | `[ ]` |
 | 13 | **3C** | Régionaux, professionnels & enfants (`Coiffe bigoudène`, `Costume d’Arlésienne`, `Coiffe alsacienne`, `Veste de cuisinier`, `Blouse blanche`, `Robe d’avocat`, `Costume marin`, `Tablier d’écolier`) | 8 | P2 | Terminologie ethnographique rigoureuse | `[ ]` |
 | 14 | **1C** | Nuances féminines XVIIIe–début XXe (`Robe à la polonaise`, `Robe à la lévite`, `Robe de bal romantique`, `Chemise Garibaldi`, `Robe de visite`, `Robe de promenade`, `Chemisier Gibson`, `Robe Delphos`) | 8 | P2 | Dépend de `1A`–`1B` | `[ ]` |
-| 15 | **6C** | Créateurs 2e vague (`Molyneux`, `Heim`, `Griffe`, `Dessès`, `Laroche`, `Ungaro`, `Ghesquière`, `Phoebe Philo`) | 8 | P2 | Optionnel après Jalon 2 | `[ ]` |
+| 15 | **6C** | Créateurs 2e vague (`Molyneux`, `Heim`, `Griffe`, `Dessès`, `Laroche`, `Ungaro`, `Ghesquière`, `Phoebe Philo`) | 8 | P2 | Optionnel après Jalon 2 | `[x]` v1.15.0 |
 
 ---
 

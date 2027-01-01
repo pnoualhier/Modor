@@ -1,8 +1,8 @@
 /**
  * Données officielles vérifiées de la landing page Modor
  * Reflète strictement l'état réel de l'application :
- * 22 époques historiques, 90 pièces de vestiaire, 50 créateurs et modistes,
- * 13 silhouettes analysées, 4 modèles d'anatomie, 18 questions de quiz, 154 images d'archives.
+ * 22 époques historiques, 90 pièces de vestiaire, 58 créateurs et modistes,
+ * 13 silhouettes analysées, 4 modèles d'anatomie, 18 questions de quiz, 157 images d'archives.
  */
 
 export interface PeriodHighlight {
@@ -61,7 +61,7 @@ export interface FAQItem {
 export const METRICS = {
   periodsCount: 22,
   garmentsCount: 90,
-  designersCount: 50,
+  designersCount: 58,
   universCount: 8,
   silhouettesCount: 13,
   anatomyModelsCount: 4,
@@ -194,9 +194,9 @@ export const UNIVERS_MODULES: UniversItem[] = [
   {
     id: 'createurs',
     name: 'Panthéon des créateurs',
-    tagline: '50 orfèvres de la haute couture',
+    tagline: '58 orfèvres de la haute couture',
     description: 'Biographies documentées, signatures stylistiques, maisons de couture et pièces manifestes des plus grands créateurs ayant forgé l’aura de Paris.',
-    features: ['50 créateurs et créatrices', 'Maison, décennies d’activité et dates', 'Innovations techniques fondatrices', 'Citations et manifestes'],
+    features: ['58 créateurs et créatrices', 'Maison, décennies d’activité et dates', 'Innovations techniques fondatrices', 'Citations et manifestes'],
     icon: 'Award',
     screenshotId: '05_pantheon_createurs',
     path: '#designers',
@@ -204,9 +204,9 @@ export const UNIVERS_MODULES: UniversItem[] = [
   {
     id: 'galerie',
     name: 'Galerie & Iconographie',
-    tagline: '154 œuvres et gravures de musée',
+    tagline: '157 œuvres et gravures de musée',
     description: 'Une collection d’archives d’exception : toiles de cour, gravures de journaux de mode, schémas structurels et photographies d’époque avec métadonnées complètes.',
-    features: ['154 archives haute définition', 'Crédits et fonds muséaux précis', 'Agrandissement plein écran', 'Filtrage thématique'],
+    features: ['157 archives haute définition', 'Crédits et fonds muséaux précis', 'Agrandissement plein écran', 'Filtrage thématique'],
     icon: 'Image',
     screenshotId: '06_grand_quiz',
     path: '#gallery',
@@ -405,7 +405,7 @@ export const APPLICATION_SCREENSHOTS = [
   },
   {
     id: '05_pantheon_createurs',
-    title: 'Panthéon des 50 créateurs',
+    title: 'Panthéon des 58 créateurs',
     subtitle: 'Biographies, maisons et innovations clés',
     description: 'Retrouvez les maîtres de la mode parisienne : portraits, dates clés, manifestes, innovations techniques et pièces conservées dans les musées.',
     imagePath: '/screenshots/05_pantheon_createurs.png',
@@ -447,12 +447,12 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     category: 'contenu',
     question: 'D’où proviennent les données historiques et les images ?',
-    answer: 'Toutes les données textuelles sont vérifiées d’après des travaux universitaires de référence (historiens du costume, catalogues du Palais Galliera, Musée des Arts Décoratifs, BnF). Les 154 ressources iconographiques (148 planches et portraits + 6 schémas pédagogiques originaux) proviennent exclusivement de fonds patrimoniaux du domaine public, CC0 ou Creative Commons dûment crédités (Gallica / BnF, Musées de la Ville de Paris, Metropolitan Museum of Art, Rijksmuseum, Wikimedia Commons).',
+    answer: 'Toutes les données textuelles sont vérifiées d’après des travaux universitaires de référence (historiens du costume, catalogues du Palais Galliera, Musée des Arts Décoratifs, BnF). Les 157 ressources iconographiques (151 planches et portraits + 6 schémas pédagogiques originaux) proviennent exclusivement de fonds patrimoniaux du domaine public, CC0 ou Creative Commons dûment crédités (Gallica / BnF, Musées de la Ville de Paris, Metropolitan Museum of Art, Rijksmuseum, Wikimedia Commons).',
   },
   {
     category: 'contenu',
     question: 'Combien d’éléments l’encyclopédie contient-elle actuellement ?',
-    answer: 'La version actuelle comprend exactement 22 périodes historiques complètes, 90 pièces de vestiaire et d’armatures analysées, 50 notices de créateurs et modistes, 13 silhouettes morphologiques comparables, 4 modèles d’anatomie interactive et 18 questions de grand quiz.',
+    answer: 'La version actuelle comprend exactement 22 périodes historiques complètes, 90 pièces de vestiaire et d’armatures analysées, 58 notices de créateurs et modistes, 13 silhouettes morphologiques comparables, 4 modèles d’anatomie interactive et 18 questions de grand quiz.',
   },
   {
     category: 'technique',

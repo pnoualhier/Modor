@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 148 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 151 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -608,6 +608,18 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'piece_upcyclee_from_somewhere_2012.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/2012_From_Somewhere_%22Unity_dress%22_made_using_Speedo_Fastskin_offcuts_02.jpg?width=2000'
+  },
+  {
+    filename: 'edward_molyneux_abbe_1922.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Molyneux-ByAbbe-1922.jpg?width=2000'
+  },
+  {
+    filename: 'jean_desses_van_de_poll.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Patron_Jean_Dess%C3%A8s_feliciteert_Mademoiselle_Colette,_de_winnares_van_de_mooiste_,_Bestanddeelnr_254-0167.jpg?width=2000'
+  },
+  {
+    filename: 'emanuel_ungaro_2009.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Emanuel_Ungaro_2009.JPG?width=2000'
   }
 ];
 

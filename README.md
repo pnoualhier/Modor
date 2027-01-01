@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/PWA-100%25%20Hors--Ligne-242321?style=flat-square" alt="PWA Hors-Ligne" />
   <img src="https://img.shields.io/badge/Tests-82%20passed-10B981?style=flat-square" alt="Tests Vitest" />
   <img src="https://img.shields.io/badge/Vestiaire-66%20pièces-9A3412?style=flat-square" alt="66 Vêtements" />
-  <img src="https://img.shields.io/badge/Créateurs-50%20fiches-242321?style=flat-square" alt="50 Créateurs" />
+  <img src="https://img.shields.io/badge/Créateurs-58%20fiches-242321?style=flat-square" alt="58 Créateurs" />
   <img src="https://img.shields.io/badge/Confidentialité-Zéro%20Tracking-242321?style=flat-square" alt="Confidentialité" />
   <img src="https://img.shields.io/badge/Licence-MIT%20%2F%20Open%20Access-77736D?style=flat-square" alt="Licence MIT & Open Access" />
   <img src="https://img.shields.io/badge/Roadmap-Lot%202B%20livré%20·%20prochain%203A-B45309?style=flat-square" alt="Roadmap : lot 2B livré, prochain 3A" />
@@ -23,7 +23,7 @@
 ## 🚧 État d'avancement (31 décembre 2026)
 
 > [!NOTE]
-> Le **Jalon 1** est atteint (v1.8.0) et le **sous-lot 2B** (chaussures & bottes, nouvel onglet `chaussures`) est livré en **v1.9.0**. Le catalogue compte **66 vêtements**, 50 créateurs et **121 images**. Prochaine étape : **sous-lot 3A** (sous-vêtements & lingerie).
+> Le **Jalon 1** est atteint (v1.8.0) et le **sous-lot 2B** (chaussures & bottes, nouvel onglet `chaussures`) est livré en **v1.9.0**. Le catalogue compte **66 vêtements**, 58 créateurs et **121 images**. Prochaine étape : **sous-lot 3A** (sous-vêtements & lingerie).
 > ⏸️ **Pause du 31 décembre 2026** : quatre sous-lots livrés dans la journée (1A, 1B, 2A, 2B ; v1.6.0 → v1.9.0, de 34 à 66 vêtements). À la reprise, priorité à un **outil pour accélérer la recherche d'images libres**, puis au sous-lot 3A.
 > Le point de reprise détaillé, étape par étape, est consigné dans [`CONTEXT.md`](./CONTEXT.md#7--journal-davancement--point-de-reprise).
 
@@ -73,7 +73,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **2. Comparateur de Silhouettes** | [![Comparateur Morphologique](./docs/screenshots/02_silhouettes_comparateur.jpg)](./docs/screenshots/02_silhouettes_comparateur.png) | • Mannequin vectoriel à échelle constante (8,5 têtes)<br />• Mode Duo et mode Galerie comparative<br />• Calques de sous-structures (vertugadin, panier, crinoline)<br />• Tableau morphologique différentiel automatisé |
 | **3. Anatomie du Costume** | [![Anatomie du Costume](./docs/screenshots/03_anatomie_costume.jpg)](./docs/screenshots/03_anatomie_costume.png) | • Dissection interactive strate par strate<br />• Hotspots tactiles sur le corps féminin<br />• Analyse de la mécanique des dessous<br />• Fiches techniques : coupe, matières et fonction |
 | **4. Catalogue du Vestiaire (66 pièces)** | [![Catalogue du Vestiaire](./docs/screenshots/04_catalogue_vestiaire.jpg)](./docs/screenshots/04_catalogue_vestiaire.png) | • 66 pièces historiques de référence, dont 12 pièces masculines XVIe–XIXe, 8 coiffures et 8 chaussures<br />• Filtres : *Robes*, *Corsages & Casaquins*, *Manteaux & Redingotes*, *Structures*, *Vestes, Habits & Tailleurs*, *Culottes, Pantalons & Jupe-culottes*<br />• Clichés muséaux haute définition et modales de détails |
-| **5. Panthéon des Créateurs (50 fiches)** | [![Panthéon des Créateurs](./docs/screenshots/05_pantheon_createurs.jpg)](./docs/screenshots/05_pantheon_createurs.png) | • 50 créateurs et modistes de Rose Bertin à Marine Serre<br />• Filtres par nationalité (*France, Espagne, Italie, Japon, Tunisie, Belgique, etc.*)<br />• Citations historiques authentifiées<br />• Innovations stylistiques majeures |
+| **5. Panthéon des Créateurs (58 fiches)** | [![Panthéon des Créateurs](./docs/screenshots/05_pantheon_createurs.jpg)](./docs/screenshots/05_pantheon_createurs.png) | • 58 créateurs et modistes de Rose Bertin à Marine Serre<br />• Filtres par nationalité (*France, Espagne, Italie, Japon, Tunisie, Belgique, etc.*)<br />• Citations historiques authentifiées<br />• Innovations stylistiques majeures |
 | **6. Grand Quiz de la Mode** | [![Grand Quiz Historique](./docs/screenshots/06_grand_quiz.jpg)](./docs/screenshots/06_grand_quiz.png) | • 18 questions d'érudition par niveau et par siècle<br />• Validation immédiate avec justification historique<br />• Encadré didactique *« Le saviez-vous ? »*<br />• Score mémorisé localement |
 | **7. Menu Hamburger & Système PWA** | [![Menu Hamburger](./docs/screenshots/07_menu_navigation.jpg)](./docs/screenshots/07_menu_navigation.png) | • Menu latéral catégorisé en 6 univers<br />• Bouton d'installation PWA en 1 clic<br />• Mises à jour automatiques en arrière-plan<br />• Paramètres système et purge sécurisée des caches |
 | **8. Accueil & Mentions Légales** | [![Onboarding Mentions Légales](./docs/screenshots/08_onboarding_mentions.jpg)](./docs/screenshots/08_onboarding_mentions.png) | • Parcours d'accueil didactique en 3 étapes<br />• **Clause exonératoire de responsabilité explicite**<br />• Engagement de stricte confidentialité (zéro pistage)<br />• Infobulles d'aide contextuelle pour novices |
@@ -118,7 +118,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
   - Conservation rigoureuse et inchangée des 22 pièces patrimoniales d'origine.
   - Ajout de 12 nouvelles notices historiques complètes : *Robe volante*, *Casaquin*, *Robe-chemise (Chemise à la reine)*, *Redingote féminine*, *Spencer féminin*, *Tea-gown*, *Pelisse féminine*, *Costume de cycliste féminin (1895)*, *Jupe-culotte (scandale d'Auteuil 1911)*, *Robe fourreau (1950)*, *Robe trapèze (1958)* et *Robe portefeuille (1974)*.
   - Nouveaux filtres de catégorie intégrés : *Corsages & Casaquins*, *Manteaux & Redingotes*, *Pantalons & Jupe-culottes*.
-- 👑 **Panthéon Porté à 50 Grands Créateurs et Modistes** :
+- 👑 **Panthéon Porté à 58 Grands Créateurs et Modistes** :
   - Ajout de 12 fiches biographiques illustrées : *Jeanne Lanvin*, *Madame Grès*, *Cristóbal Balenciaga*, *Gaby Aghion (Chloé)*, *Pierre Cardin*, *Paco Rabanne*, *Azzedine Alaïa*, *Christian Lacroix*, *Chantal Thomass*, *Adeline André*, *Issey Miyake* et *Jean-Charles de Castelbajac*.
   - Filtre dynamique par nationalité (France, Espagne, Italie, Japon, Tunisie, etc.).
 - 🧭 **Barre de Menu Rapide Inter-Pages (QuickNavBar)** :
@@ -127,7 +127,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
     - *Silhouettes* (Comparateur vectoriel morphologique)
     - *Anatomie* (Dissection par strates et points tactiles)
     - *Vestiaire* (Catalogue des 66 pièces et structures)
-    - *Créateurs* (Panthéon des 50 maisons et modistes)
+    - *Créateurs* (Panthéon des 58 maisons et modistes)
     - *Galerie* (121 œuvres et photographies d'archives)
     - *Quiz* (Grand test d'érudition de 18 questions)
     - *Favoris & Notes* (Espace privé sauvegardé localement)

@@ -156,7 +156,11 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'upcycling': ['piece upcyclee'],
   'surcyclage': ['piece upcyclee'],
   'non binaire': ['costume fluide non genre'],
-  'genderless': ['costume fluide non genre']
+  'genderless': ['costume fluide non genre'],
+  'atome': ['jacques heim'],
+  'drakkar': ['guy laroche'],
+  'celine': ['phoebe philo'],
+  'minimalisme': ['phoebe philo']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

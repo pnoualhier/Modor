@@ -44,8 +44,8 @@ SAVE_W = 1920   # largeur standard la plus proche au-dessus de 1600
 LICENSE_MAP = [
     (r'^(public domain|pd|pd-|cc-pd)', 'Domaine Public'),
     (r'^cc0', 'CC0'),
-    (r'^cc by-sa 4', 'CC BY-SA 4.0'), (r'^cc by-sa 3', 'CC BY-SA 3.0'), (r'^cc by-sa 2', 'CC BY-SA 2.0'),
-    (r'^cc by 4', 'CC BY 4.0'), (r'^cc by 3', 'CC BY 3.0'), (r'^cc by 2', 'CC BY 2.0'),
+    (r'^cc by-sa (\d\.\d)', 'CC BY-SA {0}'),
+    (r'^cc by (\d\.\d)', 'CC BY {0}'),
     (r'^no restrictions', 'No restrictions'),
 ]
 
@@ -85,8 +85,9 @@ def strip(s: str | None) -> str:
 def norm_license(short: str) -> str:
     s = short.lower().strip()
     for pat, val in LICENSE_MAP:
-        if re.match(pat, s):
-            return val
+        m = re.match(pat, s)
+        if m:
+            return val.format(*m.groups())
     return short
 
 
@@ -260,8 +261,12 @@ def cmd_show(lot: str, n: int):
 def cmd_save(lot: str, n: int, name: str):
     c = next(c for c in load(lot) if c['n'] == n)
     url = c['full']
-    if f'{SHEET_W}px-' in url and (c.get('width') or 0) > SAVE_W:
-        url = width_url(url, SAVE_W)  # candidats plus anciens (TIF, PDF) : vignette 330 px stockée
+    w = c.get('width') or 0
+    if c['source'] == 'commons' and '/thumb/' in c['thumb']:
+        # Wikimedia limite les originaux et les tailles non standard (429) : toujours une vignette standard
+        std = [x for x in (330, 500, 960, 1280, 1920) if x < w]
+        if std:
+            url = width_url(c['thumb'], max(std))
     raw = get_bytes(url, CACHE / lot / f'full_{n}.img')
     if not raw:
         sys.exit('téléchargement impossible')

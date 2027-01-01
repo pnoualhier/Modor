@@ -80,12 +80,12 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **154 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **157 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
 - **93 ressources de vêtements & structures** (`src/data/garments.ts`, soit **87** planches patrimoniales et **6** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
-- **39 portraits et œuvres de créateurs** (`src/data/designers.ts`). Onze créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*) utilisent le repli typographique monogrammé (`images: []`).
+- **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
-### 4.1. Échantillon des Portraits & Pièces de Créateurs (39 ressources)
+### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
 
 | Créateur / Créatrice | Fichier Local | Institution / Source de Référence | Licence |
 | :--- | :--- | :--- | :--- |
@@ -114,6 +114,9 @@ Le corpus embarqué dans `/public/images/historical/` totalise **154 ressources 
 | **Christian Louboutin** (né en 1963) | `christian_louboutin_portrait.jpg` | Wikimedia Commons | CC BY 3.0 |
 | **Maison Lesage (Albert et François Lesage)** (maison fondée en 1924) | `lesage_broderie_ysl_van_gogh_1988.jpg` | Musée Yves Saint Laurent Paris / Wikimedia Commons | CC BY 2.0 |
 | **Hedi Slimane** (né en 1968) | `hedi_slimane_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
+| **Edward Molyneux** (1891–1974) | `edward_molyneux_abbe_1922.jpg` | Wikimedia Commons | Domaine Public |
+| **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
+| **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
 ### 4.2. Échantillon des Ressources de Vêtements & Structures (93 ressources)
 

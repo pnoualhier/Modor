@@ -33,7 +33,7 @@ export const Presentation: React.FC = () => {
   const counters = [
     { value: '22', label: 'Époques documentées', sub: 'Du XVIe siècle à 2026' },
     { value: '90', label: 'Pièces de vestiaire', sub: 'Armatures, robes & coupes' },
-    { value: '50', label: 'Créateurs & modistes', sub: 'De Rose Bertin à Marine Serre' },
+    { value: '58', label: 'Créateurs & modistes', sub: 'De Rose Bertin à Marine Serre' },
     { value: '8', label: 'Univers interactifs', sub: 'Chronologie, anatomie, quiz...' },
     { value: '100%', label: 'Libre & gratuit', sub: 'Sans compte ni abonnement' },
   ];

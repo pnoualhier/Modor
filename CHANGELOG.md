@@ -12,6 +12,23 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.15.0] — 2027-01-01
+
+### 🪡 Sous-lot éditorial 6C — Créateurs de la 2e vague (+8 fiches, total 58 créateurs) — cible créateurs du Jalon 3 atteinte
+- **8 fiches créateurs** : Edward Molyneux (`DES_MOLYNEUX`), Jacques Heim (`DES_HEIM`, maillot « Atome » de 1946), Jacques Griffe (`DES_GRIFFE`), Jean Dessès (`DES_DESSES`), Guy Laroche (`DES_LAROCHE`), Emanuel Ungaro (`DES_UNGARO`), Nicolas Ghesquière (`DES_GHESQUIERE`), Phoebe Philo (`DES_PHILO`).
+- Livré avant 4A, dont les images étaient encore en recherche ; la fiche `GAR_TAILLEUR_FEMININ` est enrichie dans ce même commit (années de guerre, veste Bar de 1947, tailleur-pantalon de 1967, power suit), comme prévu par le lot 4A.
+
+### 🖼️ Iconographie (+3 portraits, total 157)
+- Edward Molyneux par James Abbe (1922, domaine public), Jean Dessès par Willem van de Poll (Nationaal Archief, CC0), Emanuel Ungaro en 2009 (Sailko, CC BY 2.5). Les cinq autres créateurs utilisent le monogramme.
+- **Licences `CC BY 2.5` et `CC BY-SA 2.5` ajoutées** à `VALID_IMAGE_LICENSES` (licences Creative Commons courantes sur Commons). L'outil d'images normalise désormais exactement le numéro de version (il confondait 2.5 avec 2.0) et télécharge toujours une vignette de taille standard (les originaux de petite taille étaient refusés en 429).
+
+### 🔎 Recherche, tests & version
+- 4 synonymes ajoutés (`atome`, `drakkar`, `celine`, `minimalisme`).
+- Compteurs mis à jour (58 créateurs, 157 images) ; test : présence des 8 nouveaux noms.
+- Version **1.15.0**.
+
+---
+
 ## [1.14.0] — 2027-01-01
 
 ### 🧥 Sous-lot éditorial 5A — XXIe siècle (+8 fiches, total 90 pièces)

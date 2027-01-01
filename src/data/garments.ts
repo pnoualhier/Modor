@@ -1430,8 +1430,8 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     anatomicalRole: 'Confère une stature digne, structurée et professionnelle adaptée aux activités citadines.',
     constructionDetails: 'Veste à revers d\'entoilage piqué au point de chausson, découpes princesse épousant la taille, doublure de soie et jupe à plis creux ou droite.',
     materials: ['Drap de laine peignée', 'Tweed écossais', 'Gabardine de laine', 'Flanelle', 'Serge'],
-    socialContext: 'Instrument historique d\'émancipation permettant aux femmes de voyager, travailler dans les bureaux et circuler librement dans l\'espace public.',
-    evolution: 'Tailleur trotteur des années 1890 par Redfern, tailleur souple en jersey de Chanel (1920), tailleur en tweed gansé iconique de Chanel (1954), tailleur pantalon contemporain.',
+    socialContext: 'Instrument historique d\'émancipation permettant aux femmes de voyager, travailler dans les bureaux et circuler librement dans l\'espace public. Pendant les deux guerres mondiales, il devient la tenue des femmes qui remplacent les hommes au travail ; sous l\'Occupation, les restrictions de tissu imposent des jupes courtes et des vestes ajustées aux épaules carrées.',
+    evolution: 'Tailleur trotteur des années 1890 par Redfern, tailleur souple en jersey de Chanel (1920), tailleur aux épaules rembourrées et à jupe courte des années 1940 (restrictions de tissu), veste Bar du New Look de Dior (1947), tailleur en tweed gansé de Chanel (1954, fiche distincte), tailleur-pantalon de Saint Laurent (1967) et power suit des années 1980, tailleur-pantalon contemporain.',
     silhouetteEffect: 'Ligne sobre, élégante, nette et fonctionnelle.',
     images: [
       {
