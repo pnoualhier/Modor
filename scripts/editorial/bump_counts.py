@@ -74,12 +74,13 @@ def main():
         for i, line in enumerate(lines):
             mapping = {str(old[k]): str(new[k]) for k in old if old[k] != new[k] and re.search(KEYWORDS[k], line)}
             if mapping:
-                lines[i] = re.sub(r'(?<![\d.])(' + '|'.join(mapping) + r')(?![\d.])', lambda m: mapping[m.group(1)], line)
+                lines[i] = re.sub(r'(?<![\d.])(' + '|'.join(mapping) + r')(?![\d.%])', lambda m: mapping[m.group(1)], line)
         text = '\n'.join(lines)
         text = re.sub(r'\(\d+ périodes \+ \d+ vêtements \+ \d+ créateurs\)', f'({pimg} périodes + {gimg} vêtements + {dimg} créateurs)', text)
         gsvg = count('src/data/garments.ts', r"imageUrl: '[^']+\.svg'")
         text = re.sub(r'soit \*\*\d+\*\* planches patrimoniales et \*\*\d+\*\* schémas', f'soit **{gimg - gsvg}** planches patrimoniales et **{gsvg}** schémas', text)
         text = re.sub(r'\(\d+ planches et portraits \+ \d+ schémas', f'({new["P"]} planches et portraits + {svg_now} schémas', text)
+        text = re.sub(r'dont \d+ schémas SVG', f'dont {svg_now} schémas SVG', text)
         text = re.sub(r'\(\d+ planches \+ \d+ schémas SVG\)', f'({new["P"]} planches + {svg_now} schémas SVG)', text)
         p.write_text(text)
 

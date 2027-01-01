@@ -6,9 +6,15 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ## [Non publié]
 
-### 📝 Documentation (pause du 31 décembre 2026)
-- `CONTEXT.md` : nouveau chantier prioritaire **« réduire le temps de recherche des images »** (§7.14 : analyse du temps perdu — erreurs 429 de Wikimedia Commons, double téléchargement, scripts temporaires perdus au redémarrage — et pistes : outil permanent `scripts/images/`, URL de vignettes directes, API Open Access du Met, banque d'images préparée à l'avance, liste des collections et mots-clés efficaces) ; bilan complet de la journée (§7.15) ; programme restant mis à jour (§7.16) ; point de reprise déplacé.
-- `README.md` : encart de pause et ligne « Outil de recherche d'images » dans l'état d'avancement.
+### 📝 Documentation et outillage (fin de la session du 1er janvier 2027)
+- `README.md` : badges (v1.20.0, 133 pièces, 58 créateurs, 200 images, 15/15 sous-lots), état d'avancement, jalons, nouveautés v1.10.0 → v1.20.0 et description du catalogue mis à jour.
+- `CONTEXT.md` : historique §6 complété jusqu'à v1.20.0 ; nouvel état chiffré ; §7.17 (bilan de la session, mode d'emploi de l'outil d'images, constats sur Commons, le Met et Openverse) ; §7.18 (points ouverts).
+- `docs/EDITORIAL_CATALOGUE_ROADMAP.md` : Jalon 2 marqué atteint en v1.13.0 (82 vêtements, 50 créateurs) et Jalon 3 en v1.20.0 (133 vêtements, 58 créateurs, 200 images).
+- `docs/SOURCES_ET_LICENCES.md` : les 11 nouveaux schémas sont typés « Schéma » et listés dans le total. `docs/ARCHITECTURE.md` : 17 schémas SVG (au lieu de 3).
+- Capture `docs/screenshots/04_catalogue_vestiaire.*` (et sa copie dans `public/screenshots/`) régénérée avec le catalogue de 133 pièces.
+- `scripts/editorial/bump_counts.py` : ne remplace plus les nombres suivis de `%` et met à jour les mentions « dont N schémas SVG ». Corrigé dans le README :
+  - `width="90%"` qui était passé à 133 % ;
+  - la ligne historique de la v1.5.1, revenue à 35 créateurs.
 
 ---
 

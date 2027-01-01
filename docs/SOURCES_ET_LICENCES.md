@@ -82,7 +82,7 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 Le corpus embarqué dans `/public/images/historical/` totalise **200 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **136 ressources de vêtements & structures** (`src/data/garments.ts`, soit **119** planches patrimoniales et **17** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
+- **136 ressources de vêtements & structures** (`src/data/garments.ts`, soit **119** planches patrimoniales et **17** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`, ainsi que les onze planches `schema_*.svg` des lots 2C, 4A, 4B et 3C) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -194,19 +194,19 @@ Le corpus embarqué dans `/public/images/historical/` totalise **200 ressources 
 | `chale_cachemire_met_1860.jpg` | Châle long à rayures et palmes, probablement français (1860–1875) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
 | `reticule_met_1800s.jpg` | Réticule en forme de lanterne (premier quart du XIXe siècle) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
 | `ombrelle_met_1860s.jpg` | Ombrelle française en dentelle noire (années 1860) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
-| `schema_carre_soie.svg` | Schéma pédagogique du carré de soie | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
-| `schema_sac_matelasse.svg` | Schéma pédagogique du sac matelassé à chaîne | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_carre_soie.svg` | Schéma pédagogique du carré de soie | Schéma | Modor / Schéma Pédagogique Original |
+| `schema_sac_matelasse.svg` | Schéma pédagogique du sac matelassé à chaîne | Schéma | Modor / Schéma Pédagogique Original |
 | `sac_kelly_crocodile.jpg` | Sac Kelly d’Hermès en crocodile rouge | Patrimoine | Photo Herry Lawford / CC BY 2.0 |
 | `gants_soiree_bon_marche_1885.jpg` | Gants longs de soirée vendus par le Bon Marché (1885) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
 | `jupe_entravee_barbier_1913.jpg` | Costumes parisiens n° 91, George Barbier, « Journal des dames et des modes » (1913) | Patrimoine | Wikimedia Commons (Journal des dames et des modes) / Domaine Public |
 | `trench_coat_aat_drawing.jpg` | Le trench-coat, dessin documentaire du thésaurus AAT | Patrimoine | Getty Art & Architecture Thesaurus / Wikimedia Commons / CC0 |
-| `schema_robe_jersey.svg` | Schéma pédagogique de la robe en jersey | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
-| `schema_petite_robe_noire.svg` | Schéma pédagogique de la petite robe noire | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_robe_jersey.svg` | Schéma pédagogique de la robe en jersey | Schéma | Modor / Schéma Pédagogique Original |
+| `schema_petite_robe_noire.svg` | Schéma pédagogique de la petite robe noire | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_de_style_lanvin_1924.jpg` | Robe de style de Jeanne Lanvin (automne-hiver 1924–1925) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
 | `pyjama_plage_statelibqld.jpg` | Femme posant au bord de la mer en pyjama de plage (années 1930) | Patrimoine | State Library of Queensland / Wikimedia Commons / Domaine Public |
 | `blouson_aviateur_lindbergh.jpg` | Blouson d’aviateur en cuir d’Abercrombie & Fitch porté par Charles Lindbergh (années 1940) | Patrimoine | Digital Public Library of America (DPLA) / Wikimedia Commons / Domaine Public |
 | `costume_zazou_illustration.jpg` | Costume zazou typique, dessin colorisé (2021) | Patrimoine | Photo Jnl (dessin original) et contributeur de Wikimedia Commons (colorisation) / CC BY-SA 4.0 |
-| `schema_bikini.svg` | Schéma pédagogique du bikini | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_bikini.svg` | Schéma pédagogique du bikini | Schéma | Modor / Schéma Pédagogique Original |
 | `tailleur_chanel_1965.jpg` | Tailleur haute couture de Chanel (1965), collection Adnan Ege Kutay | Patrimoine | Collection Adnan Ege Kutay / Wikimedia Commons / CC BY-SA 4.0 |
 | `robe_sac_balenciaga_1957.jpg` | Robe-sac ou robe chemise de Cristóbal Balenciaga en lainage bouclé noir (1957) | Patrimoine | RISD Museum, Providence / Wikimedia Commons / CC0 |
 | `jupe_crayon_aat_drawing.jpg` | La jupe crayon, dessin documentaire du thésaurus AAT | Patrimoine | Getty Art & Architecture Thesaurus / Wikimedia Commons / CC0 |
@@ -214,17 +214,17 @@ Le corpus embarqué dans `/public/images/historical/` totalise **200 ressources 
 | `caban_civil.jpg` | Caban civil moderne en drap de laine bleu marine | Patrimoine | Wikimedia Commons / CC0 |
 | `robe_rabanne_rijksmuseum_1967.jpg` | Mini-robe en plaques d’aluminium mat de Paco Rabanne (Paris, 1967) | Patrimoine | Rijksmuseum, Amsterdam / Wikimedia Commons / CC0 |
 | `saharienne_saint_laurent_1968.jpg` | Veste « Safari » de Saint Laurent Rive Gauche (1968), exposition du Museum at FIT | Patrimoine | The Museum at FIT, New York / Wikimedia Commons / CC BY-SA 2.0 |
-| `schema_robe_boheme.svg` | Schéma pédagogique de la robe bohème | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
-| `schema_robe_bandage.svg` | Schéma pédagogique de la robe bandage | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_robe_boheme.svg` | Schéma pédagogique de la robe bohème | Schéma | Modor / Schéma Pédagogique Original |
+| `schema_robe_bandage.svg` | Schéma pédagogique de la robe bandage | Schéma | Modor / Schéma Pédagogique Original |
 | `veste_margiela_artisanal_2005.jpg` | Veste « Artisanal » de Maison Margiela en tweed ancien recouvert de bandes de crêpe (automne-hiver 2005) | Patrimoine | RISD Museum, Providence / Wikimedia Commons / CC0 |
 | `coiffe_bigoudene_1940.jpg` | Coiffe bigoudène de cérémonie en organdi de coton (vers 1940), musée bigouden de Pont-l’Abbé | Patrimoine | Musée bigouden, Pont-l’Abbé / Wikimedia Commons / CC BY-SA 4.0 |
 | `arlesienne_hesse_1842.jpg` | Portrait d’une Arlésienne en costume Louis-Philippe, Alexandre Hesse (vers 1842) | Patrimoine | Museon Arlaten, Arles / Wikimedia Commons / Domaine Public |
 | `alsacienne_coiffe_liebich_1897.jpg` | Alsacienne en coiffe, carte illustrée de C. Liebich (1897) | Patrimoine | Bibliothèque nationale et universitaire de Strasbourg (via Gallica) / Wikimedia Commons / Domaine Public |
-| `schema_veste_cuisinier.svg` | Schéma pédagogique de la veste de cuisinier | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
-| `schema_blouse_blanche.svg` | Schéma pédagogique de la blouse blanche | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
-| `schema_robe_avocat.svg` | Schéma pédagogique de la robe d’avocat | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_veste_cuisinier.svg` | Schéma pédagogique de la veste de cuisinier | Schéma | Modor / Schéma Pédagogique Original |
+| `schema_blouse_blanche.svg` | Schéma pédagogique de la blouse blanche | Schéma | Modor / Schéma Pédagogique Original |
+| `schema_robe_avocat.svg` | Schéma pédagogique de la robe d’avocat | Schéma | Modor / Schéma Pédagogique Original |
 | `costume_marin_holland_day_1906.jpg` | Enfant en costume marin sur le pas d’une porte, photographie de F. Holland Day (1906) | Patrimoine | Library of Congress, Washington / Wikimedia Commons / Domaine Public |
-| `schema_tablier_ecolier.svg` | Schéma pédagogique du tablier d’écolier | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_tablier_ecolier.svg` | Schéma pédagogique du tablier d’écolier | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |

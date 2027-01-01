@@ -8,7 +8,7 @@ Le projet **Modor — Mode & Mémoire** est conçu selon des règles strictes d'
    - Aucun serveur Node.js, Express ou base de données distante n'est requis en production.
    - L'application est compilée sous la forme d'une SPA (Single Page Application) statique optimisée, directement déployable sur un réseau de diffusion de contenu (CDN) tel que Cloudflare Pages, GitHub Pages ou Vercel.
 2. **100% Offline-First (PWA)** :
-   - L'intégralité du corpus (22 périodes, 133 vêtements, 58 créateurs, 13 silhouettes géométriques, 4 modèles anatomiques, 18 questions de quiz, 200 ressources iconographiques locales dont 3 schémas SVG) est embarquée localement.
+   - L'intégralité du corpus (22 périodes, 133 vêtements, 58 créateurs, 13 silhouettes géométriques, 4 modèles anatomiques, 18 questions de quiz, 200 ressources iconographiques locales dont 17 schémas SVG) est embarquée localement.
    - Grâce à un Service Worker configuré avec `vite-plugin-pwa`, l'application fonctionne sans aucune perte de fonctionnalité même en l'absence totale de réseau.
 3. **Persistance Locale et Respect de la Vie Privée** :
    - Les données utilisateur (favoris, notes de recherche, historique de visite, scores de quiz) sont conservées exclusivement sur le périphérique de l'utilisateur via l'API `LocalStorage`.

@@ -26,8 +26,8 @@
 | **Après `1B` (v1.7.0)** | **50** (+16) | 35 | Masculin XIXe, robes de cour et du Second Empire |
 | **Jalon 1 (`1A` + `1B` + `2A`) — ✅ atteint en v1.8.0** | **58** (+24) | 35 | Ouverture du masculin XVIe–XIXe et activation de `coiffures` |
 | **Après `2B` (v1.9.0)** | **66** (+32) | 35 | Activation de `chaussures` (8 fiches, au-delà des 4 prévues pour le Jalon 2) |
-| **Jalon 2 — Cible principale (+ sélections `2B` [4], `3A` [4], `3B` [4] + `6A` [9] + `6B` [6])** | **70** (+36) | **50** (+15) | Activation de `chaussures`, `sous-vetements`, populaire/sport, métiers d’art & grands couturiers absents |
-| **Jalon 3 — Longue traîne (tous sous-lots `1A`–`5A` & `6A`–`6C`)** | **133** (+99) | **58** (+23) | Couverture complète XXe, XXIe (`21e`), régional, enfantin, professionnel & créateurs 2e vague |
+| **Jalon 2 — Cible principale (+ sélections `2B` [4], `3A` [4], `3B` [4] + `6A` [9] + `6B` [6]) — ✅ atteint en v1.13.0 (82 vêtements, 50 créateurs)** | **70** (+36) | **50** (+15) | Activation de `chaussures`, `sous-vetements`, populaire/sport, métiers d’art & grands couturiers absents |
+| **Jalon 3 — Longue traîne (tous sous-lots `1A`–`5A` & `6A`–`6C`) — ✅ atteint en v1.20.0 (133 vêtements, 58 créateurs, 200 images)** | **133** (+99) | **58** (+23) | Couverture complète XXe, XXIe (`21e`), régional, enfantin, professionnel & créateurs 2e vague |
 
 > Ne jamais sacrifier la fiabilité des sources ou des licences pour atteindre un objectif numérique.
 

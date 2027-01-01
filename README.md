@@ -8,49 +8,49 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.9.0-9A3412?style=flat-square" alt="Version 1.9.0" />
+  <img src="https://img.shields.io/badge/Version-1.20.0-9A3412?style=flat-square" alt="Version 1.20.0" />
   <img src="https://img.shields.io/badge/PWA-100%25%20Hors--Ligne-242321?style=flat-square" alt="PWA Hors-Ligne" />
-  <img src="https://img.shields.io/badge/Tests-82%20passed-10B981?style=flat-square" alt="Tests Vitest" />
-  <img src="https://img.shields.io/badge/Vestiaire-66%20pièces-9A3412?style=flat-square" alt="66 Vêtements" />
+  <img src="https://img.shields.io/badge/Tests-82%20passed%20·%20e2e%209-10B981?style=flat-square" alt="Tests Vitest et e2e" />
+  <img src="https://img.shields.io/badge/Vestiaire-133%20pièces-9A3412?style=flat-square" alt="133 Vêtements" />
   <img src="https://img.shields.io/badge/Créateurs-58%20fiches-242321?style=flat-square" alt="58 Créateurs" />
+  <img src="https://img.shields.io/badge/Images-200%20libres-242321?style=flat-square" alt="200 images libres" />
   <img src="https://img.shields.io/badge/Confidentialité-Zéro%20Tracking-242321?style=flat-square" alt="Confidentialité" />
   <img src="https://img.shields.io/badge/Licence-MIT%20%2F%20Open%20Access-77736D?style=flat-square" alt="Licence MIT & Open Access" />
-  <img src="https://img.shields.io/badge/Roadmap-Lot%202B%20livré%20·%20prochain%203A-B45309?style=flat-square" alt="Roadmap : lot 2B livré, prochain 3A" />
+  <img src="https://img.shields.io/badge/Roadmap-15%2F15%20sous--lots%20livrés-10B981?style=flat-square" alt="Roadmap : 15 sous-lots sur 15 livrés" />
 </p>
 
 ---
 
-## 🚧 État d'avancement (31 décembre 2026)
+## 🚧 État d'avancement (1er janvier 2027)
 
 > [!NOTE]
-> Le **Jalon 1** est atteint (v1.8.0) et le **sous-lot 2B** (chaussures & bottes, nouvel onglet `chaussures`) est livré en **v1.9.0**. Le catalogue compte **66 vêtements**, 58 créateurs et **121 images**. Prochaine étape : **sous-lot 3A** (sous-vêtements & lingerie).
-> ⏸️ **Pause du 31 décembre 2026** : quatre sous-lots livrés dans la journée (1A, 1B, 2A, 2B ; v1.6.0 → v1.9.0, de 34 à 66 vêtements). À la reprise, priorité à un **outil pour accélérer la recherche d'images libres**, puis au sous-lot 3A.
-> Le point de reprise détaillé, étape par étape, est consigné dans [`CONTEXT.md`](./CONTEXT.md#7--journal-davancement--point-de-reprise).
+> 🎉 **La feuille de route éditoriale est entièrement livrée** : les 15 sous-lots (1A → 6C) sont en ligne, et les **Jalons 1, 2 et 3** sont atteints (v1.8.0, v1.13.0 et v1.20.0).
+> Le catalogue compte **133 vêtements**, **58 créateurs** et **200 images** : 183 planches et portraits libres et 17 schémas pédagogiques originaux.
+> Un **outil de recherche d'images** (`scripts/images/modor_images.py`) a ramené le tri des candidats de plusieurs minutes à quelques secondes par planche-contact.
+> Tout a été validé automatiquement (lint, typecheck, 82 tests, build, liens, 9 tests e2e) ; **la relecture et le test manuel par l'auteur restent à faire**. Le détail est dans [`CONTEXT.md`](./CONTEXT.md#7--journal-davancement--point-de-reprise).
 
 | | Étape | Statut |
 | :---: | --- | :---: |
-| 🔍 | Audit exhaustif du catalogue (Phase 1/2 — 429 candidats inventoriés) | ✅ Terminé |
-| 🧭 | Stratégie d'enrichissement & priorités P1–P4 (Phase 2/2) | ✅ Terminé |
-| 🗺️ | Feuille de route en 15 sous-lots ([`docs/EDITORIAL_CATALOGUE_ROADMAP.md`](./docs/EDITORIAL_CATALOGUE_ROADMAP.md)) | ✅ Terminé |
-| 👔 | **Sous-lot 1A** — Masculin XVIe–XVIIIe (8 fiches + 3 enrichissements) | ✅ Livré (v1.6.0) |
-| 🎩 | **Sous-lot 1B** — Masculin XIXe & grandes robes féminines (8 fiches + 2 enrichissements) | ✅ Livré (v1.7.0) |
-| 🎀 | **Sous-lot 2A** — Coiffures & chapeaux (+ onglet `coiffures`) | ✅ Livré (v1.8.0) — **Jalon 1 atteint** |
-| 👞 | **Sous-lot 2B** — Chaussures & bottes (+ onglet `chaussures`) | ✅ Livré (v1.9.0) |
-| ⚡ | **Outil de recherche d'images** — réduire le temps passé à trouver et vérifier les images libres | ⏭️ À la reprise |
-| 🩱 | **Sous-lot 3A** — Sous-vêtements & lingerie (+ onglet `sous-vetements`) | ⏭️ Prochain |
-| 🗂️ | Sous-lots 3B → 6C (Jalons 2 et 3) | ⏳ À faire |
+| 🔍 | Audit, stratégie et feuille de route en 15 sous-lots ([`docs/EDITORIAL_CATALOGUE_ROADMAP.md`](./docs/EDITORIAL_CATALOGUE_ROADMAP.md)) | ✅ Terminé |
+| 👔 | **1A** Masculin XVIe–XVIIIe · **1B** Masculin XIXe & grandes robes | ✅ v1.6.0 · v1.7.0 |
+| 🎀 | **2A** Coiffures & chapeaux · **2B** Chaussures & bottes | ✅ v1.8.0 (**Jalon 1**) · v1.9.0 |
+| ⚡ | **Outil de recherche d'images** (planches-contacts, cache, enregistrement vérifié) | ✅ v1.10.0 |
+| 🩱 | **3A** Sous-vêtements & lingerie · **3B** Populaire, travail & sport | ✅ v1.10.0 · v1.11.0 |
+| 👑 | **6A** Grands couturiers absents · **6B** Métiers d'art & contemporains | ✅ v1.12.0 · v1.13.0 (**Jalon 2**) |
+| 🧢 | **5A** XXIe siècle (+ filtre `21e`) · **6C** Créateurs de la 2e vague | ✅ v1.14.0 · v1.15.0 |
+| 👗 | **1C** Robes historiques complémentaires · **2C** Accessoires | ✅ v1.16.0 · v1.17.0 |
+| 🧥 | **4A** XXe siècle, 1re moitié · **4B** XXe siècle, 2de moitié | ✅ v1.18.0 · v1.19.0 |
+| 🧑‍🍳 | **3C** Costumes régionaux & professionnels | ✅ v1.20.0 (**Jalon 3**) |
+| 🧪 | Test manuel complet par l'auteur, arbitrage de l'accroche « mode féminine » | ⏭️ À faire |
 
 ### 🎯 Jalons éditoriaux
 
-| Jalon | 👗 Vêtements | 👑 Créateurs | Ouverture principale |
-| --- | ---: | ---: | --- |
-| Départ (v1.5.1) | 34 | 35 | Base encyclopédique féminine XVIe–XXe |
-| Après 1A (v1.6.0) | 42 | 35 | Ouverture du vestiaire masculin XVIe–XVIIIe |
-| Après 1B (v1.7.0) | 50 | 35 | Masculin XIXe, robes de cour et du Second Empire |
-| Jalon 1 ✅ (v1.8.0, après 2A) | 58 | 35 | Vestiaire masculin XVIe–XIXe, onglet `coiffures` |
-| **Actuel (v1.9.0, après 2B)** | **66** | 35 | Onglet `chaussures` |
-| **Jalon 2** (cible principale) | 70 | 50 | `chaussures`, `sous-vetements`, populaire/sport, métiers d'art |
-| **Jalon 3** (longue traîne) | 133 | 58 | XXIe siècle (`21e`), régional, enfantin, professionnel |
+| Jalon | 👗 Vêtements | 👑 Créateurs | 🖼️ Images | Ouverture principale |
+| --- | ---: | ---: | ---: | --- |
+| Départ (v1.5.1) | 34 | 35 | 89 | Base encyclopédique féminine XVIe–XXe |
+| Jalon 1 ✅ (v1.8.0) | 58 | 35 | — | Vestiaire masculin XVIe–XIXe, onglet `coiffures` |
+| Jalon 2 ✅ (v1.13.0) | 82 | 50 | — | `chaussures`, `sous-vetements`, populaire/sport, métiers d'art |
+| **Jalon 3 ✅ (v1.20.0)** | **133** | **58** | **200** | XXIe siècle (`21e`), accessoires, régional, enfantin, professionnel |
 
 ---
 
@@ -72,7 +72,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **1. Frise Chronologique** | [![Frise Chronologique](./docs/screenshots/01_chronologie_frise.jpg)](./docs/screenshots/01_chronologie_frise.png) | • 22 périodes historiques de 1500 à 2026<br />• Filtre par siècle (XVIe au XXIe siècle)<br />• Barre d'accès rapide sticky (QuickNavBar)<br />• Raccourcis clavier `Alt+1` à `Alt+8` |
 | **2. Comparateur de Silhouettes** | [![Comparateur Morphologique](./docs/screenshots/02_silhouettes_comparateur.jpg)](./docs/screenshots/02_silhouettes_comparateur.png) | • Mannequin vectoriel à échelle constante (8,5 têtes)<br />• Mode Duo et mode Galerie comparative<br />• Calques de sous-structures (vertugadin, panier, crinoline)<br />• Tableau morphologique différentiel automatisé |
 | **3. Anatomie du Costume** | [![Anatomie du Costume](./docs/screenshots/03_anatomie_costume.jpg)](./docs/screenshots/03_anatomie_costume.png) | • Dissection interactive strate par strate<br />• Hotspots tactiles sur le corps féminin<br />• Analyse de la mécanique des dessous<br />• Fiches techniques : coupe, matières et fonction |
-| **4. Catalogue du Vestiaire (66 pièces)** | [![Catalogue du Vestiaire](./docs/screenshots/04_catalogue_vestiaire.jpg)](./docs/screenshots/04_catalogue_vestiaire.png) | • 66 pièces historiques de référence, dont 12 pièces masculines XVIe–XIXe, 8 coiffures et 8 chaussures<br />• Filtres : *Robes*, *Corsages & Casaquins*, *Manteaux & Redingotes*, *Structures*, *Vestes, Habits & Tailleurs*, *Culottes, Pantalons & Jupe-culottes*<br />• Clichés muséaux haute définition et modales de détails |
+| **4. Catalogue du Vestiaire (133 pièces)** | [![Catalogue du Vestiaire](./docs/screenshots/04_catalogue_vestiaire.jpg)](./docs/screenshots/04_catalogue_vestiaire.png) | • 133 pièces historiques de référence, du XVIe au XXIe siècle, vestiaires féminin, masculin et enfantin<br />• 13 catégories dont *Coiffures*, *Chaussures*, *Sous-vêtements* et *Accessoires*, filtre par siècle jusqu'au `21e`<br />• Clichés muséaux haute définition, schémas pédagogiques originaux et modales de détails |
 | **5. Panthéon des Créateurs (58 fiches)** | [![Panthéon des Créateurs](./docs/screenshots/05_pantheon_createurs.jpg)](./docs/screenshots/05_pantheon_createurs.png) | • 58 créateurs et modistes de Rose Bertin à Marine Serre<br />• Filtres par nationalité (*France, Espagne, Italie, Japon, Tunisie, Belgique, etc.*)<br />• Citations historiques authentifiées<br />• Innovations stylistiques majeures |
 | **6. Grand Quiz de la Mode** | [![Grand Quiz Historique](./docs/screenshots/06_grand_quiz.jpg)](./docs/screenshots/06_grand_quiz.png) | • 18 questions d'érudition par niveau et par siècle<br />• Validation immédiate avec justification historique<br />• Encadré didactique *« Le saviez-vous ? »*<br />• Score mémorisé localement |
 | **7. Menu Hamburger & Système PWA** | [![Menu Hamburger](./docs/screenshots/07_menu_navigation.jpg)](./docs/screenshots/07_menu_navigation.png) | • Menu latéral catégorisé en 6 univers<br />• Bouton d'installation PWA en 1 clic<br />• Mises à jour automatiques en arrière-plan<br />• Paramètres système et purge sécurisée des caches |
@@ -80,7 +80,27 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 
 ---
 
-## 🌟 Nouveautés Récentes (v1.9.0)
+## 🌟 Nouveautés Récentes (v1.10.0 → v1.20.0)
+
+- ⚡ **Outil de recherche d'images** `scripts/images/modor_images.py`. Il cherche sur Wikimedia Commons, en texte libre ou dans une catégorie (`Category:…`).
+  - **Tri rapide** : planches-contacts numérotées, cache par lot et normalisation des licences.
+  - **Enregistrement vérifié** : refus des doublons SHA-256 et vignettes de taille standard (pour éviter les refus 429).
+  - **Schémas originaux** : `scripts/editorial/make_schema.py` dessine les pièces sans image libre.
+- 🩱 **3A Sous-vêtements** (v1.10.0) : pantalette, chemise de jour, cache-corset, soutien-gorge, gaine, guêpière, bas Nylon, collant ; nouvel onglet `sous-vetements`.
+- 🧰 **3B Populaire, travail & sport** (v1.11.0) : carmagnole, blouse ouvrière, bleu de travail, casquette, marinière, costume de bain, tenue de tennis, polo Lacoste.
+- 👑 **6A et 6B Créateurs** (v1.12.0, v1.13.0) :
+  - Doucet, Callot Sœurs, Redfern, Fortuny, Lelong, Rochas, Ricci, Piguet, Fath ;
+  - Reboux, Vivier, Louboutin, Lesage, Gruau, Slimane.
+- 🧢 **5A XXIe siècle** (v1.14.0) : jean baggy, cargo, jean taille basse, costume slim, streetwear de luxe, Chiquito, pièce upcyclée, costume non genré ; filtre `21e`.
+- 🪡 **6C Créateurs de la 2e vague** (v1.15.0) : Molyneux, Heim, Griffe, Dessès, Laroche, Ungaro, Ghesquière, Phoebe Philo.
+- 👗 **1C Robes** (v1.16.0) : robe à la polonaise, lévite, robe de bal romantique, chemise Garibaldi, robe de visite, robe de promenade, chemisier Gibson, robe Delphos.
+- 👜 **2C Accessoires** (v1.17.0) : éventail, châle cachemire, réticule, ombrelle, carré de soie, sac 2.55, sac Kelly, gants glacés.
+- 🧥 **4A et 4B XXe siècle** (v1.18.0, v1.19.0) :
+  - 1re moitié : jupe entravée, trench, robe en jersey, petite robe noire, robe de style, pyjama de plage, blouson d'aviateur, costume zazou, bikini ;
+  - 2de moitié : tailleur Chanel, robe-sac, jupe crayon, jean, caban, robe Rabanne, saharienne, robe bohème, robe bandage, veste déconstruite.
+- 🧑‍🍳 **3C Régional & métiers** (v1.20.0) : coiffe bigoudène, Arlésienne, coiffe alsacienne, veste de cuisinier, blouse blanche, robe d'avocat, costume marin, tablier d'écolier.
+
+## 👞 Nouveautés de la v1.9.0
 
 - 👞 **Sous-lot 2B — Chaussures & bottes** : 8 fiches dans le nouvel onglet **« Chaussures & Bottes »** :
   - *Souliers à talons rouges* (France, 1690–1700), *Bottines* (Galliera, vers 1869), *Richelieu et derby*, *Escarpin à talon aiguille*, *Ballerine* (de l'époque romantique à Repetto), *Bottes go-go* (Courrèges, 1965), *Baskets* et *Bottines Tabi* (Margiela).
@@ -118,7 +138,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
   - Conservation rigoureuse et inchangée des 22 pièces patrimoniales d'origine.
   - Ajout de 12 nouvelles notices historiques complètes : *Robe volante*, *Casaquin*, *Robe-chemise (Chemise à la reine)*, *Redingote féminine*, *Spencer féminin*, *Tea-gown*, *Pelisse féminine*, *Costume de cycliste féminin (1895)*, *Jupe-culotte (scandale d'Auteuil 1911)*, *Robe fourreau (1950)*, *Robe trapèze (1958)* et *Robe portefeuille (1974)*.
   - Nouveaux filtres de catégorie intégrés : *Corsages & Casaquins*, *Manteaux & Redingotes*, *Pantalons & Jupe-culottes*.
-- 👑 **Panthéon Porté à 58 Grands Créateurs et Modistes** :
+- 👑 **Panthéon Porté à 35 Grands Créateurs et Modistes** :
   - Ajout de 12 fiches biographiques illustrées : *Jeanne Lanvin*, *Madame Grès*, *Cristóbal Balenciaga*, *Gaby Aghion (Chloé)*, *Pierre Cardin*, *Paco Rabanne*, *Azzedine Alaïa*, *Christian Lacroix*, *Chantal Thomass*, *Adeline André*, *Issey Miyake* et *Jean-Charles de Castelbajac*.
   - Filtre dynamique par nationalité (France, Espagne, Italie, Japon, Tunisie, etc.).
 - 🧭 **Barre de Menu Rapide Inter-Pages (QuickNavBar)** :
@@ -126,9 +146,9 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
     - *Chronologie* (22 époques de 1500 à 2026)
     - *Silhouettes* (Comparateur vectoriel morphologique)
     - *Anatomie* (Dissection par strates et points tactiles)
-    - *Vestiaire* (Catalogue des 66 pièces et structures)
+    - *Vestiaire* (Catalogue des 133 pièces et structures)
     - *Créateurs* (Panthéon des 58 maisons et modistes)
-    - *Galerie* (121 œuvres et photographies d'archives)
+    - *Galerie* (200 œuvres et photographies d'archives)
     - *Quiz* (Grand test d'érudition de 18 questions)
     - *Favoris & Notes* (Espace privé sauvegardé localement)
   - Défilement tactile fluide sur mobile, chevrons d'assistance, fil d'Ariane contextuel, menu déroulant « Saut rapide » et raccourcis clavier `Alt+1` à `Alt+8`.
@@ -187,10 +207,10 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 ### 4. ✂️ Catalogue Raisonné des Vêtements & Structures
 
 <p align="center">
-  <img src="./docs/screenshots/04_catalogue_vestiaire.png" alt="Catalogue du Vestiaire Modor" width="133%" />
+  <img src="./docs/screenshots/04_catalogue_vestiaire.png" alt="Catalogue du Vestiaire Modor" width="90%" />
 </p>
 
-- **66 pièces emblématiques répertoriées** :
+- **133 pièces emblématiques répertoriées** (extrait) :
   - *Robes* : Robe volante, Robe à la française, Robe à l'anglaise, Robe-chemise, Robe Empire, Robe Belle Époque, Robe garçonne, Robe charleston, Robe en biais, Robe fourreau, Robe trapèze, Robe portefeuille, Tea-gown.
   - *Corsages & Vestes* : Casaquin, Spencer, Tailleur féminin, Smoking féminin, Tailleur Power Dressing (années 1980).
   - *Manteaux* : Redingote féminine, Pelisse d'hiver.
@@ -200,7 +220,9 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
   - 🎩 *Masculin XIXe & grandes robes (sous-lot 1B)* : Frac, Costume trois-pièces, Jaquette, Smoking masculin, Robe mantoue, Grand habit de cour, Robe de bal à crinoline, Robe princesse.
   - 🎀 *Coiffures & chapeaux (sous-lot 2A)* : Perruque in-folio, Coiffure à la Fontange, Tricorne, Chapeau haut-de-forme, Capote romantique, Chapeau melon, Chapeau géant Belle Époque, Chapeau cloche.
   - 👞 *Chaussures & bottes (sous-lot 2B)* : Souliers à talons rouges, Bottines, Richelieu et derby, Escarpin à talon aiguille, Ballerine, Bottes go-go, Baskets, Bottines Tabi.
-- Photographies muséales haute résolution issues des collections ouvertes (The Met, BnF Gallica, Palais Galliera, MAD Paris, LACMA).
+  - 🩱 *Sous-vêtements (3A)* et 🧰 *populaire, travail & sport (3B)* : de la pantalette au collant, de la carmagnole au polo Lacoste.
+  - 👗 *Robes complémentaires (1C)*, 👜 *accessoires (2C)*, 🧥 *XXe siècle (4A, 4B)*, 🧢 *XXIe siècle (5A)*, 🧑‍🍳 *régional & métiers (3C)*.
+- Photographies muséales haute résolution issues des collections ouvertes (The Met, BnF Gallica, Palais Galliera, MAD Paris, LACMA, Rijksmuseum, RISD Museum), complétées de 17 schémas pédagogiques originaux.
 
 ### 5. 👑 Panthéon des Grands Créateurs
 
@@ -252,7 +274,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **Design & Stylisme** | Tailwind CSS v4, Cormorant Garamond (titres), Plus Jakarta Sans (corps de texte) |
 | **Composants & Icônes** | Lucide React |
 | **Architecture PWA** | Web App Manifest, Service Worker avec stratégies de mise en cache intelligentes (CacheFirst + StaleWhileRevalidate) |
-| **Qualité & Tests** | Vitest (82 tests automatisés : validation bidirectionnelle de schéma, intégrité et déduplication SHA-256 des 121 images, parité landing page, interactions UI, navigation rapide), ESLint |
+| **Qualité & Tests** | Vitest (82 tests automatisés : validation bidirectionnelle de schéma, intégrité et déduplication SHA-256 des 200 images, parité landing page, interactions UI, navigation rapide), ESLint |
 | **Déploiement** | 100% statique (Cloudflare Pages, Vercel, Netlify, Nginx) |
 
 ---
