@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **129 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **137 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **77 ressources de vêtements & structures** (`src/data/garments.ts`, soit **74** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
+- **85 ressources de vêtements & structures** (`src/data/garments.ts`, soit **82** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
 - **30 portraits et œuvres de créateurs** (`src/data/designers.ts`). Cinq créateurs contemporains ou soumis à droits réservés (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (30 ressources)
@@ -106,7 +106,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **129 ressources 
 | **Jean Paul Gaultier** (né en 1952) | `jean_paul_gaultier_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
 | *(et 15 autres portraits documentés)* | `src/data/designers.ts` | Institutions patrimoniales & Wikimedia Commons | Liste blanche validée |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (77 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (85 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -154,6 +154,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **129 ressources 
 | `guepiere_momu_1950.jpg` | Corselet sans bretelles en tricot de nylon et dentelle (années 1950) | Patrimoine | MoMu – Musée de la mode d’Anvers / CC BY-SA 4.0 |
 | `bas_nylon_cervin.jpg` | Bas nylon à couture entièrement diminués de la marque française Cervin | Patrimoine | Photo Stéphane Perruchon / CC BY-SA 3.0 |
 | `collant_tricot.jpg` | Collant voile en tricot ajouré blanc (photographie de 2022) | Patrimoine | Photo Tobias ToMar Maier / CC BY-SA 3.0 |
+| `carmagnole_lesueur_carnavalet.jpg` | Projets de costumes et « muscadin en carmagnole », gouache découpée (1789–1794) | Patrimoine | Musée Carnavalet – Histoire de Paris (Paris Musées) / CC0 |
+| `blouse_cezanne_joueurs_de_cartes.jpg` | Les Joueurs de cartes, Paul Cézanne (1890–1892) | Patrimoine | Barnes Foundation, Philadelphie / Wikimedia Commons / Domaine Public |
+| `bleus_de_travail_musee_poste.jpg` | Veste et pantalon bleus de travail (1950–1960), exposition du Musée de La Poste | Patrimoine | Musée de La Poste, Paris / Wikimedia Commons / CC BY-SA 4.0 |
+| `casquette_gavroche.jpg` | Casquette de type gavroche en tweed (photographie de 2015) | Patrimoine | Photo Nicolas Buffler / CC BY 2.0 |
+| `mariniere_marine_nationale.jpg` | Marinière de la Marine nationale française | Patrimoine | Photo Claude Truong-Ngoc / CC BY-SA 3.0 |
+| `costume_bain_laine_met_1890.jpg` | Costume de bain féminin en laine à col marin (1890–1895) | Patrimoine | The Metropolitan Museum of Art (Costume Institute) / CC0 |
+| `tenue_tennis_lenglen.jpg` | Suzanne Lenglen en tenue de tennis, illustration de son livre « Le Tennis » (1925) | Patrimoine | Wikimedia Commons / Domaine Public |
+| `polo_lacoste_1990.jpg` | Polo Lacoste en petit piqué bleu clair (années 1990) | Patrimoine | Photo Quercus acuta / CC BY-SA 4.0 |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |

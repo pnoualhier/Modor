@@ -117,7 +117,23 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'nylons': ['bas nylon'],
   'tights': ['collant'],
   'pantyhose': ['collant'],
-  'lingerie': ['soutien-gorge', 'guepiere', 'cache-corset']
+  'lingerie': ['soutien-gorge', 'guepiere', 'cache-corset'],
+  'sans-culotte': ['carmagnole', 'pantalon de sans-culotte'],
+  'biaude': ['blouse ouvriere'],
+  'sarrau': ['blouse ouvriere'],
+  'bleu de chine': ['bleu de travail'],
+  'workwear': ['bleu de travail'],
+  'col bleu': ['bleu de travail'],
+  'gavroche': ['casquette ouvriere'],
+  'poulbot': ['casquette ouvriere'],
+  'breton': ['mariniere'],
+  'tricot raye': ['mariniere'],
+  'maillot de bain': ['costume de bain'],
+  'bains de mer': ['costume de bain'],
+  'lenglen': ['tenue de tennis'],
+  'tennis': ['tenue de tennis', 'polo'],
+  'crocodile': ['polo'],
+  'lacoste': ['polo']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

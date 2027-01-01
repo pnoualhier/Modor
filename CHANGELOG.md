@@ -12,6 +12,24 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.11.0] — 2027-01-01
+
+### 🧢 Sous-lot éditorial 3B — Vêtements populaires, de travail & de sport (+8 fiches, total 82 pièces)
+- **8 fiches** : Carmagnole (`GAR_CARMAGNOLE`, la veste, distincte du `GAR_PANTALON_SANS_CULOTTE` existant), Blouse ouvrière et paysanne (`GAR_BLOUSE_OUVRIERE`), Bleu de travail (`GAR_BLEU_DE_TRAVAIL`), Casquette ouvrière (`GAR_CASQUETTE_OUVRIERE`, catégorie `coiffures`), Marinière (`GAR_MARINIERE`), Costume de bain en laine (`GAR_COSTUME_BAIN_LAINE`), Tenue de tennis féminine de Suzanne Lenglen (`GAR_TENUE_TENNIS`), Polo Lacoste (`GAR_POLO_LACOSTE`).
+- Dates vérifiées : décret de la marinière (1858), Lenglen à Wimbledon (1919) puis habillée par Patou (1921), société Lacoste fondée avec André Gillier (1933), congés payés (1936).
+- L'onglet « Corsages & Casaquins » devient **« Corsages, Hauts & Casaquins »** pour accueillir la marinière et le polo.
+
+### 🖼️ Iconographie (+8 images, total 137)
+- Musée Carnavalet / Paris Musées (CC0 : gouache de Lesueur, « muscadin en carmagnole »), Barnes Foundation (domaine public : *Les Joueurs de cartes* de Cézanne), Musée de La Poste (photo FreCha, CC BY-SA 4.0 : bleu de travail des années 1950), The Met (CC0 : costume de bain 1890–1895), livre *Le Tennis* de Suzanne Lenglen (domaine public), photos Commons (CC BY 2.0 : casquette ; CC BY-SA 3.0 : marinière ; CC BY-SA 4.0 : polo).
+
+### 🔎 Recherche, tests & version
+- 16 synonymes ajoutés (`sans-culotte`, `biaude`, `sarrau`, `bleu de chine`, `workwear`, `col bleu`, `gavroche`, `poulbot`, `breton`, `tricot raye`, `maillot de bain`, `bains de mer`, `lenglen`, `tennis`, `crocodile`, `lacoste`).
+- Compteurs mis à jour (82 vêtements, 137 images) ; tests : présence des 8 IDs, recherches `lacoste` et `gavroche` ; les contrôles par catégorie passent à « au moins 8 » (la casquette enrichit les coiffures).
+- `add_entries.py` encode désormais lui-même les `sourceUrl` Commons (accents, apostrophes).
+- Version **1.11.0**.
+
+---
+
 ## [1.10.0] — 2027-01-01
 
 ### 🩱 Sous-lot éditorial 3A — Sous-vêtements & lingerie (+8 fiches, total 74 pièces)

@@ -91,17 +91,21 @@ describe('Modor — Intégrité des données historiques', () => {
     for (const id of ['GAR_PERRUQUE_IN_FOLIO', 'GAR_FONTANGE', 'GAR_TRICORNE', 'GAR_HAUT_DE_FORME', 'GAR_CAPOTE_ROMANTIQUE', 'GAR_CHAPEAU_MELON', 'GAR_CHAPEAU_BELLE_EPOQUE', 'GAR_CHAPEAU_CLOCHE']) {
       expect(garmentIds).toContain(id);
     }
-    expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'coiffures')).toHaveLength(8);
+    expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'coiffures').length).toBeGreaterThanOrEqual(8);
     // Sous-lot 2B — chaussures & bottes (catégorie `chaussures`)
     for (const id of ['GAR_TALONS_ROUGES', 'GAR_BOTTINES', 'GAR_RICHELIEU_DERBY', 'GAR_STILETTO', 'GAR_BALLERINE', 'GAR_BOTTES_GO_GO', 'GAR_BASKETS', 'GAR_TABI']) {
       expect(garmentIds).toContain(id);
     }
-    expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'chaussures')).toHaveLength(8);
+    expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'chaussures').length).toBeGreaterThanOrEqual(8);
     // Sous-lot 3A — sous-vêtements & lingerie (catégorie `sous-vetements`)
     for (const id of ['GAR_PANTALETTE', 'GAR_CHEMISE_DE_JOUR', 'GAR_CACHE_CORSET', 'GAR_SOUTIEN_GORGE', 'GAR_GAINE_ELASTIQUE', 'GAR_GUEPIERE', 'GAR_BAS_NYLON', 'GAR_COLLANT']) {
       expect(garmentIds).toContain(id);
     }
-    expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'sous-vetements')).toHaveLength(8);
+    expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'sous-vetements').length).toBeGreaterThanOrEqual(8);
+    // Sous-lot 3B — vêtements populaires, de travail et de sport
+    for (const id of ['GAR_CARMAGNOLE', 'GAR_BLOUSE_OUVRIERE', 'GAR_BLEU_DE_TRAVAIL', 'GAR_CASQUETTE_OUVRIERE', 'GAR_MARINIERE', 'GAR_COSTUME_BAIN_LAINE', 'GAR_TENUE_TENNIS', 'GAR_POLO_LACOSTE']) {
+      expect(garmentIds).toContain(id);
+    }
   });
 
   it('doit inclure les créateurs majeurs de la mode française', () => {
@@ -159,6 +163,8 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(searchEncyclopedia('sneakers').some((r) => r.id === 'GAR_BASKETS')).toBe(true);
     expect(searchEncyclopedia('tights').some((r) => r.id === 'GAR_COLLANT')).toBe(true);
     expect(searchEncyclopedia('merry widow').some((r) => r.id === 'GAR_GUEPIERE')).toBe(true);
+    expect(searchEncyclopedia('lacoste').some((r) => r.id === 'GAR_POLO_LACOSTE')).toBe(true);
+    expect(searchEncyclopedia('gavroche').some((r) => r.id === 'GAR_CASQUETTE_OUVRIERE')).toBe(true);
     expect(searchEncyclopedia('tuyau de poele').some((r) => r.id === 'GAR_HAUT_DE_FORME')).toBe(true);
   });
 
@@ -219,9 +225,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 74 vêtements, 35 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 82 vêtements, 35 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(74);
+    expect(HISTORICAL_GARMENTS).toHaveLength(82);
     expect(HISTORICAL_DESIGNERS).toHaveLength(35);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

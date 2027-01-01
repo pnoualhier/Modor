@@ -15,7 +15,7 @@ interface GarmentCatalogProps {
 const CATEGORIES: { value: 'all' | GarmentCategory; label: string }[] = [
   { value: 'all', label: 'Toutes les catégories' },
   { value: 'robes', label: 'Robes' },
-  { value: 'corsages', label: 'Corsages & Casaquins' },
+  { value: 'corsages', label: 'Corsages, Hauts & Casaquins' },
   { value: 'manteaux', label: 'Manteaux & Redingotes' },
   { value: 'structures', label: 'Structures & Cages' },
   { value: 'corsets', label: 'Corsets' },

@@ -103,6 +103,15 @@ def main(path: str):
     synonyms = getattr(lot, 'SYNONYMS', {})
     manifest = getattr(lot, 'MANIFEST', [])
 
+    # sourceUrl Commons : nom de fichier encodé comme dans le reste du corpus
+    pre = 'https://commons.wikimedia.org/wiki/File:'
+    for e in garments + designers:
+        for im in e.get('images', []):
+            u = im.get('sourceUrl', '')
+            if u.startswith(pre):
+                name = urllib.parse.unquote(u[len(pre):]).replace(' ', '_')
+                im['sourceUrl'] = pre + urllib.parse.quote(name, safe='_,().-')
+
     gtext, dtext = GAR.read_text(), DES.read_text()
     for e in garments + designers:
         if f"id: '{e['id']}'" in gtext + dtext:

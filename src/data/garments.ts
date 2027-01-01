@@ -1933,6 +1933,250 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_MAD_PARIS', 'SRC_STEELE']
   },
   {
+    id: 'GAR_CARMAGNOLE',
+    name: 'Carmagnole',
+    category: 'vestes',
+    periodIds: ['PER_REVOLUTION_DIRECTOIRE'],
+    century: 18,
+    eraDates: 'vers 1792 – 1795',
+    definition: 'Veste courte de drap à larges revers et à col rabattu, portée par les ouvriers et artisans, que les sans-culottes parisiens adoptent comme signe d’appartenance révolutionnaire ; le mot désigne aussi la chanson et la ronde de 1792.',
+    anatomicalRole: 'Couvre le buste jusqu’à la taille ou aux hanches sans les longues basques de l’habit aristocratique, ce qui laisse les bras et les jambes libres pour le travail.',
+    constructionDetails: 'Veste droite à une ou deux rangées de boutons, col rabattu et revers larges, manches étroites, sans basques ; souvent en drap grossier bleu, brun ou rayé. Elle se porte avec le pantalon de sans-culotte, le gilet, le bonnet rouge et les sabots.',
+    materials: ['Drap de laine ordinaire', 'Toile de chanvre ou de coton rayée', 'Boutons de corne ou de métal'],
+    socialContext: 'Le nom viendrait des ouvriers piémontais de Carmagnola venus travailler en France. En 1792–1794, porter la carmagnole, le pantalon et le bonnet rouge affiche l’égalité et l’opposition à la culotte et à l’habit de l’Ancien Régime ; même les jeunes bourgeois « muscadins » en reprennent la coupe avec des tissus fins.',
+    evolution: 'Vêtement d’ouvrier avant 1789, elle devient politique sous la Terreur puis perd ce sens après Thermidor (1794) ; sa coupe courte annonce la veste d’ouvrier et le bourgeron du XIXe siècle.',
+    silhouetteEffect: 'Silhouette masculine courte et droite, sans basques, qui rompt avec l’habit à la française.',
+    images: [
+      {
+        id: 'IMG_GAR_CARMAGNOLE',
+        title: 'Projets de costumes et « muscadin en carmagnole », gouache découpée (1789–1794)',
+        author: 'Jean-Baptiste Lesueur',
+        year: 'entre 1789 et 1794',
+        institution: 'Musée Carnavalet – Histoire de Paris (Paris Musées)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Trois_projets_de_costumes_masculins_et_muscadin_en_carmagnole._D.9089.jpg',
+        imageUrl: '/images/historical/carmagnole_lesueur_carnavalet.jpg',
+        caption: 'Au centre droit, le « muscadin en carmagnole » : veste courte bleue à revers, gilet clair et pantalon ; à droite, un officier municipal proclame une loi.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_QUICHERAT', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_BLOUSE_OUVRIERE',
+    name: 'Blouse ouvrière et paysanne',
+    category: 'vestes',
+    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    eraDates: 'vers 1800 – 1914',
+    definition: 'Ample sarrau de toile bleue, enfilé par la tête et froncé à l’encolure, porté par-dessus les vêtements par les paysans, rouliers, maquignons et ouvriers ; on l’appelle aussi biaude ou blaude selon les régions.',
+    anatomicalRole: 'Protège les vêtements de la poussière et des salissures tout en laissant les bras libres, grâce à l’ampleur des fronces sur les épaules et des manches montées bas.',
+    constructionDetails: 'Rectangles de toile assemblés sans pinces ; empiècement d’épaules et poignets froncés, souvent rehaussés de broderies blanches au point de chaînette ; fente d’encolure fermée par un ou deux boutons. La blouse du dimanche, lustrée et brodée, se distingue de celle du travail.',
+    materials: ['Toile de coton ou de lin teinte à l’indigo', 'Toile de chanvre', 'Fil blanc de broderie'],
+    socialContext: 'Au XIXe siècle, la blouse bleue est l’uniforme du peuple : les « blouses » s’opposent aux « habits noirs » de la bourgeoisie dans la presse et la caricature, et les insurgés de 1830, 1848 et 1871 sont souvent figurés en blouse. Les peintres réalistes, de Courbet à Cézanne, la représentent sur leurs modèles paysans.',
+    evolution: 'Née du sarrau rural, elle gagne les villes avec les ouvriers venus des campagnes ; elle recule après 1900 au profit du bleu de travail en deux pièces, mais survit dans la blouse d’écolier et la blouse d’atelier.',
+    silhouetteEffect: 'Silhouette ample et trapézoïdale, bleue, qui gomme la taille.',
+    images: [
+      {
+        id: 'IMG_GAR_BLOUSE_OUVRIERE',
+        title: 'Les Joueurs de cartes, Paul Cézanne (1890–1892)',
+        author: 'Paul Cézanne',
+        year: '1890 – 1892',
+        institution: 'Barnes Foundation, Philadelphie / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cezanne_The_Card_Players_Barnes.jpg',
+        imageUrl: '/images/historical/blouse_cezanne_joueurs_de_cartes.jpg',
+        caption: 'Paysans provençaux peints par Cézanne : plusieurs portent la blouse ou la veste de travail bleues et le chapeau de feutre.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_LELOIR', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_BLEU_DE_TRAVAIL',
+    name: 'Bleu de travail',
+    category: 'vestes',
+    periodIds: ['PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1920_1930', 'PER_XX_1930_1940', 'PER_XX_1950_1960'],
+    century: 20,
+    eraDates: 'vers 1850 – aujourd’hui (apogée 1900 – 1970)',
+    definition: 'Ensemble de travail en toile de coton bleue, formé d’une veste droite à poches plaquées et d’un pantalon ou d’une salopette, porté par les ouvriers de l’industrie, les artisans et les mécaniciens.',
+    anatomicalRole: 'Couvre tout le corps d’une toile solide et lavable, avec des poches pour les outils, sans gêner les gestes du travail.',
+    constructionDetails: 'Veste courte à col chemise ou col cranté, boutonnage droit et trois ou quatre poches plaquées ; pantalon droit à poche à mètre ; coutures doublées et surpiquées ; toile sergée teinte à l’indigo puis aux colorants de synthèse.',
+    materials: ['Toile de coton sergée (moleskine, « bleu de Chine »)', 'Coutil', 'Boutons de métal ou de corozo'],
+    socialContext: 'Produit en série par des fabricants comme Adolphe Lafont à Lyon (maison fondée en 1844), le bleu devient l’uniforme du monde ouvrier ; il est au premier plan des grèves et des photographies du Front populaire en 1936. L’expression « col bleu » désigne encore les ouvriers.',
+    evolution: 'Il remplace la blouse au tournant du XXe siècle, se diversifie en combinaison et en salopette, puis devient dans les années 1980 et 2010 une source d’inspiration pour la mode (veste de travail, « workwear »).',
+    silhouetteEffect: 'Silhouette droite et pratique, bleue de la tête aux pieds.',
+    images: [
+      {
+        id: 'IMG_GAR_BLEU_DE_TRAVAIL',
+        title: 'Veste et pantalon bleus de travail (1950–1960), exposition du Musée de La Poste',
+        author: 'FreCha (photographie)',
+        year: '1950 – 1960 (photographie 2026)',
+        institution: 'Musée de La Poste, Paris / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Veste_et_pantalon_bleus.jpg',
+        imageUrl: '/images/historical/bleus_de_travail_musee_poste.jpg',
+        caption: 'Bleu de travail français des années 1950 en toile de coton, présenté dans l’exposition « Sous toutes les coutures. Le vêtement de travail ».',
+        credit: 'Photographie : FreCha, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_CASQUETTE_OUVRIERE',
+    name: 'Casquette ouvrière (gavroche)',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1920_1930', 'PER_XX_1930_1940'],
+    century: 20,
+    eraDates: 'vers 1880 – 1950',
+    definition: 'Casquette de drap à calotte plate ou en huit pans et à courte visière rigide, coiffure quotidienne des ouvriers, des titis parisiens et des coureurs cyclistes ; on la nomme aussi gavroche ou casquette de poulbot.',
+    anatomicalRole: 'Couvre le haut du crâne et protège les yeux par sa visière, sans les bords larges du chapeau, ce qui la rend pratique à l’atelier et dans la foule.',
+    constructionDetails: 'Calotte formée de huit triangles réunis par un bouton central, ou d’une pièce plate plus ou moins bouffante, montée sur un bandeau ; visière cartonnée recouverte de drap ; souvent en tweed ou en drap de laine.',
+    materials: ['Drap de laine', 'Tweed et chevron', 'Velours côtelé', 'Carton pour la visière'],
+    socialContext: 'Au tournant du siècle, la casquette signale l’ouvrier, comme le chapeau melon l’employé et le haut-de-forme le bourgeois. Elle coiffe les grévistes de 1936 et les gamins de Paris des cartes postales ; le nom de Gavroche vient du personnage des Misérables (1862).',
+    evolution: 'Elle décline après 1950, quand la tête nue s’impose, puis revient en accessoire de style rétro dans les années 2010.',
+    silhouetteEffect: 'Tête petite et ronde, visière basse sur les yeux : l’allure du titi parisien.',
+    images: [
+      {
+        id: 'IMG_GAR_CASQUETTE_OUVRIERE',
+        title: 'Casquette de type gavroche en tweed (photographie de 2015)',
+        author: 'Nicolas Buffler (photographie)',
+        year: '2015 (photographie)',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Casquette_de_type_Gavroche_sur_un_porte-manteau_(16187219968).jpg',
+        imageUrl: '/images/historical/casquette_gavroche.jpg',
+        caption: 'Casquette actuelle à huit pans et bouton central, qui reprend la forme de la casquette ouvrière du début du XXe siècle.',
+        credit: 'Photographie : Nicolas Buffler, CC BY 2.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_BNF_GALLICA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_MARINIERE',
+    name: 'Marinière',
+    category: 'corsages',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XX_1910_1920', 'PER_XX_1920_1930', 'PER_XX_1980_1990'],
+    century: 19,
+    eraDates: '1858 – aujourd’hui',
+    definition: 'Tricot de coton ou de laine à rayures horizontales bleues et blanches et à encolure bateau, d’abord sous-vêtement réglementaire des matelots de la Marine nationale, devenu un classique du vestiaire français.',
+    anatomicalRole: 'Couvre le buste et les bras d’un tricot près du corps, chaud et souple, qui se porte sous la vareuse ou seul.',
+    constructionDetails: 'Tricot jersey à rayures tissées dans la maille ; encolure bateau sans boutons, manches longues ou trois-quarts ; le modèle réglementaire de 1858 est décrit avec vingt et une rayures blanches et vingt ou vingt et une bleues.',
+    materials: ['Jersey de coton', 'Tricot de laine', 'Rayures bleu marine et blanc écru'],
+    socialContext: 'Adoptée par décret en 1858 pour les marins bretons, elle est portée par les pêcheurs puis par les estivants des stations balnéaires. Coco Chanel la porte à Deauville dans les années 1910–1920 ; Jean Paul Gaultier en fait sa signature en 1983.',
+    evolution: 'Vêtement de travail de marin, elle devient vêtement de vacances, puis symbole de l’élégance « à la française » et de la mode unisexe ; des fabricants bretons comme Saint James et Armor Lux la produisent toujours.',
+    silhouetteEffect: 'Buste graphique rayé, épaules élargies par l’encolure bateau.',
+    images: [
+      {
+        id: 'IMG_GAR_MARINIERE',
+        title: 'Marinière de la Marine nationale française',
+        author: 'Claude Truong-Ngoc (photographie)',
+        year: '2012 (photographie)',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Marini%C3%A8re_de_la_Marine_nationale.JPG',
+        imageUrl: '/images/historical/mariniere_marine_nationale.jpg',
+        caption: 'Marinière réglementaire à encolure bateau et rayures bleues et blanches, encore portée par les marins français.',
+        credit: 'Photographie : Claude Truong-Ngoc, CC BY-SA 3.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_COSTUME_BAIN_LAINE',
+    name: 'Costume de bain en laine',
+    category: 'robes',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1920_1930', 'PER_XX_1930_1940'],
+    century: 19,
+    eraDates: 'vers 1860 – 1940',
+    definition: 'Tenue de bain en tricot ou en serge de laine : pour les femmes, une robe courte sur un pantalon bouffant, avec bas et souliers de bain ; pour les hommes, puis pour tous, un maillot d’une pièce à bretelles.',
+    anatomicalRole: 'Couvre presque tout le corps pour respecter la pudeur sur la plage tout en permettant d’entrer dans l’eau ; la laine garde un peu de chaleur, mais s’alourdit une fois mouillée.',
+    constructionDetails: 'Version féminine des années 1890 : corsage à col marin et manches courtes ou bouffantes, jupe au genou et culotte resserrée sous le genou, galons blancs décoratifs. Dans les années 1920, le maillot une pièce en tricot de laine côtelé, échancré aux bras, s’impose.',
+    materials: ['Serge et flanelle de laine', 'Tricot de laine côtelé', 'Galons de coton blanc'],
+    socialContext: 'Les bains de mer, recommandés par les médecins, se développent à Dieppe, Trouville, Biarritz puis sur la Côte d’Azur ; des cabines roulantes permettent d’entrer dans l’eau sans être vu. Avec les congés payés de 1936, la plage devient un loisir populaire.',
+    evolution: 'La robe de bain raccourcit et s’allège jusqu’au maillot une pièce des années 1920 ; les fibres élastiques des années 1930 remplacent la laine, puis le bikini de 1946 bouleverse les règles.',
+    silhouetteEffect: 'Silhouette encore habillée et marine, avec jupe courte et culotte bouffante, avant le corps dévoilé du XXe siècle.',
+    images: [
+      {
+        id: 'IMG_GAR_COSTUME_BAIN_LAINE',
+        title: 'Costume de bain féminin en laine à col marin (1890–1895)',
+        author: 'Atelier anonyme (cliché The MET)',
+        year: '1890 – 1895',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bathing_suit_MET_1975.227.6_B.jpg',
+        imageUrl: '/images/historical/costume_bain_laine_met_1890.jpg',
+        caption: 'Costume de bain américain en laine noire : robe courte à col marin et culotte resserrée sous le genou, comme sur les plages normandes.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_TENUE_TENNIS',
+    name: 'Tenue de tennis féminine (Lenglen)',
+    category: 'robes',
+    periodIds: ['PER_XX_1910_1920', 'PER_XX_1920_1930'],
+    century: 20,
+    eraDates: '1919 – années 1930',
+    definition: 'Robe de sport blanche, sans manches et plissée, s’arrêtant sous le genou, portée avec un bandeau de tête par la championne française Suzanne Lenglen, qui rompt avec le corset et la jupe longue des joueuses d’avant 1914.',
+    anatomicalRole: 'Libère les bras, les épaules et les jambes pour courir et frapper, sans corset ni jupon.',
+    constructionDetails: 'Robe ou ensemble jupe plissée et chemisier sans manches en crêpe de soie ou en coton blanc, ceinture basse ; bandeau de tulle ou de soie noué sur la tête, bas roulés sous le genou, chaussures de toile.',
+    materials: ['Crêpe de soie blanc', 'Toile de coton', 'Jersey', 'Tulle de soie pour le bandeau'],
+    socialContext: 'À Wimbledon en 1919, Suzanne Lenglen fait scandale par sa tenue courte et ses bras nus ; à partir de 1921, elle est habillée par Jean Patou, qui ouvre ensuite une boutique de sport. Elle incarne la femme moderne et sportive des Années folles.',
+    evolution: 'La jupe de tennis raccourcit encore dans les années 1930 (short de l’Américaine Alice Marble, jupe au-dessus du genou), tandis que le blanc reste obligatoire à Wimbledon.',
+    silhouetteEffect: 'Silhouette droite et mobile, jambes et bras dégagés, proche de la ligne garçonne.',
+    images: [
+      {
+        id: 'IMG_GAR_TENUE_TENNIS',
+        title: 'Suzanne Lenglen en tenue de tennis, illustration de son livre « Le Tennis » (1925)',
+        author: 'Suzanne Lenglen (livre, photographie anonyme)',
+        year: 'vers 1925',
+        institution: 'Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lenglen_-_Le_Tennis_(page_10_crop).jpg',
+        imageUrl: '/images/historical/tenue_tennis_lenglen.jpg',
+        caption: 'Suzanne Lenglen en robe blanche à ceinture basse et bandeau, sur le court : la tenue qui a libéré le corps des joueuses.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_BNF_GALLICA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_POLO_LACOSTE',
+    name: 'Polo (chemise Lacoste)',
+    category: 'corsages',
+    periodIds: ['PER_XX_1930_1940', 'PER_XX_1950_1960', 'PER_XX_1980_1990', 'PER_XXI_2010_2020'],
+    century: 20,
+    eraDates: '1929 (modèle) – 1933 (commercialisation) – aujourd’hui',
+    definition: 'Chemise de sport en maille piquée de coton, à manches courtes, col souple et patte boutonnée, mise au point par le joueur de tennis français René Lacoste et ornée du crocodile brodé, l’un des premiers logos visibles sur un vêtement.',
+    anatomicalRole: 'Laisse respirer le corps grâce à la maille aérée, libère les bras par les manches courtes et protège la nuque du soleil par le col relevable.',
+    constructionDetails: 'Tricot « petit piqué » de coton ; col tricoté côtelé, patte de boutonnage à deux ou trois boutons, manches courtes à bord-côte, dos plus long que le devant pour rester rentré dans le pantalon.',
+    materials: ['Maille petit piqué de coton', 'Col et bords-côtes tricotés', 'Crocodile brodé'],
+    socialContext: 'Surnommé « l’Alligator » puis « le Crocodile » par la presse, René Lacoste porte sa chemise à partir de 1927–1929 au lieu de la chemise tissée à manches longues. En 1933, il fonde avec le bonnetier André Gillier la société qui la commercialise.',
+    evolution: 'Vêtement de tennis, puis de golf et de loisirs, le polo devient dans les années 1980 un signe du style « BCBG », puis est adopté par la culture hip-hop et le streetwear.',
+    silhouetteEffect: 'Silhouette sportive et décontractée, entre chemise et tee-shirt.',
+    images: [
+      {
+        id: 'IMG_GAR_POLO_LACOSTE',
+        title: 'Polo Lacoste en petit piqué bleu clair (années 1990)',
+        author: 'Quercus acuta (photographie)',
+        year: 'années 1990 (photographie 2025)',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Vintage_90%27s_Lacoste_Polo_Shirt.jpg',
+        imageUrl: '/images/historical/polo_lacoste_1990.jpg',
+        caption: 'Polo Lacoste des années 1990, avec son col tricoté, sa patte à deux boutons et le crocodile brodé sur la poitrine.',
+        credit: 'Photographie : Quercus acuta, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_FHCM', 'SRC_STEELE']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 126 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 134 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -520,6 +520,38 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'collant_tricot.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Knitted_folklike_sheer_to_waist_net_tights_with_ajour_pattern_in_the_colour_white.jpg?width=2000'
+  },
+  {
+    filename: 'carmagnole_lesueur_carnavalet.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Trois_projets_de_costumes_masculins_et_muscadin_en_carmagnole._D.9089.jpg?width=2000'
+  },
+  {
+    filename: 'blouse_cezanne_joueurs_de_cartes.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cezanne_The_Card_Players_Barnes.jpg?width=2000'
+  },
+  {
+    filename: 'bleus_de_travail_musee_poste.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Veste_et_pantalon_bleus.jpg?width=2000'
+  },
+  {
+    filename: 'casquette_gavroche.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Casquette_de_type_Gavroche_sur_un_porte-manteau_(16187219968).jpg?width=2000'
+  },
+  {
+    filename: 'mariniere_marine_nationale.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Marini%C3%A8re_de_la_Marine_nationale.JPG?width=2000'
+  },
+  {
+    filename: 'costume_bain_laine_met_1890.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bathing_suit_MET_1975.227.6_B.jpg?width=2000'
+  },
+  {
+    filename: 'tenue_tennis_lenglen.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Lenglen_-_Le_Tennis_(page_10_crop).jpg?width=2000'
+  },
+  {
+    filename: 'polo_lacoste_1990.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vintage_90%27s_Lacoste_Polo_Shirt.jpg?width=2000'
   }
 ];
 
