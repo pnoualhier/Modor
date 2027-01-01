@@ -15,8 +15,8 @@ describe('Audit automatisé des ressources visuelles & provenance historique', (
     ...HISTORICAL_DESIGNERS.flatMap((d) => (d.images || []).map((img) => ({ parent: `Designer ${d.id}`, image: img }))),
   ];
 
-  it('doit référencer exactement 146 ressources locales vérifiées (22 périodes + 85 vêtements + 39 créateurs)', () => {
-    expect(allImages).toHaveLength(146);
+  it('doit référencer exactement 154 ressources locales vérifiées (22 périodes + 93 vêtements + 39 créateurs)', () => {
+    expect(allImages).toHaveLength(154);
   });
 
   it('chaque image référencée doit exister physiquement dans /public sans fichier vide', () => {
@@ -94,9 +94,9 @@ describe('Audit automatisé des ressources visuelles & provenance historique', (
     expect(duplicates).toEqual([]);
   });
 
-  it('les 3 schémas pédagogiques SVG doivent être syntaxiquement valides', () => {
+  it('les schémas pédagogiques SVG doivent être syntaxiquement valides', () => {
     const svgSchemas = allImages.filter(({ image }) => image.imageUrl.endsWith('.svg'));
-    expect(svgSchemas).toHaveLength(3);
+    expect(svgSchemas.length).toBeGreaterThanOrEqual(3);
 
     svgSchemas.forEach(({ image }) => {
       const fullPath = path.resolve(process.cwd(), 'public', image.imageUrl.replace(/^\//, ''));

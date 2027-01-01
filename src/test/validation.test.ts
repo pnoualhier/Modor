@@ -12,14 +12,14 @@ describe('Modor — Rapport de validation et audit d\'intégrité', () => {
 
   it('doit rapporter les statistiques globales de l\'encyclopédie', () => {
     expect(report.stats.periodsCount).toBe(22);
-    expect(report.stats.garmentsCount).toBe(82);
+    expect(report.stats.garmentsCount).toBe(90);
     expect(report.stats.designersCount).toBe(50);
     expect(report.stats.sourcesCount).toBe(13);
     expect(report.stats.silhouettesCount).toBe(13);
     expect(report.stats.quizzesCount).toBe(18);
     expect(report.stats.anatomyModelsCount).toBe(4);
-    expect(report.stats.totalImagesReferenced).toBe(146);
-    expect(report.stats.imagesWithCompleteProvenance).toBe(146);
+    expect(report.stats.totalImagesReferenced).toBe(154);
+    expect(report.stats.imagesWithCompleteProvenance).toBe(154);
   });
 
   it('doit catégoriser les avertissements et informations sans faire échouer isValid', () => {

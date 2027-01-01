@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#F4EEE3"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#9A3412" stroke-width="1.2" stroke-opacity="0.45"/>
+  <rect x="36" y="36" width="728" height="928" fill="none" stroke="#242321" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="400" y="76" font-family="Georgia, serif" font-size="11" fill="#77736D" text-anchor="middle" letter-spacing="1.5" font-weight="bold">ARCHIVES DOCUMENTAIRES MODOR — SCHÉMA PÉDAGOGIQUE</text>
+  <text x="400" y="110" font-family="Georgia, serif" font-size="26" fill="#242321" text-anchor="middle" font-weight="bold">Sac miniature « Le Chiquito »</text>
+  <text x="400" y="140" font-family="Georgia, serif" font-size="17" fill="#9A3412" text-anchor="middle" font-style="italic">Jacquemus, 2018 — l'accessoire devenu objet</text>
+  <line x1="250" y1="156" x2="550" y2="156" stroke="#9A3412" stroke-width="1"/>
+  <rect x="300" y="420" width="200" height="150" rx="14" fill="#E9D8C0" stroke="#242321" stroke-width="3"/>
+  <path d="M300 470 L500 470" stroke="#242321" stroke-width="2"/>
+  <path d="M350 420 C350 350 450 350 450 420" fill="none" stroke="#242321" stroke-width="6"/>
+  <rect x="385" y="485" width="30" height="16" rx="3" fill="#9A3412"/>
+  <path d="M470 330 C520 300 600 320 610 380 C620 430 580 450 540 440" fill="none" stroke="#242321" stroke-width="3" stroke-dasharray="4 6"/>
+  <line x1="300" y1="610" x2="500" y2="610" stroke="#9A3412" stroke-width="2"/>
+  <line x1="300" y1="600" x2="300" y2="620" stroke="#9A3412" stroke-width="2"/>
+  <line x1="500" y1="600" x2="500" y2="620" stroke="#9A3412" stroke-width="2"/>
+  <text x="400" y="645" font-family="Georgia, serif" font-size="18" fill="#9A3412" text-anchor="middle">environ 12 cm</text>
+  <text x="90" y="905" font-family="Georgia, serif" font-size="17" fill="#242321">• Sac trapèze en cuir à poignée unique et rabat</text>
+  <text x="90" y="931" font-family="Georgia, serif" font-size="17" fill="#242321">• Format réduit à l'échelle d'une main (environ 12 cm)</text>
+  <text x="90" y="957" font-family="Georgia, serif" font-size="17" fill="#242321">• Porté à la main ou en bijou plus que pour transporter</text>
+</svg>

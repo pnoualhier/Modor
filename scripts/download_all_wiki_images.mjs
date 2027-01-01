@@ -4,8 +4,8 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 143 ressources photographiques patrimoniales (Wikimedia Commons)
-// Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
+// Manifeste synchronisé des 148 ressources photographiques patrimoniales (Wikimedia Commons)
+// Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
   // === PÉRIODES HISTORIQUES (22 planches) ===
@@ -588,6 +588,26 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'hedi_slimane_portrait.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hedi_Slimane_in_2015.jpg?width=2000'
+  },
+  {
+    filename: 'jean_baggy_ecko.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zwarte_korte_jeans,_baggy_fit_model,_merk_Ecko_Unlimited,_objectnr_86904-2(1).JPG?width=2000'
+  },
+  {
+    filename: 'pantalon_cargo.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cargo_pants_001.jpg?width=2000'
+  },
+  {
+    filename: 'jean_taille_basse_2000s.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Low-rise_jeans_in_the_mid-2000s.jpg?width=2000'
+  },
+  {
+    filename: 'streetwear_luxe_abloh_2019.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Virgil_Abloh_Paris_Fashion_Week_Autumn_Winter_2019.jpg?width=2000'
+  },
+  {
+    filename: 'piece_upcyclee_from_somewhere_2012.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/2012_From_Somewhere_%22Unity_dress%22_made_using_Speedo_Fastskin_offcuts_02.jpg?width=2000'
   }
 ];
 

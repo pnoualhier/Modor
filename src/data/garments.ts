@@ -2177,6 +2177,249 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_MAD_PARIS', 'SRC_FHCM', 'SRC_STEELE']
   },
   {
+    id: 'GAR_JEAN_BAGGY',
+    name: 'Jean baggy',
+    category: 'pantalons',
+    periodIds: ['PER_XX_1990_2000', 'PER_XXI_2000_2010', 'PER_XXI_2020_PRESENT'],
+    century: 21,
+    eraDates: 'années 1990 – 2000, retour dans les années 2020',
+    definition: 'Jean très large et porté bas sur les hanches, venu de la culture hip-hop américaine, qui devient dans les années 1990–2000 l’uniforme des banlieues françaises et des amateurs de skate et de rap.',
+    anatomicalRole: 'Laisse flotter les jambes dans un volume très ample ; la taille descend sous les hanches et l’entrejambe tombe bas, ce qui découvre le caleçon.',
+    constructionDetails: 'Toile denim lourde, jambes droites très larges, taille surdimensionnée resserrée par une ceinture ; poches et surpiqûres décoratives, parfois logos brodés sur les poches arrière ; longueur qui tombe en accordéon sur la basket.',
+    materials: ['Denim de coton brut ou délavé', 'Surpiqûres contrastées', 'Rivets et boutons métalliques'],
+    socialContext: 'Associé aux rappeurs et aux marques américaines (Ecko, FUBU) puis françaises de streetwear, il affiche une appartenance générationnelle et urbaine, et suscite dans les années 2000 des débats sur la tenue des jeunes à l’école.',
+    evolution: 'Détrôné vers 2005 par le jean slim, il revient au début des années 2020 avec la nostalgie des années 1990 et le goût des volumes amples.',
+    silhouetteEffect: 'Bas du corps massif et flottant, taille abaissée, silhouette en « A » inversé avec un tee-shirt ample.',
+    images: [
+      {
+        id: 'IMG_GAR_JEAN_BAGGY',
+        title: 'Jean baggy noir de la marque Ecko Unlimited (vers 2008)',
+        author: 'Ecko Unlimited (fabricant)',
+        year: 'vers 2008',
+        institution: 'Collection muséale néerlandaise / Wikimedia Commons',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Zwarte_korte_jeans,_baggy_fit_model,_merk_Ecko_Unlimited,_objectnr_86904-2(1).JPG',
+        imageUrl: '/images/historical/jean_baggy_ecko.jpg',
+        caption: 'Jean baggy court en denim noir, surpiqûres décoratives sur les poches : un modèle typique du streetwear des années 2000.',
+        credit: 'Photographie de collection, CC BY-SA 3.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_PANTALON_CARGO',
+    name: 'Pantalon cargo',
+    category: 'pantalons',
+    periodIds: ['PER_XX_1990_2000', 'PER_XXI_2000_2010', 'PER_XXI_2020_PRESENT'],
+    century: 21,
+    eraDates: 'années 1990 – 2000, retour dans les années 2020',
+    definition: 'Pantalon de toile à larges poches plaquées à soufflet sur les cuisses, issu du treillis militaire, devenu une pièce de mode décontractée et unisexe.',
+    anatomicalRole: 'Laisse une grande liberté de mouvement et permet de porter des objets sur les cuisses sans sac.',
+    constructionDetails: 'Toile de coton sergée ou ripstop, coupe droite ou ample ; poches à soufflet fermées par un rabat boutonné ou à pression sur les côtés des cuisses ; parfois genoux renforcés et chevilles serrées par un cordon.',
+    materials: ['Sergé de coton', 'Toile ripstop', 'Boutons-pression'],
+    socialContext: 'Né du battledress britannique et du treillis américain, il passe des surplus militaires au vestiaire des jeunes, des skateurs et de la musique électronique, puis à la mode féminine du début des années 2000.',
+    evolution: 'Démodé après 2005, il revient dans les années 2020 en version féminine taille basse ou large, dans la vague de nostalgie des années 2000.',
+    silhouetteEffect: 'Silhouette utilitaire et volumineuse aux hanches et aux cuisses.',
+    images: [
+      {
+        id: 'IMG_GAR_PANTALON_CARGO',
+        title: 'Pantalon cargo kaki à poches plaquées',
+        author: 'Ocdp (photographie)',
+        year: '2013 (photographie)',
+        institution: 'Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cargo_pants_001.jpg',
+        imageUrl: '/images/historical/pantalon_cargo.jpg',
+        caption: 'Pantalon cargo vert olive suspendu, avec ses poches à rabat sur les cuisses héritées du treillis militaire.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_JEAN_TAILLE_BASSE',
+    name: 'Jean taille basse',
+    category: 'pantalons',
+    periodIds: ['PER_XXI_2000_2010'],
+    century: 21,
+    eraDates: 'vers 1996 – 2008',
+    definition: 'Jean ajusté dont la ceinture descend très bas sous le nombril, parfois au ras des hanches, pièce emblématique de la mode féminine du début des années 2000.',
+    anatomicalRole: 'Dégage le ventre et le haut des hanches, souvent associé à un haut court ; il épouse les fesses et les cuisses avant de s’évaser ou de rester droit.',
+    constructionDetails: 'Montant très court (souvent moins de 20 cm), ceinture étroite, denim extensible avec élasthanne ; jambes bootcut ou évasées, délavages et effets usés.',
+    materials: ['Denim de coton avec élasthanne', 'Délavages et effets usés', 'Rivets et ceinture cloutée'],
+    socialContext: 'Lancé par le pantalon « bumster » d’Alexander McQueen (1996), il envahit les magasins au tournant du siècle et marque l’esthétique des chanteuses pop et de la télévision des années 2000.',
+    evolution: 'Remplacé vers 2008–2010 par le jean taille haute, il revient brièvement dans les années 2020 avec la mode dite « Y2K ».',
+    silhouetteEffect: 'Buste allongé, ventre découvert, hanches soulignées.',
+    images: [
+      {
+        id: 'IMG_GAR_JEAN_TAILLE_BASSE',
+        title: 'Jean taille basse porté au milieu des années 2000',
+        author: 'Dániel Bagó (photographie)',
+        year: '2006',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Low-rise_jeans_in_the_mid-2000s.jpg',
+        imageUrl: '/images/historical/jean_taille_basse_2000s.jpg',
+        caption: 'Jean délavé à taille très basse et haut court, vus de dos : la silhouette typique de 2006.',
+        credit: 'Photographie : Dániel Bagó, CC BY-SA 2.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_COSTUME_SLIM',
+    name: 'Costume slim',
+    category: 'vestes',
+    periodIds: ['PER_XXI_2000_2010', 'PER_XXI_2010_2020'],
+    century: 21,
+    eraDates: '2001 – années 2010',
+    definition: 'Costume masculin très étroit, à épaules naturelles, veste courte aux revers fins et pantalon cigarette, popularisé par Hedi Slimane chez Dior Homme au début des années 2000.',
+    anatomicalRole: 'Serre le corps au plus près, sans rembourrage d’épaules, et raccourcit la veste et le pantalon pour allonger la silhouette.',
+    constructionDetails: 'Veste à un ou deux boutons, emmanchures hautes, revers étroits, taille cintrée et basques courtes ; pantalon à taille basse et jambe étroite coupée au-dessus de la chaussure ; cravate fine.',
+    materials: ['Laine peignée légère', 'Mohair', 'Doublure de soie ou de viscose'],
+    socialContext: 'Né de l’influence du rock et de la jeunesse londonienne, le costume de Dior Homme (2001–2007) impose un corps masculin mince et jeune ; la grande distribution le diffuse partout dans les années 2010.',
+    evolution: 'À partir de la fin des années 2010, il cède la place aux costumes plus amples et aux coupes fluides.',
+    silhouetteEffect: 'Silhouette verticale, fine et nerveuse, à l’opposé des épaules larges des années 1980.',
+    images: [
+      {
+        id: 'IMG_GAR_COSTUME_SLIM',
+        title: 'Schéma pédagogique du costume slim',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/costume_slim_schema.svg',
+        caption: 'Schéma original Modor : épaules étroites, veste courte cintrée, revers et cravate fins, pantalon cigarette.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_STREETWEAR_LUXE',
+    name: 'Streetwear de luxe',
+    category: 'vestes',
+    periodIds: ['PER_XXI_2010_2020', 'PER_XXI_2020_PRESENT'],
+    century: 21,
+    eraDates: 'années 2010 – aujourd’hui',
+    definition: 'Rencontre des codes vestimentaires de la rue (sweat à capuche, baskets, parka, logos) et des maisons de luxe parisiennes, qui en font des pièces de défilé vendues au prix de la couture.',
+    anatomicalRole: 'Privilégie les volumes amples et confortables, les superpositions et les vêtements de sport portés en ville.',
+    constructionDetails: 'Sweats, tee-shirts et vestes oversize, parkas techniques, pantalons de survêtement ; logos et messages imprimés, collaborations entre marques ; fabrication de luxe et séries limitées.',
+    materials: ['Molleton de coton', 'Nylon technique', 'Cuir', 'Impressions et broderies de logos'],
+    socialContext: 'Balenciaga sous Demna (2015–2025) et Louis Vuitton homme sous Virgil Abloh (2018–2021) font entrer la culture hip-hop, le skate et les baskets dans les défilés parisiens ; la collaboration Louis Vuitton × Supreme de 2017 en est un symbole.',
+    evolution: 'Dominant dans les années 2010, le mouvement se poursuit dans les années 2020, concurrencé par le retour d’une élégance plus classique (« quiet luxury »).',
+    silhouetteEffect: 'Silhouette ample et décontractée, centrée sur la basket et le logo.',
+    images: [
+      {
+        id: 'IMG_GAR_STREETWEAR_LUXE',
+        title: 'Virgil Abloh à la Paris Fashion Week automne-hiver 2019',
+        author: 'Myles Kalus Anak Jihem (photographie)',
+        year: '2019',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Virgil_Abloh_Paris_Fashion_Week_Autumn_Winter_2019.jpg',
+        imageUrl: '/images/historical/streetwear_luxe_abloh_2019.jpg',
+        caption: 'Virgil Abloh, directeur artistique de Louis Vuitton homme, en parka militaire doublée orange et tee-shirt : l’allure streetwear du luxe parisien.',
+        credit: 'Photographie : Myles Kalus Anak Jihem, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_CHIQUITO',
+    name: 'Sac Le Chiquito (Jacquemus)',
+    category: 'accessoires',
+    periodIds: ['PER_XXI_2010_2020', 'PER_XXI_2020_PRESENT'],
+    century: 21,
+    eraDates: '2018 – aujourd’hui',
+    definition: 'Sac miniature en cuir à poignée unique, présenté par Simon Porte Jacquemus dans sa collection « La Bomba » (printemps-été 2018) puis décliné en très petits formats, devenu l’un des accessoires les plus photographiés des réseaux sociaux.',
+    anatomicalRole: 'Se tient entre deux doigts ou au creux de la main ; il contient à peine une carte ou un rouge à lèvres.',
+    constructionDetails: 'Petit sac trapèze en cuir lisse ou grainé, poignée rigide, rabat ou fermeture à pression, plaque métallique portant le nom de la marque ; existe en « mini » et en « micro ».',
+    materials: ['Cuir de veau lisse ou grainé', 'Plaque de métal doré', 'Doublure de cuir'],
+    socialContext: 'Pensé autant pour l’image que pour l’usage, il illustre la place d’Instagram dans la mode des années 2010 : un objet immédiatement reconnaissable, drôle, et plus abordable qu’un vêtement de créateur.',
+    evolution: 'Son succès lance la mode des sacs miniatures chez d’autres maisons et fait de Jacquemus une marque connue dans le monde entier.',
+    silhouetteEffect: 'Contraste ludique entre une silhouette souvent ample et un accessoire minuscule.',
+    images: [
+      {
+        id: 'IMG_GAR_CHIQUITO',
+        title: 'Schéma pédagogique du sac Le Chiquito',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/chiquito_schema.svg',
+        caption: 'Schéma original Modor : sac trapèze à poignée unique, à l’échelle d’une main (environ 12 cm).',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_PIECE_UPCYCLEE',
+    name: 'Pièce upcyclée',
+    category: 'robes',
+    periodIds: ['PER_XXI_2010_2020', 'PER_XXI_2020_PRESENT'],
+    century: 21,
+    eraDates: 'années 2000 – aujourd’hui',
+    definition: 'Vêtement neuf fabriqué à partir de textiles existants — chutes de production, vêtements anciens, linge de maison — pour réduire les déchets de la mode ; on parle aussi de « surcyclage ».',
+    anatomicalRole: 'Sa forme dépend des matériaux récupérés ; il assemble souvent des morceaux de tissus différents.',
+    constructionDetails: 'Patchwork de pièces découpées, réemploi de chutes de fabrication ou de vêtements démontés, coutures apparentes ; chaque pièce est souvent unique ou produite en petite série.',
+    materials: ['Chutes de production', 'Vêtements et linge anciens', 'Textiles techniques récupérés'],
+    socialContext: 'Annoncé par les expériences de Martin Margiela dans les années 1990, le mouvement prend de l’ampleur avec la prise de conscience écologique : en France, Marine Serre en fait une méthode industrielle (« Regen ») et la loi anti-gaspillage de 2020 interdit la destruction des invendus.',
+    evolution: 'D’abord marginal, il est repris par les grandes maisons et les enseignes dans les années 2020, avec le risque d’un simple argument de communication.',
+    silhouetteEffect: 'Silhouette composite, marquée par les contrastes de matières et de motifs.',
+    images: [
+      {
+        id: 'IMG_GAR_PIECE_UPCYCLEE',
+        title: 'Robe « Unity » de From Somewhere, faite de chutes de maillots Speedo (2012)',
+        author: 'Orsola de Castro et Rebecca Jayne Taylor (From Somewhere)',
+        year: '2012',
+        institution: 'RISD Museum, Providence / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:2012_From_Somewhere_%22Unity_dress%22_made_using_Speedo_Fastskin_offcuts_02.jpg',
+        imageUrl: '/images/historical/piece_upcyclee_from_somewhere_2012.jpg',
+        caption: 'Robe longue assemblée à partir de chutes de tissu technique de maillots de bain : un exemple de surcyclage (marque londonienne).',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_GALLIERA', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_COSTUME_NON_GENRE',
+    name: 'Costume fluide non genré',
+    category: 'vestes',
+    periodIds: ['PER_XXI_2020_PRESENT'],
+    century: 21,
+    eraDates: 'années 2010 – aujourd’hui',
+    definition: 'Costume ample et souple, coupé selon le même patron pour toutes les personnes, qui efface les différences traditionnelles entre tailleur féminin et costume masculin.',
+    anatomicalRole: 'Ne marque ni la taille, ni les épaules, ni la poitrine : le vêtement tombe librement autour du corps.',
+    constructionDetails: 'Veste longue non cintrée à épaules tombantes, pantalon large à taille haute et plis ; tailles communes plutôt que rayons femme et homme ; tissus fluides.',
+    materials: ['Laine froide fluide', 'Crêpe', 'Lin et coton lavés'],
+    socialContext: 'Héritier du smoking féminin d’Yves Saint Laurent (1966) et des créateurs japonais des années 1980, il répond aux débats des années 2010–2020 sur l’identité de genre ; plusieurs maisons parisiennes présentent des défilés mixtes.',
+    evolution: 'Il s’inscrit dans une tendance durable aux coupes amples et au vestiaire partagé.',
+    silhouetteEffect: 'Silhouette verticale et ample, qui ne souligne aucune forme du corps.',
+    images: [
+      {
+        id: 'IMG_GAR_COSTUME_NON_GENRE',
+        title: 'Schéma pédagogique du costume fluide non genré',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/costume_fluide_schema.svg',
+        caption: 'Schéma original Modor : veste longue sans cintrage, épaules tombantes, pantalon large à taille haute.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

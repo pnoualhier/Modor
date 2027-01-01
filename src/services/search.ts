@@ -142,7 +142,21 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'broderie': ['lesage'],
   'dior homme': ['slimane'],
   'skinny': ['slimane'],
-  'illustrateur': ['gruau']
+  'illustrateur': ['gruau'],
+  'baggy': ['jean baggy'],
+  'cargo': ['pantalon cargo'],
+  'taille basse': ['jean taille basse'],
+  'low-rise': ['jean taille basse'],
+  'y2k': ['jean taille basse', 'pantalon cargo'],
+  'slim': ['costume slim'],
+  'streetwear': ['streetwear de luxe'],
+  'abloh': ['streetwear de luxe'],
+  'jacquemus': ['chiquito'],
+  'sac miniature': ['chiquito'],
+  'upcycling': ['piece upcyclee'],
+  'surcyclage': ['piece upcyclee'],
+  'non binaire': ['costume fluide non genre'],
+  'genderless': ['costume fluide non genre']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

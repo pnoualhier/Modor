@@ -12,6 +12,24 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.14.0] — 2027-01-01
+
+### 🧥 Sous-lot éditorial 5A — XXIe siècle (+8 fiches, total 90 pièces)
+- **Filtre « 21e » affiché** dans le catalogue (`GarmentCatalog.tsx`).
+- **8 fiches** (`century: 21`) : Jean baggy (`GAR_JEAN_BAGGY`), Pantalon cargo (`GAR_PANTALON_CARGO`), Jean taille basse (`GAR_JEAN_TAILLE_BASSE`), Costume slim (`GAR_COSTUME_SLIM`), Streetwear de luxe (`GAR_STREETWEAR_LUXE`), Sac Le Chiquito de Jacquemus (`GAR_CHIQUITO`), Pièce upcyclée (`GAR_PIECE_UPCYCLEE`), Costume fluide non genré (`GAR_COSTUME_NON_GENRE`).
+- Repères : pantalon « bumster » de McQueen (1996), Dior Homme de Hedi Slimane (2001–2007), Demna chez Balenciaga et Virgil Abloh chez Louis Vuitton, collection « La Bomba » de Jacquemus (2018), loi anti-gaspillage de 2020.
+
+### 🖼️ Iconographie (+8 images, total 154)
+- 5 photographies libres : jean baggy Ecko (collection muséale néerlandaise, CC BY-SA 3.0), pantalon cargo (CC0), jean taille basse 2006 (Dániel Bagó, CC BY-SA 2.0), Virgil Abloh à la Paris Fashion Week 2019 (CC BY-SA 4.0), robe « Unity » surcyclée de From Somewhere (RISD Museum, CC0).
+- **3 nouveaux schémas pédagogiques originaux (SVG)**, faute de photographie libre : costume slim, sac Le Chiquito, costume fluide non genré. Ils sont générés par le nouveau script `scripts/editorial/make_schema.py`, au style des planches existantes.
+
+### 🔎 Recherche, tests & version
+- 14 synonymes ajoutés (`baggy`, `cargo`, `taille basse`, `low-rise`, `y2k`, `slim`, `streetwear`, `abloh`, `jacquemus`, `sac miniature`, `upcycling`, `surcyclage`, `non binaire`, `genderless`).
+- Compteurs mis à jour (90 vêtements, 154 images dont 6 schémas) ; tests : présence des 8 IDs et d'au moins 8 fiches du XXIe siècle ; le test des schémas SVG n'exige plus exactement 3 fichiers. `bump_counts.py` tient compte du nombre de schémas.
+- Version **1.14.0**.
+
+---
+
 ## [1.13.0] — 2027-01-01
 
 ### ✂️ Sous-lot éditorial 6B — Métiers d'art & créateurs contemporains (+6 fiches, total 50 créateurs) — Jalon 2 atteint

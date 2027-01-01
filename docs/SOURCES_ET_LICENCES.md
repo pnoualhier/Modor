@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **146 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **154 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **85 ressources de vêtements & structures** (`src/data/garments.ts`, soit **82** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
+- **93 ressources de vêtements & structures** (`src/data/garments.ts`, soit **87** planches patrimoniales et **6** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
 - **39 portraits et œuvres de créateurs** (`src/data/designers.ts`). Onze créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (39 ressources)
@@ -115,7 +115,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **146 ressources 
 | **Maison Lesage (Albert et François Lesage)** (maison fondée en 1924) | `lesage_broderie_ysl_van_gogh_1988.jpg` | Musée Yves Saint Laurent Paris / Wikimedia Commons | CC BY 2.0 |
 | **Hedi Slimane** (né en 1968) | `hedi_slimane_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (85 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (93 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -171,6 +171,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **146 ressources 
 | `costume_bain_laine_met_1890.jpg` | Costume de bain féminin en laine à col marin (1890–1895) | Patrimoine | The Metropolitan Museum of Art (Costume Institute) / CC0 |
 | `tenue_tennis_lenglen.jpg` | Suzanne Lenglen en tenue de tennis, illustration de son livre « Le Tennis » (1925) | Patrimoine | Wikimedia Commons / Domaine Public |
 | `polo_lacoste_1990.jpg` | Polo Lacoste en petit piqué bleu clair (années 1990) | Patrimoine | Photo Quercus acuta / CC BY-SA 4.0 |
+| `jean_baggy_ecko.jpg` | Jean baggy noir de la marque Ecko Unlimited (vers 2008) | Patrimoine | Collection muséale néerlandaise / Wikimedia Commons / CC BY-SA 3.0 |
+| `pantalon_cargo.jpg` | Pantalon cargo kaki à poches plaquées | Patrimoine | Wikimedia Commons / CC0 |
+| `jean_taille_basse_2000s.jpg` | Jean taille basse porté au milieu des années 2000 | Patrimoine | Photo Dániel Bagó / CC BY-SA 2.0 |
+| `costume_slim_schema.svg` | Schéma pédagogique du costume slim | Schéma | Modor / Schéma Pédagogique Original |
+| `streetwear_luxe_abloh_2019.jpg` | Virgil Abloh à la Paris Fashion Week automne-hiver 2019 | Patrimoine | Photo Myles Kalus Anak Jihem / CC BY-SA 4.0 |
+| `chiquito_schema.svg` | Schéma pédagogique du sac Le Chiquito | Schéma | Modor / Schéma Pédagogique Original |
+| `piece_upcyclee_from_somewhere_2012.jpg` | Robe « Unity » de From Somewhere, faite de chutes de maillots Speedo (2012) | Patrimoine | RISD Museum, Providence / Wikimedia Commons / CC0 |
+| `costume_fluide_schema.svg` | Schéma pédagogique du costume fluide non genré | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |

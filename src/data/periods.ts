@@ -966,7 +966,7 @@ export const HISTORICAL_PERIODS: Period[] = [
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_TAILLEUR_FEMININ', 'GAR_TABI'],
+    garmentIds: ['GAR_TAILLEUR_FEMININ', 'GAR_TABI', 'GAR_JEAN_BAGGY', 'GAR_PANTALON_CARGO'],
     designerIds: ['DES_MARGIELA', 'DES_GAULTIER', 'DES_LAGERFELD', 'DES_ALAIA', 'DES_LACROIX', 'DES_MIYAKE', 'DES_THOMASS', 'DES_ANDRE', 'DES_CASTELBAJAC', 'DES_LOUBOUTIN'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
@@ -1017,7 +1017,7 @@ export const HISTORICAL_PERIODS: Period[] = [
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_PANTALON_PATTE_ELEPHANT', 'GAR_MINI_JUPE', 'GAR_TAILLEUR_FEMININ', 'GAR_BASKETS'],
+    garmentIds: ['GAR_PANTALON_PATTE_ELEPHANT', 'GAR_MINI_JUPE', 'GAR_TAILLEUR_FEMININ', 'GAR_BASKETS', 'GAR_JEAN_BAGGY', 'GAR_PANTALON_CARGO', 'GAR_JEAN_TAILLE_BASSE', 'GAR_COSTUME_SLIM'],
     designerIds: ['DES_LAGERFELD', 'DES_GAULTIER', 'DES_ALAIA', 'DES_LACROIX', 'DES_ANDRE', 'DES_LOUBOUTIN', 'DES_LESAGE', 'DES_SLIMANE'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
@@ -1068,7 +1068,7 @@ export const HISTORICAL_PERIODS: Period[] = [
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_TAILLEUR_FEMININ', 'GAR_BASKETS', 'GAR_TABI', 'GAR_POLO_LACOSTE'],
+    garmentIds: ['GAR_TAILLEUR_FEMININ', 'GAR_BASKETS', 'GAR_TABI', 'GAR_POLO_LACOSTE', 'GAR_COSTUME_SLIM', 'GAR_STREETWEAR_LUXE', 'GAR_CHIQUITO', 'GAR_PIECE_UPCYCLEE'],
     designerIds: ['DES_JACQUEMUS', 'DES_LOUBOUTIN', 'DES_SLIMANE'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   },
@@ -1119,7 +1119,7 @@ export const HISTORICAL_PERIODS: Period[] = [
         type: 'patrimoine'
       }
     ],
-    garmentIds: ['GAR_TAILLEUR_FEMININ', 'GAR_COLLANT'],
+    garmentIds: ['GAR_TAILLEUR_FEMININ', 'GAR_COLLANT', 'GAR_JEAN_BAGGY', 'GAR_PANTALON_CARGO', 'GAR_STREETWEAR_LUXE', 'GAR_CHIQUITO', 'GAR_PIECE_UPCYCLEE', 'GAR_COSTUME_NON_GENRE'],
     designerIds: ['DES_SERRE', 'DES_JACQUEMUS', 'DES_SLIMANE'],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
   }

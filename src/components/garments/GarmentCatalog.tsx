@@ -144,7 +144,7 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
           {/* Century Filter Buttons */}
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0 scrollbar-none">
             <span className="text-xs text-[#77736D] mr-1 hidden sm:inline">Siècle :</span>
-            {(['all', 16, 17, 18, 19, 20] as const).map((cent) => (
+            {(['all', 16, 17, 18, 19, 20, 21] as const).map((cent) => (
               <button
                 key={cent}
                 onClick={() => setSelectedCentury(cent)}

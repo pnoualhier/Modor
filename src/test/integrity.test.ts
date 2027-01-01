@@ -102,6 +102,11 @@ describe('Modor — Intégrité des données historiques', () => {
       expect(garmentIds).toContain(id);
     }
     expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'sous-vetements').length).toBeGreaterThanOrEqual(8);
+    // Sous-lot 5A — XXIe siècle (filtre `21e`)
+    for (const id of ['GAR_JEAN_BAGGY', 'GAR_PANTALON_CARGO', 'GAR_JEAN_TAILLE_BASSE', 'GAR_COSTUME_SLIM', 'GAR_STREETWEAR_LUXE', 'GAR_CHIQUITO', 'GAR_PIECE_UPCYCLEE', 'GAR_COSTUME_NON_GENRE']) {
+      expect(garmentIds).toContain(id);
+    }
+    expect(HISTORICAL_GARMENTS.filter((g) => g.century === 21).length).toBeGreaterThanOrEqual(8);
     // Sous-lot 3B — vêtements populaires, de travail et de sport
     for (const id of ['GAR_CARMAGNOLE', 'GAR_BLOUSE_OUVRIERE', 'GAR_BLEU_DE_TRAVAIL', 'GAR_CASQUETTE_OUVRIERE', 'GAR_MARINIERE', 'GAR_COSTUME_BAIN_LAINE', 'GAR_TENUE_TENNIS', 'GAR_POLO_LACOSTE']) {
       expect(garmentIds).toContain(id);
@@ -231,9 +236,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 82 vêtements, 50 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 90 vêtements, 50 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(82);
+    expect(HISTORICAL_GARMENTS).toHaveLength(90);
     expect(HISTORICAL_DESIGNERS).toHaveLength(50);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

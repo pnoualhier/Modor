@@ -61,7 +61,9 @@ def main():
         'GI': gimg,
         'DI': dimg,
     }
-    old['P'], new['P'] = old['I'] - 3, new['I'] - 3
+    svg_now = sum(count(f, r"imageUrl: '[^']+\.svg'") for f in ('src/data/garments.ts', 'src/data/designers.ts', 'src/data/periods.ts'))
+    old['P'] = int(re.search(r'Manifeste synchronisé des (\d+)', (ROOT / 'scripts/download_all_wiki_images.mjs').read_text()).group(1))
+    new['P'] = new['I'] - svg_now
     if min(new.values()) <= 0 or new['G'] < old['G'] or new['D'] < old['D']:
         sys.exit(f'compteurs incohérents : {old} → {new}')
     print('ancien', old, '→ nouveau', new, f'(images : {pimg} périodes + {gimg} vêtements + {dimg} créateurs)')
@@ -75,6 +77,10 @@ def main():
                 lines[i] = re.sub(r'(?<![\d.])(' + '|'.join(mapping) + r')(?![\d.])', lambda m: mapping[m.group(1)], line)
         text = '\n'.join(lines)
         text = re.sub(r'\(\d+ périodes \+ \d+ vêtements \+ \d+ créateurs\)', f'({pimg} périodes + {gimg} vêtements + {dimg} créateurs)', text)
+        gsvg = count('src/data/garments.ts', r"imageUrl: '[^']+\.svg'")
+        text = re.sub(r'soit \*\*\d+\*\* planches patrimoniales et \*\*\d+\*\* schémas', f'soit **{gimg - gsvg}** planches patrimoniales et **{gsvg}** schémas', text)
+        text = re.sub(r'\(\d+ planches et portraits \+ \d+ schémas', f'({new["P"]} planches et portraits + {svg_now} schémas', text)
+        text = re.sub(r'\(\d+ planches \+ \d+ schémas SVG\)', f'({new["P"]} planches + {svg_now} schémas SVG)', text)
         p.write_text(text)
 
     if len(sys.argv) > 1:
