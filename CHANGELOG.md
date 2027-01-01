@@ -12,6 +12,39 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.20.0] — 2027-01-01
+
+### 🧑‍🍳 Sous-lot éditorial 3C — Costumes régionaux et professionnels (+8 fiches, total 133 vêtements)
+- Costumes régionaux, catégorie `coiffures` :
+  - **Coiffe bigoudène** (`GAR_COIFFE_BIGOUDENE`) ;
+  - **Costume d'Arlésienne** (`GAR_COSTUME_ARLESIENNE`) ;
+  - **Coiffe alsacienne à grand nœud** (`GAR_COIFFE_ALSACIENNE`).
+- Tenues de métier :
+  - **Veste de cuisinier** (`GAR_VESTE_CUISINIER`) ;
+  - **Blouse blanche** (`GAR_BLOUSE_BLANCHE`) ;
+  - **Robe d'avocat** (`GAR_ROBE_AVOCAT`).
+- Vêtements d'enfant :
+  - **Costume marin d'enfant** (`GAR_COSTUME_MARIN`) ;
+  - **Tablier d'écolier** (`GAR_TABLIER_ECOLIER`).
+
+### 🖼️ Iconographie (+8 images, total 200)
+- Photographies et œuvres :
+  - coiffe de cérémonie vers 1940, Musée bigouden (photographie Henri Moreau, CC BY-SA 4.0) ;
+  - *Portrait d'une Arlésienne* d'Alexandre Hesse, vers 1842 (Museon Arlaten, domaine public) ;
+  - Alsacienne de C. Liebich, 1897 (BNU Strasbourg, domaine public) ;
+  - costume marin photographié par F. Holland Day, 1906 (Library of Congress, domaine public).
+- **4 schémas pédagogiques originaux** : veste de cuisinier, blouse blanche, robe d'avocat et tablier d'écolier.
+  - Aucune image libre exploitable n'a été trouvée sur Commons pour ces pièces.
+  - Nouveaux dessins dans `make_schema.py` : `veste_cuisinier`, `blouse`, `robe_avocat`.
+
+### 🔎 Recherche, tests & version
+- 19 synonymes ajoutés (`bigouden`, `arles`, `alsace`, `hansi`, `toque`, `escoffier`, `pasteur`, `avocat`, `sailor suit`, `jules ferry`…).
+- Compteurs mis à jour : 133 vêtements, 200 images.
+- Test : présence des 8 nouveaux identifiants.
+- Version **1.20.0** : **tous les sous-lots de la roadmap éditoriale sont livrés**.
+
+---
+
 ## [1.19.0] — 2027-01-01
 
 ### 👖 Sous-lot éditorial 4B — XXe siècle, seconde moitié (+10 fiches, total 125 vêtements)

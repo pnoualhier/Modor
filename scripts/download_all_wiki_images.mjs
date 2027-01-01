@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 179 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 183 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -732,6 +732,22 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'veste_margiela_artisanal_2005.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/2005_Autumn-Winter_Maison_Margiela_%27Artisanal%27_jacket,_vintage_tweed_covered_with_crepe_bandages_03.jpg?width=2000'
+  },
+  {
+    filename: 'coiffe_bigoudene_1940.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/050_Coiffe_bigoud%C3%A8ne_de_c%C3%A9r%C3%A9monie_(vers_1940).JPG?width=2000'
+  },
+  {
+    filename: 'arlesienne_hesse_1842.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Alexandre_Hesse_-_Portrait_d%27une_Arl%C3%A9sienne_02.jpg?width=2000'
+  },
+  {
+    filename: 'alsacienne_coiffe_liebich_1897.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Alsacienne_en_coiffe_(TR)_-_btv1b10212740h.jpg?width=2000'
+  },
+  {
+    filename: 'costume_marin_holland_day_1906.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/%22Chug%22_in_sailor_suit,_standing_in_doorway_LCCN93510314.jpg?width=2000'
   }
 ];
 

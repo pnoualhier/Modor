@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **192 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **200 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **128 ressources de vêtements & structures** (`src/data/garments.ts`, soit **115** planches patrimoniales et **13** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
+- **136 ressources de vêtements & structures** (`src/data/garments.ts`, soit **119** planches patrimoniales et **17** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -118,7 +118,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **192 ressources 
 | **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
 | **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (128 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (136 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -217,6 +217,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **192 ressources 
 | `schema_robe_boheme.svg` | Schéma pédagogique de la robe bohème | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
 | `schema_robe_bandage.svg` | Schéma pédagogique de la robe bandage | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
 | `veste_margiela_artisanal_2005.jpg` | Veste « Artisanal » de Maison Margiela en tweed ancien recouvert de bandes de crêpe (automne-hiver 2005) | Patrimoine | RISD Museum, Providence / Wikimedia Commons / CC0 |
+| `coiffe_bigoudene_1940.jpg` | Coiffe bigoudène de cérémonie en organdi de coton (vers 1940), musée bigouden de Pont-l’Abbé | Patrimoine | Musée bigouden, Pont-l’Abbé / Wikimedia Commons / CC BY-SA 4.0 |
+| `arlesienne_hesse_1842.jpg` | Portrait d’une Arlésienne en costume Louis-Philippe, Alexandre Hesse (vers 1842) | Patrimoine | Museon Arlaten, Arles / Wikimedia Commons / Domaine Public |
+| `alsacienne_coiffe_liebich_1897.jpg` | Alsacienne en coiffe, carte illustrée de C. Liebich (1897) | Patrimoine | Bibliothèque nationale et universitaire de Strasbourg (via Gallica) / Wikimedia Commons / Domaine Public |
+| `schema_veste_cuisinier.svg` | Schéma pédagogique de la veste de cuisinier | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_blouse_blanche.svg` | Schéma pédagogique de la blouse blanche | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_robe_avocat.svg` | Schéma pédagogique de la robe d’avocat | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `costume_marin_holland_day_1906.jpg` | Enfant en costume marin sur le pas d’une porte, photographie de F. Holland Day (1906) | Patrimoine | Library of Congress, Washington / Wikimedia Commons / Domaine Public |
+| `schema_tablier_ecolier.svg` | Schéma pédagogique du tablier d’écolier | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |

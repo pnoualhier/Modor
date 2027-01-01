@@ -3553,6 +3553,252 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_FHCM']
   },
   {
+    id: 'GAR_COIFFE_BIGOUDENE',
+    name: 'Coiffe bigoudène',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1920_1930', 'PER_XX_1930_1940'],
+    century: 20,
+    eraDates: 'vers 1830 – années 1950 (apogée de la hauteur vers 1930 – 1950)',
+    definition: 'Haute coiffe de dentelle blanche portée par les femmes du pays Bigouden, autour de Pont-l’Abbé dans le sud du Finistère ; petite au XIXe siècle, elle grandit jusqu’à atteindre une trentaine de centimètres au milieu du XXe siècle.',
+    anatomicalRole: 'Se pose droite sur le sommet de la tête, au-dessus d’un petit bonnet qui enserre le chignon ; des rubans (lacets) la fixent sous le menton ou sur les côtés.',
+    constructionDetails: 'Dentelle, broderie ajourée ou organdi de coton amidonnés, montés sur un fond qui la tient verticale ; elle est repassée et amidonnée avant chaque sortie. Sa hauteur passe de quelques centimètres vers 1880 à 29 cm environ vers 1940 ; le musée bigouden de Pont-l’Abbé en conserve toute l’évolution.',
+    materials: ['Organdi et tulle de coton', 'Broderie ajourée et dentelle', 'Amidon', 'Rubans de coton'],
+    socialContext: 'En Bretagne, chaque « pays » a sa coiffe, qui révèle l’origine, l’âge et parfois le statut de celle qui la porte. La coiffe bigoudène, portée le dimanche et lors des pardons, devient après 1900 l’un des symboles de l’identité bretonne, popularisé par les cartes postales et le tourisme.',
+    evolution: 'Son port quotidien disparaît après 1950 ; elle reste portée par les cercles celtiques lors des fêtes, comme le festival des Brodeuses de Pont-l’Abbé.',
+    silhouetteEffect: 'Tour de dentelle blanche qui allonge verticalement la silhouette.',
+    images: [
+      {
+        id: 'IMG_GAR_COIFFE_BIGOUDENE',
+        title: 'Coiffe bigoudène de cérémonie en organdi de coton (vers 1940), musée bigouden de Pont-l’Abbé',
+        author: 'Henri Moreau (photographie)',
+        year: 'vers 1940 (photographie 2013)',
+        institution: 'Musée bigouden, Pont-l’Abbé / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:050_Coiffe_bigoud%C3%A8ne_de_c%C3%A9r%C3%A9monie_(vers_1940).JPG',
+        imageUrl: '/images/historical/coiffe_bigoudene_1940.jpg',
+        caption: 'Coiffe de cérémonie d’environ 29 cm de haut, en organdi brodé et ajouré.',
+        credit: 'Photographie : Henri Moreau, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_MAD_PARIS', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_COSTUME_ARLESIENNE',
+    name: 'Costume d’Arlésienne',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_FIN_SIECLE'],
+    century: 19,
+    eraDates: 'XVIIIe siècle – aujourd’hui (costume codifié au XIXe siècle)',
+    definition: 'Costume traditionnel des femmes du pays d’Arles, reconnaissable à sa coiffe posée haut sur le chignon et entourée d’un ruban, à son fichu de mousseline ou de dentelle plissé sur la poitrine (la « chapelle ») et à sa jupe longue de soie ou d’indienne.',
+    anatomicalRole: 'Dégage la nuque et le cou en relevant les cheveux en chignon ; le fichu, épinglé en plis, couvre les épaules et forme un plastron.',
+    constructionDetails: 'Coiffe « en ruban » : petit bonnet sur le chignon enroulé d’un large ruban de velours ou de soie ; fichu de tulle ou de mousseline, plissé et épinglé ; corsage ajusté à manches longues (le « casaquin »), jupe ample, tablier de soie ; bijoux (croix, chaîne d’or). Les jeunes filles « prennent le ruban » vers 15 ans.',
+    materials: [
+      'Velours et ruban de soie',
+      'Tulle, dentelle et mousseline',
+      'Soie et indiennes de Provence',
+      'Bijoux d’or'
+    ],
+    socialContext: 'Le costume évolue avec la mode parisienne tout en gardant ses codes. À la fin du XIXe siècle, le poète Frédéric Mistral et le Museon Arlaten, qu’il fonde en 1896, en font un emblème de l’identité provençale ; chaque année, la fête du costume d’Arles perpétue la tradition.',
+    evolution: 'Presque abandonné au quotidien après 1914, il est aujourd’hui porté lors des fêtes et par les reines d’Arles.',
+    silhouetteEffect: 'Nuque dégagée, coiffe haute et fichu clair en triangle sur un corsage sombre.',
+    images: [
+      {
+        id: 'IMG_GAR_COSTUME_ARLESIENNE',
+        title: 'Portrait d’une Arlésienne en costume Louis-Philippe, Alexandre Hesse (vers 1842)',
+        author: 'Alexandre Hesse',
+        year: 'vers 1842',
+        institution: 'Museon Arlaten, Arles / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Alexandre_Hesse_-_Portrait_d%27une_Arl%C3%A9sienne_02.jpg',
+        imageUrl: '/images/historical/arlesienne_hesse_1842.jpg',
+        caption: 'Coiffe enrubannée posée sur le chignon, fichu blanc plissé et corsage noir : le costume d’Arles sous la monarchie de Juillet.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_COIFFE_ALSACIENNE',
+    name: 'Coiffe alsacienne à grand nœud',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1910_1920'],
+    century: 19,
+    eraDates: 'vers 1800 – 1920 (grand nœud à la fin du XIXe siècle)',
+    definition: 'Bonnet de tête surmonté d’un immense nœud de ruban, noir ou de couleur, porté par les femmes de certains villages protestants et catholiques du nord de l’Alsace ; après 1871, il devient l’image même de l’Alsace annexée.',
+    anatomicalRole: 'Couvre l’arrière de la tête d’un petit bonnet brodé ; le nœud, fixé sur le dessus, encadre le visage de ses deux grandes ailes.',
+    constructionDetails: 'Bonnet (« Schlupfkapp ») de soie brodée ou de velours ; nœud de ruban de soie moirée, large de plusieurs dizaines de centimètres, raidi et monté sur une armature ; coloris différents selon la religion, l’âge et le village (noir chez les protestantes, couleurs chez les catholiques).',
+    materials: ['Ruban de soie moirée', 'Velours et soie brodée', 'Armature de carton ou de fil de fer'],
+    socialContext: 'Après l’annexion de l’Alsace par l’Empire allemand (1871), l’« Alsacienne » au grand nœud noir devient en France un symbole patriotique des provinces perdues, omniprésent dans les affiches, les chansons et les illustrations, comme celles de Hansi.',
+    evolution: 'Son port quotidien cesse au début du XXe siècle ; elle reste le costume des fêtes folkloriques et une image touristique de l’Alsace.',
+    silhouetteEffect: 'Grand nœud horizontal au-dessus de la tête, qui élargit la silhouette.',
+    images: [
+      {
+        id: 'IMG_GAR_COIFFE_ALSACIENNE',
+        title: 'Alsacienne en coiffe, carte illustrée de C. Liebich (1897)',
+        author: 'C. Liebich',
+        year: '1897',
+        institution: 'Bibliothèque nationale et universitaire de Strasbourg (via Gallica) / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Alsacienne_en_coiffe_(TR)_-_btv1b10212740h.jpg',
+        imageUrl: '/images/historical/alsacienne_coiffe_liebich_1897.jpg',
+        caption: 'Jeune Alsacienne coiffée d’un grand nœud de ruban, châle à franges sur les épaules.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_VESTE_CUISINIER',
+    name: 'Veste de cuisinier',
+    category: 'vestes',
+    periodIds: ['PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1950_1960'],
+    century: 19,
+    eraDates: 'XIXe siècle – aujourd’hui',
+    definition: 'Veste blanche croisée à double boutonnage, portée avec la toque plissée, le pantalon pied-de-poule et le tablier, dont les grands chefs français du XIXe siècle font l’uniforme de la cuisine professionnelle.',
+    anatomicalRole: 'Protège le buste et les bras des brûlures et des projections ; le double boutonnage permet de croiser la veste sur l’autre pan si le premier est taché.',
+    constructionDetails: 'Veste en coton épais, col officier, double rangée de boutons (autrefois en tissu, pour résister à la chaleur), manches longues ; toque haute en coton plissé, tablier de toile noué à la taille, torchon à la ceinture. La hauteur de la toque distingue parfois la hiérarchie de la brigade.',
+    materials: ['Coton épais blanc', 'Boutons de tissu ou de nacre', 'Toile de tablier'],
+    socialContext: 'Marie-Antoine Carême, au début du XIXe siècle, donne son prestige au cuisinier, et on lui attribue la toque haute ; Auguste Escoffier organise la « brigade de cuisine » à la fin du siècle. Le blanc dit la propreté et le sérieux du métier.',
+    evolution: 'La tenue reste presque inchangée ; un col bleu-blanc-rouge distingue les cuisiniers titulaires du titre de Meilleur ouvrier de France.',
+    silhouetteEffect: 'Silhouette blanche et nette, couronnée de la toque.',
+    images: [
+      {
+        id: 'IMG_GAR_VESTE_CUISINIER',
+        title: 'Schéma pédagogique de la veste de cuisinier',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_veste_cuisinier.svg',
+        caption: 'Schéma original Modor : veste blanche croisée, toque plissée et tablier de toile.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_BLOUSE_BLANCHE',
+    name: 'Blouse blanche',
+    category: 'vestes',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1950_1960'],
+    century: 20,
+    eraDates: 'vers 1890 – aujourd’hui',
+    definition: 'Longue blouse de coton blanc, boutonnée devant, portée par les médecins, les chirurgiens, les pharmaciens et les chercheurs ; elle devient à la fin du XIXe siècle le symbole des professions de santé et de la science.',
+    anatomicalRole: 'Couvre les vêtements de la poitrine aux genoux ; elle se retire et se lave facilement, pour éviter de transporter les germes d’un malade à l’autre.',
+    constructionDetails: 'Blouse droite en coton ou en toile blanche, boutonnage devant (ou au dos pour les blouses de chirurgien), col rabattu, manches longues, poches plaquées pour les instruments ; lavable et bouillie à haute température.',
+    materials: ['Coton blanc', 'Toile de lin', 'Boutons de nacre ou de corozo'],
+    socialContext: 'Les découvertes de Louis Pasteur et l’antisepsie transforment l’hôpital dans les années 1870–1890 : les médecins abandonnent la redingote noire pour le blanc, couleur de la propreté. Les laboratoires (Institut Pasteur, 1888) l’adoptent aussi.',
+    evolution: 'Complétée au XXe siècle par la tenue de bloc opératoire verte ou bleue, elle reste l’image de la médecine ; « blouses blanches » désigne encore le personnel soignant.',
+    silhouetteEffect: 'Silhouette longue et blanche, signe d’hygiène et d’autorité.',
+    images: [
+      {
+        id: 'IMG_GAR_BLOUSE_BLANCHE',
+        title: 'Schéma pédagogique de la blouse blanche',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_blouse_blanche.svg',
+        caption: 'Schéma original Modor : blouse longue de coton blanc, boutonnée devant, à poches.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_ROBE_AVOCAT',
+    name: 'Robe d’avocat',
+    category: 'manteaux',
+    periodIds: ['PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME', 'PER_XIX_FIN_SIECLE', 'PER_XX_1950_1960'],
+    century: 19,
+    eraDates: 'Moyen Âge – aujourd’hui (rétablie en 1802)',
+    definition: 'Longue robe noire ample à manches larges, portée au tribunal avec le rabat blanc et l’épitoge ; supprimée par la Révolution en 1790–1791, elle est rétablie sous le Consulat (1802), avant que le décret impérial de décembre 1810 ne reconstitue l’ordre des avocats.',
+    anatomicalRole: 'Couvre entièrement les vêtements de ville et efface l’individu derrière la fonction : tous les avocats sont égaux devant le tribunal.',
+    constructionDetails: 'Robe de laine ou de soie noire, fermée devant par une rangée de petits boutons (traditionnellement 33), plis dans le dos, manches larges ; rabat de batiste blanc noué au cou ; épitoge sur l’épaule gauche, bordée d’hermine pour les docteurs en droit ; la toque, autrefois obligatoire, n’est presque plus portée.',
+    materials: ['Laine ou soie noire', 'Batiste blanche (rabat)', 'Hermine ou fourrure blanche (épitoge)'],
+    socialContext: 'Héritée des costumes ecclésiastiques et universitaires du Moyen Âge, la robe affirme l’indépendance du barreau. Les femmes peuvent porter la robe à partir de 1900, lorsque la loi leur ouvre la profession ; Jeanne Chauvin plaide la première en 1907.',
+    evolution: 'Elle reste obligatoire à l’audience ; magistrats et professeurs portent des robes voisines, de couleurs différentes.',
+    silhouetteEffect: 'Silhouette noire, longue et solennelle, éclairée du rabat blanc.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_AVOCAT',
+        title: 'Schéma pédagogique de la robe d’avocat',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_robe_avocat.svg',
+        caption: 'Schéma original Modor : robe noire à manches larges, rabat blanc et épitoge sur l’épaule gauche.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_COSTUME_MARIN',
+    name: 'Costume marin d’enfant',
+    category: 'vestes',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1920_1930'],
+    century: 19,
+    eraDates: 'vers 1846 – 1940',
+    definition: 'Tenue d’enfant inspirée de l’uniforme des matelots : vareuse à grand col carré rabattu dans le dos, bordé de galons, cravate nouée et culotte courte ou jupe plissée, souvent accompagnée d’un béret à pompon ou d’un canotier.',
+    anatomicalRole: 'Laisse à l’enfant une grande liberté de mouvement grâce à la vareuse ample et à la culotte courte, à une époque où les enfants portaient souvent des réductions de vêtements d’adultes.',
+    constructionDetails: 'Vareuse de laine bleu marine ou de coton blanc, col marin carré à trois galons, plastron, cravate noire ; culotte courte pour les garçons, jupe plissée pour les filles ; bas et bottines. Le costume d’été est blanc, celui d’hiver bleu marine.',
+    materials: ['Serge de laine bleu marine', 'Toile de coton blanche', 'Galons de coton', 'Cravate de soie noire'],
+    socialContext: 'Lancée en 1846, quand la reine Victoria fait portraiturer le prince de Galles en petit matelot, la mode gagne toute l’Europe ; en France, elle habille les enfants de la bourgeoisie pour les photographies, les dimanches et les bains de mer jusqu’à l’entre-deux-guerres.',
+    evolution: 'Le col marin passe dans la mode féminine (marinière, chemisier, costume de bain) et dans les uniformes scolaires, notamment au Japon.',
+    silhouetteEffect: 'Petite silhouette nette, au col carré bien visible dans le dos.',
+    images: [
+      {
+        id: 'IMG_GAR_COSTUME_MARIN',
+        title: 'Enfant en costume marin sur le pas d’une porte, photographie de F. Holland Day (1906)',
+        author: 'F. Holland Day',
+        year: '1906',
+        institution: 'Library of Congress, Washington / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:%22Chug%22_in_sailor_suit,_standing_in_doorway_LCCN93510314.jpg',
+        imageUrl: '/images/historical/costume_marin_holland_day_1906.jpg',
+        caption: 'Épreuve au platine rehaussée : un jeune garçon en vareuse à col marin et cravate, mode partagée par toute l’Europe et l’Amérique.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_TABLIER_ECOLIER',
+    name: 'Tablier d’écolier',
+    category: 'vestes',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1920_1930', 'PER_XX_1950_1960'],
+    century: 20,
+    eraDates: 'vers 1880 – années 1970',
+    definition: 'Blouse de coton noire, grise ou à petits carreaux, boutonnée devant ou au dos, que portent les élèves des écoles primaires françaises de la IIIe République jusqu’aux années 1960–1970.',
+    anatomicalRole: 'Couvre les vêtements du cou aux genoux pour les protéger de l’encre violette, de la craie et de l’usure ; les manches longues se resserrent aux poignets.',
+    constructionDetails: 'Blouse droite en coton ou en satinette, encolure ronde ou petit col, poches plaquées, boutonnage devant pour les garçons, souvent au dos pour les filles ; lisérés de couleur, parfois brodés du prénom. On en change le lundi.',
+    materials: ['Coton ou satinette noire ou grise', 'Vichy à petits carreaux', 'Boutons de corozo ou de plastique'],
+    socialContext: 'Avec les lois Ferry (1881–1882) rendant l’école gratuite, laïque et obligatoire, le tablier efface les différences sociales entre enfants riches et pauvres et protège des vêtements coûteux à remplacer ; il devient l’image de l’école républicaine.',
+    evolution: 'Il disparaît progressivement après 1968 ; il est parfois évoqué dans les débats sur l’uniforme scolaire.',
+    silhouetteEffect: 'Petite silhouette uniforme et sombre, qui gomme les différences.',
+    images: [
+      {
+        id: 'IMG_GAR_TABLIER_ECOLIER',
+        title: 'Schéma pédagogique du tablier d’écolier',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_tablier_ecolier.svg',
+        caption: 'Schéma original Modor : blouse d’école noire boutonnée, à poches plaquées.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_BNF_GALLICA']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

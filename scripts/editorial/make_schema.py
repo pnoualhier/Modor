@@ -2,7 +2,7 @@
 """Génère une planche « schéma pédagogique original » (SVG) au style des planches Modor.
 
 Usage : python3 scripts/editorial/make_schema.py <nom> "<Titre>" "<Sous-titre>" <dessin> "légende 1" "légende 2" ...
-Dessins disponibles : costume_slim, sac_mini, costume_fluide, sac_matelasse, carre, robe_droite, blouson, deux_pieces, bandage, veste_deconstruite, robe_longue, generic.
+Dessins disponibles : costume_slim, sac_mini, costume_fluide, sac_matelasse, carre, robe_droite, blouson, deux_pieces, bandage, veste_deconstruite, robe_longue, veste_cuisinier, blouse, robe_avocat, generic.
 """
 import sys
 from pathlib import Path
@@ -123,6 +123,44 @@ DRAWINGS = {
   <path d="M290 760 C350 740 450 740 510 760" fill="none" stroke="{ACC}" stroke-width="4" stroke-dasharray="3 8"/>
   <text x="560" y="345" font-family="Georgia, serif" font-size="16" fill="{ACC}">empiècement froncé</text>
   <text x="560" y="765" font-family="Georgia, serif" font-size="16" fill="{ACC}">galon brodé</text>''',
+    # Veste croisée blanche de cuisinier et toque plissée
+    'veste_cuisinier': f'''
+  <path d="M362 140 C340 60 460 60 438 140 Z" fill="#FFFFFF" stroke="{INK}" stroke-width="2.5"/>
+  <path d="M370 140 L378 80 M390 140 L392 70 M410 140 L408 70 M430 140 L422 80" stroke="{SOFT}" stroke-width="1.5"/>
+  <rect x="360" y="140" width="80" height="26" fill="#FFFFFF" stroke="{INK}" stroke-width="2.5"/>
+  <circle cx="400" cy="215" r="38" fill="none" stroke="{INK}" stroke-width="3"/>
+  <path d="M330 285 L470 285 L485 560 L315 560 Z" fill="#FFFFFF" stroke="{INK}" stroke-width="3"/>
+  <path d="M375 270 L425 270 L425 290 L375 290 Z" fill="#FFFFFF" stroke="{INK}" stroke-width="2"/>
+  <path d="M330 285 L285 520 L310 528 L345 380 M470 285 L515 520 L490 528 L455 380" fill="#FFFFFF" stroke="{INK}" stroke-width="3"/>
+  <circle cx="375" cy="330" r="6" fill="{INK}"/><circle cx="375" cy="390" r="6" fill="{INK}"/><circle cx="375" cy="450" r="6" fill="{INK}"/>
+  <circle cx="445" cy="330" r="6" fill="{INK}"/><circle cx="445" cy="390" r="6" fill="{INK}"/><circle cx="445" cy="450" r="6" fill="{INK}"/>
+  <path d="M320 560 L480 560 L470 760 L330 760 Z" fill="#E7E2D8" stroke="{INK}" stroke-width="2"/>
+  <text x="560" y="115" font-family="Georgia, serif" font-size="16" fill="{ACC}">toque plissée</text>
+  <text x="560" y="390" font-family="Georgia, serif" font-size="16" fill="{ACC}">double boutonnage</text>
+  <text x="560" y="680" font-family="Georgia, serif" font-size="16" fill="{ACC}">tablier de toile</text>''',
+    # Blouse longue boutonnée, à poches (blouse blanche ou tablier d'écolier)
+    'blouse': f'''
+  <circle cx="400" cy="215" r="38" fill="none" stroke="{INK}" stroke-width="3"/>
+  <path d="M335 285 L465 285 L500 760 L300 760 Z" fill="#FFFFFF" stroke="{INK}" stroke-width="3"/>
+  <path d="M370 285 L400 330 L430 285" fill="none" stroke="{INK}" stroke-width="2.5"/>
+  <path d="M335 285 L285 560 L312 568 L348 390 M465 285 L515 560 L488 568 L452 390" fill="#FFFFFF" stroke="{INK}" stroke-width="3"/>
+  <line x1="400" y1="330" x2="400" y2="760" stroke="{INK}" stroke-width="1.5"/>
+  <circle cx="410" cy="370" r="5" fill="{INK}"/><circle cx="410" cy="450" r="5" fill="{INK}"/><circle cx="410" cy="530" r="5" fill="{INK}"/><circle cx="410" cy="610" r="5" fill="{INK}"/>
+  <rect x="335" y="560" width="50" height="50" fill="none" stroke="{INK}" stroke-width="2"/>
+  <rect x="425" y="560" width="50" height="50" fill="none" stroke="{INK}" stroke-width="2"/>
+  <rect x="425" y="365" width="38" height="36" fill="none" stroke="{INK}" stroke-width="2"/>''',
+    # Robe d'avocat noire à rabat blanc et épitoge
+    'robe_avocat': f'''
+  <circle cx="400" cy="215" r="38" fill="none" stroke="{INK}" stroke-width="3"/>
+  <path d="M340 285 L460 285 L510 860 L290 860 Z" fill="#1F1E1C" stroke="{INK}" stroke-width="3"/>
+  <path d="M340 285 L270 620 L310 632 L352 380 M460 285 L530 620 L490 632 L448 380" fill="#1F1E1C" stroke="{INK}" stroke-width="3"/>
+  <path d="M388 270 L412 270 L418 340 L400 350 L382 340 Z" fill="#FFFFFF" stroke="{INK}" stroke-width="1.5"/>
+  <line x1="400" y1="275" x2="400" y2="348" stroke="{INK}" stroke-width="1"/>
+  <path d="M452 290 L478 300 L470 470 L446 465 Z" fill="#1F1E1C" stroke="{SOFT}" stroke-width="2"/>
+  <path d="M446 430 L470 435 L468 470 L446 465 Z" fill="#FFFFFF" stroke="{INK}" stroke-width="1"/>
+  <path d="M400 360 L400 860" stroke="#4A4844" stroke-width="2"/>
+  <text x="560" y="315" font-family="Georgia, serif" font-size="16" fill="{ACC}">rabat blanc</text>
+  <text x="560" y="450" font-family="Georgia, serif" font-size="16" fill="{ACC}">épitoge (hermine)</text>''',
     'generic': f'<rect x="300" y="300" width="200" height="400" fill="none" stroke="{INK}" stroke-width="3"/>',
 }
 

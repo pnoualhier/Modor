@@ -218,7 +218,26 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'boho': ['robe boheme'],
   'bodycon': ['robe bandage'],
   'herve leger': ['robe bandage'],
-  'deconstruction': ['veste deconstruite']
+  'deconstruction': ['veste deconstruite'],
+  'bigouden': ['coiffe bigoudene'],
+  'bretonne': ['coiffe bigoudene'],
+  'pont-l abbe': ['coiffe bigoudene'],
+  'arles': ['arlesienne'],
+  'provence': ['arlesienne'],
+  'mistral': ['arlesienne'],
+  'alsace': ['coiffe alsacienne'],
+  'hansi': ['coiffe alsacienne'],
+  'cuisinier': ['veste de cuisinier'],
+  'toque': ['veste de cuisinier', 'robe d avocat'],
+  'escoffier': ['veste de cuisinier'],
+  'medecin': ['blouse blanche'],
+  'pasteur': ['blouse blanche'],
+  'avocat': ['robe d avocat'],
+  'rabat': ['robe d avocat'],
+  'col marin': ['costume marin'],
+  'sailor suit': ['costume marin'],
+  'ecole': ['tablier d ecolier'],
+  'jules ferry': ['tablier d ecolier']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

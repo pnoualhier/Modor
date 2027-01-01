@@ -127,6 +127,10 @@ describe('Modor — Intégrité des données historiques', () => {
     for (const id of ['GAR_TAILLEUR_CHANEL', 'GAR_ROBE_SAC', 'GAR_JUPE_CRAYON', 'GAR_JEAN_DENIM', 'GAR_CABAN', 'GAR_ROBE_DISQUES', 'GAR_SAHARIENNE', 'GAR_ROBE_BOHEME', 'GAR_ROBE_BANDAGE', 'GAR_VESTE_DECONSTRUITE']) {
       expect(garmentIds).toContain(id);
     }
+    // Sous-lot 3C — costumes régionaux et professionnels
+    for (const id of ['GAR_COIFFE_BIGOUDENE', 'GAR_COSTUME_ARLESIENNE', 'GAR_COIFFE_ALSACIENNE', 'GAR_VESTE_CUISINIER', 'GAR_BLOUSE_BLANCHE', 'GAR_ROBE_AVOCAT', 'GAR_COSTUME_MARIN', 'GAR_TABLIER_ECOLIER']) {
+      expect(garmentIds).toContain(id);
+    }
     expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'accessoires').length).toBeGreaterThanOrEqual(8);
   });
 
@@ -255,9 +259,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 125 vêtements, 58 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 133 vêtements, 58 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(125);
+    expect(HISTORICAL_GARMENTS).toHaveLength(133);
     expect(HISTORICAL_DESIGNERS).toHaveLength(58);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

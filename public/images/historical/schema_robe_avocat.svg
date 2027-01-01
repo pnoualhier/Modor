@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#F4EEE3"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#9A3412" stroke-width="1.2" stroke-opacity="0.45"/>
+  <rect x="36" y="36" width="728" height="928" fill="none" stroke="#242321" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="400" y="76" font-family="Georgia, serif" font-size="11" fill="#77736D" text-anchor="middle" letter-spacing="1.5" font-weight="bold">ARCHIVES DOCUMENTAIRES MODOR — SCHÉMA PÉDAGOGIQUE</text>
+  <text x="400" y="110" font-family="Georgia, serif" font-size="26" fill="#242321" text-anchor="middle" font-weight="bold">La robe d’avocat</text>
+  <text x="400" y="140" font-family="Georgia, serif" font-size="17" fill="#9A3412" text-anchor="middle" font-style="italic">Principe du costume de l’avocat (rétabli en 1802)</text>
+  <line x1="250" y1="156" x2="550" y2="156" stroke="#9A3412" stroke-width="1"/>
+  <circle cx="400" cy="215" r="38" fill="none" stroke="#242321" stroke-width="3"/>
+  <path d="M340 285 L460 285 L510 860 L290 860 Z" fill="#1F1E1C" stroke="#242321" stroke-width="3"/>
+  <path d="M340 285 L270 620 L310 632 L352 380 M460 285 L530 620 L490 632 L448 380" fill="#1F1E1C" stroke="#242321" stroke-width="3"/>
+  <path d="M388 270 L412 270 L418 340 L400 350 L382 340 Z" fill="#FFFFFF" stroke="#242321" stroke-width="1.5"/>
+  <line x1="400" y1="275" x2="400" y2="348" stroke="#242321" stroke-width="1"/>
+  <path d="M452 290 L478 300 L470 470 L446 465 Z" fill="#1F1E1C" stroke="#D9CBB7" stroke-width="2"/>
+  <path d="M446 430 L470 435 L468 470 L446 465 Z" fill="#FFFFFF" stroke="#242321" stroke-width="1"/>
+  <path d="M400 360 L400 860" stroke="#4A4844" stroke-width="2"/>
+  <text x="560" y="315" font-family="Georgia, serif" font-size="16" fill="#9A3412">rabat blanc</text>
+  <text x="560" y="450" font-family="Georgia, serif" font-size="16" fill="#9A3412">épitoge (hermine)</text>
+  <text x="90" y="905" font-family="Georgia, serif" font-size="17" fill="#242321">• Robe noire longue et ample, à manches larges</text>
+  <text x="90" y="931" font-family="Georgia, serif" font-size="17" fill="#242321">• Rabat blanc au cou, épitoge sur l’épaule gauche</text>
+  <text x="90" y="957" font-family="Georgia, serif" font-size="17" fill="#242321">• Toque (aujourd’hui rarement portée)</text>
+  <text x="90" y="983" font-family="Georgia, serif" font-size="17" fill="#242321">• Schéma explicatif original</text>
+</svg>
