@@ -1,0 +1,84 @@
+# Banque de requêtes pour les lots restants (lot | requête). « Category:... » = parcours de catégorie (rapide).
+3b | carmagnole revolution
+3b | blouse paysan XIXe
+3b | French worker blue work jacket
+3b | casquette ouvrier 1900
+3b | marinière tricot rayé
+3b | bathing suit wool MET
+3b | Suzanne Lenglen
+3b | René Lacoste tennis
+3b | Lacoste polo shirt
+6a | Jacques Doucet couturier
+6a | Callot Soeurs MET
+6a | Redfern Paris fashion
+6a | Mariano Fortuny portrait
+6a | Lucien Lelong
+6a | Marcel Rochas
+6a | Nina Ricci couturière
+6a | Robert Piguet
+6a | Jacques Fath
+6b | Caroline Reboux
+6b | Roger Vivier
+6b | Christian Louboutin
+6b | Lesage broderie
+6b | René Gruau
+6b | Hedi Slimane
+5a | baggy jeans
+5a | cargo pants
+5a | low-rise jeans 2000s
+5a | skinny suit Dior Homme
+5a | luxury streetwear Paris fashion week
+5a | Jacquemus Chiquito bag
+5a | upcycled fashion
+5a | genderless fashion runway
+4a | hobble skirt 1912
+4a | trench coat
+4a | jersey dress Chanel MET
+4a | little black dress MET 1920s
+4a | robe de style Lanvin MET
+4a | beach pajamas 1930s
+4a | A-2 flight jacket
+4a | zazous Paris
+4a | bikini 1946 Réard
+4b | Chanel suit MET
+4b | sack dress 1957 Balenciaga MET
+4b | pencil skirt 1950s
+4b | denim jeans Levi's
+4b | pea coat
+4b | Paco Rabanne dress MET
+4b | saharienne safari jacket Saint Laurent
+4b | 1970s bohemian dress
+4b | bandage dress Hervé Léger
+4b | deconstructed jacket
+2c | Fan MET French 18th century
+2c | Kashmir shawl MET
+2c | reticule MET
+2c | parasol MET 19th century
+2c | Hermès silk scarf
+2c | Chanel 2.55 bag
+2c | Hermès Kelly bag
+2c | gloves MET 19th century French
+3c | coiffe bigoudène
+3c | costume arlésienne
+3c | coiffe alsacienne
+3c | chef cuisinier veste toque
+3c | médecin blouse blanche 1900
+3c | avocat robe palais de justice
+3c | costume marin enfant
+3c | tablier écolier école
+1c | Robe à la polonaise MET
+1c | Lévite dress 1780s
+1c | ball gown 1830s MET
+1c | Garibaldi blouse
+1c | visiting dress MET
+1c | promenade dress MET
+1c | shirtwaist Gibson girl
+1c | Delphos Fortuny MET
+6c | Edward Molyneux
+6c | Jacques Heim
+6c | Jacques Griffe
+6c | Jean Dessès
+6c | Guy Laroche
+6c | Emanuel Ungaro
+6c | Nicolas Ghesquière
+6c | Phoebe Philo

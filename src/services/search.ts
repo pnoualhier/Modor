@@ -102,7 +102,22 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'repetto': ['ballerine'],
   'courreges': ['bottes go-go'],
   'sneakers': ['baskets'],
-  'margiela': ['bottines tabi']
+  'margiela': ['bottines tabi'],
+  'pantalon de dessous': ['pantalette'],
+  'pantalettes': ['pantalette'],
+  'chemise de corps': ['chemise de jour'],
+  'linge de corps': ['chemise de jour', 'pantalette'],
+  'corset cover': ['cache-corset'],
+  'brassiere': ['soutien-gorge'],
+  'cadolle': ['soutien-gorge'],
+  'girdle': ['gaine elastique'],
+  'corselet': ['gaine elastique', 'guepiere'],
+  'merry widow': ['guepiere'],
+  'bas couture': ['bas nylon'],
+  'nylons': ['bas nylon'],
+  'tights': ['collant'],
+  'pantyhose': ['collant'],
+  'lingerie': ['soutien-gorge', 'guepiere', 'cache-corset']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 118 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 126 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -488,6 +488,38 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'tabi_margiela.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tabi_shoes_modern_(margiela).png?width=2000'
+  },
+  {
+    filename: 'pantalette_nga_1937.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Edith_Towner,_Pantalette,_c._1937,_NGA_13412.jpg?width=2000'
+  },
+  {
+    filename: 'chemise_de_jour_met_1800.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chemise_MET_65.273.1_front_CP4.jpg?width=2000'
+  },
+  {
+    filename: 'cache_corset_met_1870.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corset_cover_MET_1973.195.21_F.jpg?width=2000'
+  },
+  {
+    filename: 'soutien_gorge_poiret_galliera_1920.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Soutien-gorge,_2005.8.12(2).jpg?width=2000'
+  },
+  {
+    filename: 'gaine_corselet_amsterdam_1960.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corselet,_objectnr_KA_20278.tif?width=2000'
+  },
+  {
+    filename: 'guepiere_momu_1950.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corselet_(ST656_3_01)-_Kostuum_-_Onderkleding_-_MoMu_Antwerp.jpg?width=2000'
+  },
+  {
+    filename: 'bas_nylon_cervin.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cervin-bas-nylon-couture.jpg?width=2000'
+  },
+  {
+    filename: 'collant_tricot.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Knitted_folklike_sheer_to_waist_net_tights_with_ajour_pattern_in_the_colour_white.jpg?width=2000'
   }
 ];
 

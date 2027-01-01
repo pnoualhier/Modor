@@ -78,11 +78,11 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ---
 
-## 4. Répertoire des 121 Ressources Visuelles Locales
+## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **121 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **129 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **69 ressources de vêtements & structures** (`src/data/garments.ts`, soit **66** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
+- **77 ressources de vêtements & structures** (`src/data/garments.ts`, soit **74** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
 - **30 portraits et œuvres de créateurs** (`src/data/designers.ts`). Cinq créateurs contemporains ou soumis à droits réservés (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (30 ressources)
@@ -106,7 +106,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **121 ressources 
 | **Jean Paul Gaultier** (né en 1952) | `jean_paul_gaultier_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
 | *(et 15 autres portraits documentés)* | `src/data/designers.ts` | Institutions patrimoniales & Wikimedia Commons | Liste blanche validée |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (69 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (77 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -146,6 +146,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **121 ressources 
 | `bottes_go_go_courreges_1965.jpg` | Bottes go-go d'André Courrèges (1965) | Patrimoine | Victoria and Albert Museum, photo Mabalu / CC BY-SA 4.0 |
 | `baskets_converse_all_star.jpg` | Baskets montantes en toile (Converse All Star) | Patrimoine | Photo Magnus D (Flickr) / CC BY 2.0 |
 | `tabi_margiela.jpg` | Bottines Tabi de Maison Margiela | Patrimoine | Photo Hajinishere / CC BY-SA 4.0 |
+| `pantalette_nga_1937.jpg` | Pantalette brodée, relevé à l’aquarelle de l’Index of American Design (vers 1937) | Patrimoine | National Gallery of Art, Washington (Index of American Design) / CC0 |
+| `chemise_de_jour_met_1800.jpg` | Chemise de coton à manches courtes (vers 1790–1810) | Patrimoine | The Metropolitan Museum of Art (Costume Institute) / CC0 |
+| `cache_corset_met_1870.jpg` | Cache-corset de coton à encolure brodée (années 1870) | Patrimoine | The Metropolitan Museum of Art (Costume Institute) / CC0 |
+| `soutien_gorge_poiret_galliera_1920.jpg` | Soutien-gorge brodé, attribué à Paul Poiret et à l’atelier Martine (vers 1920) | Patrimoine | Palais Galliera, musée de la Mode de la Ville de Paris (Paris Musées) / CC0 |
+| `gaine_corselet_amsterdam_1960.jpg` | Corselet (gaine-combiné) en tissu élastique blanc (années 1960) | Patrimoine | Amsterdam Museum / CC0 |
+| `guepiere_momu_1950.jpg` | Corselet sans bretelles en tricot de nylon et dentelle (années 1950) | Patrimoine | MoMu – Musée de la mode d’Anvers / CC BY-SA 4.0 |
+| `bas_nylon_cervin.jpg` | Bas nylon à couture entièrement diminués de la marque française Cervin | Patrimoine | Photo Stéphane Perruchon / CC BY-SA 3.0 |
+| `collant_tricot.jpg` | Collant voile en tricot ajouré blanc (photographie de 2022) | Patrimoine | Photo Tobias ToMar Maier / CC BY-SA 3.0 |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |

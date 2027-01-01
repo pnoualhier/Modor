@@ -1,8 +1,8 @@
 /**
  * Données officielles vérifiées de la landing page Modor
  * Reflète strictement l'état réel de l'application :
- * 22 époques historiques, 66 pièces de vestiaire, 35 créateurs et modistes,
- * 13 silhouettes analysées, 4 modèles d'anatomie, 18 questions de quiz, 121 images d'archives.
+ * 22 époques historiques, 74 pièces de vestiaire, 35 créateurs et modistes,
+ * 13 silhouettes analysées, 4 modèles d'anatomie, 18 questions de quiz, 129 images d'archives.
  */
 
 export interface PeriodHighlight {
@@ -60,7 +60,7 @@ export interface FAQItem {
 
 export const METRICS = {
   periodsCount: 22,
-  garmentsCount: 66,
+  garmentsCount: 74,
   designersCount: 35,
   universCount: 8,
   silhouettesCount: 13,
@@ -184,9 +184,9 @@ export const UNIVERS_MODULES: UniversItem[] = [
   {
     id: 'vestiaire',
     name: 'Catalogue du vestiaire',
-    tagline: '66 pièces patrimoniales décryptées',
+    tagline: '74 pièces patrimoniales décryptées',
     description: 'De la fraise d’Henri III au pantalon smoking d’Yves Saint Laurent. Fiches complètes avec étymologie, matériaux, patrons, sociologie et postérité.',
-    features: ['66 fiches muséales illustrées', 'Tri par famille (Armatures, Robes, etc.)', 'Recherche en direct instantanée', 'Iconographie haute définition'],
+    features: ['74 fiches muséales illustrées', 'Tri par famille (Armatures, Robes, etc.)', 'Recherche en direct instantanée', 'Iconographie haute définition'],
     icon: 'BookOpen',
     screenshotId: '04_catalogue_vestiaire',
     path: '#garments',
@@ -204,9 +204,9 @@ export const UNIVERS_MODULES: UniversItem[] = [
   {
     id: 'galerie',
     name: 'Galerie & Iconographie',
-    tagline: '121 œuvres et gravures de musée',
+    tagline: '129 œuvres et gravures de musée',
     description: 'Une collection d’archives d’exception : toiles de cour, gravures de journaux de mode, schémas structurels et photographies d’époque avec métadonnées complètes.',
-    features: ['121 archives haute définition', 'Crédits et fonds muséaux précis', 'Agrandissement plein écran', 'Filtrage thématique'],
+    features: ['129 archives haute définition', 'Crédits et fonds muséaux précis', 'Agrandissement plein écran', 'Filtrage thématique'],
     icon: 'Image',
     screenshotId: '06_grand_quiz',
     path: '#gallery',
@@ -399,8 +399,8 @@ export const APPLICATION_SCREENSHOTS = [
   {
     id: '04_catalogue_vestiaire',
     title: 'Catalogue du vestiaire & structures',
-    subtitle: '66 fiches patrimoniales approfondies',
-    description: 'Recherchez parmi 66 vêtements et structures historiques. Chaque fiche détaille l’histoire, les matériaux, la coupe et la postérité culturelle.',
+    subtitle: '74 fiches patrimoniales approfondies',
+    description: 'Recherchez parmi 74 vêtements et structures historiques. Chaque fiche détaille l’histoire, les matériaux, la coupe et la postérité culturelle.',
     imagePath: '/screenshots/04_catalogue_vestiaire.png',
   },
   {
@@ -447,12 +447,12 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     category: 'contenu',
     question: 'D’où proviennent les données historiques et les images ?',
-    answer: 'Toutes les données textuelles sont vérifiées d’après des travaux universitaires de référence (historiens du costume, catalogues du Palais Galliera, Musée des Arts Décoratifs, BnF). Les 121 ressources iconographiques (118 planches et portraits + 3 schémas pédagogiques originaux) proviennent exclusivement de fonds patrimoniaux du domaine public, CC0 ou Creative Commons dûment crédités (Gallica / BnF, Musées de la Ville de Paris, Metropolitan Museum of Art, Rijksmuseum, Wikimedia Commons).',
+    answer: 'Toutes les données textuelles sont vérifiées d’après des travaux universitaires de référence (historiens du costume, catalogues du Palais Galliera, Musée des Arts Décoratifs, BnF). Les 129 ressources iconographiques (126 planches et portraits + 3 schémas pédagogiques originaux) proviennent exclusivement de fonds patrimoniaux du domaine public, CC0 ou Creative Commons dûment crédités (Gallica / BnF, Musées de la Ville de Paris, Metropolitan Museum of Art, Rijksmuseum, Wikimedia Commons).',
   },
   {
     category: 'contenu',
     question: 'Combien d’éléments l’encyclopédie contient-elle actuellement ?',
-    answer: 'La version actuelle comprend exactement 22 périodes historiques complètes, 66 pièces de vestiaire et d’armatures analysées, 35 notices de créateurs et modistes, 13 silhouettes morphologiques comparables, 4 modèles d’anatomie interactive et 18 questions de grand quiz.',
+    answer: 'La version actuelle comprend exactement 22 périodes historiques complètes, 74 pièces de vestiaire et d’armatures analysées, 35 notices de créateurs et modistes, 13 silhouettes morphologiques comparables, 4 modèles d’anatomie interactive et 18 questions de grand quiz.',
   },
   {
     category: 'technique',

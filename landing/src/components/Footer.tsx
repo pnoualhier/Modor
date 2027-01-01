@@ -9,9 +9,9 @@ export const Footer: React.FC = () => {
     { label: 'Chronologie des 22 époques', href: `${METRICS.appUrl}#timeline` },
     { label: 'Comparateur de silhouettes', href: `${METRICS.appUrl}#comparator` },
     { label: 'Anatomie interactive du costume', href: `${METRICS.appUrl}#anatomy` },
-    { label: 'Catalogue des 66 vêtements', href: `${METRICS.appUrl}#garments` },
+    { label: 'Catalogue des 74 vêtements', href: `${METRICS.appUrl}#garments` },
     { label: 'Panthéon des 35 créateurs', href: `${METRICS.appUrl}#designers` },
-    { label: 'Galerie iconographique (121 ressources)', href: `${METRICS.appUrl}#gallery` },
+    { label: 'Galerie iconographique (129 ressources)', href: `${METRICS.appUrl}#gallery` },
     { label: 'Grand Quiz culturel (18 questions)', href: `${METRICS.appUrl}#quiz` },
     { label: 'Carnet de favoris & notes', href: `${METRICS.appUrl}#favorites` },
   ];

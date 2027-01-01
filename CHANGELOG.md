@@ -12,6 +12,29 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.10.0] — 2027-01-01
+
+### 🩱 Sous-lot éditorial 3A — Sous-vêtements & lingerie (+8 fiches, total 74 pièces)
+- **Nouvel onglet « Sous-vêtements & Lingerie »** dans le filtre du catalogue, pour la catégorie `sous-vetements` jusqu'ici vide.
+- **8 fiches** : Pantalette (`GAR_PANTALETTE`), Chemise de jour (`GAR_CHEMISE_DE_JOUR`), Cache-corset (`GAR_CACHE_CORSET`), Soutien-gorge moderne (`GAR_SOUTIEN_GORGE`), Gaine élastique (`GAR_GAINE_ELASTIQUE`), Guêpière (`GAR_GUEPIERE`), Bas Nylon (`GAR_BAS_NYLON`), Collant (`GAR_COLLANT`). La guêpière reste distincte du corset (`GAR_CORSET`) : corselet court de 1945, lié au New Look.
+- **Périodes** : liens bidirectionnels ajoutés de la Révolution aux années 2020.
+
+### 🖼️ Iconographie (+8 images, total 129)
+- The Met (CC0 ×2 : chemise vers 1790–1810, cache-corset des années 1870), Palais Galliera / Paris Musées (CC0 : soutien-gorge attribué à Poiret et à l'atelier Martine, vers 1920), National Gallery of Art (CC0 : pantalette, Index of American Design), Amsterdam Museum (CC0 : corselet des années 1960), MoMu Anvers (CC BY-SA 4.0 : corselet des années 1950), photos Commons (CC BY-SA 3.0 : bas Cervin, collant). Aucune photo ne montre de personne identifiable en sous-vêtements.
+
+### 🛠️ Outillage
+- **Nouvel outil permanent `scripts/images/modor_images.py`** (recherche, planche-contact, enregistrement) : une seule requête API par recherche avec URL de vignette standard (330 px) et métadonnées de licence, reprise automatique sur « Commons occupé », parcours de catégories (`Category:…`, sans moteur de recherche), banque de requêtes multi-lots (`bank`), téléchargements parallèles, un seul téléchargement par image gardée (vignette standard 1920 px), contrôle SHA-256 et sortie des lignes `sourceUrl` / manifeste. Planche-contact en ~20 s au lieu de plusieurs minutes.
+- **`scripts/editorial/add_entries.py`** : ajoute un lot (vêtements, créateurs, synonymes, manifeste) et inscrit automatiquement les liens symétriques dans `periods.ts`.
+- **`scripts/editorial/bump_counts.py`** : recalcule les compteurs depuis les données et les met à jour dans les tests, la landing page, le badge Galerie, le manifeste et la documentation ; change la version.
+- L'API de recherche du Met (`/v1/search`) a été retirée le 1er octobre 2026 ; la nouvelle (`/v1.1/search`) est protégée contre les robots (Incapsula) dès quelques requêtes : l'outil la prend en charge (`met:`), mais Commons reste la source principale.
+
+### 🔎 Recherche, tests & version
+- 15 synonymes ajoutés (`pantalon de dessous`, `pantalettes`, `chemise de corps`, `linge de corps`, `corset cover`, `brassiere`, `cadolle`, `girdle`, `corselet`, `merry widow`, `bas couture`, `nylons`, `tights`, `pantyhose`, `lingerie`).
+- Compteurs mis à jour (74 vêtements, 129 images) ; tests : présence des 8 IDs, 8 fiches `sous-vetements`, recherches `tights` et `merry widow`.
+- Version **1.10.0**.
+
+---
+
 ## [1.9.0] — 2026-12-31
 
 ### 👞 Sous-lot éditorial 2B — Chaussures & bottes (+8 fiches, total 66 pièces)

@@ -1663,6 +1663,276 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_MAD_PARIS', 'SRC_FHCM', 'SRC_STEELE']
   },
   {
+    id: 'GAR_PANTALETTE',
+    name: 'Pantalette',
+    category: 'sous-vetements',
+    periodIds: ['PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE'],
+    century: 19,
+    eraDates: 'vers 1800 – 1870',
+    definition: 'Pantalon de dessous en toile de lin ou de coton, long jusqu’aux chevilles ou à mi-mollet, terminé par des volants ou de la broderie blanche qui dépassent parfois sous la robe des fillettes.',
+    anatomicalRole: 'Couvre les jambes sous les jupons légers de l’Empire puis sous la crinoline, pour la pudeur et la chaleur ; chez les fillettes, la partie brodée reste volontairement visible sous la jupe courte.',
+    constructionDetails: 'Deux jambes indépendantes nouées à la taille par un cordon ou réunies par une ceinture boutonnée, l’entrejambe restant ouvert ; ourlets garnis de plis religieuse, de broderie anglaise ou de dentelle. Les « fausses pantalettes » n’étaient que des manchons noués au genou.',
+    materials: ['Toile de lin', 'Percale et calicot de coton', 'Broderie anglaise', 'Dentelle de coton mécanique'],
+    socialContext: 'Longtemps jugé indécent pour les femmes parce qu’il rappelait le vêtement masculin, le pantalon de dessous s’impose avec les robes transparentes du Directoire et de l’Empire, puis devient la règle sous la crinoline, qui découvre les jambes quand elle bascule.',
+    evolution: 'Héritière des caleçons de la Renaissance portés par quelques femmes de cour, la pantalette raccourcit au genou à la fin du XIXe siècle pour devenir la culotte fendue puis fermée, ancêtre de la culotte moderne.',
+    silhouetteEffect: 'Invisible chez l’adulte ; chez l’enfant, elle ajoute sous la jupe une bordure blanche festonnée caractéristique des gravures de mode romantiques.',
+    images: [
+      {
+        id: 'IMG_GAR_PANTALETTE',
+        title: 'Pantalette brodée, relevé à l’aquarelle de l’Index of American Design (vers 1937)',
+        author: 'Edith Towner',
+        year: 'vers 1937 (relevé d’un modèle du XIXe siècle)',
+        institution: 'National Gallery of Art, Washington (Index of American Design)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Edith_Towner,_Pantalette,_c._1937,_NGA_13412.jpg',
+        imageUrl: '/images/historical/pantalette_nga_1937.jpg',
+        caption: 'Pantalette de coton à jambes séparées et ourlets festonnés, relevée d’après un modèle américain du XIXe siècle : la coupe est la même que celle portée en France.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_GALLIERA', 'SRC_LELOIR']
+  },
+  {
+    id: 'GAR_CHEMISE_DE_JOUR',
+    name: 'Chemise de jour',
+    category: 'sous-vetements',
+    periodIds: [
+      'PER_REVOLUTION_DIRECTOIRE',
+      'PER_XIX_EMPIRE',
+      'PER_XIX_ROMANTISME',
+      'PER_XIX_CRINOLINE',
+      'PER_XIX_TOURNURE',
+      'PER_XIX_FIN_SIECLE'
+    ],
+    century: 19,
+    eraDates: 'XVIe siècle – vers 1910 (forme XIXe : 1790 – 1910)',
+    definition: 'Premier vêtement posé sur la peau, longue tunique de lin ou de coton à manches courtes portée de jour sous le corset ; on la distingue de la chemise de nuit, plus longue et à manches longues.',
+    anatomicalRole: 'Protège le corset et la robe de la transpiration, absorbe la sueur et se lave facilement, alors que les robes de soie ne se lavent presque jamais.',
+    constructionDetails: 'Coupe géométrique en rectangles et goussets pour ne perdre aucun tissu ; encolure large froncée par une coulisse ou rabattue en décolleté carré, petites manches, longueur au genou. Marquée d’initiales brodées au point de croix pour le trousseau.',
+    materials: ['Toile de lin blanchie', 'Percale et calicot de coton', 'Batiste', 'Broderie blanche'],
+    socialContext: 'Pièce centrale du trousseau que les jeunes filles brodaient à leurs initiales ; la blancheur et le nombre de chemises disaient la respectabilité du foyer. Son lavage régulier marque une nouvelle idée de l’hygiène « par le linge ».',
+    evolution: 'Présente depuis le Moyen Âge, elle se raccourcit au XIXe siècle, s’orne de dentelle à la Belle Époque, puis est remplacée vers 1910–1920 par la combinaison et la chemise-culotte (le « teddy »).',
+    silhouetteEffect: 'Invisible sous le corset, elle lisse la peau et évite les frottements des baleines ; son décolleté suit celui de la robe.',
+    images: [
+      {
+        id: 'IMG_GAR_CHEMISE_DE_JOUR',
+        title: 'Chemise de coton à manches courtes (vers 1790–1810)',
+        author: 'Atelier anonyme (cliché The MET)',
+        year: 'vers 1790 – 1810',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Chemise_MET_65.273.1_front_CP4.jpg',
+        imageUrl: '/images/historical/chemise_de_jour_met_1800.jpg',
+        caption: 'Chemise de jour américaine de l’époque du Directoire et de l’Empire : encolure froncée et petites manches, identique aux modèles français.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_MET_COSTUME', 'SRC_LELOIR']
+  },
+  {
+    id: 'GAR_CACHE_CORSET',
+    name: 'Cache-corset',
+    category: 'sous-vetements',
+    periodIds: ['PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    eraDates: 'vers 1860 – 1915',
+    definition: 'Petit corsage de lingerie en coton blanc, boutonné devant, porté par-dessus le corset pour en masquer les baleines et le laçage sous les corsages ajustés ou transparents.',
+    anatomicalRole: 'Couvre le haut du corset et la poitrine, lisse les reliefs des baleines et des agrafes sous le corsage de la robe et protège celle-ci de l’usure du corset.',
+    constructionDetails: 'Corsage sans baleines, cintré par des pinces ou des fronces, court à la taille ; encolure ronde ou carrée bordée d’entre-deux de dentelle ou de broderie, parfois passés de rubans ; petites manches ou emmanchures nues.',
+    materials: [
+      'Percale et batiste de coton',
+      'Broderie anglaise',
+      'Entre-deux de dentelle de Valenciennes',
+      'Rubans de soie'
+    ],
+    socialContext: 'Signe de la multiplication des dessous à la fin du XIXe siècle, il participe du raffinement de la lingerie blanche vendue par les grands magasins parisiens et présentée dans leurs catalogues.',
+    evolution: 'Né avec les corsets longs du Second Empire, il devient très décoré avec le corset droit de 1900, puis disparaît quand le soutien-gorge et la combinaison remplacent le corset après 1915.',
+    silhouetteEffect: 'Adoucit la ligne en « S » de 1900 et donne au buste le volume arrondi « en pigeon » sous les blouses légères.',
+    images: [
+      {
+        id: 'IMG_GAR_CACHE_CORSET',
+        title: 'Cache-corset de coton à encolure brodée (années 1870)',
+        author: 'Atelier anonyme (cliché The MET)',
+        year: 'années 1870',
+        institution: 'The Metropolitan Museum of Art (Costume Institute)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Corset_cover_MET_1973.195.21_F.jpg',
+        imageUrl: '/images/historical/cache_corset_met_1870.jpg',
+        caption: 'Cache-corset américain boutonné devant, à encolure garnie de broderie : la même pièce figure dans les catalogues de lingerie parisiens.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_MET_COSTUME', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_SOUTIEN_GORGE',
+    name: 'Soutien-gorge moderne',
+    category: 'sous-vetements',
+    periodIds: ['PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1920_1930', 'PER_XX_1930_1940', 'PER_XX_1950_1960'],
+    century: 20,
+    eraDates: '1889 (corselet-gorge) – aujourd’hui',
+    definition: 'Sous-vêtement qui soutient la poitrine par des bonnets et des bretelles, indépendamment de la taille ; il remplace peu à peu le corset dans le premier quart du XXe siècle.',
+    anatomicalRole: 'Porte le poids de la poitrine par les épaules au lieu de la comprimer depuis la taille, ce qui libère l’abdomen et la respiration.',
+    constructionDetails: 'D’abord simple bandeau de tissu à bretelles (années 1910–1920) qui aplatit la poitrine pour la ligne garçonne, il reçoit des bonnets coupés vers 1930, des tailles standardisées, puis des armatures et des tissus élastiques après 1945.',
+    materials: [
+      'Batiste et tulle de coton',
+      'Satin et crêpe de soie',
+      'Dentelle',
+      'Tissus élastiques (Lastex, puis élasthanne)'
+    ],
+    socialContext: 'La corsetière parisienne Herminie Cadolle présente en 1889 un corset coupé en deux dont la partie haute, le « bien-être », annonce le soutien-gorge. Poiret, qui libère la silhouette du corset vers 1906, en fait dessiner par l’atelier Martine ; la pénurie de métal de 1914–1918 accélère son adoption.',
+    evolution: 'Aplatissant dans les années 1920, galbé dans les années 1930, pointu « obus » dans les années 1950, il est symboliquement rejeté par certaines féministes vers 1970, puis décliné en modèles sans armature, push-up et brassières de sport.',
+    silhouetteEffect: 'Dessine la poitrine indépendamment de la taille : plate en 1925, haute et ronde en 1935, conique en 1955.',
+    images: [
+      {
+        id: 'IMG_GAR_SOUTIEN_GORGE',
+        title: 'Soutien-gorge brodé, attribué à Paul Poiret et à l’atelier Martine (vers 1920)',
+        author: 'Attribué à Paul Poiret, couturier, et à l’atelier Martine, brodeur',
+        year: 'vers 1920',
+        institution: 'Palais Galliera, musée de la Mode de la Ville de Paris (Paris Musées)',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Soutien-gorge,_2005.8.12(2).jpg',
+        imageUrl: '/images/historical/soutien_gorge_poiret_galliera_1920.jpg',
+        caption: 'Soutien-gorge souple en coton blanc, sans armature, orné d’une fleur appliquée : la forme bandeau des années 1920 ne cherche pas à galber la poitrine.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_GAINE_ELASTIQUE',
+    name: 'Gaine élastique',
+    category: 'sous-vetements',
+    periodIds: ['PER_XX_1920_1930', 'PER_XX_1930_1940', 'PER_XX_1950_1960', 'PER_XX_1960_1970'],
+    century: 20,
+    eraDates: 'vers 1920 – 1970',
+    definition: 'Sous-vêtement en tissu élastique qui maintient les hanches et le ventre, avec des jarretelles pour tenir les bas ; le corselet (ou gaine-combiné) y ajoute un soutien-gorge d’une seule pièce.',
+    anatomicalRole: 'Aplatit le ventre et lisse les hanches sans comprimer la taille comme le corset, et tient les bas grâce à quatre ou six jarretelles.',
+    constructionDetails: 'Tube de tricot ou de tissu élastique renforcé de panneaux de satin ou de coutil, parfois de quelques baleines souples ; enfilé ou fermé par des agrafes ; jarretelles réglables en bas.',
+    materials: [
+      'Caoutchouc tissé puis fil Lastex',
+      'Satin de coton',
+      'Tricot de nylon élastique',
+      'Élasthanne (après 1960)'
+    ],
+    socialContext: 'Elle accompagne le passage du corset au « maintien » : la femme des années 1930 à 1960 ne sort pas sans gaine, achetée en mercerie ou en grand magasin, et les publicités promettent une silhouette mince sans souffrance.',
+    evolution: 'Née de l’arrivée du caoutchouc tissé dans les années 1910–1920, elle s’allonge en corselet dans les années 1930–1950, puis recule quand le collant remplace les bas et que la mode de 1968 rejette les sous-vêtements contraignants.',
+    silhouetteEffect: 'Hanches lisses et ventre plat, qui permettent la jupe droite et la robe fourreau des années 1950.',
+    images: [
+      {
+        id: 'IMG_GAR_GAINE_ELASTIQUE',
+        title: 'Corselet (gaine-combiné) en tissu élastique blanc (années 1960)',
+        author: 'Fabricant anonyme',
+        year: '1960 – 1970',
+        institution: 'Amsterdam Museum',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Corselet,_objectnr_KA_20278.tif',
+        imageUrl: '/images/historical/gaine_corselet_amsterdam_1960.jpg',
+        caption: 'Corselet néerlandais associant soutien-gorge et gaine élastique, avec ses jarretelles : un modèle courant en France à la même époque.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_STEELE', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_GUEPIERE',
+    name: 'Guêpière',
+    category: 'sous-vetements',
+    periodIds: ['PER_XX_1940_1950', 'PER_XX_1950_1960'],
+    century: 20,
+    eraDates: '1945 – années 1950 (reprises jusqu’à aujourd’hui)',
+    definition: 'Corselet court et baleiné, sans bretelles, qui serre la taille entre la poitrine et les hanches pour donner la « taille de guêpe » du New Look ; à ne pas confondre avec le corset du XIXe siècle, plus long et lacé.',
+    anatomicalRole: 'Réduit le tour de taille de quelques centimètres et soutient la poitrine par des bonnets intégrés, tout en laissant les hanches libres sous la jupe ample.',
+    constructionDetails: 'Tulle, satin ou tricot élastique tendus sur des baleines fines en acier ou en plastique ; bonnets galbés, dos plongeant fermé par des agrafes, jarretelles possibles.',
+    materials: ['Tricot de nylon élastique', 'Satin et tulle', 'Dentelle', 'Baleines d’acier ou de rilsan'],
+    socialContext: 'Marcel Rochas est crédité de sa création en 1945 ; Christian Dior la rend indispensable en 1947 avec le New Look, dont la taille très fine exige une gaine. Aux États-Unis, la marque Warner’s la vend sous le nom de « Merry Widow » à partir de 1952.',
+    evolution: 'Pièce de base des années 1950, elle disparaît du vestiaire courant dans les années 1960 avant de revenir comme lingerie de séduction, puis comme vêtement de dessus chez les créateurs des années 1980 et 1990.',
+    silhouetteEffect: 'Taille de guêpe et poitrine haute, contraste maximal avec la jupe corolle.',
+    images: [
+      {
+        id: 'IMG_GAR_GUEPIERE',
+        title: 'Corselet sans bretelles en tricot de nylon et dentelle (années 1950)',
+        author: 'Fabricant anonyme (cliché MoMu)',
+        year: 'vers 1950 – 1958',
+        institution: 'MoMu – Musée de la mode d’Anvers',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Corselet_(ST656_3_01)-_Kostuum_-_Onderkleding_-_MoMu_Antwerp.jpg',
+        imageUrl: '/images/historical/guepiere_momu_1950.jpg',
+        caption: 'Corselet belge des années 1950, baleiné et à bonnets de dentelle, qui couvre le buste de la poitrine à la taille comme une guêpière.',
+        credit: 'MoMu – Fashion Museum Antwerp, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_MAD_PARIS', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_BAS_NYLON',
+    name: 'Bas Nylon',
+    category: 'sous-vetements',
+    periodIds: ['PER_XX_1940_1950', 'PER_XX_1950_1960'],
+    century: 20,
+    eraDates: '1940 (États-Unis), 1945 (France) – années 1960',
+    definition: 'Bas fins en fibre synthétique polyamide, tenus par des jarretelles, qui remplacent le bas de soie ; les bas « diminués », tricotés à plat puis cousus, gardent une couture verticale à l’arrière de la jambe.',
+    anatomicalRole: 'Voile la jambe d’un film transparent et régulier, du pied jusqu’à mi-cuisse où la jarretelle le retient.',
+    constructionDetails: 'Tricot à mailles très fines (mesurées en deniers) ; le bas « entièrement diminué » est tricoté à plat en forme puis fermé par une couture, d’où la ligne arrière et le talon renforcé ; le bas sans couture, tricoté en rond, s’impose vers 1960.',
+    materials: ['Polyamide 6.6 (Nylon, DuPont, 1938)', 'Polyamide 6 (Perlon, Rilsan)', 'Revers et pied renforcés'],
+    socialContext: 'Commercialisés aux États-Unis en 1940, ils manquent en Europe pendant la guerre : les Françaises se dessinent une fausse couture au crayon sur les jambes. À la Libération, les bas nylon apportés par les soldats américains deviennent un symbole de modernité.',
+    evolution: 'Produits en France dès la fin des années 1940 (Rhodiaceta fabrique le polyamide à Lyon), ils sont remplacés dans les années 1960 par le collant ; la couture arrière revient ensuite comme signe rétro.',
+    silhouetteEffect: 'Jambe lisse et brillante, allongée par la couture verticale, avec la jupe mi-mollet et l’escarpin des années 1950.',
+    images: [
+      {
+        id: 'IMG_GAR_BAS_NYLON',
+        title: 'Bas nylon à couture entièrement diminués de la marque française Cervin',
+        author: 'Stéphane Perruchon (photographie)',
+        year: '2011 (photographie)',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cervin-bas-nylon-couture.jpg',
+        imageUrl: '/images/historical/bas_nylon_cervin.jpg',
+        caption: 'Bas nylon à couture arrière fabriqués selon la technique du bas diminué, telle qu’elle était pratiquée dans les années 1950.',
+        credit: 'Photographie : Stéphane Perruchon, CC BY-SA 3.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_STEELE', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_COLLANT',
+    name: 'Collant',
+    category: 'sous-vetements',
+    periodIds: ['PER_XX_1960_1970', 'PER_XX_1970_1980', 'PER_XXI_2020_PRESENT'],
+    century: 20,
+    eraDates: 'années 1960 – aujourd’hui',
+    definition: 'Bas et culotte réunis en une seule pièce de tricot extensible, du pied à la taille, qui rend inutiles le porte-jarretelles et la gaine.',
+    anatomicalRole: 'Couvre les deux jambes et le bassin d’un même tricot, sans jarretelles ni interruption, ce qui permet les jupes très courtes.',
+    constructionDetails: 'Deux jambes tricotées en rond sur métier circulaire, réunies par un empiècement culotte et un gousset de coton, avec une ceinture élastique ; voile (10 à 20 deniers) ou opaque (40 deniers et plus).',
+    materials: [
+      'Polyamide',
+      'Élasthanne (Lycra, à partir de 1959)',
+      'Coton pour le gousset',
+      'Laine ou coton pour les collants opaques'
+    ],
+    socialContext: 'Longtemps réservé à la danse et au spectacle, il devient indispensable avec la mini-jupe de Mary Quant et de Courrèges au milieu des années 1960 ; des marques françaises de grande diffusion comme Dim le rendent bon marché et présent dans tous les supermarchés.',
+    evolution: 'Presque universel dans les années 1970, il se décline ensuite en couleurs, motifs, résilles et collants de maintien ; les années 2020 cherchent des collants plus résistants et recyclés, pour répondre à la critique d’un produit jetable.',
+    silhouetteEffect: 'Jambe continue et colorée, qui prolonge la mini-jupe et donne son graphisme à la silhouette des années 1960.',
+    images: [
+      {
+        id: 'IMG_GAR_COLLANT',
+        title: 'Collant voile en tricot ajouré blanc (photographie de 2022)',
+        author: 'Tobias ToMar Maier (photographie)',
+        year: '2022 (photographie)',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Knitted_folklike_sheer_to_waist_net_tights_with_ajour_pattern_in_the_colour_white.jpg',
+        imageUrl: '/images/historical/collant_tricot.jpg',
+        caption: 'Collant actuel porté, montrant la continuité du tricot du pied jusqu’à la ceinture (modèle allemand).',
+        credit: 'Photographie : Tobias ToMar Maier, CC BY-SA 3.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DESSOUS', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',
