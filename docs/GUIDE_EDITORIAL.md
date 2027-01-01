@@ -2,7 +2,7 @@
 
 ## 1. Vocation Scientifique et Pédagogique
 
-**Modor — Mode & Mémoire** documente l'évolution de la silhouette féminine en France du XVIe au XXIe siècle sous un double prisme :
+**Modor — Mode & Mémoire** documente l'évolution du vêtement en France (féminin, masculin et enfantin, accessoires et tenues de métier) du XVIe au XXIe siècle sous un double prisme :
 - **L'histoire matérielle et technique** : La construction physique du vêtement, les matières premières, les armatures internes (fanons de baleine, joncs, fils d'acier, toiles gommées, coutils) et les métiers d'art (tailleurs de corps, marchandes de modes, couturières, plumassiers, brodeurs) ;
 - **L'histoire sociale et culturelle** : Les lois somptuaires, la mise en scène du pouvoir politique et aristocratique, la morale des époques, le rôle de la femme dans l'espace public et les grandes étapes de l'émancipation corporelle.
 

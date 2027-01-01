@@ -6,6 +6,19 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ## [Non publié]
 
+### ✍️ Accroche élargie à toute la mode en France
+- « Histoire de la mode **féminine** en France » devient « Histoire de la mode en France » : le vestiaire couvre désormais l'homme, l'enfant, les accessoires et les tenues de métier.
+- Fichiers touchés :
+  - application : `index.html`, `metadata.json`, manifeste PWA (`vite.config.ts`), `Navbar.tsx`, `OnboardingModal.tsx`, `Footer.tsx` ;
+  - landing : `index.html` (titre, méta, Open Graph, Twitter, JSON-LD), `Hero.tsx` (« Cinq siècles de mode en France. »), `Footer.tsx`, `WardrobeShowcase.tsx`, FAQ de `landingData.ts` ;
+  - visuel : SVG d'aperçu ;
+  - test e2e de la landing ;
+  - documents : README, CONTEXT §1, `GUIDE_EDITORIAL.md`, `LANDING_PAGE.md`.
+- La FAQ précise que les silhouettes et la dissection anatomique restent centrées sur le costume féminin.
+- Non modifiés :
+  - les textes historiques sur la silhouette féminine ;
+  - les rapports d'audit datés.
+
 ### 📝 Documentation et outillage (fin de la session du 1er janvier 2027)
 - `README.md` : badges (v1.20.0, 133 pièces, 58 créateurs, 200 images, 15/15 sous-lots), état d'avancement, jalons, nouveautés v1.10.0 → v1.20.0 et description du catalogue mis à jour.
 - `CONTEXT.md` : historique §6 complété jusqu'à v1.20.0 ; nouvel état chiffré ; §7.17 (bilan de la session, mode d'emploi de l'outil d'images, constats sur Commons, le Met et Openverse) ; §7.18 (points ouverts).

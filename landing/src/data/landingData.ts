@@ -414,7 +414,7 @@ export const APPLICATION_SCREENSHOTS = [
     id: '06_grand_quiz',
     title: 'Grand Quiz culturel',
     subtitle: '18 questions pour tester votre érudition',
-    description: 'Testez vos connaissances en histoire de la mode féminine à travers 18 questions documentées avec corrections et anecdotes culturelles détaillées.',
+    description: 'Testez vos connaissances en histoire de la mode à travers 18 questions documentées avec corrections et anecdotes culturelles détaillées.',
     imagePath: '/screenshots/06_grand_quiz.png',
   },
   {
@@ -437,12 +437,12 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     category: 'projet',
     question: 'Qu’est-ce que le projet Modor ?',
-    answer: 'Modor est une encyclopédie numérique et interactive consacrée à l’histoire de la mode féminine en France, de la Renaissance (1500) jusqu’à nos jours. Conçue comme un outil patrimonial d’intérêt public, elle allie vulgarisation de haut niveau, chronologie documentée, analyses anatomiques des armatures textiles et panthéon des créateurs.',
+    answer: 'Modor est une encyclopédie numérique et interactive consacrée à l’histoire de la mode en France, de la Renaissance (1500) jusqu’à nos jours. Conçue comme un outil patrimonial d’intérêt public, elle allie vulgarisation de haut niveau, chronologie documentée, analyses anatomiques des armatures textiles et panthéon des créateurs.',
   },
   {
     category: 'projet',
-    question: 'Pourquoi ce projet est-il centré sur la mode féminine en France ?',
-    answer: 'La France, et plus particulièrement Paris depuis le règne de Louis XIV, a constitué le laboratoire mondial de la haute couture, des corporations de couturières et des métiers d’art. Ce cadre géographique et temporel permet d’offrir une profondeur d’analyse incomparable sur l’évolution sociologique, politique et industrielle du costume féminin.',
+    question: 'Pourquoi ce projet est-il centré sur la France ?',
+    answer: 'La France, et plus particulièrement Paris depuis le règne de Louis XIV, a constitué le laboratoire mondial de la haute couture, des corporations de couturières et des métiers d’art. Ce cadre géographique et temporel permet d’offrir une profondeur d’analyse incomparable sur l’évolution sociologique, politique et industrielle du costume. Le vestiaire couvre la mode féminine, masculine et enfantine, les accessoires et les tenues de métier ; les silhouettes et la dissection anatomique restent centrées sur le costume féminin, dont les armatures ont le plus transformé le corps.',
   },
   {
     category: 'contenu',

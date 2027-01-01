@@ -23,7 +23,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               </span>
             </div>
             <p className="text-xs text-[#D9CBB7]/80 max-w-md leading-relaxed">
-              Encyclopédie patrimoniale consacrée à l'histoire et à l'évolution des vêtements féminins en France, de la Renaissance au XXIe siècle. Réalisée pour les étudiants, chercheurs et passionnés d'histoire du costume.
+              Encyclopédie patrimoniale consacrée à l'histoire et à l'évolution du vêtement en France (féminin, masculin et enfantin), de la Renaissance au XXIe siècle. Réalisée pour les étudiants, chercheurs et passionnés d'histoire du costume.
             </p>
             <div className="flex items-center gap-4 text-xs text-[#A6AA99] pt-2">
               <span className="flex items-center gap-1">

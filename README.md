@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Encyclopédie interactive &amp; muséale de l'histoire de la mode féminine en France (XVIe – XXIe siècle)</strong><br />
+  <strong>Encyclopédie interactive &amp; muséale de l'histoire de la mode en France (XVIe – XXIe siècle)</strong><br />
   <em>Silhouettes vectorielles normalisées • Armatures et sous-structures mécaniques • Panthéon de la Haute Couture • PWA 100% Hors-Ligne</em>
 </p>
 
@@ -41,7 +41,8 @@
 | 👗 | **1C** Robes historiques complémentaires · **2C** Accessoires | ✅ v1.16.0 · v1.17.0 |
 | 🧥 | **4A** XXe siècle, 1re moitié · **4B** XXe siècle, 2de moitié | ✅ v1.18.0 · v1.19.0 |
 | 🧑‍🍳 | **3C** Costumes régionaux & professionnels | ✅ v1.20.0 (**Jalon 3**) |
-| 🧪 | Test manuel complet par l'auteur, arbitrage de l'accroche « mode féminine » | ⏭️ À faire |
+| 🧪 | Test manuel complet par l'auteur | ⏭️ À faire |
+| ✍️ | Accroche élargie : « Histoire de la mode en France » | ✅ Fait |
 
 ### 🎯 Jalons éditoriaux
 

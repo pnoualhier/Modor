@@ -1,6 +1,6 @@
 # Documentation Officielle — Landing Page de Modor
 
-> **MODOR — La mémoire de la mode féminine en France (1500 – 2026)**  
+> **MODOR — La mémoire de la mode en France (1500 – 2026)**  
 > Application officielle : [https://modor.pages.dev/](https://modor.pages.dev/)  
 > Dépôt de code : [https://github.com/pnoualhier/Modor](https://github.com/pnoualhier/Modor)
 
@@ -72,7 +72,7 @@ Le projet supporte **deux modes de déploiement complémentaires** :
 
 | Section | Titre | Contenu & Rôle |
 |---|---|---|
-| **01. Hero** | *Cinq siècles de mode féminine. Une histoire à explorer.* | Accroche patrimoniale, badges de réassurance, boutons d'action vers l'application et aperçu interactif de l'interface. |
+| **01. Hero** | *Cinq siècles de mode en France. Une histoire à explorer.* | Accroche patrimoniale, badges de réassurance, boutons d'action vers l'application et aperçu interactif de l'interface. |
 | **02. Présentation** | *La mode raconte notre histoire.* | Les 4 piliers fondamentaux (Architecture du corps, Chronologie, Musées, Bien commun) et compteur de métriques vérifiées. |
 | **03. Chronologie** | *Cinq siècles à explorer* | Sélecteur interactif des 6 grandes époques avec caractéristiques morphologiques, pièces maîtresses et reproductions d'époque. |
 | **04. Univers** | *Huit manières d'explorer la mémoire textile* | Présentation détaillée des 8 modules (Chronologie, Silhouettes, Anatomie, Vestiaire, Créateurs, Galerie, Quiz, Favoris). |

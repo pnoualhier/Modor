@@ -28,7 +28,7 @@ export const Hero: React.FC = () => {
 
             {/* Main Editorial Title */}
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-[#242321] font-semibold leading-[1.12] tracking-tight">
-              Cinq siècles de mode féminine.{' '}
+              Cinq siècles de mode en France.{' '}
               <span className="italic font-normal block text-[#9A3412]">
                 Une histoire à explorer.
               </span>

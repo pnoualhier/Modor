@@ -98,7 +98,7 @@ test.describe('Parcours essentiels de Modor', () => {
     await page.goto('/landing/');
 
     await expect(page).toHaveTitle(/Modor/i);
-    await expect(page.getByRole('heading', { level: 1 })).toContainText(/Cinq siècles de mode féminine/i);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText(/Cinq siècles de mode en France/i);
 
     // Vérifier qu'aucune image visible ne reste cassée
     const brokenImages = await page.evaluate(async () => {

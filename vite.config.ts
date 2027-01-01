@@ -22,7 +22,7 @@ export default defineConfig(() => {
           id: '/',
           name: 'Modor — Mode & Mémoire',
           short_name: 'Modor',
-          description: 'Encyclopédie interactive de l\'histoire de la mode féminine en France, de la Renaissance au XXIe siècle.',
+          description: 'Encyclopédie interactive de l\'histoire de la mode en France, de la Renaissance au XXIe siècle.',
           theme_color: '#F7F4ED',
           background_color: '#F7F4ED',
           display: 'standalone',

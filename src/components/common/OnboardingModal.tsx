@@ -70,12 +70,12 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
   const steps = [
     {
       title: 'Bienvenue sur Modor — Mode & Mémoire',
-      subtitle: 'Encyclopédie de la mode féminine en France (XVIe – XXIe siècle)',
+      subtitle: 'Encyclopédie de la mode en France (XVIe – XXIe siècle)',
       icon: BookOpen,
       content: (
         <div className="space-y-4 text-xs md:text-sm text-[#242321] leading-relaxed">
           <p>
-            <strong>Modor</strong> est une application web muséale consacrée à l'histoire des silhouettes, des sous-structures et des créateurs qui ont façonné le costume féminin en France, de la Renaissance au XXIe siècle.
+            <strong>Modor</strong> est une application web muséale consacrée à l'histoire des silhouettes, des sous-structures et des créateurs qui ont façonné le costume en France — féminin, masculin et enfantin —, de la Renaissance au XXIe siècle.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
             <div className="p-3 bg-[#F7F4ED] rounded-xl border border-[#D9CBB7]/60 space-y-1">

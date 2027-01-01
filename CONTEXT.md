@@ -2,7 +2,7 @@
 
 ## 1. Origine & Vocation du Projet
 
-**Modor** est une encyclopédie muséale interactive, accessible et autonome consacrée à l'histoire de la mode féminine en France, depuis la Renaissance (vers 1500) jusqu'au XXIe siècle (2026).
+**Modor** est une encyclopédie muséale interactive, accessible et autonome consacrée à l'histoire de la mode en France (féminine, masculine et enfantine), depuis la Renaissance (vers 1500) jusqu'au XXIe siècle (2026).
 
 Le projet a été développé en réponse aux besoins des étudiants, chercheurs, créateurs et amateurs d'histoire du costume souhaitant :
 - Visualiser objectivement l'impact des sous-structures mécaniques (vertugadins, paniers à coudes, crinolines cages en acier, tournures « faux-cul », corsets baleinés) sur la métamorphose des silhouettes féminines.
@@ -429,8 +429,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 
 - 🧪 **Test manuel par l'auteur** : rien n'a été vérifié à l'œil dans l'application, ni sur bureau ni sur mobile. Les tests automatiques passent.
   - Vérifier en priorité les nouveaux onglets `sous-vetements` et `accessoires`, le filtre `21e` et le rendu des schémas SVG dans les cartes et la galerie.
-- ✍️ **Accroche « mode féminine en France »** (CONTEXT §1, README, `landing/index.html`, `index.html`, `Navbar.tsx`, `OnboardingModal.tsx`, titre du Hero de la landing et test e2e associé).
-  - Le contenu est désormais mixte et enfantin. Le changement de formulation reste **à arbitrer par l'auteur** ; il n'a pas été fait sans son accord.
+- ✅ **Accroche « mode féminine en France »** : remplacée par « mode en France » à la demande de l'auteur (application, landing, manifeste PWA, SEO, documents). Les silhouettes et l'anatomie restent centrées sur le costume féminin, comme l'explique la FAQ de la landing.
 - 🖼️ **Images faibles**, à remplacer si une meilleure source libre apparaît :
   - en 500 px environ : éventail, saharienne, robe-sac, veste Margiela, jupe crayon, Ungaro, pyjama de plage ;
   - Garibaldi (illustration de 1929, 307 px) ;

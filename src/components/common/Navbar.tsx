@@ -58,7 +58,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           {/* Zone 2: Curatorial Heritage Anchor (Desktop) */}
           <div className="hidden lg:flex items-center gap-2 text-xs text-[#77736D]">
-            <span>Histoire de la mode féminine en France</span>
+            <span>Histoire de la mode en France</span>
             <span aria-hidden="true">·</span>
             <span>1500–2026</span>
           </div>

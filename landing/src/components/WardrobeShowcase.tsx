@@ -26,7 +26,7 @@ export const WardrobeShowcase: React.FC = () => {
             Catalogue Raisonné du Vestiaire
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#242321] font-semibold tracking-tight">
-            Le patrimoine du vestiaire féminin
+            Le patrimoine du vestiaire français
           </h2>
           <p className="text-lg text-[#77736D] leading-relaxed font-light">
             133 pièces et armatures emblématiques disséquées : matériaux d’époque, patrons, étymologie

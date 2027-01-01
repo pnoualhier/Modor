@@ -48,7 +48,7 @@ export const Footer: React.FC = () => {
             </div>
 
             <p className="font-serif text-base text-[#FAF6F0] leading-snug">
-              La mémoire de la mode féminine en France, du XVIe au XXIe siècle.
+              La mémoire de la mode en France, du XVIe au XXIe siècle.
             </p>
 
             <p className="text-xs text-[#A6AA99] leading-relaxed max-w-sm font-light">
