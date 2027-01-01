@@ -12,6 +12,23 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.17.0] — 2027-01-01
+
+### 👜 Sous-lot éditorial 2C — Accessoires (+8 fiches, total 106 vêtements)
+- **Éventail** (`GAR_EVENTAIL`), **Châle cachemire** (`GAR_CHALE_CACHEMIRE`), **Réticule** (`GAR_RETICULE`), **Ombrelle** (`GAR_OMBRELLE`), **Carré de soie** (`GAR_CARRE_SOIE`), **Sac 2.55** (`GAR_SAC_255`), **Sac Kelly** (`GAR_SAC_KELLY`), **Gants glacés** (`GAR_GANTS_GLACES`) — catégorie `accessoires`, qui compte maintenant au moins 8 fiches.
+
+### 🖼️ Iconographie (+8 images, total 173)
+- Met (CC0) : éventail français du XVIIIe siècle, châle à palmes (1860–1875), réticule (premier quart du XIXe siècle), ombrelle en dentelle (années 1860), gants de soirée du Bon Marché (1885).
+- Sac Kelly en crocodile : photographie de Herry Lawford (CC BY 2.0).
+- **2 schémas pédagogiques originaux** (`schema_carre_soie.svg`, `schema_sac_matelasse.svg`) pour le carré de soie et le sac 2.55 : aucune photographie libre de musée n'a été trouvée, et ces schémas ne reproduisent aucun dessin de marque. Le générateur `scripts/editorial/make_schema.py` a deux nouveaux dessins (`sac_matelasse`, `carre`).
+
+### 🔎 Recherche, tests & version
+- 15 synonymes ajoutés (`duvelleroy`, `paisley`, `ridicule`, `parasol`, `foulard`, `hermes`, `grace kelly`, `ganterie`…).
+- Compteurs mis à jour (106 vêtements, 173 images) ; tests : les 8 identifiants et au moins 8 accessoires.
+- Version **1.17.0**.
+
+---
+
 ## [1.16.0] — 2027-01-01
 
 ### 👗 Sous-lot éditorial 1C — Robes historiques complémentaires (+8 fiches, total 98 vêtements)

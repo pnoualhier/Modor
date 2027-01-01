@@ -172,7 +172,22 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'promenade': ['robe de promenade'],
   'shirtwaist': ['chemisier'],
   'plisse fortuny': ['robe delphos'],
-  'delphes': ['robe delphos']
+  'delphes': ['robe delphos'],
+  'eventail brise': ['eventail'],
+  'duvelleroy': ['eventail'],
+  'cachemire': ['chale cachemire'],
+  'paisley': ['chale cachemire'],
+  'boteh': ['chale cachemire'],
+  'ridicule': ['reticule'],
+  'sac a main': ['reticule', 'sac 2.55', 'sac kelly'],
+  'parasol': ['ombrelle'],
+  'foulard': ['carre de soie'],
+  'hermes': ['carre de soie', 'sac kelly'],
+  '2.55': ['sac 2.55'],
+  'matelasse': ['sac 2.55'],
+  'grace kelly': ['sac kelly'],
+  'ganterie': ['gants glaces'],
+  'chevreau': ['gants glaces']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

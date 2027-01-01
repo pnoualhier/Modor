@@ -2671,6 +2671,270 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_STEELE']
   },
   {
+    id: 'GAR_EVENTAIL',
+    name: 'Éventail',
+    category: 'accessoires',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII', 'PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE'],
+    century: 18,
+    eraDates: 'XVIIe – XIXe siècle (apogée au XVIIIe)',
+    definition: 'Accessoire pliant tenu à la main pour s’éventer, formé d’une feuille peinte montée sur des brins (éventail plié) ou de lames rigides reliées par un ruban (éventail brisé) ; il est aussi un objet de parure et de contenance.',
+    anatomicalRole: 'Prolonge le geste de la main et encadre le visage ; il rafraîchit dans les salons surchauffés et permet de masquer ou de souligner une expression.',
+    constructionDetails: 'Monture de brins et de deux panaches en ivoire, nacre, écaille, os ou bois, sculptés, ajourés ou dorés, réunis par une rivure ; feuille de papier, de vélin (peau) ou de soie, peinte à la gouache de scènes galantes, mythologiques ou d’actualité, pailletée ou brodée. L’éventail brisé, tout en lames, est souvent en ivoire ou en corne repercée.',
+    materials: [
+      'Ivoire, nacre, écaille et os',
+      'Vélin, papier ou soie peints',
+      'Paillettes et dorure',
+      'Rivure de métal ou de pierre'
+    ],
+    socialContext: 'Les éventaillistes parisiens forment une corporation à partir de 1678 ; au XVIIIe siècle, Paris est le grand centre européen de l’éventail, qui fait partie de toute toilette de cour, de bal ou de théâtre. Le « langage de l’éventail », codes de séduction souvent cités, est surtout une invention des marchands du XIXe siècle.',
+    evolution: 'Il accompagne les toilettes du XIXe siècle (maison Duvelleroy, fondée à Paris en 1827), se fait éventail de plumes à la Belle Époque, puis devient un objet publicitaire ou de souvenir au XXe siècle.',
+    silhouetteEffect: 'Accessoire d’animation du geste, qui met en valeur la main, le poignet et le visage.',
+    images: [
+      {
+        id: 'IMG_GAR_EVENTAIL',
+        title: 'Éventail plié français peint d’un paysage (XVIIIe siècle)',
+        author: 'Anonyme (France)',
+        year: 'XVIIIe siècle',
+        institution: 'The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Fan_MET_CI55.43.21.jpg',
+        imageUrl: '/images/historical/eventail_met_xviii.jpg',
+        caption: 'Éventail plié : feuille peinte d’un paysage animé, montée sur des brins ajourés.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_CHALE_CACHEMIRE',
+    name: 'Châle cachemire',
+    category: 'accessoires',
+    periodIds: ['PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE'],
+    century: 19,
+    eraDates: 'vers 1798 – 1875',
+    definition: 'Grand châle carré ou long en laine fine, tissé ou brodé du motif de « palme » (boteh) venu du Cachemire, d’abord importé d’Inde puis fabriqué en France ; il est l’accessoire indispensable de la garde-robe féminine pendant trois quarts de siècle.',
+    anatomicalRole: 'Couvre les épaules et les bras nus des robes de l’Empire, puis enveloppe la silhouette large des robes à crinoline, qu’aucun manteau ajusté ne peut couvrir.',
+    constructionDetails: 'Les châles indiens sont tissés à la main en duvet de chèvre du Cachemire. Les fabricants de Paris, Lyon et Nîmes les imitent sur le métier Jacquard, en laine et soie, avec des palmes de plus en plus grandes ; le châle long (environ 3,5 × 1,6 m) se plie en deux, le châle carré en triangle. Une frange termine les bords.',
+    materials: [
+      'Duvet de chèvre du Cachemire (châles indiens)',
+      'Laine fine mérinos',
+      'Soie (chaîne des châles français)'
+    ],
+    socialContext: 'Rapporté par les officiers de l’expédition d’Égypte (1798–1801), il devient une passion de l’impératrice Joséphine, qui en réunit une importante collection. Cadeau de mariage obligé de la bourgeoisie du XIXe siècle, un vrai cachemire vaut une fortune ; il se transmet de mère en fille.',
+    evolution: 'Il disparaît vers 1870–1875 : la tournure, qui projette le volume vers l’arrière, s’accorde mal avec le châle, remplacé par les jaquettes et les mantelets ajustés. Le motif de palme survit sous le nom de « paisley ».',
+    silhouetteEffect: 'Drapé coloré qui enveloppe les épaules et se déploie en triangle dans le dos.',
+    images: [
+      {
+        id: 'IMG_GAR_CHALE_CACHEMIRE',
+        title: 'Châle long à rayures et palmes, probablement français (1860–1875)',
+        author: 'Anonyme (probablement France)',
+        year: '1860 – 1875',
+        institution: 'The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Shawl_MET_84.114.3_CP4.jpg',
+        imageUrl: '/images/historical/chale_cachemire_met_1860.jpg',
+        caption: 'Châle long tissé à motifs de palmes en bandes, typique de la production française imitant les châles du Cachemire.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_MAD_PARIS', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_RETICULE',
+    name: 'Réticule',
+    category: 'accessoires',
+    periodIds: ['PER_REVOLUTION_DIRECTOIRE', 'PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME'],
+    century: 19,
+    eraDates: 'vers 1795 – 1840',
+    definition: 'Petit sac à main souple, fermé par une coulisse et porté au poignet, qui apparaît lorsque les robes étroites du Directoire et de l’Empire ne permettent plus de cacher des poches sous la jupe ; on le surnomme par moquerie « ridicule ».',
+    anatomicalRole: 'Remplace les poches nouées à la taille sous la robe : mouchoir, flacon de sels, éventail ou carnet de bal se portent désormais à la main.',
+    constructionDetails: 'Sac en forme de bourse, de losange, de lanterne ou d’urne, monté sur un cordon coulissant ; en soie brodée, en tricot de perles, en filet, en velours peint, parfois orné de glands et de franges. Les femmes le confectionnent souvent elles-mêmes et l’assortissent à leur toilette.',
+    materials: ['Soie et satin brodés', 'Perles de verre tricotées', 'Filet de soie ou de coton', 'Cordons et glands'],
+    socialContext: 'Les robes-chemises de mousseline, transparentes et près du corps, rendent impossibles les poches traditionnelles. Le réticule rend visible un objet autrefois caché et devient un accessoire de mode à part entière, souvent moqué dans les caricatures des « Merveilleuses ».',
+    evolution: 'Il annonce le sac à main moderne ; au milieu du XIXe siècle, il cède la place à l’aumônière à fermoir métallique et au sac de voyage, puis aux sacs de cuir des maroquiniers.',
+    silhouetteEffect: 'Petit volume suspendu au poignet, qui ne rompt pas la ligne étroite de la robe.',
+    images: [
+      {
+        id: 'IMG_GAR_RETICULE',
+        title: 'Réticule en forme de lanterne (premier quart du XIXe siècle)',
+        author: 'Anonyme (Grande-Bretagne)',
+        year: 'premier quart du XIXe siècle',
+        institution: 'The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Reticule_MET_82.164.1_CP4.jpg',
+        imageUrl: '/images/historical/reticule_met_1800s.jpg',
+        caption: 'Réticule britannique en forme de lanterne, suspendu à un ruban, semblable aux modèles portés en France sous l’Empire.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_OMBRELLE',
+    name: 'Ombrelle',
+    category: 'accessoires',
+    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    eraDates: 'vers 1820 – 1914',
+    definition: 'Petit parasol élégant, à manche souvent articulé ou pliant, destiné à protéger du soleil le teint des femmes lors des promenades, en voiture découverte ou aux bains de mer.',
+    anatomicalRole: 'Protège le visage et les épaules du soleil : au XIXe siècle, un teint clair distingue les femmes aisées de celles qui travaillent en plein air.',
+    constructionDetails: 'Baleines fines en métal ou en baleine, couverture de soie, de dentelle ou de tulle, souvent doublée ; manche en ivoire, en bois sculpté ou en métal, parfois articulé (ombrelle « marquise ») pour incliner la toile. Les parapluiers-ombrelliers parisiens déposent de nombreux brevets de mécanismes.',
+    materials: [
+      'Soie et taffetas',
+      'Dentelle de Chantilly ou de Bruxelles',
+      'Ivoire, nacre, bois précieux',
+      'Baleines d’acier'
+    ],
+    socialContext: 'Elle accompagne la promenade mondaine au bois de Boulogne, les courses et les plages de Normandie ; les peintres impressionnistes, comme Claude Monet, en font un motif. Elle est aussi un accessoire de coquetterie, assorti à la robe.',
+    evolution: 'Elle décline après la Première Guerre mondiale, lorsque le bronzage devient à la mode dans les années 1920–1930.',
+    silhouetteEffect: 'Dôme léger au-dessus de la silhouette, qui encadre le visage d’ombre et de dentelle.',
+    images: [
+      {
+        id: 'IMG_GAR_OMBRELLE',
+        title: 'Ombrelle française en dentelle noire (années 1860)',
+        author: 'Anonyme (France)',
+        year: 'années 1860',
+        institution: 'The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Parasol_MET_DP272976.jpg',
+        imageUrl: '/images/historical/ombrelle_met_1860s.jpg',
+        caption: 'Ombrelle du Second Empire vue de dessus : couverture de dentelle noire à motifs floraux rayonnants.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_CARRE_SOIE',
+    name: 'Carré de soie',
+    category: 'accessoires',
+    periodIds: ['PER_XX_1930_1940', 'PER_XX_1950_1960', 'PER_XX_1960_1970'],
+    century: 20,
+    eraDates: '1937 – aujourd’hui',
+    definition: 'Foulard carré en twill de soie imprimé, d’environ 90 cm de côté, dont Hermès lance le premier modèle en 1937 ; il devient l’un des accessoires emblématiques de l’élégance française.',
+    anatomicalRole: 'Se noue au cou, sur la tête, autour du poignet ou à l’anse d’un sac ; il protège la coiffure et le cou et apporte une touche de couleur à une tenue sobre.',
+    constructionDetails: 'Twill de soie épais, imprimé au cadre (une couleur par écran, parfois plus de trente écrans pour un modèle) à partir d’un dessin original ; bords roulottés et cousus à la main. Les motifs (chevaux, attelages, blasons, voyages) sont signés par des artistes.',
+    materials: ['Twill de soie', 'Encres d’impression au cadre', 'Fil de soie pour le roulotté'],
+    socialContext: 'Le foulard se porte pour conduire une voiture découverte, pour le voyage ou à la ville ; les stars et les reines le rendent célèbre dans les années 1950–1960. Il est aussi un cadeau et un objet de collection.',
+    evolution: 'Les formats se multiplient (carrés de 70 et 140 cm, « twilly ») ; le carré reste un signe de reconnaissance sociale et un support de création graphique.',
+    silhouetteEffect: 'Tache de couleur nouée au visage ou au cou, qui structure une tenue sobre.',
+    images: [
+      {
+        id: 'IMG_GAR_CARRE_SOIE',
+        title: 'Schéma pédagogique du carré de soie',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_carre_soie.svg',
+        caption: 'Schéma original Modor : carré d’environ 90 cm, bordure encadrée et ourlet roulotté ; aucun dessin commercial n’est reproduit.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_FHCM', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_SAC_255',
+    name: 'Sac 2.55',
+    category: 'accessoires',
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1960_1970', 'PER_XX_1980_1990'],
+    century: 20,
+    eraDates: 'février 1955 – aujourd’hui',
+    definition: 'Sac à rabat en cuir matelassé, porté à l’épaule grâce à une chaîne de métal entrelacée de cuir, créé par Gabrielle Chanel en février 1955 (d’où son nom) ; il libère les mains des femmes.',
+    anatomicalRole: 'Se porte à l’épaule ou en bandoulière, au lieu d’être tenu à la main ou au bras comme la plupart des sacs élégants de l’époque.',
+    constructionDetails: 'Cuir d’agneau ou jersey matelassé en losanges cousus, inspiré, selon la tradition de la maison, des vestes des garçons d’écurie ; double rabat, fermoir rectangulaire dit « Mademoiselle », poche secrète et doublure bordeaux. La chaîne reste le trait le plus reconnaissable. Karl Lagerfeld ajoute dans les années 1980 le fermoir aux deux C entrelacés.',
+    materials: [
+      'Cuir d’agneau ou de veau matelassé',
+      'Jersey de laine ou de soie',
+      'Chaîne de métal doré ou argenté',
+      'Doublure de cuir bordeaux'
+    ],
+    socialContext: 'Créé lors du retour de Chanel (voir sa fiche créateur) à la couture après 1954, il répond à son idée d’une mode pratique pour les femmes actives. Il devient un symbole du luxe parisien et un objet très contrefait.',
+    evolution: 'Réédité et décliné sans cesse, il prend le nom de « Classique » ; le modèle de 1955 est réédité à l’identique en 2005 pour son cinquantenaire.',
+    silhouetteEffect: 'Petit volume rectangulaire porté à l’épaule, qui laisse les mains libres.',
+    images: [
+      {
+        id: 'IMG_GAR_SAC_255',
+        title: 'Schéma pédagogique du sac matelassé à chaîne',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_sac_matelasse.svg',
+        caption: 'Schéma original Modor : sac à rabat matelassé, chaîne entrelacée de cuir et fermoir rectangulaire.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_SAC_KELLY',
+    name: 'Sac Kelly',
+    category: 'accessoires',
+    periodIds: ['PER_XX_1930_1940', 'PER_XX_1950_1960', 'PER_XX_1960_1970'],
+    century: 20,
+    eraDates: '1935 – aujourd’hui (nom officiel en 1977)',
+    definition: 'Sac à main trapézoïdal en cuir, à poignée unique, rabat et fermoir à sangles et cadenas, dessiné par Hermès dans les années 1930 d’après un sac de sellier, et rebaptisé en hommage à Grace Kelly.',
+    anatomicalRole: 'Se tient à la main ou au creux du bras par sa poignée unique ; sa forme rigide protège son contenu comme une petite valise.',
+    constructionDetails: 'Cuir de veau, de crocodile ou d’autruche cousu main au point sellier par un seul artisan ; base trapézoïdale rigide, rabat maintenu par deux sangles passant dans un fermoir tournant, petit cadenas et clochette porte-clés. Il existe en version « retournée » (souple) et « sellier » (coutures apparentes).',
+    materials: [
+      'Cuir de veau box, crocodile ou autruche',
+      'Fil de lin ciré',
+      'Fermoir et cadenas plaqués or ou palladium'
+    ],
+    socialContext: 'En 1956, l’actrice Grace Kelly, devenue princesse de Monaco, est photographiée tenant le sac devant son ventre, pour dissimuler sa grossesse ; la photographie fait le tour du monde et le public l’appelle « sac Kelly », nom adopté officiellement par Hermès en 1977.',
+    evolution: 'Il inspire le Birkin (1984) et reste un symbole de la maroquinerie de luxe française, fabriquée dans les ateliers de la maison.',
+    silhouetteEffect: 'Volume géométrique et rigide tenu à la main, signe d’élégance classique.',
+    images: [
+      {
+        id: 'IMG_GAR_SAC_KELLY',
+        title: 'Sac Kelly d’Hermès en crocodile rouge',
+        author: 'Herry Lawford (photographie)',
+        year: '2011 (photographie)',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Red_Crocodile_Kelly_Bag.jpg',
+        imageUrl: '/images/historical/sac_kelly_crocodile.jpg',
+        caption: 'Sac Kelly en crocodile rouge : rabat, sangles et fermoir tournant, petit cadenas.',
+        credit: 'Photographie : Herry Lawford, CC BY 2.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_GANTS_GLACES',
+    name: 'Gants glacés',
+    category: 'accessoires',
+    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    eraDates: 'vers 1820 – 1914',
+    definition: 'Gants de peau très fine (chevreau ou agneau) au côté fleur lustré, d’où leur nom, portés par les hommes et les femmes élégants ; les gants longs de soirée montent jusqu’au coude ou au-dessus.',
+    anatomicalRole: 'Gainent la main et l’avant-bras comme une seconde peau ; ne jamais sortir sans gants est une règle de bienséance pour les deux sexes.',
+    constructionDetails: 'Peau de chevreau ou d’agneau tannée, teinte et lustrée, coupée au calibre puis cousue à la main ou à la machine ; les gants longs ferment au poignet par des boutons de nacre (gants « à boutons ») et se mesurent en « boutons » ; trois nervures décorent le dos.',
+    materials: ['Chevreau et agneau glacés', 'Peau de suède (côté chair)', 'Boutons de nacre', 'Fil de soie'],
+    socialContext: 'Grenoble et Millau sont au XIXe siècle les capitales françaises de la ganterie, dont la production est exportée dans le monde entier ; les grands magasins parisiens comme le Bon Marché les vendent en grandes quantités. L’expression « prendre des gants » vient de cette politesse.',
+    evolution: 'Les gants longs du soir restent de mise jusqu’aux années 1950–1960 ; leur usage quotidien disparaît ensuite, sauf pour la conduite et le froid.',
+    silhouetteEffect: 'Main et avant-bras lisses et clairs, qui allongent le bras dans les toilettes décolletées.',
+    images: [
+      {
+        id: 'IMG_GAR_GANTS_GLACES',
+        title: 'Gants longs de soirée vendus par le Bon Marché (1885)',
+        author: 'Au Bon Marché, Paris',
+        year: '1885',
+        institution: 'The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Evening_gloves_MET_55.233.3a-b_CP1.jpg',
+        imageUrl: '/images/historical/gants_soiree_bon_marche_1885.jpg',
+        caption: 'Paire de gants longs de soirée en peau claire du grand magasin parisien Au Bon Marché.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_LELOIR']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

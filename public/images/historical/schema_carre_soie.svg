@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#F4EEE3"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#9A3412" stroke-width="1.2" stroke-opacity="0.45"/>
+  <rect x="36" y="36" width="728" height="928" fill="none" stroke="#242321" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="400" y="76" font-family="Georgia, serif" font-size="11" fill="#77736D" text-anchor="middle" letter-spacing="1.5" font-weight="bold">ARCHIVES DOCUMENTAIRES MODOR — SCHÉMA PÉDAGOGIQUE</text>
+  <text x="400" y="110" font-family="Georgia, serif" font-size="26" fill="#242321" text-anchor="middle" font-weight="bold">Le carré de soie</text>
+  <text x="400" y="140" font-family="Georgia, serif" font-size="17" fill="#9A3412" text-anchor="middle" font-style="italic">Principe du foulard imprimé (Hermès, 1937)</text>
+  <line x1="250" y1="156" x2="550" y2="156" stroke="#9A3412" stroke-width="1"/>
+  <rect x="230" y="260" width="340" height="340" fill="#E9D8C0" stroke="#242321" stroke-width="3"/>
+  <rect x="255" y="285" width="290" height="290" fill="none" stroke="#9A3412" stroke-width="4"/>
+  <rect x="275" y="305" width="250" height="250" fill="none" stroke="#242321" stroke-width="1" stroke-dasharray="5 4"/>
+  <circle cx="400" cy="430" r="70" fill="none" stroke="#9A3412" stroke-width="3"/>
+  <path d="M400 360 L420 430 L400 500 L380 430 Z M330 430 L400 410 L470 430 L400 450 Z" fill="#D9CBB7" stroke="#242321" stroke-width="1.5"/>
+  <line x1="230" y1="640" x2="570" y2="640" stroke="#9A3412" stroke-width="2"/>
+  <line x1="230" y1="630" x2="230" y2="650" stroke="#9A3412" stroke-width="2"/>
+  <line x1="570" y1="630" x2="570" y2="650" stroke="#9A3412" stroke-width="2"/>
+  <text x="400" y="675" font-family="Georgia, serif" font-size="18" fill="#9A3412" text-anchor="middle">environ 90 × 90 cm — ourlet roulotté à la main</text>
+  <text x="90" y="905" font-family="Georgia, serif" font-size="17" fill="#242321">• Twill de soie carré d’environ 90 cm de côté</text>
+  <text x="90" y="931" font-family="Georgia, serif" font-size="17" fill="#242321">• Impression au cadre, une couleur par écran</text>
+  <text x="90" y="957" font-family="Georgia, serif" font-size="17" fill="#242321">• Bordure et ourlet roulotté à la main</text>
+  <text x="90" y="983" font-family="Georgia, serif" font-size="17" fill="#242321">• Schéma explicatif original — aucun dessin commercial reproduit</text>
+</svg>

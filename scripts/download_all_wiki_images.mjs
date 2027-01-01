@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 159 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 165 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -652,6 +652,30 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'robe_delphos_fortuny.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Delphos_dress_-_Mariano_Fortuny_(38691635635).jpg?width=2000'
+  },
+  {
+    filename: 'eventail_met_xviii.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Fan_MET_CI55.43.21.jpg?width=2000'
+  },
+  {
+    filename: 'chale_cachemire_met_1860.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shawl_MET_84.114.3_CP4.jpg?width=2000'
+  },
+  {
+    filename: 'reticule_met_1800s.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Reticule_MET_82.164.1_CP4.jpg?width=2000'
+  },
+  {
+    filename: 'ombrelle_met_1860s.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Parasol_MET_DP272976.jpg?width=2000'
+  },
+  {
+    filename: 'sac_kelly_crocodile.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Red_Crocodile_Kelly_Bag.jpg?width=2000'
+  },
+  {
+    filename: 'gants_soiree_bon_marche_1885.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Evening_gloves_MET_55.233.3a-b_CP1.jpg?width=2000'
   }
 ];
 

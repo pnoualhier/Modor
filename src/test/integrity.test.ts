@@ -115,6 +115,11 @@ describe('Modor — Intégrité des données historiques', () => {
     for (const id of ['GAR_ROBE_POLONAISE', 'GAR_LEVITE', 'GAR_ROBE_BAL_ROMANTIQUE', 'GAR_CHEMISE_GARIBALDI', 'GAR_ROBE_DE_VISITE', 'GAR_ROBE_DE_PROMENADE', 'GAR_CHEMISIER_GIBSON', 'GAR_ROBE_DELPHOS']) {
       expect(garmentIds).toContain(id);
     }
+    // Sous-lot 2C — accessoires (catégorie `accessoires`)
+    for (const id of ['GAR_EVENTAIL', 'GAR_CHALE_CACHEMIRE', 'GAR_RETICULE', 'GAR_OMBRELLE', 'GAR_CARRE_SOIE', 'GAR_SAC_255', 'GAR_SAC_KELLY', 'GAR_GANTS_GLACES']) {
+      expect(garmentIds).toContain(id);
+    }
+    expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'accessoires').length).toBeGreaterThanOrEqual(8);
   });
 
   it('doit inclure les créateurs majeurs de la mode française', () => {
@@ -242,9 +247,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 98 vêtements, 58 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 106 vêtements, 58 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(98);
+    expect(HISTORICAL_GARMENTS).toHaveLength(106);
     expect(HISTORICAL_DESIGNERS).toHaveLength(58);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

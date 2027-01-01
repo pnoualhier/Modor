@@ -2,7 +2,7 @@
 """Génère une planche « schéma pédagogique original » (SVG) au style des planches Modor.
 
 Usage : python3 scripts/editorial/make_schema.py <nom> "<Titre>" "<Sous-titre>" <dessin> "légende 1" "légende 2" ...
-Dessins disponibles : costume_slim, sac_mini, costume_fluide, generic.
+Dessins disponibles : costume_slim, sac_mini, costume_fluide, sac_matelasse, carre, generic.
 """
 import sys
 from pathlib import Path
@@ -42,6 +42,27 @@ DRAWINGS = {
   <path d="M480 295 L530 560 L500 566 L465 380" fill="#CFC2AE" stroke="{INK}" stroke-width="3"/>
   <path d="M305 560 L285 870 L385 870 L398 600 L402 600 L415 870 L515 870 L495 560 Z" fill="#CFC2AE" stroke="{INK}" stroke-width="3"/>
   <path d="M300 640 C330 700 310 780 300 860 M500 640 C470 700 490 780 500 860" fill="none" stroke="{SOFT}" stroke-width="2"/>''',
+    # Sac matelassé à rabat, chaîne entrelacée de cuir et fermoir rectangulaire
+    'sac_matelasse': f'''
+  <path d="M300 330 C300 260 500 260 500 330" fill="none" stroke="#B08D3C" stroke-width="7" stroke-dasharray="14 6"/>
+  <path d="M300 330 C300 260 500 260 500 330" fill="none" stroke="{INK}" stroke-width="2"/>
+  <rect x="250" y="330" width="300" height="200" rx="10" fill="#3B3A38" stroke="{INK}" stroke-width="3"/>
+  <path d="M250 330 L550 330 L550 430 C480 445 320 445 250 430 Z" fill="#46443F" stroke="{INK}" stroke-width="3"/>
+  <path d="M250 380 L300 330 M250 430 L350 330 M290 440 L400 330 M340 442 L450 330 M395 442 L505 332 M450 440 L550 340 M505 436 L550 390
+           M550 380 L500 330 M550 430 L450 330 M510 440 L400 330 M460 442 L350 330 M405 442 L295 332 M350 440 L250 340 M295 436 L250 390" stroke="{SOFT}" stroke-width="1.5" fill="none"/>
+  <rect x="385" y="420" width="30" height="22" rx="3" fill="#B08D3C" stroke="{INK}" stroke-width="1.5"/>
+  <text x="400" y="575" font-family="Georgia, serif" font-size="18" fill="{ACC}" text-anchor="middle">chaîne portée à l’épaule — rabat — fermoir</text>''',
+    # Carré de soie à ourlet roulotté, motif encadré
+    'carre': f'''
+  <rect x="230" y="260" width="340" height="340" fill="#E9D8C0" stroke="{INK}" stroke-width="3"/>
+  <rect x="255" y="285" width="290" height="290" fill="none" stroke="{ACC}" stroke-width="4"/>
+  <rect x="275" y="305" width="250" height="250" fill="none" stroke="{INK}" stroke-width="1" stroke-dasharray="5 4"/>
+  <circle cx="400" cy="430" r="70" fill="none" stroke="{ACC}" stroke-width="3"/>
+  <path d="M400 360 L420 430 L400 500 L380 430 Z M330 430 L400 410 L470 430 L400 450 Z" fill="{SOFT}" stroke="{INK}" stroke-width="1.5"/>
+  <line x1="230" y1="640" x2="570" y2="640" stroke="{ACC}" stroke-width="2"/>
+  <line x1="230" y1="630" x2="230" y2="650" stroke="{ACC}" stroke-width="2"/>
+  <line x1="570" y1="630" x2="570" y2="650" stroke="{ACC}" stroke-width="2"/>
+  <text x="400" y="675" font-family="Georgia, serif" font-size="18" fill="{ACC}" text-anchor="middle">environ 90 × 90 cm — ourlet roulotté à la main</text>''',
     'generic': f'<rect x="300" y="300" width="200" height="400" fill="none" stroke="{INK}" stroke-width="3"/>',
 }
 

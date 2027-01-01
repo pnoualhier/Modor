@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **165 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **173 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **101 ressources de vêtements & structures** (`src/data/garments.ts`, soit **95** planches patrimoniales et **6** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
+- **109 ressources de vêtements & structures** (`src/data/garments.ts`, soit **101** planches patrimoniales et **8** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -118,7 +118,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **165 ressources 
 | **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
 | **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (101 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (109 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -190,6 +190,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **165 ressources 
 | `robe_promenade_pingat_1888.jpg` | Robe de promenade par Émile Pingat (vers 1888) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
 | `chemisier_shirtwaist_1910s.jpg` | Jeune femme en chemisier à col marin et jupe sombre, photographie de Charles Elliott Gill (années 1910) | Patrimoine | Missouri State Archives / Wikimedia Commons / No restrictions |
 | `robe_delphos_fortuny.jpg` | Robe Delphos de Mariano Fortuny, exposition « Jazz Age », Cleveland Museum of Art | Patrimoine | Cleveland Museum of Art / Wikimedia Commons / CC BY-SA 2.0 |
+| `eventail_met_xviii.jpg` | Éventail plié français peint d’un paysage (XVIIIe siècle) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `chale_cachemire_met_1860.jpg` | Châle long à rayures et palmes, probablement français (1860–1875) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `reticule_met_1800s.jpg` | Réticule en forme de lanterne (premier quart du XIXe siècle) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `ombrelle_met_1860s.jpg` | Ombrelle française en dentelle noire (années 1860) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `schema_carre_soie.svg` | Schéma pédagogique du carré de soie | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_sac_matelasse.svg` | Schéma pédagogique du sac matelassé à chaîne | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `sac_kelly_crocodile.jpg` | Sac Kelly d’Hermès en crocodile rouge | Patrimoine | Photo Herry Lawford / CC BY 2.0 |
+| `gants_soiree_bon_marche_1885.jpg` | Gants longs de soirée vendus par le Bon Marché (1885) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |
