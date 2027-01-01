@@ -107,6 +107,8 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 | 2027-01-01 | `1.18.0` (`dc9bee1`) | Sous-lot 4A : 9 pièces 1910–1949 (jupe entravée → bikini). |
 | 2027-01-01 | `1.19.0` (`5467858`) | Sous-lot 4B : 10 pièces 1950–1999 (tailleur Chanel → veste déconstruite). |
 | 2027-01-01 | `1.20.0` (`21a73f7`) | **Sous-lot 3C : 8 costumes régionaux & professionnels — Jalon 3 atteint, feuille de route terminée.** |
+| 2027-01-01 | `02b82c2` | Documentation finale de la feuille de route (README, CONTEXT, CHANGELOG, jalons, capture du catalogue) ; `bump_counts.py` durci. |
+| 2027-01-01 | `c285cdb` | **Accroche élargie** : « Histoire de la mode en France » remplace « mode féminine » (application, landing, PWA, SEO, documents). |
 
 **État chiffré de référence (v1.20.0)** : 22 périodes · **133 vêtements** (13 catégories, du XVIe au XXIe siècle, dont coiffures, chaussures, sous-vêtements et accessoires) · **58 créateurs** (42 portraits, 16 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · **200 images locales** (183 planches et portraits, 17 schémas SVG) · 82 tests Vitest · 9 tests e2e.
 
@@ -115,7 +117,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 ## 7. 📍 Journal d'avancement & point de reprise
 
 > [!IMPORTANT]
-> **Point de reprise actuel (après la session du 1er janvier 2027)** : **les 15 sous-lots de la roadmap sont livrés** (v1.6.0 → v1.20.0) et les trois jalons sont atteints. L'outil d'images demandé par l'auteur est en place (§7.17). Reste : le **test manuel complet par l'auteur** et les points ouverts de §7.18 (dont l'arbitrage de l'accroche « mode féminine »). Les §7.1 à 7.16 sont conservés comme historique.
+> **Point de reprise actuel (pause du 1er janvier 2027 au soir)** : **la feuille de route éditoriale est terminée** (15 sous-lots sur 15, v1.6.0 → v1.20.0, Jalons 1 à 3 atteints) et **l'accroche a été élargie** à « Histoire de la mode en France » (`c285cdb`). Tout est commité et poussé ; `main` local = `origin/main`. **La prochaine session commence par le test manuel de l'auteur (§7.19, étape 1)**, puis les corrections qu'il demandera ; les chantiers facultatifs suivent dans l'ordre de §7.19. Bilan de la journée : §7.17 ; points ouverts : §7.18. Les §7.1 à 7.16 sont conservés comme historique.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -444,5 +446,36 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
   - il remplaçait aussi les pourcentages : `width="90%"` du README était passé à 133 % ;
   - il touchait une ligne historique de la v1.5.1 (35 créateurs passés à 58).
   - Il faut toujours relire le diff des documents après son passage.
-- 📸 La capture `docs/screenshots/04_catalogue_vestiaire.*` a été régénérée (133 pièces). Les autres captures montrent des compteurs plus anciens.
+- 📸 La capture `docs/screenshots/04_catalogue_vestiaire.*` a été régénérée (133 pièces). Les autres captures montrent des compteurs plus anciens ; **`07_menu_navigation` et `08_onboarding_mentions` montrent encore l'ancienne accroche « mode féminine »** (changée après la capture).
 - 📦 Le manifeste `scripts/download_all_wiki_images.mjs` ne recompresse toujours pas les images : voir §7.15.
+
+### 7.19. 🗺️ Programme de la prochaine session (après la pause du 1er janvier 2027)
+
+**État au moment de la pause** :
+- Version **1.20.0**, plus deux commits de documentation et d'accroche (`02b82c2`, `c285cdb`). Section `[Non publié]` du CHANGELOG non vide.
+- 133 vêtements (13 catégories), 58 créateurs (42 portraits, 16 monogrammes), 22 périodes, 200 images (183 photos et portraits, 17 schémas SVG).
+- Validation au vert au dernier commit : lint, typecheck, 82 tests Vitest, build de l'application et de la landing, `check:links` (0 erreur, 2 avertissements anti-bot connus), 9 tests e2e.
+- Aucun travail en cours, rien de non commité, aucune branche ouverte.
+
+**Étapes, dans l'ordre** :
+
+1. 🧪 **Test manuel de l'auteur** (à faire par lui ; lancer `npm run dev` pour l'application, `cd landing && npm run dev` pour la landing). Liste de contrôle proposée :
+   - catalogue : les 13 onglets (dont `sous-vetements`, `accessoires`, `coiffures`, `chaussures`), les filtres par siècle dont `21e`, la recherche (synonymes ajoutés à chaque lot) ;
+   - fiches : lisibilité des textes, liens vers périodes et créateurs, légendes et crédits d'images ;
+   - les **17 schémas SVG** dans les cartes, la fiche détaillée et la galerie (taille, contraste, mode sombre si présent) ;
+   - Panthéon : 58 créateurs, dont 16 monogrammes ;
+   - nouvelle accroche : barre de navigation, onboarding, pied de page, landing (titre du Hero, FAQ « Pourquoi ce projet est-il centré sur la France ? ») ;
+   - mobile (largeur 375 px) et installation PWA / hors-ligne.
+2. 🛠️ **Corriger ce que l'auteur relève** pendant son test (une correction = un commit, validation complète à chaque fois).
+3. 🏷️ **Publier une version** une fois le test validé : transformer `[Non publié]` en `[1.20.1]` (ou `1.21.0` si les corrections touchent le contenu), avec `python3 scripts/editorial/bump_counts.py <version>` puis relecture du diff (voir §7.18 sur ses défauts passés).
+4. 📸 **Régénérer les captures d'écran** : au minimum `07_menu_navigation` et `08_onboarding_mentions` (ancienne accroche), idéalement les 8 (compteurs anciens). Méthode utilisée pour `04` : `npx vite preview --port 4173`, script Playwright de capture, conversion en JPEG 1600×1000 avec Pillow, copie dans `public/screenshots/`.
+5. 🔎 **Relecture historique** des fiches des lots 1A → 3C, en priorité : dates de lois et décrets (robe d'avocat, tablier d'écolier), anecdotes de marques (2.55, Kelly, Hermès), zazous, Garibaldi. Consulter les notices des musées cités et ajuster les formulations prudentes.
+6. 🖼️ **Améliorer les images faibles** (§7.18 et §7.15) avec `scripts/images/modor_images.py` : lancer `search` en arrière-plan avec des requêtes `Category:` ; remplacer une image se fait en gardant le même nom de fichier ou en mettant à jour fiche, manifeste et `docs/SOURCES_ET_LICENCES.md`. Les 17 schémas pourraient aussi devenir des photos muséales si une source libre apparaît.
+7. 🔑 **Décision de l'auteur** : créer ou non des clés d'API Paris Musées / Rijksmuseum (jamais sans son accord) pour élargir les sources françaises.
+8. 📦 **Aligner le manifeste** `scripts/download_all_wiki_images.mjs` sur le traitement réel (vignette standard Commons, 1600 px, JPEG q80) pour pouvoir reconstruire les images à l'identique.
+9. ❄️ **Éléments gelés (P4, §7.5)** : ouverture au Moyen Âge, variantes à scinder, vérifications de créateurs, champs `public` / `usage` / `origineGeo`, collections transversales. **Ne rien démarrer sans arbitrage de l'auteur** ; ils constitueraient une nouvelle feuille de route (Jalon 4).
+
+**Rappels de méthode** :
+- Validation complète avant chaque commit (§7.6 et §7.15) : lint, typecheck, Vitest, build, `check:links`, e2e, puis nettoyage de `test-results/`.
+- Messages de commit en anglais, avec le trailer `Co-Authored-By`.
+- Outils permanents : `scripts/images/` (recherche d'images), `scripts/editorial/` (insertion des fiches, compteurs, schémas). Leur mode d'emploi est en §7.17.

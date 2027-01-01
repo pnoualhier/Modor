@@ -6,6 +6,11 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ## [Non publié]
 
+### ⏸️ Pause du 1er janvier 2027 au soir
+- `CONTEXT.md` : point de reprise mis à jour, historique §6 complété (`02b82c2`, `c285cdb`), nouveau §7.19 « Programme de la prochaine session » (test manuel, corrections, publication, captures, relecture, images, clés d'API, manifeste, éléments gelés).
+- `README.md` : encart de pause et étapes suivantes dans l'état d'avancement.
+- Captures `07_menu_navigation` et `08_onboarding_mentions` signalées comme montrant l'ancienne accroche.
+
 ### ✍️ Accroche élargie à toute la mode en France
 - « Histoire de la mode **féminine** en France » devient « Histoire de la mode en France » : le vestiaire couvre désormais l'homme, l'enfant, les accessoires et les tenues de métier.
 - Fichiers touchés :

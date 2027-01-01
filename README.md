@@ -23,6 +23,9 @@
 
 ## 🚧 État d'avancement (1er janvier 2027)
 
+> [!IMPORTANT]
+> ⏸️ **Pause du 1er janvier 2027 au soir** : tout est commité et poussé. **Reprise** : test manuel par l'auteur, puis les corrections demandées, la publication d'une version, les nouvelles captures d'écran et les améliorations facultatives (relecture historique, images plus nettes). Le programme détaillé est dans [`CONTEXT.md` §7.19](./CONTEXT.md).
+
 > [!NOTE]
 > 🎉 **La feuille de route éditoriale est entièrement livrée** : les 15 sous-lots (1A → 6C) sont en ligne, et les **Jalons 1, 2 et 3** sont atteints (v1.8.0, v1.13.0 et v1.20.0).
 > Le catalogue compte **133 vêtements**, **58 créateurs** et **200 images** : 183 planches et portraits libres et 17 schémas pédagogiques originaux.
@@ -41,8 +44,11 @@
 | 👗 | **1C** Robes historiques complémentaires · **2C** Accessoires | ✅ v1.16.0 · v1.17.0 |
 | 🧥 | **4A** XXe siècle, 1re moitié · **4B** XXe siècle, 2de moitié | ✅ v1.18.0 · v1.19.0 |
 | 🧑‍🍳 | **3C** Costumes régionaux & professionnels | ✅ v1.20.0 (**Jalon 3**) |
-| 🧪 | Test manuel complet par l'auteur | ⏭️ À faire |
 | ✍️ | Accroche élargie : « Histoire de la mode en France » | ✅ Fait |
+| 🧪 | Test manuel complet par l'auteur | ⏭️ Prochaine session |
+| 🏷️ | Publication de la version suivante (v1.20.1 ou v1.21.0) | ⏳ Après le test |
+| 📸 | Nouvelles captures d'écran (menu et onboarding montrent l'ancienne accroche) | ⏳ |
+| 🔎 | Relecture historique et images plus nettes (facultatif) | ⏳ |
 
 ### 🎯 Jalons éditoriaux
 
