@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#F4EEE3"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#9A3412" stroke-width="1.2" stroke-opacity="0.45"/>
+  <rect x="36" y="36" width="728" height="928" fill="none" stroke="#242321" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="400" y="76" font-family="Georgia, serif" font-size="11" fill="#77736D" text-anchor="middle" letter-spacing="1.5" font-weight="bold">ARCHIVES DOCUMENTAIRES MODOR — SCHÉMA PÉDAGOGIQUE</text>
+  <text x="400" y="110" font-family="Georgia, serif" font-size="26" fill="#242321" text-anchor="middle" font-weight="bold">Le bikini</text>
+  <text x="400" y="140" font-family="Georgia, serif" font-size="17" fill="#9A3412" text-anchor="middle" font-style="italic">Principe du maillot deux-pièces échancré (Paris, 1946)</text>
+  <line x1="250" y1="156" x2="550" y2="156" stroke="#9A3412" stroke-width="1"/>
+  <circle cx="400" cy="220" r="40" fill="none" stroke="#242321" stroke-width="3"/>
+  <path d="M360 290 L440 290 L455 520 L440 640 L360 640 L345 520 Z" fill="none" stroke="#D9CBB7" stroke-width="2"/>
+  <path d="M358 360 C370 330 395 335 398 362 C405 335 430 330 442 360 C430 385 410 388 400 372 C390 388 370 385 358 360 Z" fill="#9A3412" stroke="#242321" stroke-width="2"/>
+  <path d="M352 560 L448 560 L430 600 L400 618 L370 600 Z" fill="#9A3412" stroke="#242321" stroke-width="2"/>
+  <line x1="300" y1="470" x2="500" y2="470" stroke="#242321" stroke-width="1" stroke-dasharray="4 6"/>
+  <text x="400" y="460" font-family="Georgia, serif" font-size="16" fill="#9A3412" text-anchor="middle">nombril découvert</text>
+  <text x="90" y="905" font-family="Georgia, serif" font-size="17" fill="#242321">• Soutien-gorge triangulaire et culotte basse sous le nombril</text>
+  <text x="90" y="931" font-family="Georgia, serif" font-size="17" fill="#242321">• Présenté le 5 juillet 1946 à la piscine Molitor par Louis Réard</text>
+  <text x="90" y="957" font-family="Georgia, serif" font-size="17" fill="#242321">• Précédé de quelques semaines par l’« Atome » de Jacques Heim</text>
+  <text x="90" y="983" font-family="Georgia, serif" font-size="17" fill="#242321">• Schéma explicatif original</text>
+</svg>

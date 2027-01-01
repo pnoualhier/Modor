@@ -12,6 +12,24 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.18.0] — 2027-01-01
+
+### 🧥 Sous-lot éditorial 4A — XXe siècle, première moitié (+9 fiches, total 115 vêtements)
+- **Jupe entravée** (`GAR_JUPE_ENTRAVEE`), **Trench-coat** (`GAR_TRENCH`), **Robe en jersey** (`GAR_ROBE_JERSEY`), **Petite robe noire** (`GAR_PETITE_ROBE_NOIRE`), **Robe de style** (`GAR_ROBE_DE_STYLE`), **Pyjama de plage** (`GAR_PYJAMA_PLAGE`), **Blouson d'aviateur** (`GAR_BLOUSON_AVIATEUR`), **Costume zazou** (`GAR_COSTUME_ZAZOU`), **Bikini** (`GAR_BIKINI`, catégorie `sous-vetements`, avec renvoi à l'« Atome » de Jacques Heim).
+- `GAR_TAILLEUR_FEMININ` a été enrichi en v1.15.0. La robe corolle n'est pas recréée : c'est `GAR_NEW_LOOK`.
+
+### 🖼️ Iconographie (+9 images, total 182)
+- George Barbier, « Costumes parisiens » n° 91 (1913, domaine public) ; dessin du trench-coat du thésaurus AAT (CC0) ; robe de style de Jeanne Lanvin (Met, CC0) ; pyjama de plage (State Library of Queensland, domaine public) ; blouson de Charles Lindbergh (DPLA, domaine public) ; costume zazou (illustration Commons, CC BY-SA 4.0).
+- **3 schémas pédagogiques originaux** : robe en jersey, petite robe noire et bikini. Aucune photographie libre n'a été trouvée. Trois nouveaux dessins ont été ajoutés à `make_schema.py` : `robe_droite`, `blouson`, `deux_pieces`.
+
+### 🔎 Recherche, tests & version
+- 17 synonymes ajoutés (`hobble skirt`, `gabardine`, `little black dress`, `bomber`, `zazous`, `reard`, `molitor`…).
+- Compteurs mis à jour (115 vêtements, 182 images).
+- Test : présence des 9 nouveaux identifiants.
+- Version **1.18.0**.
+
+---
+
 ## [1.17.0] — 2027-01-01
 
 ### 👜 Sous-lot éditorial 2C — Accessoires (+8 fiches, total 106 vêtements)

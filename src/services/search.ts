@@ -187,7 +187,23 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'matelasse': ['sac 2.55'],
   'grace kelly': ['sac kelly'],
   'ganterie': ['gants glaces'],
-  'chevreau': ['gants glaces']
+  'chevreau': ['gants glaces'],
+  'hobble skirt': ['jupe entravee'],
+  'entravee': ['jupe entravee'],
+  'impermeable': ['trench'],
+  'gabardine': ['trench'],
+  'jersey': ['robe en jersey'],
+  'little black dress': ['petite robe noire'],
+  'robe noire': ['petite robe noire'],
+  'paniers lanvin': ['robe de style'],
+  'beach pyjamas': ['pyjama de plage'],
+  'bomber': ['blouson d aviateur'],
+  'lindbergh': ['blouson d aviateur'],
+  'zazous': ['costume zazou'],
+  'swing': ['costume zazou'],
+  'deux-pieces': ['bikini'],
+  'reard': ['bikini'],
+  'molitor': ['bikini']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

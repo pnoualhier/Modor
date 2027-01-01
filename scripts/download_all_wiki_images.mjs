@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 165 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 171 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -676,6 +676,30 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'gants_soiree_bon_marche_1885.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Evening_gloves_MET_55.233.3a-b_CP1.jpg?width=2000'
+  },
+  {
+    filename: 'jupe_entravee_barbier_1913.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Costumes_Parisiens_No.91_George_Barbier,_1913.JPG?width=2000'
+  },
+  {
+    filename: 'trench_coat_aat_drawing.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Trench_coat.tif?width=2000'
+  },
+  {
+    filename: 'robe_de_style_lanvin_1924.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Robe_de_Style_MET_DP144193.jpg?width=2000'
+  },
+  {
+    filename: 'pyjama_plage_statelibqld.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/StateLibQld_1_197511_Woman_posing_at_the_seaside_in_her_beach_pyjamas,_1930-1940.jpg?width=2000'
+  },
+  {
+    filename: 'blouson_aviateur_lindbergh.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brown_Leather_Double_Breasted_Flight_Jacket_Belonging_to_Charles_Lindbergh_-_DPLA_-_cb7f8df8477f3c68022081ec8c3e5282_(page_10).jpg?width=2000'
+  },
+  {
+    filename: 'costume_zazou_illustration.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zazou_in_color.svg?width=2000'
   }
 ];
 

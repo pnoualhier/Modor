@@ -36,7 +36,7 @@ Toute période intégrée dans `HISTORICAL_PERIODS` doit obligatoirement renseig
 
 ## 3. Typologie des Vêtements Historiques (`GarmentCategory`)
 
-Les 106 pièces du catalogue relèvent des catégories définies dans `src/types/index.ts` :
+Les 115 pièces du catalogue relèvent des catégories définies dans `src/types/index.ts` :
 - **Structures (`structures`)** : Armatures modifiant le volume naturel du corps (vertugadin, corps à baleines, panier, crinoline cage, tournure).
 - **Corsets & Jupons (`corsets`, `jupons`)** : Dessous structurants et jupons d'apparat.
 - **Robes (`robes`)** : Robes d'apparat ou du quotidien (robe volante, robe à la française, robe à l'anglaise, robe-chemise, robe Empire, tea-gown, robe garçonne, robe en biais, tailleur Bar, robe fourreau, robe trapèze, robe portefeuille, mini-jupe...).

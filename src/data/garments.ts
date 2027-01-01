@@ -2935,6 +2935,291 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_LELOIR']
   },
   {
+    id: 'GAR_JUPE_ENTRAVEE',
+    name: 'Jupe entravée',
+    category: 'jupes',
+    periodIds: ['PER_XX_1910_1920'],
+    century: 20,
+    eraDates: 'vers 1910 – 1914',
+    definition: 'Jupe longue si étroite au niveau des chevilles ou des mollets qu’elle oblige à marcher à tout petits pas ; lancée à Paris vers 1910, elle est associée à Paul Poiret (voir sa fiche créateur), qui libère le buste du corset mais « entrave » les jambes.',
+    anatomicalRole: 'Serre les jambes sous le genou, parfois au moyen d’un lien intérieur, au point d’empêcher les grandes enjambées et de rendre difficile la montée en tramway ou en voiture.',
+    constructionDetails: 'Jupe droite très resserrée au bas, parfois drapée ou fendue, souvent surmontée d’une tunique courte ou d’une tunique « abat-jour » évasée ; certaines portent à l’intérieur une bande ou une jarretière reliant les deux jambes pour éviter de déchirer le tissu.',
+    materials: ['Satin et charmeuse de soie', 'Taffetas', 'Lainages fins', 'Lien intérieur de ruban'],
+    socialContext: 'Moquée dans les caricatures et les courses organisées « en jupe entravée », elle révèle les paradoxes de l’émancipation féminine : au moment où les suffragettes réclament le droit de vote, la mode impose une contrainte spectaculaire. Les gravures de George Barbier dans le « Journal des dames et des modes » en fixent l’image.',
+    evolution: 'Elle disparaît avec la Première Guerre mondiale : le travail des femmes impose des jupes plus larges et plus courtes. La jupe étroite revient avec la jupe crayon des années 1950.',
+    silhouetteEffect: 'Silhouette étroite en forme de toupie inversée, évasée en haut et resserrée aux chevilles.',
+    images: [
+      {
+        id: 'IMG_GAR_JUPE_ENTRAVEE',
+        title: 'Costumes parisiens n° 91, George Barbier, « Journal des dames et des modes » (1913)',
+        author: 'George Barbier',
+        year: '1913',
+        institution: 'Wikimedia Commons (Journal des dames et des modes)',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Costumes_Parisiens_No.91_George_Barbier,_1913.JPG',
+        imageUrl: '/images/historical/jupe_entravee_barbier_1913.jpg',
+        caption: 'Robe de taffetas gris à jupe très étroite aux chevilles, gilet de satin et col de linon.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BNF_GALLICA', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_TRENCH',
+    name: 'Trench-coat',
+    category: 'manteaux',
+    periodIds: ['PER_XX_1910_1920', 'PER_XX_1940_1950', 'PER_XX_1970_1980'],
+    century: 20,
+    eraDates: '1914 – aujourd’hui',
+    definition: 'Imperméable croisé en gabardine de coton, à col cranté, pattes d’épaule, rabat d’épaule (« gun flap ») et ceinture, porté par les officiers britanniques dans les tranchées (« trenches ») de la Première Guerre mondiale, d’où son nom.',
+    anatomicalRole: 'Protège de la pluie et du vent du cou aux genoux ; la ceinture, les rabats et le col relevable ferment le vêtement contre les intempéries.',
+    constructionDetails: 'Double boutonnage, rabat devant l’épaule droite, empiècement dans le dos pour écouler l’eau, pattes de poignet, ceinture à anneaux en D (à l’origine pour accrocher du matériel), doublure amovible. La gabardine, toile de coton serrée et imperméabilisée, est mise au point par Thomas Burberry en 1879 ; Aquascutum revendique aussi la paternité du modèle.',
+    materials: ['Gabardine de coton', 'Boutons de corne ou de cuir', 'Boucles et anneaux de métal'],
+    socialContext: 'Adopté par les civils après 1918, il devient le manteau des reporters, des détectives et des héros de cinéma (Humphrey Bogart dans « Casablanca », 1942) ; en France, il habille aussi bien les hommes que les femmes.',
+    evolution: 'Resté presque inchangé depuis un siècle, il est réinterprété par les créateurs (Saint Laurent, Burberry) et constitue une pièce de base du vestiaire mixte.',
+    silhouetteEffect: 'Silhouette longue, ceinturée et militaire, aux épaules nettes.',
+    images: [
+      {
+        id: 'IMG_GAR_TRENCH',
+        title: 'Le trench-coat, dessin documentaire du thésaurus AAT',
+        author: 'David Ring',
+        year: '2015',
+        institution: 'Getty Art & Architecture Thesaurus / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Trench_coat.tif',
+        imageUrl: '/images/historical/trench_coat_aat_drawing.jpg',
+        caption: 'Dessin : imperméable croisé à col, ceinture, rabats et nombreuses poches.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_ROBE_JERSEY',
+    name: 'Robe en jersey',
+    category: 'robes',
+    periodIds: ['PER_XX_1910_1920', 'PER_XX_1920_1930'],
+    century: 20,
+    eraDates: 'vers 1916 – 1930',
+    definition: 'Robe droite et souple en jersey, maille jusque-là réservée aux sous-vêtements masculins, que Gabrielle Chanel (voir sa fiche créateur) utilise dès 1916 pour une mode simple, confortable et sans corset.',
+    anatomicalRole: 'Suit le corps sans le contraindre ; la maille s’étire avec les mouvements, ce qui permet de marcher, de conduire ou de faire du sport.',
+    constructionDetails: 'Robe ou ensemble à coupe droite, encolure ronde ou en V, taille basse marquée par une ceinture lâche, jupe sous le genou ; poches plaquées, parfois garnitures de fourrure ou de galons. Le jersey, difficile à travailler car il se déforme, demande des coupes simples.',
+    materials: ['Jersey de laine (fabricant Rodier)', 'Jersey de soie', 'Galons et boutons simples'],
+    socialContext: 'En pleine guerre, le manque de tissus et le travail des femmes favorisent les vêtements pratiques. Le magazine américain « Harper’s Bazaar » publie en 1916 une robe en jersey de Chanel, qui se fait connaître à Deauville et à Biarritz par ses tenues sport-chic.',
+    evolution: 'Le jersey devient l’une des matières de la garçonne, puis du tailleur Chanel ; il revient en force avec la robe portefeuille des années 1970 et le prêt-à-porter.',
+    silhouetteEffect: 'Silhouette droite, souple et sans taille marquée.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_JERSEY',
+        title: 'Schéma pédagogique de la robe en jersey',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_robe_jersey.svg',
+        caption: 'Schéma original Modor : robe droite en maille souple, taille basse, jupe raccourcie.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_PETITE_ROBE_NOIRE',
+    name: 'Petite robe noire',
+    category: 'robes',
+    periodIds: ['PER_XX_1920_1930', 'PER_XX_1950_1960', 'PER_XX_1960_1970'],
+    century: 20,
+    eraDates: '1926 – aujourd’hui',
+    definition: 'Robe courte, simple et noire, sans ornement, que le « Vogue » américain d’octobre 1926 compare à la Ford T : un modèle que toutes les femmes peuvent porter. Elle est associée à Gabrielle Chanel, qui en fait un symbole d’élégance moderne.',
+    anatomicalRole: 'Couvre le corps d’une ligne droite et sobre, longueur au genou ; sa simplicité permet de l’adapter du jour au soir par les accessoires.',
+    constructionDetails: 'Robe droite en crêpe de Chine, en jersey ou en laine, à manches longues et étroites, taille basse, parfois plis ou découpes en biais ; aucune broderie. Au fil du siècle, elle devient fourreau, robe de cocktail en satin, robe sans manches.',
+    materials: ['Crêpe de Chine', 'Jersey de laine ou de soie', 'Satin et velours (versions du soir)'],
+    socialContext: 'Jusque-là, le noir est la couleur du deuil et des domestiques ; la petite robe noire en fait une couleur chic et démocratique, reproduite par la confection. Elle est reprise par Dior, Balenciaga, Givenchy (Audrey Hepburn dans « Diamants sur canapé », 1961) et Saint Laurent.',
+    evolution: 'Elle devient un classique intemporel, « la robe à avoir » de tout vestiaire féminin ; chaque époque en propose sa version.',
+    silhouetteEffect: 'Silhouette noire graphique et épurée, qui met en valeur les bijoux et le visage.',
+    images: [
+      {
+        id: 'IMG_GAR_PETITE_ROBE_NOIRE',
+        title: 'Schéma pédagogique de la petite robe noire',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_petite_robe_noire.svg',
+        caption: 'Schéma original Modor : robe droite noire à manches longues, taille basse, longueur sous le genou.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_ROBE_DE_STYLE',
+    name: 'Robe de style',
+    category: 'robes',
+    periodIds: ['PER_XX_1920_1930'],
+    century: 20,
+    eraDates: 'vers 1918 – 1930',
+    definition: 'Robe du soir ou d’après-midi des années 1920 à corsage droit et taille basse, et à jupe ample et évasée soutenue par de petits paniers ou des jupons, inspirée des robes du XVIIIe siècle ; Jeanne Lanvin (voir sa fiche créateur) en est la grande spécialiste.',
+    anatomicalRole: 'Offre une alternative romantique à la robe droite de la garçonne : le buste reste plat, mais la jupe s’arrondit sur les hanches.',
+    constructionDetails: 'Corsage sans manches ou à petites manches, droit et lâche ; jupe froncée ou plissée, tenue par des paniers légers en crin ou en baleines, des jupons de tulle ou de taffetas ; ornements de broderies, de perles, de rubans et de fleurs appliquées.',
+    materials: [
+      'Taffetas et faille de soie',
+      'Tulle et organdi',
+      'Velours',
+      'Broderies de perles et de fils métalliques'
+    ],
+    socialContext: 'Elle convient aux jeunes filles et aux femmes qui ne souhaitent pas adopter la silhouette tubulaire ; elle est portée pour les bals, les mariages et les réceptions. Les couleurs pastel et le « bleu Lanvin » la caractérisent.',
+    evolution: 'Elle disparaît avec le retour de la taille naturelle vers 1930, mais son idée d’une jupe volumineuse revient avec le New Look de 1947.',
+    silhouetteEffect: 'Buste droit et jupe arrondie en corolle sur les hanches.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_DE_STYLE',
+        title: 'Robe de style de Jeanne Lanvin (automne-hiver 1924–1925)',
+        author: 'Jeanne Lanvin',
+        year: '1924 – 1925',
+        institution: 'The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Robe_de_Style_MET_DP144193.jpg',
+        imageUrl: '/images/historical/robe_de_style_lanvin_1924.jpg',
+        caption: 'Robe de style Lanvin claire à jupe ample, nœud de velours noir et broderies argentées.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_MAD_PARIS', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_PYJAMA_PLAGE',
+    name: 'Pyjama de plage',
+    category: 'pantalons',
+    periodIds: ['PER_XX_1920_1930', 'PER_XX_1930_1940'],
+    century: 20,
+    eraDates: 'vers 1925 – 1939',
+    definition: 'Ensemble de plage composé d’un pantalon très large et d’un haut ou d’une veste légère, porté par les femmes sur la Côte d’Azur, au Lido ou à Deauville : c’est l’une des premières occasions où le pantalon féminin est socialement admis.',
+    anatomicalRole: 'Couvre les jambes d’un pantalon fluide, évasé comme une jupe, qui protège du soleil et permet de marcher ou de s’asseoir sur le sable sans gêne.',
+    constructionDetails: 'Pantalon taille haute très ample, parfois en biais, haut sans manches ou boléro ; cotonnades imprimées, rayures, jersey ou crêpe ; accessoires : chapeau à large bord, lunettes de soleil, sandales.',
+    materials: ['Cotonnade imprimée ou rayée', 'Jersey', 'Crêpe de soie ou de rayonne'],
+    socialContext: 'Le développement des vacances de la haute société sur la Riviera en été, puis des congés payés de 1936, popularise les tenues de loisirs. Les couturiers (Chanel, Patou, Schiaparelli) proposent des pyjamas de plage, qui choquent encore hors des plages.',
+    evolution: 'Il prépare l’adoption du pantalon féminin de ville, qui ne se généralise qu’après 1960, et réapparaît dans le pantalon palazzo des années 1970.',
+    silhouetteEffect: 'Silhouette longue et fluide, aux jambes larges comme une jupe.',
+    images: [
+      {
+        id: 'IMG_GAR_PYJAMA_PLAGE',
+        title: 'Femme posant au bord de la mer en pyjama de plage (années 1930)',
+        author: 'Anonyme',
+        year: 'entre 1930 et 1940',
+        institution: 'State Library of Queensland / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:StateLibQld_1_197511_Woman_posing_at_the_seaside_in_her_beach_pyjamas,_1930-1940.jpg',
+        imageUrl: '/images/historical/pyjama_plage_statelibqld.jpg',
+        caption: 'Pantalon très large et veste légère : la mode du pyjama de plage se diffuse bien au-delà de la France dans les années 1930.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_BLOUSON_AVIATEUR',
+    name: 'Blouson d’aviateur',
+    category: 'vestes',
+    periodIds: ['PER_XX_1930_1940', 'PER_XX_1940_1950', 'PER_XX_1980_1990'],
+    century: 20,
+    eraDates: 'vers 1920 – aujourd’hui',
+    definition: 'Veste courte en cuir portée par les pilotes dans des cockpits ouverts et non chauffés, souvent doublée et à col de mouton retourné, devenue après 1945 un classique du vestiaire civil.',
+    anatomicalRole: 'Protège le buste, le cou et les bras du froid et du vent en altitude, sans gêner les mouvements dans le cockpit grâce à sa longueur à la taille.',
+    constructionDetails: 'Cuir de chèvre, de cheval ou de mouton, doublure chaude ; fermeture éclair ou boutonnage croisé, col de mouton ou de fourrure, taille et poignets resserrés (tricot ou pattes), poches plaquées ou en biais. Les armées de l’air codifient des modèles (A-2 américain de 1931, B-3 en mouton retourné).',
+    materials: [
+      'Cuir de chèvre, de cheval ou de mouton',
+      'Mouton retourné (peau lainée)',
+      'Bord-côte de laine',
+      'Fermeture éclair métallique'
+    ],
+    socialContext: 'Les aviateurs de l’Aéropostale et les héros de l’aviation comme Charles Lindbergh (traversée de l’Atlantique en 1927) rendent le blouson célèbre ; après la guerre, il devient l’emblème de la jeunesse rebelle au cinéma et le « perfecto » de la moto en dérive.',
+    evolution: 'Le blouson d’aviateur inspire le bomber en nylon (MA-1, années 1950) et reste une pièce emblématique de la mode masculine puis mixte.',
+    silhouetteEffect: 'Carrure épaisse et taille resserrée, silhouette courte et virile.',
+    images: [
+      {
+        id: 'IMG_GAR_BLOUSON_AVIATEUR',
+        title: 'Blouson d’aviateur en cuir d’Abercrombie & Fitch porté par Charles Lindbergh (années 1940)',
+        author: 'Abercrombie & Fitch',
+        year: 'probablement années 1940',
+        institution: 'Digital Public Library of America (DPLA) / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Brown_Leather_Double_Breasted_Flight_Jacket_Belonging_to_Charles_Lindbergh_-_DPLA_-_cb7f8df8477f3c68022081ec8c3e5282_(page_10).jpg',
+        imageUrl: '/images/historical/blouson_aviateur_lindbergh.jpg',
+        caption: 'Blouson de vol croisé en cuir brun, l’un des nombreux blousons portés par l’aviateur Charles Lindbergh.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MET_COSTUME', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_COSTUME_ZAZOU',
+    name: 'Costume zazou',
+    category: 'vestes',
+    periodIds: ['PER_XX_1940_1950'],
+    century: 20,
+    eraDates: 'vers 1940 – 1945',
+    definition: 'Tenue provocante des jeunes amateurs de jazz swing du Paris de l’Occupation : veste longue à épaules larges, pantalon étroit et court, chaussures à semelles épaisses, parapluie toujours fermé ; le nom vient de la chanson « Je suis swing » de Johnny Hess (1938).',
+    anatomicalRole: 'Exagère les proportions : veste très longue qui descend presque aux genoux, pantalon resserré qui laisse voir les chaussettes blanches, cheveux longs gominés.',
+    constructionDetails: 'Veste à carreaux ou à rayures, très longue, à épaules rembourrées et col haut ; pantalon étroit « tuyau de poêle » raccourci ; cravate fine, chemise à col haut ; chaussures à semelles compensées. Les jeunes femmes zazous portent jupes courtes, vestes longues, épaules carrées et lunettes noires.',
+    materials: [
+      'Lainages à carreaux ou rayés',
+      'Tissus de remplacement (fibres artificielles)',
+      'Semelles de liège ou de bois'
+    ],
+    socialContext: 'En pleine pénurie de tissu et sous le contrôle de la propagande de Vichy, l’excès vestimentaire des zazous est une provocation. Ils sont dénoncés par la presse collaborationniste et pourchassés en 1942 ; certains arborent une étoile jaune marquée « Zazou » pour se moquer de l’étoile imposée aux juifs, ce qui les expose à l’arrestation.',
+    evolution: 'Inspiré du « zoot suit » des jeunes Afro-Américains et Mexicains-Américains, il disparaît à la Libération mais annonce les cultures jeunes qui s’expriment par le vêtement (rockers, yéyés, punks).',
+    silhouetteEffect: 'Veste longue et large sur un pantalon étroit : une silhouette en trapèze inversé.',
+    images: [
+      {
+        id: 'IMG_GAR_COSTUME_ZAZOU',
+        title: 'Costume zazou typique, dessin colorisé (2021)',
+        author: 'Jnl (dessin original) et contributeur de Wikimedia Commons (colorisation)',
+        year: '2021',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Zazou_in_color.svg',
+        imageUrl: '/images/historical/costume_zazou_illustration.jpg',
+        caption: 'Illustration moderne : veste longue à carreaux, pantalon étroit, chaussures épaisses et parapluie fermé.',
+        credit: 'Illustration : contributeurs de Wikimedia Commons, CC BY-SA 4.0',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_BIKINI',
+    name: 'Bikini',
+    category: 'sous-vetements',
+    periodIds: ['PER_XX_1940_1950', 'PER_XX_1950_1960', 'PER_XX_1960_1970'],
+    century: 20,
+    eraDates: '1946 – aujourd’hui',
+    definition: 'Maillot de bain deux-pièces très réduit, découvrant le nombril, présenté par l’ingénieur Louis Réard le 5 juillet 1946 à la piscine Molitor à Paris et nommé d’après l’atoll de Bikini, où les États-Unis venaient d’effectuer des essais nucléaires.',
+    anatomicalRole: 'Couvre seulement la poitrine et le bas du bassin, laissant le ventre et le dos nus au soleil et à l’eau.',
+    constructionDetails: 'Soutien-gorge à triangles noués, culotte basse échancrée ; le modèle de Réard est en coton imprimé d’un motif de coupures de journaux. Quelques semaines plus tôt, Jacques Heim (voir sa fiche créateur) avait lancé l’« Atome », deux-pièces moins échancré.',
+    materials: ['Coton imprimé', 'Laine tricotée puis maille élastique (Lastex, élasthanne)', 'Nylon'],
+    socialContext: 'Aucun mannequin n’accepte de le présenter : c’est une danseuse du Casino de Paris, Micheline Bernardini, qui le porte. Longtemps jugé indécent et interdit sur certaines plages, il triomphe grâce au cinéma (Brigitte Bardot dans les années 1950, Ursula Andress en 1962).',
+    evolution: 'Il devient le maillot féminin le plus répandu dans les années 1960–1970, puis se décline en monokini, string ou trikini.',
+    silhouetteEffect: 'Corps presque nu, silhouette dessinée par le bronzage.',
+    images: [
+      {
+        id: 'IMG_GAR_BIKINI',
+        title: 'Schéma pédagogique du bikini',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_bikini.svg',
+        caption: 'Schéma original Modor : soutien-gorge triangulaire et culotte basse découvrant le nombril.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_BRUNA_DESSOUS', 'SRC_MAD_PARIS']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

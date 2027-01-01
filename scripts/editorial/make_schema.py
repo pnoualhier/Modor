@@ -2,7 +2,7 @@
 """Génère une planche « schéma pédagogique original » (SVG) au style des planches Modor.
 
 Usage : python3 scripts/editorial/make_schema.py <nom> "<Titre>" "<Sous-titre>" <dessin> "légende 1" "légende 2" ...
-Dessins disponibles : costume_slim, sac_mini, costume_fluide, sac_matelasse, carre, generic.
+Dessins disponibles : costume_slim, sac_mini, costume_fluide, sac_matelasse, carre, robe_droite, blouson, deux_pieces, generic.
 """
 import sys
 from pathlib import Path
@@ -63,6 +63,36 @@ DRAWINGS = {
   <line x1="230" y1="630" x2="230" y2="650" stroke="{ACC}" stroke-width="2"/>
   <line x1="570" y1="630" x2="570" y2="650" stroke="{ACC}" stroke-width="2"/>
   <text x="400" y="675" font-family="Georgia, serif" font-size="18" fill="{ACC}" text-anchor="middle">environ 90 × 90 cm — ourlet roulotté à la main</text>''',
+    # Robe droite courte à manches longues, taille basse (petite robe noire, robe en jersey)
+    'robe_droite': f'''
+  <circle cx="400" cy="220" r="40" fill="none" stroke="{INK}" stroke-width="3"/>
+  <path d="M355 290 L445 290 L462 470 L470 700 L330 700 L338 470 Z" fill="#2A2927" stroke="{INK}" stroke-width="3"/>
+  <path d="M355 290 L318 520 L334 524 L362 360" fill="#2A2927" stroke="{INK}" stroke-width="3"/>
+  <path d="M445 290 L482 520 L466 524 L438 360" fill="#2A2927" stroke="{INK}" stroke-width="3"/>
+  <path d="M378 290 L400 320 L422 290" fill="none" stroke="{SOFT}" stroke-width="2"/>
+  <line x1="338" y1="470" x2="462" y2="470" stroke="{ACC}" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M345 700 L360 860 M455 700 L440 860" stroke="{INK}" stroke-width="3"/>
+  <text x="520" y="476" font-family="Georgia, serif" font-size="16" fill="{ACC}">taille basse</text>
+  <text x="520" y="700" font-family="Georgia, serif" font-size="16" fill="{ACC}">sous le genou</text>''',
+    # Blouson court en cuir à col de mouton retourné, ceinture et poignets en côtes
+    'blouson': f'''
+  <path d="M330 300 L470 300 L500 540 L300 540 Z" fill="#7A4B2A" stroke="{INK}" stroke-width="3"/>
+  <path d="M330 300 C360 350 440 350 470 300 L455 280 C430 320 370 320 345 280 Z" fill="#E9D8C0" stroke="{INK}" stroke-width="2"/>
+  <path d="M330 300 L280 520 L305 530 L345 380" fill="#7A4B2A" stroke="{INK}" stroke-width="3"/>
+  <path d="M470 300 L520 520 L495 530 L455 380" fill="#7A4B2A" stroke="{INK}" stroke-width="3"/>
+  <rect x="300" y="540" width="200" height="26" fill="#4A3020" stroke="{INK}" stroke-width="2"/>
+  <line x1="400" y1="330" x2="400" y2="566" stroke="{SOFT}" stroke-width="3"/>
+  <rect x="279" y="518" width="28" height="16" fill="#4A3020" stroke="{INK}" stroke-width="1.5" transform="rotate(12 293 526)"/>
+  <rect x="493" y="518" width="28" height="16" fill="#4A3020" stroke="{INK}" stroke-width="1.5" transform="rotate(-12 507 526)"/>
+  <text x="400" y="610" font-family="Georgia, serif" font-size="18" fill="{ACC}" text-anchor="middle">col en mouton retourné — fermeture éclair — taille en côtes</text>''',
+    # Maillot deux-pièces très échancré
+    'deux_pieces': f'''
+  <circle cx="400" cy="220" r="40" fill="none" stroke="{INK}" stroke-width="3"/>
+  <path d="M360 290 L440 290 L455 520 L440 640 L360 640 L345 520 Z" fill="none" stroke="{SOFT}" stroke-width="2"/>
+  <path d="M358 360 C370 330 395 335 398 362 C405 335 430 330 442 360 C430 385 410 388 400 372 C390 388 370 385 358 360 Z" fill="{ACC}" stroke="{INK}" stroke-width="2"/>
+  <path d="M352 560 L448 560 L430 600 L400 618 L370 600 Z" fill="{ACC}" stroke="{INK}" stroke-width="2"/>
+  <line x1="300" y1="470" x2="500" y2="470" stroke="{INK}" stroke-width="1" stroke-dasharray="4 6"/>
+  <text x="400" y="460" font-family="Georgia, serif" font-size="16" fill="{ACC}" text-anchor="middle">nombril découvert</text>''',
     'generic': f'<rect x="300" y="300" width="200" height="400" fill="none" stroke="{INK}" stroke-width="3"/>',
 }
 

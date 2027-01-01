@@ -113,7 +113,7 @@ describe('Interactions & Parcours Utilisateur', () => {
   describe('4. Disponibilité des Données pour le Mode Hors Ligne', () => {
     it('met à disposition les collections documentaires de manière synchrone et autonome', () => {
       expect(HISTORICAL_PERIODS.length).toBe(22);
-      expect(HISTORICAL_GARMENTS.length).toBe(106);
+      expect(HISTORICAL_GARMENTS.length).toBe(115);
       expect(HISTORICAL_DESIGNERS.length).toBe(58);
       expect(HISTORICAL_SOURCES.length).toBe(13);
       expect(SILHOUETTE_DEFINITIONS.length).toBe(13);

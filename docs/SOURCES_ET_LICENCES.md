@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **173 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **182 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **109 ressources de vêtements & structures** (`src/data/garments.ts`, soit **101** planches patrimoniales et **8** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
+- **118 ressources de vêtements & structures** (`src/data/garments.ts`, soit **107** planches patrimoniales et **11** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -118,7 +118,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **173 ressources 
 | **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
 | **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (109 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (118 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -198,6 +198,15 @@ Le corpus embarqué dans `/public/images/historical/` totalise **173 ressources 
 | `schema_sac_matelasse.svg` | Schéma pédagogique du sac matelassé à chaîne | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
 | `sac_kelly_crocodile.jpg` | Sac Kelly d’Hermès en crocodile rouge | Patrimoine | Photo Herry Lawford / CC BY 2.0 |
 | `gants_soiree_bon_marche_1885.jpg` | Gants longs de soirée vendus par le Bon Marché (1885) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `jupe_entravee_barbier_1913.jpg` | Costumes parisiens n° 91, George Barbier, « Journal des dames et des modes » (1913) | Patrimoine | Wikimedia Commons (Journal des dames et des modes) / Domaine Public |
+| `trench_coat_aat_drawing.jpg` | Le trench-coat, dessin documentaire du thésaurus AAT | Patrimoine | Getty Art & Architecture Thesaurus / Wikimedia Commons / CC0 |
+| `schema_robe_jersey.svg` | Schéma pédagogique de la robe en jersey | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_petite_robe_noire.svg` | Schéma pédagogique de la petite robe noire | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `robe_de_style_lanvin_1924.jpg` | Robe de style de Jeanne Lanvin (automne-hiver 1924–1925) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `pyjama_plage_statelibqld.jpg` | Femme posant au bord de la mer en pyjama de plage (années 1930) | Patrimoine | State Library of Queensland / Wikimedia Commons / Domaine Public |
+| `blouson_aviateur_lindbergh.jpg` | Blouson d’aviateur en cuir d’Abercrombie & Fitch porté par Charles Lindbergh (années 1940) | Patrimoine | Digital Public Library of America (DPLA) / Wikimedia Commons / Domaine Public |
+| `costume_zazou_illustration.jpg` | Costume zazou typique, dessin colorisé (2021) | Patrimoine | Photo Jnl (dessin original) et contributeur de Wikimedia Commons (colorisation) / CC BY-SA 4.0 |
+| `schema_bikini.svg` | Schéma pédagogique du bikini | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |
