@@ -12,6 +12,23 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.13.0] — 2027-01-01
+
+### ✂️ Sous-lot éditorial 6B — Métiers d'art & créateurs contemporains (+6 fiches, total 50 créateurs) — Jalon 2 atteint
+- **6 fiches créateurs** : la modiste Caroline Reboux (`DES_REBOUX`), le bottier Roger Vivier (`DES_VIVIER`), Christian Louboutin (`DES_LOUBOUTIN`), la Maison Lesage, brodeur (`DES_LESAGE`, dates de la maison depuis 1924), l'illustrateur René Gruau (`DES_GRUAU`), Hedi Slimane (`DES_SLIMANE`).
+- Les fiches renvoient aux pièces déjà présentes : chapeau cloche (Reboux), talon aiguille (Vivier, invention présentée comme discutée), talons rouges (semelle rouge de Louboutin, protégée comme marque par la CJUE en 2018).
+- **Jalon 2 atteint** : 82 vêtements (cible 70) et 50 créateurs (cible 50).
+
+### 🖼️ Iconographie (+5 images, total 146)
+- Portrait de Caroline Reboux (domaine public), souliers Vivier pour Dior (photo Sheila Thomson, CC BY 2.0), Christian Louboutin (Claudio Conti, CC BY 3.0), veste Saint Laurent « Hommage à Van Gogh » brodée par Lesage (photo Jean-Pierre Dalbéra, CC BY 2.0), Hedi Slimane (Yann Rzepka, CC BY-SA 4.0). René Gruau utilise le monogramme : ses dessins sont protégés par le droit d'auteur.
+
+### 🔎 Recherche, tests & version
+- 6 synonymes ajoutés (`semelle rouge`, `brodeur`, `broderie`, `dior homme`, `skinny`, `illustrateur`).
+- Compteurs mis à jour (50 créateurs, 146 images) ; test : présence des 6 nouveaux noms.
+- Version **1.13.0**.
+
+---
+
 ## [1.12.0] — 2027-01-01
 
 ### 🏛️ Sous-lot éditorial 6A — Grands créateurs absents, XIXe – milieu du XXe siècle (+9 fiches, total 44 créateurs)

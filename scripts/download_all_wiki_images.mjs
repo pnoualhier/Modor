@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 138 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 143 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -568,6 +568,26 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'jacques_fath_1950.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jacques_Fath_with_wife_1950.jpg?width=2000'
+  },
+  {
+    filename: 'caroline_reboux_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Milliner_Caroline_Reboux.jpg?width=2000'
+  },
+  {
+    filename: 'roger_vivier_dior_souliers.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Vivier.jpg?width=2000'
+  },
+  {
+    filename: 'christian_louboutin_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Louboutin.jpg?width=2000'
+  },
+  {
+    filename: 'lesage_broderie_ysl_van_gogh_1988.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/1988_Yves_Saint_Laurent_Jacket,_%22Homage_to_Vincent_van_Gogh%22_(Mus%C3%A9e_Yves_Saint_Laurent,_Paris).jpg?width=2000'
+  },
+  {
+    filename: 'hedi_slimane_portrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hedi_Slimane_in_2015.jpg?width=2000'
   }
 ];
 

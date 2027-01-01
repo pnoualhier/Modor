@@ -80,12 +80,12 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **141 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **146 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
 - **85 ressources de vêtements & structures** (`src/data/garments.ts`, soit **82** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
-- **34 portraits et œuvres de créateurs** (`src/data/designers.ts`). Dix créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*) utilisent le repli typographique monogrammé (`images: []`).
+- **39 portraits et œuvres de créateurs** (`src/data/designers.ts`). Onze créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*) utilisent le repli typographique monogrammé (`images: []`).
 
-### 4.1. Échantillon des Portraits & Pièces de Créateurs (34 ressources)
+### 4.1. Échantillon des Portraits & Pièces de Créateurs (39 ressources)
 
 | Créateur / Créatrice | Fichier Local | Institution / Source de Référence | Licence |
 | :--- | :--- | :--- | :--- |
@@ -109,6 +109,11 @@ Le corpus embarqué dans `/public/images/historical/` totalise **141 ressources 
 | **Mariano Fortuny** (1871–1949) | `mariano_fortuny_autoportrait.jpg` | Musée Fortuny, Venise / Wikimedia Commons | Domaine Public |
 | **Lucien Lelong** (1889–1958) | `lucien_lelong_1925.jpg` | Library of Congress / Wikimedia Commons | Domaine Public |
 | **Jacques Fath** (1912–1954) | `jacques_fath_1950.jpg` | Nationaal Archief, La Haye / Wikimedia Commons | CC0 |
+| **Caroline Reboux** (1837–1927) | `caroline_reboux_portrait.jpg` | Wikimedia Commons | Domaine Public |
+| **Roger Vivier** (1907–1998) | `roger_vivier_dior_souliers.jpg` | Wikimedia Commons | CC BY 2.0 |
+| **Christian Louboutin** (né en 1963) | `christian_louboutin_portrait.jpg` | Wikimedia Commons | CC BY 3.0 |
+| **Maison Lesage (Albert et François Lesage)** (maison fondée en 1924) | `lesage_broderie_ysl_van_gogh_1988.jpg` | Musée Yves Saint Laurent Paris / Wikimedia Commons | CC BY 2.0 |
+| **Hedi Slimane** (né en 1968) | `hedi_slimane_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
 
 ### 4.2. Échantillon des Ressources de Vêtements & Structures (85 ressources)
 

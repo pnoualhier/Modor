@@ -123,7 +123,9 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(designerNames).toContain('Simon Porte Jacquemus');
     expect(designerNames).toContain('Marine Serre');
     // Sous-lot 6A — grands créateurs absents (XIXe – milieu du XXe siècle)
-    for (const name of ['Jacques Doucet', 'Callot Sœurs', 'John Redfern & Charles Poynter Redfern', 'Mariano Fortuny', 'Lucien Lelong', 'Marcel Rochas', 'Nina Ricci', 'Robert Piguet', 'Jacques Fath']) {
+    for (const name of ['Jacques Doucet', 'Callot Sœurs', 'John Redfern & Charles Poynter Redfern', 'Mariano Fortuny', 'Lucien Lelong', 'Marcel Rochas', 'Nina Ricci', 'Robert Piguet', 'Jacques Fath',
+      // Sous-lot 6B — métiers d'art & créateurs contemporains
+      'Caroline Reboux', 'Roger Vivier', 'Christian Louboutin', 'Maison Lesage (Albert et François Lesage)', 'René Gruau', 'Hedi Slimane']) {
       expect(designerNames).toContain(name);
     }
   });
@@ -229,10 +231,10 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 82 vêtements, 44 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 82 vêtements, 50 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
     expect(HISTORICAL_GARMENTS).toHaveLength(82);
-    expect(HISTORICAL_DESIGNERS).toHaveLength(44);
+    expect(HISTORICAL_DESIGNERS).toHaveLength(50);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });
 });

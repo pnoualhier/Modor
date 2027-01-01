@@ -39,7 +39,7 @@ export const App: React.FC = () => {
         {/* Section 6: Le patrimoine du vestiaire (82 pièces décryptées) */}
         <WardrobeShowcase />
 
-        {/* Section 7: Créateurs et maisons de mode (44 grands couturiers) */}
+        {/* Section 7: Créateurs et maisons de mode (50 grands couturiers) */}
         <DesignersShowcase />
 
         {/* Section 8: Galerie et documents historiques (Fonds muséaux) */}

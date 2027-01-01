@@ -29,8 +29,8 @@ describe('Landing Page Metrics & Integrity', () => {
   });
 
   it('should match exact counts of historical designers', () => {
-    expect(METRICS.designersCount).toBe(44);
-    expect(HISTORICAL_DESIGNERS.length).toBe(44);
+    expect(METRICS.designersCount).toBe(50);
+    expect(HISTORICAL_DESIGNERS.length).toBe(50);
   });
 
   it('should match exact counts of quizzes, silhouettes, anatomy models and museum sources', () => {

@@ -1553,5 +1553,215 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
       }
     ],
     sourceIds: ['SRC_FHCM', 'SRC_GALLIERA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'DES_REBOUX',
+    name: 'Caroline Reboux',
+    birthYear: 1837,
+    deathYear: 1927,
+    nationality: 'Française',
+    fashionHouse: 'Maison Caroline Reboux (rue de la Paix, Paris)',
+    activeDecades: ['1860s', '1870s', '1880s', '1890s', '1900s', '1910s', '1920s'],
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1920_1930'],
+    biography: 'Modiste remarquée vers 1860 par la princesse de Metternich, qui la présente à l’impératrice Eugénie, Caroline Reboux installe sa maison rue de la Paix en 1865 et devient la « reine des modistes ». Pendant plus de soixante ans, elle coiffe les élégantes, les actrices et les reines d’Europe. À la fin de sa vie, sa maison, reprise par Lucienne Rabaté, lance le chapeau cloche en feutre des Années folles.',
+    innovations: [
+      'Chapeaux modelés directement sur la tête de la cliente',
+      'Chapeau cloche en feutre découpé et façonné à même la tête (années 1920)',
+      'Collaboration avec les couturiers : ses chapeaux accompagnent les modèles de Vionnet et de Worth'
+    ],
+    iconicCreations: [
+      'Capotes et petits chapeaux de l’impératrice Eugénie',
+      'Grands chapeaux à plumes de la Belle Époque',
+      'Chapeaux cloches portés par Marlene Dietrich et les garçonnes'
+    ],
+    historicalInfluence: 'Elle a fait de la modiste parisienne une créatrice à part entière et fixé la forme du chapeau cloche.',
+    images: [
+      {
+        id: 'IMG_DES_REBOUX',
+        title: 'La modiste Caroline Reboux (portrait photographique)',
+        author: 'Photographe anonyme',
+        year: 'vers 1900',
+        institution: 'Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Milliner_Caroline_Reboux.jpg',
+        imageUrl: '/images/historical/caroline_reboux_portrait.jpg',
+        caption: 'Caroline Reboux (1837–1927), modiste de l’impératrice Eugénie puis des élégantes de la Belle Époque.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'DES_VIVIER',
+    name: 'Roger Vivier',
+    birthYear: 1907,
+    deathYear: 1998,
+    nationality: 'Française',
+    fashionHouse: 'Roger Vivier (rue François-Ier, puis faubourg Saint-Honoré, Paris)',
+    activeDecades: ['1930s', '1950s', '1960s', '1970s'],
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1960_1970'],
+    biography: 'Formé à la sculpture aux Beaux-Arts, Roger Vivier dessine des souliers dès les années 1930 pour plusieurs fabricants. De 1953 à 1963, il crée les chaussures de Christian Dior, dans une collaboration sans précédent entre un couturier et un bottier ; il chausse la reine Élisabeth II pour son couronnement en 1953. Il ouvre sa propre maison en 1963. Surnommé le « Fabergé de la chaussure », il est associé à l’histoire du talon aiguille, dont l’invention est aussi revendiquée par des fabricants italiens.',
+    innovations: [
+      'Talon aiguille très fin à armature métallique (années 1954–1955)',
+      'Talon « virgule » recourbé (1963) et talon « choc »',
+      'Premières chaussures signées conjointement par un couturier et un bottier (Dior – Vivier)'
+    ],
+    iconicCreations: [
+      'Les escarpins brodés de grenats du couronnement d’Élisabeth II (1953)',
+      'L’escarpin « Belle Vivier » à boucle carrée, porté par Catherine Deneuve dans Belle de jour (1967)',
+      'Les cuissardes pour Saint Laurent (1963)'
+    ],
+    historicalInfluence: 'Il a fait du soulier un objet de haute couture ; sa maison a été relancée en 2000.',
+    images: [
+      {
+        id: 'IMG_DES_VIVIER',
+        title: 'Souliers de Roger Vivier pour Christian Dior',
+        author: 'Sheila Thomson (photographie)',
+        year: 'années 1950–1960 (photographie 2006)',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Roger_Vivier.jpg',
+        imageUrl: '/images/historical/roger_vivier_dior_souliers.jpg',
+        caption: 'Souliers dessinés par Roger Vivier pour la maison Christian Dior, présentés dans une exposition.',
+        credit: 'Photographie : Sheila Thomson, CC BY 2.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
+    id: 'DES_LOUBOUTIN',
+    name: 'Christian Louboutin',
+    birthYear: 1963,
+    nationality: 'Française',
+    fashionHouse: 'Christian Louboutin (rue Jean-Jacques-Rousseau, Paris)',
+    activeDecades: ['1990s', '2000s', '2010s', '2020s'],
+    periodIds: ['PER_XX_1990_2000', 'PER_XXI_2000_2010', 'PER_XXI_2010_2020'],
+    biography: 'Fasciné adolescent par les danseuses des Folies Bergère, Christian Louboutin se forme chez le fabricant Charles Jourdan puis auprès de Roger Vivier. Il ouvre sa boutique à Paris en 1991. En 1993, il peint au vernis à ongles rouge la semelle d’un prototype : la semelle rouge devient sa signature, protégée comme marque, ce que la Cour de justice de l’Union européenne a confirmé en 2018.',
+    innovations: [
+      'La semelle laquée rouge comme signe distinctif de la marque',
+      'Talons très hauts et cambrures spectaculaires (escarpin Pigalle, talon de 12 cm)',
+      'Extension vers la maroquinerie, la beauté et les souliers masculins cloutés'
+    ],
+    iconicCreations: [
+      'L’escarpin Pigalle (2004)',
+      'L’escarpin So Kate (2013)',
+      'Les baskets et mocassins cloutés pour homme'
+    ],
+    historicalInfluence: 'Il a fait de la semelle rouge, écho lointain des talons rouges de la cour de Louis XIV, l’un des codes les plus reconnaissables du luxe contemporain.',
+    images: [
+      {
+        id: 'IMG_DES_LOUBOUTIN',
+        title: 'Christian Louboutin en 2011',
+        author: 'Claudio Conti (capture d’un documentaire pour W Magazine)',
+        year: '2011',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Christian_Louboutin.jpg',
+        imageUrl: '/images/historical/christian_louboutin_portrait.jpg',
+        caption: 'Christian Louboutin (né en 1963), créateur des souliers à semelle rouge.',
+        credit: 'Image : Claudio Conti, CC BY 3.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
+    id: 'DES_LESAGE',
+    name: 'Maison Lesage (Albert et François Lesage)',
+    birthYear: 1924,
+    nationality: 'Française',
+    fashionHouse: 'Maison Lesage, brodeur (Paris, puis Pantin)',
+    activeDecades: ['1920s', '1930s', '1950s', '1960s', '1980s', '1990s', '2000s', '2010s', '2020s'],
+    periodIds: ['PER_XX_1930_1940', 'PER_XX_1950_1960', 'PER_XX_1980_1990', 'PER_XXI_2000_2010'],
+    biography: 'En 1924, Albert Lesage et sa femme Marie-Louise reprennent l’atelier du brodeur Michonet, fondé en 1858 et fournisseur de Worth. Dans les années 1930, la maison brode les modèles de Vionnet et les créations surréalistes d’Elsa Schiaparelli. Leur fils François Lesage (1929–2011) la dirige à partir de 1949 et travaille avec Balmain, Dior, Saint Laurent, Lacroix et Chanel, qui rachète l’atelier en 2002. Les dates indiquées sont celles de la maison.',
+    innovations: [
+      'Broderies-tableaux en paillettes, perles, tubes et rubans pour la haute couture',
+      'Dialogue direct avec les couturiers, de Schiaparelli à Saint Laurent',
+      'Création en 1992 d’une école de broderie pour transmettre le savoir-faire'
+    ],
+    iconicCreations: [
+      'Les broderies du « Zodiaque » et du « Cirque » de Schiaparelli (1938)',
+      'Les vestes Iris et Tournesols de Saint Laurent en hommage à Van Gogh (1988)',
+      'Les broderies des collections Métiers d’art de Chanel'
+    ],
+    historicalInfluence: 'Emblème des métiers d’art parisiens, elle montre que la haute couture repose sur des ateliers indépendants de très haut niveau.',
+    images: [
+      {
+        id: 'IMG_DES_LESAGE',
+        title: 'Veste du soir « Hommage à Van Gogh » d’Yves Saint Laurent brodée par Lesage (printemps-été 1988)',
+        author: 'Jean-Pierre Dalbéra (photographie)',
+        year: '1988 (photographie 2022)',
+        institution: 'Musée Yves Saint Laurent Paris / Wikimedia Commons',
+        license: 'CC BY 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:1988_Yves_Saint_Laurent_Jacket,_%22Homage_to_Vincent_van_Gogh%22_(Mus%C3%A9e_Yves_Saint_Laurent,_Paris).jpg',
+        imageUrl: '/images/historical/lesage_broderie_ysl_van_gogh_1988.jpg',
+        caption: 'Veste entièrement brodée de paillettes, de perles et de rubans par la maison Lesage d’après les tableaux de Van Gogh.',
+        credit: 'Photographie : Jean-Pierre Dalbéra, CC BY 2.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_FHCM']
+  },
+  {
+    id: 'DES_GRUAU',
+    name: 'René Gruau',
+    birthYear: 1909,
+    deathYear: 2004,
+    nationality: 'Italienne (naturalisé français)',
+    fashionHouse: 'Illustrateur indépendant (Vogue, L’Officiel, Christian Dior)',
+    activeDecades: ['1930s', '1940s', '1950s', '1960s'],
+    periodIds: ['PER_XX_1940_1950', 'PER_XX_1950_1960'],
+    biography: 'Né Renato Zavagli-Ricciardelli à Rimini, il prend le nom de sa mère, Gruau, et s’installe à Paris dans les années 1930. Illustrateur des grands magazines, il devient l’image de la maison Christian Dior, dont il dessine les affiches de parfums à partir de 1947. Son trait noir, ses aplats de couleur et ses silhouettes élancées ont défini l’image de la couture parisienne des années 1950.',
+    innovations: [
+      'Style graphique à grands traits de pinceau noir et aplats rouges',
+      'Affiche publicitaire de mode conçue comme une œuvre d’art',
+      'Silhouettes stylisées qui racontent un vêtement en quelques lignes'
+    ],
+    iconicCreations: [
+      'Les affiches des parfums Miss Dior et Diorama',
+      'Les couvertures de L’Officiel et de Vogue des années 1940–1950',
+      'Les campagnes pour les bas Dior et le Lido'
+    ],
+    historicalInfluence: 'Dernier grand illustrateur de mode avant le triomphe de la photographie, il a fixé l’imaginaire du New Look.',
+    images: [],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_GALLIERA', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'DES_SLIMANE',
+    name: 'Hedi Slimane',
+    birthYear: 1968,
+    nationality: 'Française',
+    fashionHouse: 'Dior Homme, Saint Laurent, Celine (Paris)',
+    activeDecades: ['1990s', '2000s', '2010s', '2020s'],
+    periodIds: ['PER_XXI_2000_2010', 'PER_XXI_2010_2020', 'PER_XXI_2020_PRESENT'],
+    biography: 'Formé à l’histoire de l’art, Hedi Slimane dirige le prêt-à-porter masculin d’Yves Saint Laurent à la fin des années 1990, puis crée Dior Homme (2000–2007), dont la silhouette très étroite transforme le vestiaire masculin. Photographe reconnu, il revient chez Saint Laurent de 2012 à 2016, qu’il rebaptise, puis dirige Celine de 2018 à 2024.',
+    innovations: [
+      'Silhouette masculine « skinny » : costume très étroit, jean slim, épaules fines',
+      'Influence du rock et de la jeunesse londonienne et californienne sur le luxe',
+      'Contrôle de l’image par le créateur, photographe de ses propres campagnes'
+    ],
+    iconicCreations: [
+      'Le costume noir étroit de Dior Homme (2001)',
+      'Le jean slim et la veste en cuir rock de Saint Laurent',
+      'La réorientation de Celine vers une mode mixte'
+    ],
+    historicalInfluence: 'Il a fixé la silhouette masculine des années 2000 au point que Karl Lagerfeld disait avoir perdu du poids pour porter ses costumes.',
+    images: [
+      {
+        id: 'IMG_DES_SLIMANE',
+        title: 'Hedi Slimane en 2015',
+        author: 'Yann Rzepka (photographie)',
+        year: '2015',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Hedi_Slimane_in_2015.jpg',
+        imageUrl: '/images/historical/hedi_slimane_portrait.jpg',
+        caption: 'Hedi Slimane (né en 1968), créateur de la silhouette masculine étroite des années 2000.',
+        credit: 'Photographie : Yann Rzepka, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_STEELE']
   }
 ];

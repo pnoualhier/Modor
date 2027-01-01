@@ -136,7 +136,13 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'lacoste': ['polo'],
   'delphos': ['fortuny'],
   'air du temps': ['nina ricci'],
-  'fracas': ['piguet']
+  'fracas': ['piguet'],
+  'semelle rouge': ['louboutin', 'talons rouges'],
+  'brodeur': ['lesage'],
+  'broderie': ['lesage'],
+  'dior homme': ['slimane'],
+  'skinny': ['slimane'],
+  'illustrateur': ['gruau']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {
