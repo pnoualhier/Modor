@@ -1285,5 +1285,273 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
       }
     ],
     sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'DES_DOUCET',
+    name: 'Jacques Doucet',
+    birthYear: 1853,
+    deathYear: 1929,
+    nationality: 'Française',
+    fashionHouse: 'Maison Doucet (rue de la Paix, Paris)',
+    activeDecades: ['1870s', '1880s', '1890s', '1900s', '1910s'],
+    periodIds: ['PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    biography: 'Héritier d’une maison de lingerie et de dentelles fondée par ses grands-parents rue de la Paix, Jacques Doucet en fait l’une des grandes maisons de couture de la Belle Époque, rivale de Worth. Il habille les actrices Réjane et Sarah Bernhardt et les élégantes de la haute société. Grand collectionneur, il vend en 1912 sa collection d’art du XVIIIe siècle pour soutenir les artistes modernes et achète Les Demoiselles d’Avignon de Picasso en 1924 ; sa bibliothèque d’art et d’archéologie est léguée à l’Université de Paris.',
+    innovations: [
+      'Robes vaporeuses aux teintes pastel, en mousseline, dentelle et tulle, dans le goût XVIIIe de la Belle Époque',
+      'Travail de la dentelle et de la lingerie hérité de la maison familiale',
+      'Formation de la génération suivante : Paul Poiret et Madeleine Vionnet ont travaillé chez lui'
+    ],
+    iconicCreations: [
+      'Robes du soir et robes d’intérieur pastel des années 1900',
+      'Costumes de scène de Réjane et de Sarah Bernhardt',
+      'Manteaux du soir garnis de fourrure et de dentelle'
+    ],
+    historicalInfluence: 'Incarnation du raffinement de la Belle Époque, il a aussi été un mécène majeur de l’art moderne et a lancé les carrières de Poiret et de Vionnet.',
+    images: [
+      {
+        id: 'IMG_DES_DOUCET',
+        title: 'Caricature de Jacques Doucet par Leonetto Cappiello (1903)',
+        author: 'Leonetto Cappiello',
+        year: '1903',
+        institution: 'Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Caricature_of_Jacques_Doucet_by_Leonetto_Cappiello,_1903.jpg',
+        imageUrl: '/images/historical/jacques_doucet_cappiello_1903.jpg',
+        caption: 'Jacques Doucet (1853–1929) croqué par Cappiello en dandy, haut-de-forme et canne.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_GALLIERA', 'SRC_MET_COSTUME', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'DES_CALLOT',
+    name: 'Callot Sœurs',
+    birthYear: 1895,
+    deathYear: 1937,
+    nationality: 'Française',
+    fashionHouse: 'Callot Sœurs (rue Taitbout, puis avenue Matignon, Paris)',
+    activeDecades: ['1890s', '1900s', '1910s', '1920s', '1930s'],
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1920_1930'],
+    biography: 'Maison fondée en 1895 par les quatre sœurs Callot — Marie Callot Gerber, Marthe, Regina et Joséphine —, filles d’une dentellière et d’un antiquaire. D’abord spécialisée dans la dentelle et la lingerie, elle devient dans les années 1900–1920 l’une des maisons les plus admirées de Paris, réputée pour ses robes en lamé, ses broderies et son goût pour l’Orient. Madeleine Vionnet y a été première d’atelier auprès de Marie Gerber. Les dates indiquées ici sont celles de l’activité de la maison.',
+    innovations: [
+      'Usage précoce du lamé d’or et d’argent et des mousselines brodées',
+      'Inspirations orientales et chinoises (kimonos, broderies) dans les robes du soir',
+      'Coupe souple, sans corset rigide, qui annonce la mode des années 1920'
+    ],
+    iconicCreations: [
+      'Robes du soir en lamé et dentelle des années 1910',
+      'Robes de style « chinois » brodées des années 1920',
+      'Blouses et robes de lingerie en dentelle ancienne'
+    ],
+    historicalInfluence: 'Maison féminine de premier plan, elle a formé Madeleine Vionnet ; celle-ci disait qu’elle y avait appris à faire des « Rolls-Royce » quand elle ne faisait auparavant que des Ford.',
+    images: [],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'DES_REDFERN',
+    name: 'John Redfern & Charles Poynter Redfern',
+    birthYear: 1820,
+    deathYear: 1895,
+    nationality: 'Britannique',
+    fashionHouse: 'Redfern & Sons (Cowes, Londres, Paris rue de Rivoli)',
+    activeDecades: ['1870s', '1880s', '1890s', '1900s', '1910s'],
+    periodIds: ['PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    biography: 'Drapier de l’île de Wight, John Redfern habille les dames qui pratiquent le yachting et l’équitation à Cowes. La maison crée des costumes de voyage et d’amazone coupés comme des vêtements d’homme, portés par la princesse de Galles et Lillie Langtry. La succursale de Paris, ouverte en 1881 et dirigée par son fils Charles Poynter Redfern (1853–1929), devient une maison de couture à part entière, membre de la Chambre syndicale. Les dates indiquées sont celles de John Redfern.',
+    innovations: [
+      'Le « tailor-made » : tailleur féminin en drap coupé par des tailleurs pour hommes',
+      'Costumes de sport (yachting, amazone, voyage) pour les femmes',
+      'Premier modèle de maison de couture internationale à succursales (Londres, Paris, New York)'
+    ],
+    iconicCreations: [
+      'Tailleurs de drap et costumes d’amazone des années 1880',
+      'Costumes de voyage et de yachting pour la clientèle de Cowes',
+      'Uniforme de la Croix-Rouge britannique dessiné en 1916'
+    ],
+    historicalInfluence: 'En imposant le tailleur comme tenue de jour pour les femmes, Redfern prépare le vestiaire pratique du XXe siècle.',
+    images: [],
+    sourceIds: ['SRC_STEELE', 'SRC_MET_COSTUME', 'SRC_GALLIERA']
+  },
+  {
+    id: 'DES_FORTUNY',
+    name: 'Mariano Fortuny',
+    birthYear: 1871,
+    deathYear: 1949,
+    nationality: 'Espagnole',
+    fashionHouse: 'Fortuny (Palazzo Pesaro Orfei, Venise ; boutique à Paris)',
+    activeDecades: ['1900s', '1910s', '1920s', '1930s'],
+    periodIds: ['PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1920_1930'],
+    biography: 'Fils du peintre catalan Marià Fortuny, Mariano Fortuny y Madrazo naît à Grenade, grandit à Paris et s’installe à Venise. Peintre, photographe et inventeur de dispositifs d’éclairage de théâtre, il crée avec sa femme Henriette Negrin des étoffes imprimées au pochoir et des robes en soie plissée vendues à Paris, Londres et New York. Proust cite ses robes dans À la recherche du temps perdu.',
+    innovations: [
+      'Procédé de plissage permanent de la soie, breveté en 1909',
+      'Impression des velours et des soies au pochoir, à l’or et à l’argent, d’après des motifs de la Renaissance',
+      'Robes sans corset inspirées de la Grèce antique, qui se portent sur le corps nu'
+    ],
+    iconicCreations: [
+      'La robe Delphos en soie plissée (vers 1907)',
+      'L’écharpe Knossos en soie imprimée (1906)',
+      'Les manteaux et capes en velours imprimé'
+    ],
+    historicalInfluence: 'Sa robe Delphos, portée pendant des décennies, reste une référence du plissé et de la mode intemporelle ; Issey Miyake s’en réclame.',
+    images: [
+      {
+        id: 'IMG_DES_FORTUNY',
+        title: 'Autoportrait de Mariano Fortuny y Madrazo (musée Fortuny, Venise)',
+        author: 'Mariano Fortuny y Madrazo (photographie Didier Descouens)',
+        year: 'première moitié du XXe siècle',
+        institution: 'Musée Fortuny, Venise / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:(Venice)_Self-Portrait_by_Mariano_Fortuny_y_Madrazo_-_Fortuny_Museum.jpg',
+        imageUrl: '/images/historical/mariano_fortuny_autoportrait.jpg',
+        caption: 'Mariano Fortuny (1871–1949) peint par lui-même ; ne pas confondre avec son père, le peintre Marià Fortuny.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'DES_LELONG',
+    name: 'Lucien Lelong',
+    birthYear: 1889,
+    deathYear: 1958,
+    nationality: 'Française',
+    fashionHouse: 'Lucien Lelong (avenue Matignon, Paris)',
+    activeDecades: ['1920s', '1930s', '1940s'],
+    periodIds: ['PER_XX_1920_1930', 'PER_XX_1930_1940', 'PER_XX_1940_1950'],
+    biography: 'Fils d’un marchand de tissus, blessé et décoré pendant la Grande Guerre, Lucien Lelong ouvre sa maison en 1919. Il habille une clientèle élégante des années 1920–1930 et épouse la princesse Natalie Paley, son égérie. Président de la Chambre syndicale de la couture parisienne de 1937 à 1947, il s’oppose pendant l’Occupation au projet allemand de transférer la haute couture à Berlin et obtient que les maisons restent ouvertes.',
+    innovations: [
+      'Lignes fluides et « cinétiques » pensées pour le mouvement (années 1920)',
+      'Création d’une ligne de prêt-à-porter de luxe, « Lucien Lelong Éditions » (1934)',
+      'Parfums et cosmétiques dans la maison de couture'
+    ],
+    iconicCreations: [
+      'Robes du soir en satin et crêpe des années 1930',
+      'Tailleurs sobres des années 1940',
+      'Le parfum « N » (1924)'
+    ],
+    historicalInfluence: 'Il a sauvé la haute couture parisienne pendant l’Occupation et formé Christian Dior, Pierre Balmain et Hubert de Givenchy.',
+    images: [
+      {
+        id: 'IMG_DES_LELONG',
+        title: 'Lucien Lelong en 1925',
+        author: 'National Photo Company',
+        year: '1925',
+        institution: 'Library of Congress / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lucien_Lelong_in_1925.tif',
+        imageUrl: '/images/historical/lucien_lelong_1925.jpg',
+        caption: 'Lucien Lelong (1889–1958) en costume croisé, photographié par la National Photo Company en 1925.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_FHCM', 'SRC_GALLIERA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'DES_ROCHAS',
+    name: 'Marcel Rochas',
+    birthYear: 1902,
+    deathYear: 1955,
+    nationality: 'Française',
+    fashionHouse: 'Maison Rochas (faubourg Saint-Honoré, puis avenue Matignon, Paris)',
+    activeDecades: ['1920s', '1930s', '1940s', '1950s'],
+    periodIds: ['PER_XX_1930_1940', 'PER_XX_1940_1950', 'PER_XX_1950_1960'],
+    biography: 'Marcel Rochas ouvre sa maison en 1925, à 23 ans. Il se fait connaître par des tailleurs aux épaules élargies dès le début des années 1930, par des tissus et des couleurs audacieux et par les costumes de films qu’il dessine. Il publie en 1951 « Vingt-cinq ans d’élégance à Paris ». Sa seconde femme, Hélène Rochas, dirige la maison et les parfums après sa mort.',
+    innovations: [
+      'Épaules larges et taille marquée dès 1931, avant Schiaparelli selon certains historiens',
+      'Création de la guêpière (1945), qui annonce la taille fine du New Look',
+      'Jupes-culottes et vêtements de sport féminins, usage des poches dans les robes'
+    ],
+    iconicCreations: [
+      'La guêpière (1945)',
+      'Le parfum « Femme » (1944), en flacon dessiné par Lalique',
+      'Robes de cocktail à motifs floraux des années 1940–1950'
+    ],
+    historicalInfluence: 'Couturier inventif entre les deux guerres, il est l’un des précurseurs de la silhouette de 1947.',
+    images: [],
+    sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_BRUNA_DESSOUS']
+  },
+  {
+    id: 'DES_RICCI',
+    name: 'Nina Ricci',
+    birthYear: 1883,
+    deathYear: 1970,
+    nationality: 'Italienne (naturalisée française)',
+    fashionHouse: 'Nina Ricci (rue des Capucines, puis avenue Montaigne, Paris)',
+    activeDecades: ['1930s', '1940s', '1950s', '1960s'],
+    periodIds: ['PER_XX_1930_1940', 'PER_XX_1940_1950', 'PER_XX_1950_1960'],
+    biography: 'Née Maria Adélaïde Nielli à Turin, elle arrive en France enfant, devient couturière à 13 ans puis première d’atelier de la maison Raffin. En 1932, à près de 50 ans, elle fonde sa maison avec son fils Robert Ricci, qui la gère et lance les parfums. Elle travaille directement le tissu sur le mannequin et habille une clientèle qui cherche une élégance féminine et discrète.',
+    innovations: [
+      'Drapé direct sur le mannequin, sans croquis préalable',
+      'Prix plus accessibles que la grande couture pendant la crise des années 1930',
+      'Association étroite de la mode et du parfum, grâce à Robert Ricci'
+    ],
+    iconicCreations: [
+      'Robes du soir drapées en mousseline et en dentelle',
+      'Le parfum « L’Air du Temps » (1948) et son flacon aux colombes de Lalique',
+      'Tailleurs féminins des années 1950'
+    ],
+    historicalInfluence: 'Sa maison, reprise ensuite par plusieurs directeurs artistiques, reste l’une des plus anciennes encore en activité à Paris.',
+    images: [],
+    sourceIds: ['SRC_GALLIERA', 'SRC_FHCM', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'DES_PIGUET',
+    name: 'Robert Piguet',
+    birthYear: 1898,
+    deathYear: 1953,
+    nationality: 'Suisse',
+    fashionHouse: 'Robert Piguet (rond-point des Champs-Élysées, Paris)',
+    activeDecades: ['1930s', '1940s', '1950s'],
+    periodIds: ['PER_XX_1930_1940', 'PER_XX_1940_1950'],
+    biography: 'Fils d’un banquier d’Yverdon, Robert Piguet se forme chez Redfern et Poiret avant d’ouvrir sa maison à Paris en 1933. Couturier de la sobriété et de la précision, il dessine aussi des costumes de théâtre. Sa maison est une école : Christian Dior, Hubert de Givenchy, Pierre Balmain et Marc Bohan y ont travaillé. Elle ferme en 1951.',
+    innovations: [
+      'Lignes simples et épurées, jeu des contrastes noir et blanc',
+      'Rôle de formateur pour la génération du New Look',
+      'Parfums de caractère confiés à la parfumeuse Germaine Cellier'
+    ],
+    iconicCreations: [
+      'Le parfum « Bandit » (1944) et le parfum « Fracas » (1948)',
+      'Robes de jour simples des années 1930',
+      'Costumes de théâtre pour les pièces parisiennes'
+    ],
+    historicalInfluence: 'Moins connu que ses élèves, il a formé Dior et Givenchy et reste célèbre par ses parfums.',
+    images: [],
+    sourceIds: ['SRC_GALLIERA', 'SRC_MAD_PARIS', 'SRC_STEELE']
+  },
+  {
+    id: 'DES_FATH',
+    name: 'Jacques Fath',
+    birthYear: 1912,
+    deathYear: 1954,
+    nationality: 'Française',
+    fashionHouse: 'Jacques Fath (avenue Pierre-Ier-de-Serbie, Paris)',
+    activeDecades: ['1930s', '1940s', '1950s'],
+    periodIds: ['PER_XX_1940_1950', 'PER_XX_1950_1960'],
+    biography: 'Autodidacte, Jacques Fath ouvre sa maison en 1937. Après la guerre, il devient avec Dior et Balmain l’un des couturiers les plus en vue de Paris, célèbre pour ses fêtes et son sens du spectacle. Il signe en 1948 un accord avec le fabricant américain Joseph Halpert pour produire des modèles en série, l’un des premiers liens entre la haute couture et la confection. Il meurt d’une leucémie à 42 ans.',
+    innovations: [
+      'Collections de confection de grande série pour le marché américain (1948)',
+      'Silhouette jeune et sexy : taille fine, jupes plissées ou fourreaux, décolletés asymétriques',
+      'Usage de la télévision et des médias pour promouvoir la couture'
+    ],
+    iconicCreations: [
+      'Robes de cocktail à jupe évasée et taille de guêpe',
+      'Robes fourreaux drapées du début des années 1950',
+      'Tenues de ses grands bals costumés au château de Corbeville'
+    ],
+    historicalInfluence: 'Il a ouvert la haute couture à la production industrielle et formé Hubert de Givenchy, Guy Laroche et Valentino.',
+    images: [
+      {
+        id: 'IMG_DES_FATH',
+        title: 'Jacques Fath et son épouse Geneviève à leur arrivée aux Pays-Bas (1950)',
+        author: 'J. D. Noske / Anefo',
+        year: '1950',
+        institution: 'Nationaal Archief, La Haye / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Jacques_Fath_with_wife_1950.jpg',
+        imageUrl: '/images/historical/jacques_fath_1950.jpg',
+        caption: 'Jacques Fath (1912–1954), en trench-coat, et Geneviève Fath sous la pluie, en novembre 1950.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_FHCM', 'SRC_GALLIERA', 'SRC_MAD_PARIS']
   }
 ];

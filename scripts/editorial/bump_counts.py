@@ -29,10 +29,11 @@ FILES = [
 ]
 KEYWORDS = {
     'G': r'vêtement|pièce|fiche|garment|Garment|GARMENTS|vestiaire|notices patrimoniales',
-    'D': r'créat|couturier|designer|Designer|DESIGNERS|biographies',
+    'D': r'[cC]réat|couturier|designer|Designer|DESIGNERS|biographies|orfèvres|maisons et modistes',
     'I': r'ressource|image|Image|archive|œuvre|badge',
     'P': r'planches|Manifeste synchronisé',
     'GI': r'ressources de vêtements|Vêtements & Structures \(',
+    'DI': r'portraits et œuvres de créateurs|Pièces de Créateurs \(',
 }
 
 
@@ -49,6 +50,7 @@ def main():
     }
     it = (ROOT / 'src/test/images-integrity.test.ts').read_text()
     old['GI'] = int(re.search(r'périodes \+ (\d+) vêtements', it).group(1))
+    old['DI'] = int(re.search(r'vêtements \+ (\d+) créateurs', it).group(1))
     gimg = count('src/data/garments.ts', r"imageUrl: '")
     dimg = count('src/data/designers.ts', r"imageUrl: '")
     pimg = count('src/data/periods.ts', r"imageUrl: '")
@@ -57,6 +59,7 @@ def main():
         'D': count('src/data/designers.ts', r"^    id: 'DES_"),
         'I': gimg + dimg + pimg,
         'GI': gimg,
+        'DI': dimg,
     }
     old['P'], new['P'] = old['I'] - 3, new['I'] - 3
     if min(new.values()) <= 0 or new['G'] < old['G'] or new['D'] < old['D']:

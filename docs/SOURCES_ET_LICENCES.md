@@ -80,12 +80,12 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **137 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **141 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
 - **85 ressources de vêtements & structures** (`src/data/garments.ts`, soit **82** planches patrimoniales et **3** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`) ;
-- **30 portraits et œuvres de créateurs** (`src/data/designers.ts`). Cinq créateurs contemporains ou soumis à droits réservés (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*) utilisent le repli typographique monogrammé (`images: []`).
+- **34 portraits et œuvres de créateurs** (`src/data/designers.ts`). Dix créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*) utilisent le repli typographique monogrammé (`images: []`).
 
-### 4.1. Échantillon des Portraits & Pièces de Créateurs (30 ressources)
+### 4.1. Échantillon des Portraits & Pièces de Créateurs (34 ressources)
 
 | Créateur / Créatrice | Fichier Local | Institution / Source de Référence | Licence |
 | :--- | :--- | :--- | :--- |
@@ -105,6 +105,10 @@ Le corpus embarqué dans `/public/images/historical/` totalise **137 ressources 
 | **Issey Miyake** (1938–2022) | `issey_miyake_portrait.jpg` | The National Art Center Tokyo / Wikimedia Commons | CC BY-SA 4.0 |
 | **Jean Paul Gaultier** (né en 1952) | `jean_paul_gaultier_portrait.jpg` | Wikimedia Commons | CC BY-SA 4.0 |
 | *(et 15 autres portraits documentés)* | `src/data/designers.ts` | Institutions patrimoniales & Wikimedia Commons | Liste blanche validée |
+| **Jacques Doucet** (1853–1929) | `jacques_doucet_cappiello_1903.jpg` | Wikimedia Commons | Domaine Public |
+| **Mariano Fortuny** (1871–1949) | `mariano_fortuny_autoportrait.jpg` | Musée Fortuny, Venise / Wikimedia Commons | Domaine Public |
+| **Lucien Lelong** (1889–1958) | `lucien_lelong_1925.jpg` | Library of Congress / Wikimedia Commons | Domaine Public |
+| **Jacques Fath** (1912–1954) | `jacques_fath_1950.jpg` | Nationaal Archief, La Haye / Wikimedia Commons | CC0 |
 
 ### 4.2. Échantillon des Ressources de Vêtements & Structures (85 ressources)
 

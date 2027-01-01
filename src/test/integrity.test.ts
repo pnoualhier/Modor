@@ -122,6 +122,10 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(designerNames).toContain('Jean Paul Gaultier');
     expect(designerNames).toContain('Simon Porte Jacquemus');
     expect(designerNames).toContain('Marine Serre');
+    // Sous-lot 6A — grands créateurs absents (XIXe – milieu du XXe siècle)
+    for (const name of ['Jacques Doucet', 'Callot Sœurs', 'John Redfern & Charles Poynter Redfern', 'Mariano Fortuny', 'Lucien Lelong', 'Marcel Rochas', 'Nina Ricci', 'Robert Piguet', 'Jacques Fath']) {
+      expect(designerNames).toContain(name);
+    }
   });
 
   it('doit avoir des modèles anatomiques avec points d\'intérêt interactifs', () => {
@@ -225,10 +229,10 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 82 vêtements, 35 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 82 vêtements, 44 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
     expect(HISTORICAL_GARMENTS).toHaveLength(82);
-    expect(HISTORICAL_DESIGNERS).toHaveLength(35);
+    expect(HISTORICAL_DESIGNERS).toHaveLength(44);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });
 });

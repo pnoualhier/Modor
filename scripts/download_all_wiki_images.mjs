@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 134 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 138 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 3 schémas anatomiques vectoriels (vertugadin_schema.svg, panier_schema.svg, tournure_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -552,6 +552,22 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'polo_lacoste_1990.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vintage_90%27s_Lacoste_Polo_Shirt.jpg?width=2000'
+  },
+  {
+    filename: 'jacques_doucet_cappiello_1903.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Caricature_of_Jacques_Doucet_by_Leonetto_Cappiello,_1903.jpg?width=2000'
+  },
+  {
+    filename: 'mariano_fortuny_autoportrait.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/(Venice)_Self-Portrait_by_Mariano_Fortuny_y_Madrazo_-_Fortuny_Museum.jpg?width=2000'
+  },
+  {
+    filename: 'lucien_lelong_1925.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Lucien_Lelong_in_1925.tif?width=2000'
+  },
+  {
+    filename: 'jacques_fath_1950.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jacques_Fath_with_wife_1950.jpg?width=2000'
   }
 ];
 

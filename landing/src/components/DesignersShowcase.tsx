@@ -17,7 +17,7 @@ export const DesignersShowcase: React.FC = () => {
           </h2>
           <p className="text-lg text-[#77736D] leading-relaxed font-light">
             De la « Ministre des modes » de Versailles aux créateurs avant-gardistes contemporains,
-            35 biographies d’exception pour comprendre comment Paris est devenue la capitale mondiale du style.
+            44 biographies d’exception pour comprendre comment Paris est devenue la capitale mondiale du style.
           </p>
         </div>
 
@@ -83,11 +83,11 @@ export const DesignersShowcase: React.FC = () => {
           ))}
         </div>
 
-        {/* 35 Designers Honor Banner */}
+        {/* 44 Designers Honor Banner */}
         <div className="mt-14 bg-[#242321] text-[#F7F4ED] rounded-sm p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center md:text-left">
             <p className="font-serif text-2xl font-semibold text-[#D9CBB7]">
-              35 créateurs et créatrices répertoriés
+              44 créateurs et créatrices répertoriés
             </p>
             <p className="text-xs text-[#A6AA99] max-w-2xl font-light">
               Lanvin, Grès, Balenciaga, Cardin, Rabanne, Courrèges, Mugler, Alaïa, Lacroix, Castelbajac,

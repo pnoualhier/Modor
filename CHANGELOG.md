@@ -12,6 +12,23 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.12.0] — 2027-01-01
+
+### 🏛️ Sous-lot éditorial 6A — Grands créateurs absents, XIXe – milieu du XXe siècle (+9 fiches, total 44 créateurs)
+- **9 fiches créateurs** (`src/data/designers.ts`) : Jacques Doucet (`DES_DOUCET`), Callot Sœurs (`DES_CALLOT`, dates d'activité de la maison 1895–1937), John & Charles Poynter Redfern (`DES_REDFERN`), Mariano Fortuny (`DES_FORTUNY`, distingué de son père le peintre Marià Fortuny), Lucien Lelong (`DES_LELONG`), Marcel Rochas (`DES_ROCHAS`), Nina Ricci (`DES_RICCI`), Robert Piguet (`DES_PIGUET`), Jacques Fath (`DES_FATH`).
+- **Périodes** : liens bidirectionnels `designerIds` ajoutés de la Tournure aux années 1950.
+- Les filiations sont rappelées (Poiret et Vionnet chez Doucet, Vionnet chez Callot, Dior et Balmain chez Lelong, Dior et Givenchy chez Piguet, Givenchy et Valentino chez Fath), ainsi que le rôle de Lelong pendant l'Occupation.
+
+### 🖼️ Iconographie (+4 portraits, total 141)
+- Caricature de Doucet par Cappiello (1903, domaine public), autoportrait de Mariano Fortuny (musée Fortuny, domaine public), Lucien Lelong en 1925 (National Photo Company, domaine public), Jacques Fath en 1950 (Nationaal Archief / Anefo, CC0). Callot Sœurs, Redfern, Rochas, Nina Ricci et Piguet utilisent le monogramme (`images: []`), faute de portrait libre vérifié.
+
+### 🔎 Recherche, tests & version
+- 3 synonymes ajoutés (`delphos`, `air du temps`, `fracas`).
+- Compteurs mis à jour (44 créateurs, 141 images) ; test : présence des 9 nouveaux noms. `bump_counts.py` met aussi à jour le nombre de portraits de créateurs.
+- Version **1.12.0**.
+
+---
+
 ## [1.11.0] — 2027-01-01
 
 ### 🧢 Sous-lot éditorial 3B — Vêtements populaires, de travail & de sport (+8 fiches, total 82 pièces)

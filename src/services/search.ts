@@ -133,7 +133,10 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'lenglen': ['tenue de tennis'],
   'tennis': ['tenue de tennis', 'polo'],
   'crocodile': ['polo'],
-  'lacoste': ['polo']
+  'lacoste': ['polo'],
+  'delphos': ['fortuny'],
+  'air du temps': ['nina ricci'],
+  'fracas': ['piguet']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

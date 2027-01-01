@@ -15,8 +15,8 @@ describe('Audit automatisé des ressources visuelles & provenance historique', (
     ...HISTORICAL_DESIGNERS.flatMap((d) => (d.images || []).map((img) => ({ parent: `Designer ${d.id}`, image: img }))),
   ];
 
-  it('doit référencer exactement 137 ressources locales vérifiées (22 périodes + 85 vêtements + 30 créateurs)', () => {
-    expect(allImages).toHaveLength(137);
+  it('doit référencer exactement 141 ressources locales vérifiées (22 périodes + 85 vêtements + 34 créateurs)', () => {
+    expect(allImages).toHaveLength(141);
   });
 
   it('chaque image référencée doit exister physiquement dans /public sans fichier vide', () => {

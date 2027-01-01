@@ -45,7 +45,7 @@ describe('UpdateService & System Settings', () => {
   });
 
   it('provides official app version and release date', () => {
-    expect(APP_VERSION).toBe('1.11.0');
+    expect(APP_VERSION).toBe('1.12.0');
     expect(RELEASE_DATE).toBe('31 Décembre 2026');
   });
 

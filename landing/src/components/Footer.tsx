@@ -10,8 +10,8 @@ export const Footer: React.FC = () => {
     { label: 'Comparateur de silhouettes', href: `${METRICS.appUrl}#comparator` },
     { label: 'Anatomie interactive du costume', href: `${METRICS.appUrl}#anatomy` },
     { label: 'Catalogue des 82 vêtements', href: `${METRICS.appUrl}#garments` },
-    { label: 'Panthéon des 35 créateurs', href: `${METRICS.appUrl}#designers` },
-    { label: 'Galerie iconographique (137 ressources)', href: `${METRICS.appUrl}#gallery` },
+    { label: 'Panthéon des 44 créateurs', href: `${METRICS.appUrl}#designers` },
+    { label: 'Galerie iconographique (141 ressources)', href: `${METRICS.appUrl}#gallery` },
     { label: 'Grand Quiz culturel (18 questions)', href: `${METRICS.appUrl}#quiz` },
     { label: 'Carnet de favoris & notes', href: `${METRICS.appUrl}#favorites` },
   ];
