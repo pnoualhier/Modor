@@ -3220,6 +3220,339 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_STEELE', 'SRC_BRUNA_DESSOUS', 'SRC_MAD_PARIS']
   },
   {
+    id: 'GAR_TAILLEUR_CHANEL',
+    name: 'Tailleur Chanel',
+    category: 'vestes',
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1960_1970', 'PER_XX_1980_1990'],
+    century: 20,
+    eraDates: '1954 – aujourd’hui',
+    definition: 'Tailleur en tweed composé d’une veste droite sans col, bordée d’un galon, et d’une jupe droite au genou, présenté par Gabrielle Chanel (voir sa fiche créateur) lors de son retour à la couture en 1954 ; il devient l’uniforme de l’élégance féminine des années 1960.',
+    anatomicalRole: 'Laisse le corps libre : la veste, sans rembourrage ni entoilage rigide, tombe droit, et la jupe permet de marcher et de s’asseoir avec aisance.',
+    constructionDetails: 'Veste courte et droite en tweed souple, sans col, fermée par des boutons bijoux ; galon tressé sur les bords, quatre poches plaquées, manches montées haut pour lever les bras ; une chaînette cousue à l’intérieur de l’ourlet alourdit la veste pour qu’elle tombe parfaitement. La doublure de soie, matelassée à la veste, est assortie au chemisier.',
+    materials: [
+      'Tweed de laine souple (filatures écossaises puis françaises)',
+      'Galon tressé',
+      'Doublure de soie',
+      'Boutons de métal ou bijoux',
+      'Chaînette de métal'
+    ],
+    socialContext: 'Accueilli froidement à Paris en 1954, il triomphe aux États-Unis et chez les femmes actives. Il est porté par les actrices et les femmes de chefs d’État (Jacqueline Kennedy) ; ses copies habillent des millions de femmes dans les années 1960.',
+    evolution: 'Repris par Karl Lagerfeld à partir de 1983, qui en joue dans chaque collection, il reste l’un des vêtements les plus identifiables de la mode française. La fiche du tailleur féminin retrace l’histoire générale du genre.',
+    silhouetteEffect: 'Silhouette droite et souple, épaules naturelles, veste courte sur jupe au genou.',
+    images: [
+      {
+        id: 'IMG_GAR_TAILLEUR_CHANEL',
+        title: 'Tailleur haute couture de Chanel (1965), collection Adnan Ege Kutay',
+        author: 'Chanel (photographie Titit)',
+        year: '1965',
+        institution: 'Collection Adnan Ege Kutay / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Chanel_Haute_Couture_suit,_1965.jpg',
+        imageUrl: '/images/historical/tailleur_chanel_1965.jpg',
+        caption: 'Tailleur en lainage crème bordé de galon marine : veste droite sans col et jupe au genou.',
+        credit: 'Photographie : Titit, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_ROBE_SAC',
+    name: 'Robe-sac',
+    category: 'robes',
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1960_1970'],
+    century: 20,
+    eraDates: '1957 – vers 1965',
+    definition: 'Robe droite et ample qui ne marque ni la taille ni les hanches, lancée en 1957 par Cristóbal Balenciaga (voir sa fiche créateur) et Hubert de Givenchy ; elle rompt avec la taille serrée du New Look.',
+    anatomicalRole: 'Éloigne le tissu du corps : la robe tombe des épaules et se resserre légèrement au genou, sans définir la taille.',
+    constructionDetails: 'Coupe droite ou légèrement en tonneau, emmanchures et encolure simples, parfois manches trois-quarts ; le volume est soutenu par la tenue de la laine épaisse ou du bouclé ; longueur au genou ou juste en dessous.',
+    materials: ['Lainage bouclé', 'Crêpe de laine', 'Gazar et soie épaisse'],
+    socialContext: 'Critiquée à sa sortie (les hommes la jugent sans séduction), elle marque un tournant vers une mode plus abstraite et plus libre pour le corps. Elle annonce la robe trapèze de Saint Laurent pour Dior (1958) et les robes droites des années 1960.',
+    evolution: 'Simplifiée, elle devient la robe droite courte des années 1960 (robe « chemise ») ; ses volumes inspirent les créateurs japonais des années 1980.',
+    silhouetteEffect: 'Silhouette en tonneau, sans taille ni hanches.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_SAC',
+        title: 'Robe-sac ou robe chemise de Cristóbal Balenciaga en lainage bouclé noir (1957)',
+        author: 'Cristóbal Balenciaga',
+        year: '1957',
+        institution: 'RISD Museum, Providence / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:1957_Balenciaga_chemise_or_sack_dress,_black_boucl%C3%A9_wool_01.jpg',
+        imageUrl: '/images/historical/robe_sac_balenciaga_1957.jpg',
+        caption: 'Robe-sac de Balenciaga en bouclé noir : aucune taille marquée, volume éloigné du corps.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_JUPE_CRAYON',
+    name: 'Jupe crayon',
+    category: 'jupes',
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1980_1990'],
+    century: 20,
+    eraDates: 'vers 1947 – aujourd’hui',
+    definition: 'Jupe droite et étroite, coupée près du corps et terminée au genou ou juste en dessous, associée à la ligne « H » et aux tailleurs de Christian Dior après 1947 ; elle forme avec le tailleur la tenue de bureau classique.',
+    anatomicalRole: 'Moule les hanches et les cuisses et rétrécit légèrement vers le genou ; une fente ou un pli creux au dos permet de marcher.',
+    constructionDetails: 'Jupe droite à pinces, ceinture montée, fermeture au dos ; fente ou pli creux ; lainage, tweed ou crêpe doublés ; longueur au genou.',
+    materials: ['Lainage et flanelle', 'Tweed', 'Crêpe', 'Cuir (versions des années 1980)'],
+    socialContext: 'Symbole de la féminité des années 1950, portée avec le cardigan ou la veste ajustée, elle devient dans les années 1980 l’élément du « power suit » des femmes cadres.',
+    evolution: 'Elle reste une base du vestiaire professionnel féminin ; elle a pour ancêtre la jupe entravée de 1910, beaucoup plus contraignante.',
+    silhouetteEffect: 'Silhouette fine et verticale, hanches soulignées.',
+    images: [
+      {
+        id: 'IMG_GAR_JUPE_CRAYON',
+        title: 'La jupe crayon, dessin documentaire du thésaurus AAT',
+        author: 'David Ring',
+        year: '2014',
+        institution: 'Getty Art & Architecture Thesaurus / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pencil_skirt.jpg',
+        imageUrl: '/images/historical/jupe_crayon_aat_drawing.jpg',
+        caption: 'Dessin : jupe droite étroite à pinces et ceinture, vue de face et de dos.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_JEAN_DENIM',
+    name: 'Jean en denim',
+    category: 'pantalons',
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1960_1970', 'PER_XX_1970_1980'],
+    century: 20,
+    eraDates: '1873 – aujourd’hui (en France après 1945)',
+    definition: 'Pantalon en toile de coton sergée bleue (denim), renforcé de rivets de cuivre, breveté aux États-Unis en 1873 par Levi Strauss et Jacob Davis pour les mineurs et ouvriers, puis adopté par la jeunesse du monde entier.',
+    anatomicalRole: 'Couvre les jambes d’une toile très résistante ; il se porte près du corps et se façonne à la morphologie avec le temps.',
+    constructionDetails: 'Toile de coton sergée, chaîne teinte à l’indigo et trame écrue ; cinq poches (dont une petite poche à montre), rivets aux points de tension, surpiqûres orange, empiècement dans le dos, braguette à boutons ou fermeture éclair, étiquette de cuir. Le nom « denim » viendrait de la « serge de Nîmes ».',
+    materials: [
+      'Denim de coton teint à l’indigo',
+      'Rivets de cuivre',
+      'Fil de coton orange',
+      'Étiquette de cuir ou de carton'
+    ],
+    socialContext: 'Il arrive en France avec les soldats américains de 1944, puis devient, avec le cinéma (James Dean, Marlon Brando), le vêtement de la jeunesse rebelle. Dans les années 1960–1970, filles et garçons le portent ; la marque française Newman, puis les créateurs, s’en emparent.',
+    evolution: 'Pattes d’éléphant, délavé, déchiré, baggy, taille basse ou slim : chaque décennie le réinvente (voir les fiches du jean baggy et du jean taille basse).',
+    silhouetteEffect: 'Silhouette décontractée et mixte, couleur bleue devenue universelle.',
+    images: [
+      {
+        id: 'IMG_GAR_JEAN_DENIM',
+        title: 'Jean Levi’s en denim de coton blanchi, à jambes droites (1975–1995)',
+        author: 'Levi Strauss & Co.',
+        year: 'entre 1975 et 1995',
+        institution: 'Collection muséale néerlandaise / Wikimedia Commons',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Spijkerbroek_van_gebleekt_blauw_katoenen_denim,_rechte_pijpen,_%E2%80%9CLevi%E2%80%99s%E2%80%9D,_objectnr_25678.JPG',
+        imageUrl: '/images/historical/jean_levis_droit.jpg',
+        caption: 'Jean Levi’s à cinq poches et jambes droites, en denim blanchi par l’usage.',
+        credit: 'Photographie : collection muséale néerlandaise, CC BY-SA 3.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_MET_COSTUME']
+  },
+  {
+    id: 'GAR_CABAN',
+    name: 'Caban',
+    category: 'manteaux',
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1960_1970'],
+    century: 20,
+    eraDates: 'XIXe siècle – aujourd’hui (mode civile après 1960)',
+    definition: 'Manteau court et croisé en drap de laine bleu marine épais, à larges revers et boutons d’ancre, porté par les marins de la Marine nationale, puis adopté par la mode civile, masculine et féminine.',
+    anatomicalRole: 'Couvre le buste jusqu’aux hanches : assez court pour monter aux mâts et grimper aux échelles, assez épais pour protéger du vent et des embruns.',
+    constructionDetails: 'Double boutonnage (souvent six ou huit boutons), grand col à revers que l’on relève, poches verticales « manchon » pour se réchauffer les mains ; drap de laine feutré très dense, bleu marine.',
+    materials: [
+      'Drap de laine feutré',
+      'Boutons de métal ou de corne gravés d’une ancre',
+      'Doublure de satin ou de coton'
+    ],
+    socialContext: 'Vêtement réglementaire des marins, il est porté par les pêcheurs et les habitants des côtes de Bretagne et de Normandie. Yves Saint Laurent en fait une pièce de haute couture dans sa première collection sous son nom (1962), aux côtés de la marinière.',
+    evolution: 'Pièce classique du vestiaire mixte, associé au style marin (voir la marinière), il est décliné chaque hiver par le prêt-à-porter.',
+    silhouetteEffect: 'Silhouette courte, carrée et nette, aux revers larges.',
+    images: [
+      {
+        id: 'IMG_GAR_CABAN',
+        title: 'Caban civil moderne en drap de laine bleu marine',
+        author: 'Kris Karlov',
+        year: '2023',
+        institution: 'Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Modern-Civilian-Peacoat.png',
+        imageUrl: '/images/historical/caban_civil.jpg',
+        caption: 'Caban croisé de confection civile, à larges revers : la coupe reprend celle du manteau des marins.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_ROBE_DISQUES',
+    name: 'Robe en disques métalliques',
+    category: 'robes',
+    periodIds: ['PER_XX_1960_1970'],
+    century: 20,
+    eraDates: '1966 – vers 1970',
+    definition: 'Mini-robe formée de plaques ou de disques de métal ou de plastique reliés par des anneaux, sans couture ni fil, présentée par Paco Rabanne (voir sa fiche créateur) dans sa collection « Douze robes importables en matériaux contemporains » (1966).',
+    anatomicalRole: 'Habille le corps d’une cotte de mailles légère et mobile : la robe tombe droit et bouge à chaque pas, en laissant parfois voir la peau.',
+    constructionDetails: 'Plaques carrées, rondes ou rectangulaires d’aluminium, de Rhodoïd ou de plastique, percées et assemblées à la pince par des anneaux métalliques ; encolure carrée, sans manches ; parfois doublée d’un fond de robe.',
+    materials: ['Aluminium', 'Rhodoïd et plastiques', 'Anneaux de métal'],
+    socialContext: 'L’ère spatiale et l’art optique inspirent la mode des années 1960 ; Coco Chanel qualifie Rabanne de « métallurgiste ». Ses robes habillent les héroïnes de science-fiction au cinéma (« Barbarella », 1968).',
+    evolution: 'La technique de la maille métallique reste la signature de la maison Rabanne et revient régulièrement sur les podiums.',
+    silhouetteEffect: 'Mini-robe droite, scintillante et articulée.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_DISQUES',
+        title: 'Mini-robe en plaques d’aluminium mat de Paco Rabanne (Paris, 1967)',
+        author: 'Paco Rabanne',
+        year: '1967',
+        institution: 'Rijksmuseum, Amsterdam / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Japon_bestaande_uit_matte_aluminium_platen_verbonden_met_dito_ogen,_BK-2019-13.jpg',
+        imageUrl: '/images/historical/robe_rabanne_rijksmuseum_1967.jpg',
+        caption: 'Mini-robe sans manches à encolure carrée, faite de plaques d’aluminium réunies par des anneaux (inv. BK-2019-13).',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_SAHARIENNE',
+    name: 'Saharienne',
+    category: 'vestes',
+    periodIds: ['PER_XX_1960_1970', 'PER_XX_1970_1980'],
+    century: 20,
+    eraDates: '1968 – aujourd’hui (origine militaire coloniale)',
+    definition: 'Veste-chemise en toile légère couleur kaki, à quatre poches plaquées, pattes d’épaule et ceinture, venue des uniformes coloniaux d’Afrique, qu’Yves Saint Laurent (voir sa fiche créateur) fait entrer dans la mode féminine en 1968.',
+    anatomicalRole: 'Couvre le buste et les hanches d’une veste légère et respirante ; la ceinture marque la taille et les poches remplacent le sac.',
+    constructionDetails: 'Toile de coton, de lin ou gabardine légère ; col chemise ou col ouvert, pattes d’épaule, quatre poches à soufflet et rabat, ceinture à nouer ou à boucle ; la version de Saint Laurent de 1968 est lacée sur le devant.',
+    materials: [
+      'Toile de coton ou gabardine légère',
+      'Lin',
+      'Boutons de corne ou de métal',
+      'Ceinture de toile ou de cuir'
+    ],
+    socialContext: 'Associée aux explorateurs et aux reporters, elle entre dans la garde-robe des femmes en même temps que le pantalon et le smoking ; photographiée par Franco Rubartelli pour « Vogue » en 1968, elle incarne le goût du voyage et de la liberté.',
+    evolution: 'Elle revient régulièrement dans les collections, dans l’esprit « safari » et le vestiaire mixte d’été.',
+    silhouetteEffect: 'Silhouette ceinturée et fonctionnelle, couleur sable.',
+    images: [
+      {
+        id: 'IMG_GAR_SAHARIENNE',
+        title: 'Veste « Safari » de Saint Laurent Rive Gauche (1968), exposition du Museum at FIT',
+        author: 'Yves Saint Laurent (photographie Eileen Costa)',
+        year: '1968',
+        institution: 'The Museum at FIT, New York / Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Saint_Laurent_Rive_Gauche_%22Safari%22_jacket.jpg',
+        imageUrl: '/images/historical/saharienne_saint_laurent_1968.jpg',
+        caption: 'Saharienne kaki lacée devant, ceinturée d’une chaîne, exposée dans « YSL + Halston: Fashioning the 70s ».',
+        credit: 'Photographie : Eileen Costa / The Museum at FIT, CC BY-SA 2.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_ROBE_BOHEME',
+    name: 'Robe bohème',
+    category: 'robes',
+    periodIds: ['PER_XX_1960_1970', 'PER_XX_1970_1980'],
+    century: 20,
+    eraDates: 'vers 1967 – 1979',
+    definition: 'Robe longue et fluide, souvent imprimée de fleurs ou de motifs venus d’Inde, d’Afghanistan ou d’Europe de l’Est, portée par la jeunesse hippie et reprise par les créateurs parisiens des années 1970.',
+    anatomicalRole: 'Couvre le corps jusqu’aux chevilles d’une étoffe légère et ample, sans corset ni soutien-gorge structuré.',
+    constructionDetails: 'Robe longue à empiècement froncé, manches bouffantes ou évasées, taille haute ou libre ; cotonnades indiennes, voile, mousseline imprimée, broderies, dentelles anciennes et patchworks ; se porte avec gilets, châles, sandales et bijoux ethniques.',
+    materials: [
+      'Voile et cotonnades indiennes imprimées',
+      'Mousseline de soie',
+      'Broderies et dentelles',
+      'Velours et brocarts de récupération'
+    ],
+    socialContext: 'Elle exprime le refus de la société de consommation et l’attrait pour les voyages vers l’Orient ; les créateurs (Yves Saint Laurent et sa collection « Ballets russes » de 1976, Karl Lagerfeld chez Chloé) la transforment en mode de luxe.',
+    evolution: 'Le style « bohème chic » revient dans les années 2000 (Chloé, Isabel Marant) et dans le vintage.',
+    silhouetteEffect: 'Silhouette longue et fluide, aux superpositions colorées.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_BOHEME',
+        title: 'Schéma pédagogique de la robe bohème',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_robe_boheme.svg',
+        caption: 'Schéma original Modor : robe longue fluide à empiècement froncé, manches évasées et galon brodé.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_ROBE_BANDAGE',
+    name: 'Robe bandage',
+    category: 'robes',
+    periodIds: ['PER_XX_1980_1990', 'PER_XX_1990_2000'],
+    century: 20,
+    eraDates: '1989 – aujourd’hui',
+    definition: 'Robe fourreau courte formée de bandes de maille élastique cousues à l’horizontale, créée par le couturier français Hervé Léger en 1989 ; elle sculpte la silhouette comme un corset.',
+    anatomicalRole: 'Enserre le buste, la taille et les hanches : les bandes gainent et galbent le corps sans baleines.',
+    constructionDetails: 'Bandes de tricot de viscose, de Lycra et de nylon, de largeurs différentes, assemblées horizontalement ou en biais ; fermeture à glissière au dos ; décolletés et bretelles variés.',
+    materials: ['Maille de viscose et d’élasthanne (Lycra)', 'Nylon', 'Fermeture à glissière'],
+    socialContext: 'Emblème de la mode sexy et des top-modèles des années 1990, elle est très copiée ; Hervé Léger perd l’usage de son nom après la vente de sa maison en 1998 et crée ensuite sous le nom d’Hervé L. Leroux.',
+    evolution: 'Elle revient à la mode à la fin des années 2000, relancée par la marque américaine qui a repris le nom, et inspire les robes « bodycon ».',
+    silhouetteEffect: 'Silhouette moulée en sablier, taille très marquée.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_BANDAGE',
+        title: 'Schéma pédagogique de la robe bandage',
+        author: 'Modor (schéma original)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_robe_bandage.svg',
+        caption: 'Schéma original Modor : robe fourreau faite de bandes de maille élastique cousues à l’horizontale.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_FHCM']
+  },
+  {
+    id: 'GAR_VESTE_DECONSTRUITE',
+    name: 'Veste déconstruite',
+    category: 'vestes',
+    periodIds: ['PER_XX_1980_1990', 'PER_XX_1990_2000', 'PER_XXI_2000_2010'],
+    century: 20,
+    eraDates: 'vers 1981 – années 2000',
+    definition: 'Veste qui montre ce que la couture traditionnelle cache : coutures et fils de bâti apparents, bords non finis, épaules effondrées, doublure visible ; elle est associée aux créateurs japonais à Paris (Rei Kawakubo, Yohji Yamamoto, 1981) et à Martin Margiela (voir sa fiche créateur), qui débute en 1988.',
+    anatomicalRole: 'Remet en cause la structure de la veste : elle tombe des épaules sans rembourrage et laisse le corps libre.',
+    constructionDetails: 'Veste de tailleur dont on retire l’entoilage et les épaulettes, ou que l’on retourne ; coutures à l’extérieur, bords à vif, fils de bâti et marques de craie laissés, manches décousues ou rapportées ; parfois fabriquée à partir de vêtements anciens recyclés.',
+    materials: [
+      'Lainages et toiles de tailleur',
+      'Doublures de coton ou de soie apparentes',
+      'Fils de bâti blancs',
+      'Vêtements de récupération'
+    ],
+    socialContext: 'Dans les années 1980, les défilés de Comme des Garçons et de Yohji Yamamoto, dominés par le noir, choquent la presse, qui parle de « look Hiroshima ». Margiela pousse plus loin la critique de la mode du luxe ; le mouvement est appelé « déconstructionniste » par analogie avec la philosophie de Jacques Derrida.',
+    evolution: 'Les idées de la déconstruction (recyclage, réversibilité, pièce inachevée) nourrissent la mode contemporaine et l’upcycling (voir la fiche de la pièce upcyclée).',
+    silhouetteEffect: 'Silhouette souple et asymétrique, à l’aspect volontairement inachevé.',
+    images: [
+      {
+        id: 'IMG_GAR_VESTE_DECONSTRUITE',
+        title: 'Veste « Artisanal » de Maison Margiela en tweed ancien recouvert de bandes de crêpe (automne-hiver 2005)',
+        author: 'Maison Martin Margiela',
+        year: '2005',
+        institution: 'RISD Museum, Providence / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:2005_Autumn-Winter_Maison_Margiela_%27Artisanal%27_jacket,_vintage_tweed_covered_with_crepe_bandages_03.jpg',
+        imageUrl: '/images/historical/veste_margiela_artisanal_2005.jpg',
+        caption: 'Veste de la ligne « Artisanal » : un tweed ancien recouvert de bandes de crêpe aux bords vifs, coutures et fils apparents.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MAD_PARIS', 'SRC_STEELE', 'SRC_FHCM']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

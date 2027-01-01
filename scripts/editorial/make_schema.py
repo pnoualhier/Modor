@@ -2,7 +2,7 @@
 """Génère une planche « schéma pédagogique original » (SVG) au style des planches Modor.
 
 Usage : python3 scripts/editorial/make_schema.py <nom> "<Titre>" "<Sous-titre>" <dessin> "légende 1" "légende 2" ...
-Dessins disponibles : costume_slim, sac_mini, costume_fluide, sac_matelasse, carre, robe_droite, blouson, deux_pieces, generic.
+Dessins disponibles : costume_slim, sac_mini, costume_fluide, sac_matelasse, carre, robe_droite, blouson, deux_pieces, bandage, veste_deconstruite, robe_longue, generic.
 """
 import sys
 from pathlib import Path
@@ -93,6 +93,36 @@ DRAWINGS = {
   <path d="M352 560 L448 560 L430 600 L400 618 L370 600 Z" fill="{ACC}" stroke="{INK}" stroke-width="2"/>
   <line x1="300" y1="470" x2="500" y2="470" stroke="{INK}" stroke-width="1" stroke-dasharray="4 6"/>
   <text x="400" y="460" font-family="Georgia, serif" font-size="16" fill="{ACC}" text-anchor="middle">nombril découvert</text>''',
+    # Robe fourreau formée de bandes horizontales de maille élastique
+    'bandage': f'''
+  <circle cx="400" cy="220" r="40" fill="none" stroke="{INK}" stroke-width="3"/>
+  <path d="M362 300 C350 380 338 430 352 480 C340 540 345 600 360 650 L440 650 C455 600 460 540 448 480 C462 430 450 380 438 300 Z" fill="#B23A2E" stroke="{INK}" stroke-width="3"/>
+  <path d="M360 330 L440 330 M356 360 L444 360 M350 390 L450 390 M346 420 L454 420 M348 450 L452 450 M352 480 L448 480 M348 510 L452 510 M346 540 L454 540 M348 570 L452 570 M352 600 L448 600 M356 630 L444 630" stroke="#E8B4A8" stroke-width="2"/>
+  <path d="M362 300 L372 270 M438 300 L428 270" stroke="{INK}" stroke-width="3"/>
+  <path d="M362 650 L372 860 M438 650 L428 860" stroke="{INK}" stroke-width="3"/>
+  <text x="520" y="480" font-family="Georgia, serif" font-size="16" fill="{ACC}">bandes de maille</text>
+  <text x="520" y="502" font-family="Georgia, serif" font-size="16" fill="{ACC}">élastique cousues</text>''',
+    # Veste à coutures apparentes, épaule effondrée, doublure et bâti visibles
+    'veste_deconstruite': f'''
+  <path d="M320 310 L480 300 L500 600 L300 610 Z" fill="#8C8578" stroke="{INK}" stroke-width="3"/>
+  <path d="M320 310 L270 580 L298 590 L330 400" fill="#8C8578" stroke="{INK}" stroke-width="3"/>
+  <path d="M480 300 L535 570 L508 580 L470 400" fill="#8C8578" stroke="{INK}" stroke-width="3"/>
+  <path d="M320 310 L340 300 L330 420 M480 300 L462 292" fill="none" stroke="{SOFT}" stroke-width="3" stroke-dasharray="3 5"/>
+  <path d="M400 305 L380 420 L400 610 M400 305 L420 420" fill="none" stroke="{INK}" stroke-width="2"/>
+  <path d="M302 560 L330 600 M498 560 L470 600" stroke="{SOFT}" stroke-width="2"/>
+  <path d="M330 450 L470 440" stroke="{ACC}" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="420" y="470" width="50" height="60" fill="none" stroke="#F4EEE3" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="400" y="660" font-family="Georgia, serif" font-size="18" fill="{ACC}" text-anchor="middle">fils de bâti, bords vifs et coutures laissés apparents</text>''',
+    # Robe longue fluide à empiècement froncé et manches évasées
+    'robe_longue': f'''
+  <circle cx="400" cy="210" r="40" fill="none" stroke="{INK}" stroke-width="3"/>
+  <path d="M365 280 L435 280 L440 340 L360 340 Z" fill="#C9743A" stroke="{INK}" stroke-width="3"/>
+  <path d="M360 340 C330 500 290 700 270 880 L530 880 C510 700 470 500 440 340 Z" fill="#D98E52" stroke="{INK}" stroke-width="3"/>
+  <path d="M365 280 L300 470 L340 490 L375 360 M435 280 L500 470 L460 490 L425 360" fill="#D98E52" stroke="{INK}" stroke-width="3"/>
+  <path d="M370 345 L360 880 M400 345 L400 880 M430 345 L440 880" stroke="#F4D9B8" stroke-width="1.5" fill="none"/>
+  <path d="M290 760 C350 740 450 740 510 760" fill="none" stroke="{ACC}" stroke-width="4" stroke-dasharray="3 8"/>
+  <text x="560" y="345" font-family="Georgia, serif" font-size="16" fill="{ACC}">empiècement froncé</text>
+  <text x="560" y="765" font-family="Georgia, serif" font-size="16" fill="{ACC}">galon brodé</text>''',
     'generic': f'<rect x="300" y="300" width="200" height="400" fill="none" stroke="{INK}" stroke-width="3"/>',
 }
 

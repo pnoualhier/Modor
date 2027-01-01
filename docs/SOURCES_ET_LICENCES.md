@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **182 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **192 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **118 ressources de vêtements & structures** (`src/data/garments.ts`, soit **107** planches patrimoniales et **11** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
+- **128 ressources de vêtements & structures** (`src/data/garments.ts`, soit **115** planches patrimoniales et **13** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -118,7 +118,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **182 ressources 
 | **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
 | **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (118 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (128 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -207,6 +207,16 @@ Le corpus embarqué dans `/public/images/historical/` totalise **182 ressources 
 | `blouson_aviateur_lindbergh.jpg` | Blouson d’aviateur en cuir d’Abercrombie & Fitch porté par Charles Lindbergh (années 1940) | Patrimoine | Digital Public Library of America (DPLA) / Wikimedia Commons / Domaine Public |
 | `costume_zazou_illustration.jpg` | Costume zazou typique, dessin colorisé (2021) | Patrimoine | Photo Jnl (dessin original) et contributeur de Wikimedia Commons (colorisation) / CC BY-SA 4.0 |
 | `schema_bikini.svg` | Schéma pédagogique du bikini | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `tailleur_chanel_1965.jpg` | Tailleur haute couture de Chanel (1965), collection Adnan Ege Kutay | Patrimoine | Collection Adnan Ege Kutay / Wikimedia Commons / CC BY-SA 4.0 |
+| `robe_sac_balenciaga_1957.jpg` | Robe-sac ou robe chemise de Cristóbal Balenciaga en lainage bouclé noir (1957) | Patrimoine | RISD Museum, Providence / Wikimedia Commons / CC0 |
+| `jupe_crayon_aat_drawing.jpg` | La jupe crayon, dessin documentaire du thésaurus AAT | Patrimoine | Getty Art & Architecture Thesaurus / Wikimedia Commons / CC0 |
+| `jean_levis_droit.jpg` | Jean Levi’s en denim de coton blanchi, à jambes droites (1975–1995) | Patrimoine | Collection muséale néerlandaise / Wikimedia Commons / CC BY-SA 3.0 |
+| `caban_civil.jpg` | Caban civil moderne en drap de laine bleu marine | Patrimoine | Wikimedia Commons / CC0 |
+| `robe_rabanne_rijksmuseum_1967.jpg` | Mini-robe en plaques d’aluminium mat de Paco Rabanne (Paris, 1967) | Patrimoine | Rijksmuseum, Amsterdam / Wikimedia Commons / CC0 |
+| `saharienne_saint_laurent_1968.jpg` | Veste « Safari » de Saint Laurent Rive Gauche (1968), exposition du Museum at FIT | Patrimoine | The Museum at FIT, New York / Wikimedia Commons / CC BY-SA 2.0 |
+| `schema_robe_boheme.svg` | Schéma pédagogique de la robe bohème | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `schema_robe_bandage.svg` | Schéma pédagogique de la robe bandage | Patrimoine | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `veste_margiela_artisanal_2005.jpg` | Veste « Artisanal » de Maison Margiela en tweed ancien recouvert de bandes de crêpe (automne-hiver 2005) | Patrimoine | RISD Museum, Providence / Wikimedia Commons / CC0 |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |

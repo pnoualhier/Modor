@@ -123,6 +123,10 @@ describe('Modor — Intégrité des données historiques', () => {
     for (const id of ['GAR_JUPE_ENTRAVEE', 'GAR_TRENCH', 'GAR_ROBE_JERSEY', 'GAR_PETITE_ROBE_NOIRE', 'GAR_ROBE_DE_STYLE', 'GAR_PYJAMA_PLAGE', 'GAR_BLOUSON_AVIATEUR', 'GAR_COSTUME_ZAZOU', 'GAR_BIKINI']) {
       expect(garmentIds).toContain(id);
     }
+    // Sous-lot 4B — XXe siècle, seconde moitié
+    for (const id of ['GAR_TAILLEUR_CHANEL', 'GAR_ROBE_SAC', 'GAR_JUPE_CRAYON', 'GAR_JEAN_DENIM', 'GAR_CABAN', 'GAR_ROBE_DISQUES', 'GAR_SAHARIENNE', 'GAR_ROBE_BOHEME', 'GAR_ROBE_BANDAGE', 'GAR_VESTE_DECONSTRUITE']) {
+      expect(garmentIds).toContain(id);
+    }
     expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'accessoires').length).toBeGreaterThanOrEqual(8);
   });
 
@@ -251,9 +255,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 115 vêtements, 58 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 125 vêtements, 58 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(115);
+    expect(HISTORICAL_GARMENTS).toHaveLength(125);
     expect(HISTORICAL_DESIGNERS).toHaveLength(58);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

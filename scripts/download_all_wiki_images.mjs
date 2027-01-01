@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 171 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 179 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -700,6 +700,38 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'costume_zazou_illustration.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zazou_in_color.svg?width=2000'
+  },
+  {
+    filename: 'robe_sac_balenciaga_1957.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/1957_Balenciaga_chemise_or_sack_dress,_black_boucl%C3%A9_wool_01.jpg?width=2000'
+  },
+  {
+    filename: 'jupe_crayon_aat_drawing.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pencil_skirt.jpg?width=2000'
+  },
+  {
+    filename: 'jean_levis_droit.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Spijkerbroek_van_gebleekt_blauw_katoenen_denim,_rechte_pijpen,_%E2%80%9CLevi%E2%80%99s%E2%80%9D,_objectnr_25678.JPG?width=2000'
+  },
+  {
+    filename: 'caban_civil.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Modern-Civilian-Peacoat.png?width=2000'
+  },
+  {
+    filename: 'robe_rabanne_rijksmuseum_1967.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Japon_bestaande_uit_matte_aluminium_platen_verbonden_met_dito_ogen,_BK-2019-13.jpg?width=2000'
+  },
+  {
+    filename: 'saharienne_saint_laurent_1968.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Laurent_Rive_Gauche_%22Safari%22_jacket.jpg?width=2000'
+  },
+  {
+    filename: 'tailleur_chanel_1965.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chanel_Haute_Couture_suit,_1965.jpg?width=2000'
+  },
+  {
+    filename: 'veste_margiela_artisanal_2005.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/2005_Autumn-Winter_Maison_Margiela_%27Artisanal%27_jacket,_vintage_tweed_covered_with_crepe_bandages_03.jpg?width=2000'
   }
 ];
 

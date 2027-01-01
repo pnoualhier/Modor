@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#F4EEE3"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#9A3412" stroke-width="1.2" stroke-opacity="0.45"/>
+  <rect x="36" y="36" width="728" height="928" fill="none" stroke="#242321" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="400" y="76" font-family="Georgia, serif" font-size="11" fill="#77736D" text-anchor="middle" letter-spacing="1.5" font-weight="bold">ARCHIVES DOCUMENTAIRES MODOR — SCHÉMA PÉDAGOGIQUE</text>
+  <text x="400" y="110" font-family="Georgia, serif" font-size="26" fill="#242321" text-anchor="middle" font-weight="bold">La robe bohème</text>
+  <text x="400" y="140" font-family="Georgia, serif" font-size="17" fill="#9A3412" text-anchor="middle" font-style="italic">Principe de la robe longue fluide (1967 – 1979)</text>
+  <line x1="250" y1="156" x2="550" y2="156" stroke="#9A3412" stroke-width="1"/>
+  <circle cx="400" cy="210" r="40" fill="none" stroke="#242321" stroke-width="3"/>
+  <path d="M365 280 L435 280 L440 340 L360 340 Z" fill="#C9743A" stroke="#242321" stroke-width="3"/>
+  <path d="M360 340 C330 500 290 700 270 880 L530 880 C510 700 470 500 440 340 Z" fill="#D98E52" stroke="#242321" stroke-width="3"/>
+  <path d="M365 280 L300 470 L340 490 L375 360 M435 280 L500 470 L460 490 L425 360" fill="#D98E52" stroke="#242321" stroke-width="3"/>
+  <path d="M370 345 L360 880 M400 345 L400 880 M430 345 L440 880" stroke="#F4D9B8" stroke-width="1.5" fill="none"/>
+  <path d="M290 760 C350 740 450 740 510 760" fill="none" stroke="#9A3412" stroke-width="4" stroke-dasharray="3 8"/>
+  <text x="560" y="345" font-family="Georgia, serif" font-size="16" fill="#9A3412">empiècement froncé</text>
+  <text x="560" y="765" font-family="Georgia, serif" font-size="16" fill="#9A3412">galon brodé</text>
+  <text x="90" y="905" font-family="Georgia, serif" font-size="17" fill="#242321">• Voile de coton ou mousseline imprimés de fleurs ou de motifs indiens</text>
+  <text x="90" y="931" font-family="Georgia, serif" font-size="17" fill="#242321">• Empiècement froncé, manches évasées, longueur aux chevilles</text>
+  <text x="90" y="957" font-family="Georgia, serif" font-size="17" fill="#242321">• Galons brodés, superpositions, aucune structure rigide</text>
+  <text x="90" y="983" font-family="Georgia, serif" font-size="17" fill="#242321">• Schéma explicatif original</text>
+</svg>

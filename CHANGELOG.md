@@ -12,6 +12,33 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.19.0] — 2027-01-01
+
+### 👖 Sous-lot éditorial 4B — XXe siècle, seconde moitié (+10 fiches, total 125 vêtements)
+- **Tailleur Chanel** (`GAR_TAILLEUR_CHANEL`), **Robe-sac** (`GAR_ROBE_SAC`), **Jupe crayon** (`GAR_JUPE_CRAYON`), **Jean en denim** (`GAR_JEAN_DENIM`), **Caban** (`GAR_CABAN`), **Robe en disques métalliques** (`GAR_ROBE_DISQUES`), **Saharienne** (`GAR_SAHARIENNE`), **Robe bohème** (`GAR_ROBE_BOHEME`), **Robe bandage** (`GAR_ROBE_BANDAGE`), **Veste déconstruite** (`GAR_VESTE_DECONSTRUITE`).
+- Le tailleur Chanel de 1954 a désormais la fiche distincte annoncée par `GAR_TAILLEUR_FEMININ`.
+
+### 🖼️ Iconographie (+10 images, total 192)
+- Photographies :
+  - tailleur haute couture Chanel de 1965 (CC BY-SA 4.0) ;
+  - robe-sac de Balenciaga, 1957 (RISD Museum, CC0) ;
+  - jupe crayon, dessin du thésaurus AAT (CC0) ;
+  - jean Levi's d'une collection muséale néerlandaise (CC BY-SA 3.0) ;
+  - caban civil (CC0) ;
+  - mini-robe en aluminium de Paco Rabanne, 1967 (Rijksmuseum, CC0) ;
+  - saharienne Saint Laurent Rive Gauche, 1968 (Museum at FIT, CC BY-SA 2.0) ;
+  - veste « Artisanal » de Maison Margiela, 2005 (RISD Museum, CC0).
+- **2 schémas pédagogiques originaux** pour la robe bohème et la robe bandage. Aucune photo libre de musée n'a été trouvée ; la seule photo de défilé Hervé Léger était trop petite.
+- Nouveaux dessins dans `make_schema.py` : `bandage`, `veste_deconstruite`, `robe_longue`.
+
+### 🔎 Recherche, tests & version
+- 17 synonymes ajoutés, dont `tweed`, `sack dress`, `pencil skirt`, `denim`, `pea coat`, `safari`, `boho`, `bodycon` et `margiela`.
+- Compteurs mis à jour : 125 vêtements, 192 images.
+- Test : présence des 10 nouveaux identifiants.
+- Version **1.19.0**.
+
+---
+
 ## [1.18.0] — 2027-01-01
 
 ### 🧥 Sous-lot éditorial 4A — XXe siècle, première moitié (+9 fiches, total 115 vêtements)

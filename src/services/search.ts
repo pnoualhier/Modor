@@ -203,7 +203,22 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'swing': ['costume zazou'],
   'deux-pieces': ['bikini'],
   'reard': ['bikini'],
-  'molitor': ['bikini']
+  'molitor': ['bikini'],
+  'tweed': ['tailleur chanel'],
+  'chanel suit': ['tailleur chanel'],
+  'sack dress': ['robe-sac'],
+  'pencil skirt': ['jupe crayon'],
+  'denim': ['jean en denim'],
+  'levis': ['jean en denim'],
+  'jeans': ['jean'],
+  'pea coat': ['caban'],
+  'rabanne': ['robe en disques metalliques'],
+  'safari': ['saharienne'],
+  'hippie': ['robe boheme'],
+  'boho': ['robe boheme'],
+  'bodycon': ['robe bandage'],
+  'herve leger': ['robe bandage'],
+  'deconstruction': ['veste deconstruite']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

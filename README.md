@@ -187,7 +187,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 ### 4. ✂️ Catalogue Raisonné des Vêtements & Structures
 
 <p align="center">
-  <img src="./docs/screenshots/04_catalogue_vestiaire.png" alt="Catalogue du Vestiaire Modor" width="115%" />
+  <img src="./docs/screenshots/04_catalogue_vestiaire.png" alt="Catalogue du Vestiaire Modor" width="125%" />
 </p>
 
 - **66 pièces emblématiques répertoriées** :
