@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 151 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 159 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -620,6 +620,38 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'emanuel_ungaro_2009.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Emanuel_Ungaro_2009.JPG?width=2000'
+  },
+  {
+    filename: 'robe_polonaise_met_1976.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Robe_%C3%A0_la_Polonaise_MET_1976.146ab_TQ.jpg?width=2000'
+  },
+  {
+    filename: 'levite_gallerie_modes_1780.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gallerie_des_Modes_et_Costumes_Fran%C3%A7ais,_1780,_jj_197_L%C3%A9vite_simple_vue_par_derri%C3%A8r_(..),_RP-P-2009-2113.jpg?width=2000'
+  },
+  {
+    filename: 'toilette_bal_la_mode_1830.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/La_Mode,_1830,_Pl._105_Toilette_de_Bal,_RP-P-2009-3027.jpg?width=2000'
+  },
+  {
+    filename: 'garibaldi_chemise_rouge_scarpelli.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Garibaldi_and_his_wife,_Anita,_defending_Rome_in_1849.jpg?width=2000'
+  },
+  {
+    filename: 'robe_visite_pingat_1872.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Visiting_dress_MET_25.200ab_F.jpg?width=2000'
+  },
+  {
+    filename: 'robe_promenade_pingat_1888.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Promenade_dress_MET_70.53.1_(2440).jpeg?width=2000'
+  },
+  {
+    filename: 'chemisier_shirtwaist_1910s.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Historic_Fashion_-_1910s_-_49233107183.jpg?width=2000'
+  },
+  {
+    filename: 'robe_delphos_fortuny.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Delphos_dress_-_Mariano_Fortuny_(38691635635).jpg?width=2000'
   }
 ];
 

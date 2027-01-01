@@ -111,6 +111,10 @@ describe('Modor — Intégrité des données historiques', () => {
     for (const id of ['GAR_CARMAGNOLE', 'GAR_BLOUSE_OUVRIERE', 'GAR_BLEU_DE_TRAVAIL', 'GAR_CASQUETTE_OUVRIERE', 'GAR_MARINIERE', 'GAR_COSTUME_BAIN_LAINE', 'GAR_TENUE_TENNIS', 'GAR_POLO_LACOSTE']) {
       expect(garmentIds).toContain(id);
     }
+    // Sous-lot 1C — robes historiques complémentaires (XVIIIe – début XXe)
+    for (const id of ['GAR_ROBE_POLONAISE', 'GAR_LEVITE', 'GAR_ROBE_BAL_ROMANTIQUE', 'GAR_CHEMISE_GARIBALDI', 'GAR_ROBE_DE_VISITE', 'GAR_ROBE_DE_PROMENADE', 'GAR_CHEMISIER_GIBSON', 'GAR_ROBE_DELPHOS']) {
+      expect(garmentIds).toContain(id);
+    }
   });
 
   it('doit inclure les créateurs majeurs de la mode française', () => {
@@ -238,9 +242,9 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 90 vêtements, 58 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 98 vêtements, 58 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(90);
+    expect(HISTORICAL_GARMENTS).toHaveLength(98);
     expect(HISTORICAL_DESIGNERS).toHaveLength(58);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

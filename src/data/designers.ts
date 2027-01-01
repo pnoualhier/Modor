@@ -1380,7 +1380,7 @@ export const HISTORICAL_DESIGNERS: Designer[] = [
     fashionHouse: 'Fortuny (Palazzo Pesaro Orfei, Venise ; boutique à Paris)',
     activeDecades: ['1900s', '1910s', '1920s', '1930s'],
     periodIds: ['PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1920_1930'],
-    biography: 'Fils du peintre catalan Marià Fortuny, Mariano Fortuny y Madrazo naît à Grenade, grandit à Paris et s’installe à Venise. Peintre, photographe et inventeur de dispositifs d’éclairage de théâtre, il crée avec sa femme Henriette Negrin des étoffes imprimées au pochoir et des robes en soie plissée vendues à Paris, Londres et New York. Proust cite ses robes dans À la recherche du temps perdu.',
+    biography: 'Fils du peintre catalan Marià Fortuny, Mariano Fortuny y Madrazo naît à Grenade, grandit à Paris et s’installe à Venise. Peintre, photographe et inventeur de dispositifs d’éclairage de théâtre, il crée avec sa femme Henriette Negrin des étoffes imprimées au pochoir et des robes en soie plissée vendues à Paris, Londres et New York. Proust cite ses robes dans À la recherche du temps perdu. Sa robe la plus célèbre, la Delphos, a sa propre fiche dans le vestiaire.',
     innovations: [
       'Procédé de plissage permanent de la soie, breveté en 1909',
       'Impression des velours et des soies au pochoir, à l’or et à l’argent, d’après des motifs de la Renaissance',

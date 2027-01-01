@@ -12,6 +12,24 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ---
 
+## [1.16.0] — 2027-01-01
+
+### 👗 Sous-lot éditorial 1C — Robes historiques complémentaires (+8 fiches, total 98 vêtements)
+- **Robe à la polonaise** (`GAR_ROBE_POLONAISE`), **Lévite** (`GAR_LEVITE`), **Robe de bal romantique** (`GAR_ROBE_BAL_ROMANTIQUE`), **Chemise Garibaldi** (`GAR_CHEMISE_GARIBALDI`, corsages), **Robe de visite** (`GAR_ROBE_DE_VISITE`), **Robe de promenade** (`GAR_ROBE_DE_PROMENADE`), **Chemisier « Gibson girl »** (`GAR_CHEMISIER_GIBSON`, corsages), **Robe Delphos** (`GAR_ROBE_DELPHOS`).
+- La robe Delphos est distincte de `GAR_ROBE_BAL_CRINOLINE` ; elle renvoie à la fiche créateur de Mariano Fortuny, dont la biographie pointe en retour vers elle.
+
+### 🖼️ Iconographie (+8 images, total 165)
+- Met (CC0) : robe à la polonaise française (vers 1780), robe de visite et robe de promenade d'Émile Pingat (vers 1872 et 1888).
+- Rijksmuseum (CC0) : lévite de la « Gallerie des Modes » (1780), toilette de bal de « La Mode » (1830).
+- Illustration de Tancredi Scarpelli (domaine public), photographie Gill des Missouri State Archives (No restrictions), robe Delphos au Cleveland Museum of Art (Tim Evanson, CC BY-SA 2.0).
+
+### 🔎 Recherche, tests & version
+- 13 synonymes ajoutés (`polonaise`, `athalie`, `garibaldi`, `pingat`, `shirtwaist`, `gibson`, `delphes`…).
+- Compteurs mis à jour (98 vêtements, 165 images) ; test : présence des 8 nouveaux identifiants.
+- Version **1.16.0**.
+
+---
+
 ## [1.15.0] — 2027-01-01
 
 ### 🪡 Sous-lot éditorial 6C — Créateurs de la 2e vague (+8 fiches, total 58 créateurs) — cible créateurs du Jalon 3 atteinte

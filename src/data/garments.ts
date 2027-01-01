@@ -2420,6 +2420,257 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_FHCM', 'SRC_MAD_PARIS', 'SRC_STEELE']
   },
   {
+    id: 'GAR_ROBE_POLONAISE',
+    name: 'Robe à la polonaise',
+    category: 'robes',
+    periodIds: ['PER_ROCOCO_XVIII'],
+    century: 18,
+    eraDates: 'vers 1772 – 1785',
+    definition: 'Robe de la fin du règne de Louis XV et du début de celui de Louis XVI dont la jupe de dessus est relevée en trois pans bouffants par des cordons ou des boucles intérieures, laissant voir un jupon plus court, souvent d’une autre couleur.',
+    anatomicalRole: 'Dégage les pieds et les chevilles pour la marche tout en donnant du volume aux hanches et à l’arrière, sans recourir aux grands paniers de cour.',
+    constructionDetails: 'Corsage ajusté, fermé devant ou ouvert sur une pièce d’estomac, manches en sabot ou aux coudes ; jupe de dessus coupée d’une pièce avec le corsage dans le dos et relevée par deux ou trois cordons coulissés dans des anneaux cousus à l’intérieur ; jupon à la cheville, souvent garni de volants. De petits paniers ou un « cul » rembourré soutiennent les bouillonnés.',
+    materials: [
+      'Taffetas de soie peint ou broché',
+      'Toile de coton imprimée (indienne)',
+      'Lin',
+      'Cordons et rubans de soie'
+    ],
+    socialContext: 'Mode de la promenade et de la campagne, appréciée pour sa liberté de mouvement, elle accompagne le goût pour la vie champêtre dans l’entourage de Marie-Antoinette. Son nom reprend la mode des références exotiques ou politiques (partage de la Pologne en 1772) sans lien prouvé avec un costume polonais.',
+    evolution: 'Elle succède à la robe retroussée dans les poches, puis cède la place vers 1785 à la robe à l’anglaise et à la lévite, plus simples ; le principe de la jupe relevée revient en 1870 avec la robe « polonaise » à tournure du Second Empire finissant.',
+    silhouetteEffect: 'Silhouette courte et vive, aux trois bouillonnés arrondis sur les hanches et l’arrière.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_POLONAISE',
+        title: 'Robe à la polonaise en coton imprimé, France (vers 1780)',
+        author: 'Anonyme (France)',
+        year: 'vers 1780',
+        institution: 'The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Robe_%C3%A0_la_Polonaise_MET_1976.146ab_TQ.jpg',
+        imageUrl: '/images/historical/robe_polonaise_met_1976.jpg',
+        caption: 'Robe française conservée au Met (inv. 1976.146a–b) : la jupe de dessus relevée forme des bouillonnés au-dessus d’un jupon clair.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_QUICHERAT']
+  },
+  {
+    id: 'GAR_LEVITE',
+    name: 'Lévite',
+    category: 'robes',
+    periodIds: ['PER_ROCOCO_XVIII'],
+    century: 18,
+    eraDates: 'vers 1779 – 1790',
+    definition: 'Robe-redingote ample et enveloppante, à col châle ou à revers et à longues manches, souvent serrée à la taille par une écharpe, qui introduit une mode d’intérieur plus confortable à la fin de l’Ancien Régime.',
+    anatomicalRole: 'Enveloppe le corps d’une seule pièce fluide, fermée devant, sans pièce d’estomac ni paniers importants ; elle laisse le buste moins contraint que la robe à la française.',
+    constructionDetails: 'Robe croisée ou fermée devant, à grand col rabattu ou à revers, manches longues et étroites, jupe ample avec une légère traîne ; le dos garde parfois des plis plats. Une ceinture ou une écharpe nouée marque la taille. Les gravures de la « Gallerie des Modes » décrivent la lévite « simple », « à la turque » ou « à queue de singe ».',
+    materials: ['Taffetas et satin de soie unis', 'Mousseline et toile de coton', 'Écharpes de soie ou de gaze'],
+    socialContext: 'Son nom évoque les vêtements des lévites (prêtres) de la tragédie « Athalie » de Racine, jouée en 1779. Portée par Marie-Antoinette pendant sa grossesse, elle diffuse l’idée d’une robe ample et sans contrainte, dans l’esprit des écrits de Rousseau sur le naturel.',
+    evolution: 'Avec la robe-chemise (gaulle) et la redingote féminine, elle prépare la simplification des années 1790 ; son ampleur et sa ceinture haute annoncent la robe de l’Empire.',
+    silhouetteEffect: 'Silhouette longue et enveloppante, moins large aux hanches, marquée d’une ceinture.',
+    images: [
+      {
+        id: 'IMG_GAR_LEVITE',
+        title: 'Lévite simple vue par derrière, « Gallerie des Modes et Costumes Français » (1780)',
+        author: 'Gallerie des Modes et Costumes Français (éd. Esnauts et Rapilly)',
+        year: '1780',
+        institution: 'Rijksmuseum, Amsterdam / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gallerie_des_Modes_et_Costumes_Fran%C3%A7ais,_1780,_jj_197_L%C3%A9vite_simple_vue_par_derri%C3%A8r_(..),_RP-P-2009-2113.jpg',
+        imageUrl: '/images/historical/levite_gallerie_modes_1780.jpg',
+        caption: 'Gravure de mode coloriée : la lévite vue de dos, longue et unie, serrée à la taille par une écharpe.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BNF_GALLICA', 'SRC_LELOIR', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_ROBE_BAL_ROMANTIQUE',
+    name: 'Robe de bal romantique',
+    category: 'robes',
+    periodIds: ['PER_XIX_ROMANTISME'],
+    century: 19,
+    eraDates: 'vers 1825 – 1845',
+    definition: 'Robe du soir de la Restauration et de la monarchie de Juillet, au large décolleté dégageant les épaules, aux manches courtes bouffantes et à la jupe évasée en cloche, raccourcie à la cheville pour la danse.',
+    anatomicalRole: 'Élargit les épaules et les hanches pour faire paraître la taille, revenue à sa place naturelle, très fine ; la jupe courte laisse voir les escarpins et les pas de danse.',
+    constructionDetails: 'Corsage baleiné décolleté « en bateau », souvent drapé en biais sur la poitrine (berthe) ; manches « à gigot » ou « béret » soutenues de coussinets ; jupe froncée sur plusieurs jupons empesés, garnie de fleurs, de rubans ou de volants de tulle. Se porte avec un corset, des gants longs, un éventail et une coiffure « à la girafe » ornée de fleurs.',
+    materials: ['Gaze et tulle de soie', 'Satin et crêpe', 'Mousseline brodée', 'Fleurs artificielles et rubans'],
+    socialContext: 'Les bals de la cour, de l’Opéra et des salons bourgeois rythment la saison mondaine ; la valse et le galop, danses rapides, demandent une jupe plus courte. Les revues comme « La Mode » ou le « Petit Courrier des Dames » diffusent chaque semaine des gravures de toilettes de bal.',
+    evolution: 'Les manches gigot s’effondrent vers 1836, le décolleté descend sur les épaules et la jupe s’allonge et s’élargit jusqu’à la crinoline de 1856 (voir la robe de bal à crinoline).',
+    silhouetteEffect: 'Silhouette en sablier horizontal : épaules et jupe larges, taille de guêpe.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_BAL_ROMANTIQUE',
+        title: 'Toilette de bal, « La Mode », planche 105 (1830)',
+        author: 'La Mode (revue)',
+        year: '1830',
+        institution: 'Rijksmuseum, Amsterdam / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:La_Mode,_1830,_Pl._105_Toilette_de_Bal,_RP-P-2009-3027.jpg',
+        imageUrl: '/images/historical/toilette_bal_la_mode_1830.jpg',
+        caption: 'Gravure de mode de 1830 : robe de bal à manches bouffantes et jupe en cloche raccourcie, aux côtés d’un cavalier en habit.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BNF_GALLICA', 'SRC_MAD_PARIS', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_CHEMISE_GARIBALDI',
+    name: 'Chemise Garibaldi',
+    category: 'corsages',
+    periodIds: ['PER_XIX_CRINOLINE'],
+    century: 19,
+    eraDates: 'vers 1860 – 1870',
+    definition: 'Corsage féminin ample en laine ou en mérinos, souvent rouge, aux manches bouffantes resserrées aux poignets, inspiré des chemises rouges des volontaires de Giuseppe Garibaldi et porté avec une jupe séparée.',
+    anatomicalRole: 'Couvre le buste d’une pièce souple, blousante au-dessus de la ceinture, sans baleines ; elle permet de dissocier le haut et le bas de la tenue de jour.',
+    constructionDetails: 'Corsage coupé droit, froncé à l’encolure et à la taille, boutonné devant ; col petit ou rond, manches amples montées bas et resserrées par un poignet ; garni de soutaches ou de galons noirs. Se porte rentré dans une jupe à crinoline, avec une ceinture ou une petite veste « zouave ».',
+    materials: [
+      'Mérinos ou flanelle de laine rouge',
+      'Cachemire de laine',
+      'Soutache et galons noirs',
+      'Boutons de jais ou de métal'
+    ],
+    socialContext: 'L’expédition des Mille (1860) rend Garibaldi très populaire en France et en Angleterre ; les femmes adoptent sa chemise rouge comme tenue de jour pratique et à la mode, pour la campagne, les bains de mer ou la maison. C’est l’un des premiers « hauts » féminins indépendants de la robe.',
+    evolution: 'Elle ouvre la voie à la blouse et au chemisier, qui s’imposent à la fin du siècle avec le chemisier de la « Gibson girl » (voir cette fiche).',
+    silhouetteEffect: 'Haut ample et blousant, rouge vif, au-dessus d’une jupe large et sombre.',
+    images: [
+      {
+        id: 'IMG_GAR_CHEMISE_GARIBALDI',
+        title: 'Garibaldi et Anita défendant Rome en 1849, illustration de Tancredi Scarpelli (vers 1929)',
+        author: 'Tancredi Scarpelli',
+        year: 'vers 1929',
+        institution: 'Wikimedia Commons (illustration de « Storia d’Italia », Nerbini)',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Garibaldi_and_his_wife,_Anita,_defending_Rome_in_1849.jpg',
+        imageUrl: '/images/historical/garibaldi_chemise_rouge_scarpelli.jpg',
+        caption: 'Illustration rétrospective : Garibaldi et ses volontaires en chemise rouge, modèle du corsage féminin à la mode vers 1860.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_STEELE', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_ROBE_DE_VISITE',
+    name: 'Robe de visite',
+    category: 'robes',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE'],
+    century: 19,
+    eraDates: 'vers 1850 – 1890',
+    definition: 'Toilette d’après-midi, fermée et à manches longues, portée pour les visites de politesse, les « jours » où l’on reçoit et les sorties en voiture ; plus riche que la robe du matin, elle reste plus couverte que la robe du soir.',
+    anatomicalRole: 'Couvre le cou, les bras et la gorge tout en affirmant la silhouette de l’époque : crinoline puis tournure à l’arrière.',
+    constructionDetails: 'Corsage montant, baleiné et boutonné, souvent prolongé en basques ; manches longues garnies aux poignets ; jupe drapée ou volantée, avec une légère traîne. On l’accompagne d’un chapeau, de gants, d’un manteau court ou d’un mantelet et d’une ombrelle. L’exemple du Met, par Émile Pingat (vers 1872), associe soie brune et ornements de passementerie.',
+    materials: ['Faille et taffetas de soie', 'Velours', 'Passementerie, franges et nœuds'],
+    socialContext: 'Sous le Second Empire et la IIIe République, la journée d’une femme de la bourgeoisie est découpée en toilettes : robe du matin, de promenade, de visite, de dîner, de bal. La robe de visite montre son rang sans ostentation ; les grands couturiers (Worth, Pingat) en font une spécialité.',
+    evolution: 'La distinction se simplifie au début du XXe siècle avec le tailleur et la « robe d’après-midi », ancêtre de la robe de cocktail.',
+    silhouetteEffect: 'Silhouette fermée et élégante, volume reporté à l’arrière dans les années 1870.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_DE_VISITE',
+        title: 'Robe de visite par Émile Pingat (vers 1872)',
+        author: 'Émile Pingat',
+        year: 'vers 1872',
+        institution: 'The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Visiting_dress_MET_25.200ab_F.jpg',
+        imageUrl: '/images/historical/robe_visite_pingat_1872.jpg',
+        caption: 'Robe de visite parisienne en soie brune et or, garnie de franges et de nœuds, de la maison Pingat.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_ROBE_DE_PROMENADE',
+    name: 'Robe de promenade',
+    category: 'robes',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE'],
+    century: 19,
+    eraDates: 'vers 1850 – 1900',
+    definition: 'Toilette de jour destinée à la marche dans les rues, les jardins publics et les nouveaux boulevards, plus courte et plus solide que la robe de visite, souvent accompagnée d’une jaquette assortie.',
+    anatomicalRole: 'Laisse les pieds libres pour marcher (jupe au ras du sol ou à la cheville) tout en couvrant entièrement le corps, selon la bienséance de l’époque.',
+    constructionDetails: 'Corsage montant et ajusté ou jaquette courte, boutonnage devant ; jupe sans traîne, parfois relevée par des cordons intérieurs pour éviter la boue ; garnitures de galons et de soutaches. Se porte avec bottines, chapeau, gants et ombrelle. L’exemple du Met, signé Pingat (vers 1888), montre une robe à tournure en lainage sombre brodé.',
+    materials: ['Lainages (cachemire, serge, drap léger)', 'Faille de soie', 'Galons et broderies de soutache'],
+    socialContext: 'Les grands travaux d’Haussmann créent des trottoirs, des squares et des boulevards où l’on se montre ; la promenade devient une activité mondaine. Les revues de mode proposent des « toilettes de promenade » distinctes des toilettes de maison ou de soirée.',
+    evolution: 'Elle se raccourcit et se simplifie avec le costume tailleur (années 1880–1890), qui finit par la remplacer.',
+    silhouetteEffect: 'Silhouette nette et pratique, au volume modéré à l’arrière.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_DE_PROMENADE',
+        title: 'Robe de promenade par Émile Pingat (vers 1888)',
+        author: 'Émile Pingat',
+        year: 'vers 1888',
+        institution: 'The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Promenade_dress_MET_70.53.1_(2440).jpeg',
+        imageUrl: '/images/historical/robe_promenade_pingat_1888.jpg',
+        caption: 'Robe de promenade parisienne à tournure, en lainage sombre richement brodé.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_CHEMISIER_GIBSON',
+    name: 'Chemisier « Gibson girl »',
+    category: 'corsages',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    eraDates: 'vers 1890 – 1910',
+    definition: 'Chemisier féminin à col montant ou col marin et manches bouffantes, rentré dans une jupe unie en cloche, popularisé par les dessins de la « Gibson girl » de l’illustrateur américain Charles Dana Gibson et adopté par les jeunes femmes actives en France comme ailleurs.',
+    anatomicalRole: 'Sépare le haut et le bas de la tenue ; le chemisier blousant sur le devant accentue la poitrine portée en avant par le corset « droit devant » des années 1900.',
+    constructionDetails: 'Chemisier en coton ou en lin blanc, plastron plissé ou à entre-deux de dentelle, col montant baleiné ou col marin, manches gigot puis bouffantes aux poignets ; cravate ou nœud ; jupe en cloche évasée au bas, souvent en lainage sombre, tenue par une ceinture.',
+    materials: ['Batiste et linon de coton', 'Lin', 'Dentelle et broderie anglaise', 'Jupe en serge ou en cheviotte'],
+    socialContext: 'Associée aux employées de bureau, vendeuses, institutrices et étudiantes, la tenue chemisier-jupe est pratique, peu coûteuse et se lave facilement ; elle accompagne la pratique de la bicyclette et du tennis. Elle incarne l’image de la « femme nouvelle » de la Belle Époque.',
+    evolution: 'Héritier de la chemise Garibaldi, le chemisier devient une pièce de base du vestiaire féminin ; il se simplifie après 1910 et se porte avec le tailleur.',
+    silhouetteEffect: 'Buste blousant en S, taille fine, jupe évasée en corolle.',
+    images: [
+      {
+        id: 'IMG_GAR_CHEMISIER_GIBSON',
+        title: 'Jeune femme en chemisier à col marin et jupe sombre, photographie de Charles Elliott Gill (années 1910)',
+        author: 'Charles Elliott Gill',
+        year: 'années 1910',
+        institution: 'Missouri State Archives / Wikimedia Commons',
+        license: 'No restrictions',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Historic_Fashion_-_1910s_-_49233107183.jpg',
+        imageUrl: '/images/historical/chemisier_shirtwaist_1910s.jpg',
+        caption: 'Coiffure « Gibson girl », chemisier à col marin et cravate, jupe sombre : la tenue chemisier-jupe des jeunes femmes actives.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_STEELE', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_ROBE_DELPHOS',
+    name: 'Robe Delphos',
+    category: 'robes',
+    periodIds: ['PER_XX_1900_1910', 'PER_XX_1910_1920', 'PER_XX_1920_1930', 'PER_XX_1930_1940'],
+    century: 20,
+    eraDates: 'brevet 1909 – vers 1950',
+    definition: 'Robe-colonne en soie finement plissée, créée par Mariano Fortuny (voir sa fiche créateur) et son épouse Henriette Negrin à Venise, inspirée du chiton de l’« Aurige de Delphes » ; elle tombe droit, sans corset, et se vend en France dans la boutique Fortuny de Paris.',
+    anatomicalRole: 'Épouse le corps sans le contraindre : le plissé élastique s’adapte à la morphologie et dessine la silhouette, sans aucun baleinage.',
+    constructionDetails: 'Plusieurs lés de satin ou de taffetas de soie plissés selon un procédé breveté par Fortuny (1909), cousus en tube, resserrés à l’encolure et aux emmanchures par un cordon de soie ; perles de verre de Murano aux coutures latérales pour lester le tissu. La robe se roule en écheveau pour être rangée et reprend ses plis.',
+    materials: ['Satin et taffetas de soie plissés et teints', 'Perles de verre de Murano', 'Cordons de soie'],
+    socialContext: 'Portée d’abord comme robe d’intérieur par des femmes d’avant-garde (artistes, danseuses comme Isadora Duncan, collectionneuses), elle devient une robe du soir recherchée ; Marcel Proust la fait porter à Albertine dans « À la recherche du temps perdu ».',
+    evolution: 'Fabriquée presque sans changement jusqu’à la mort de Fortuny (1949), elle inspire les plissés de Madame Grès et, plus tard, les « Pleats Please » d’Issey Miyake.',
+    silhouetteEffect: 'Silhouette en colonne antique, longue, souple et lumineuse.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_DELPHOS',
+        title: 'Robe Delphos de Mariano Fortuny, exposition « Jazz Age », Cleveland Museum of Art',
+        author: 'Tim Evanson (photographie)',
+        year: 'début du XXe siècle (photographie 2017)',
+        institution: 'Cleveland Museum of Art / Wikimedia Commons',
+        license: 'CC BY-SA 2.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Delphos_dress_-_Mariano_Fortuny_(38691635635).jpg',
+        imageUrl: '/images/historical/robe_delphos_fortuny.jpg',
+        caption: 'Robe Delphos en soie plissée, tombant en colonne, lestée de perles de verre sur les côtés.',
+        credit: 'Photographie : Tim Evanson, CC BY-SA 2.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_GALLIERA', 'SRC_STEELE']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

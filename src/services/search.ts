@@ -160,7 +160,19 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'atome': ['jacques heim'],
   'drakkar': ['guy laroche'],
   'celine': ['phoebe philo'],
-  'minimalisme': ['phoebe philo']
+  'minimalisme': ['phoebe philo'],
+  'polonaise': ['robe a la polonaise'],
+  'retroussee': ['robe a la polonaise'],
+  'athalie': ['levite'],
+  'manches gigot': ['robe de bal romantique'],
+  'garibaldi': ['chemise garibaldi'],
+  'chemise rouge': ['chemise garibaldi'],
+  'visite': ['robe de visite'],
+  'pingat': ['robe de visite', 'robe de promenade'],
+  'promenade': ['robe de promenade'],
+  'shirtwaist': ['chemisier'],
+  'plisse fortuny': ['robe delphos'],
+  'delphes': ['robe delphos']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

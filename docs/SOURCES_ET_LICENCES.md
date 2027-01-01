@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **157 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **165 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **93 ressources de vêtements & structures** (`src/data/garments.ts`, soit **87** planches patrimoniales et **6** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
+- **101 ressources de vêtements & structures** (`src/data/garments.ts`, soit **95** planches patrimoniales et **6** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -118,7 +118,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **157 ressources 
 | **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
 | **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (93 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (101 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -182,6 +182,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **157 ressources 
 | `chiquito_schema.svg` | Schéma pédagogique du sac Le Chiquito | Schéma | Modor / Schéma Pédagogique Original |
 | `piece_upcyclee_from_somewhere_2012.jpg` | Robe « Unity » de From Somewhere, faite de chutes de maillots Speedo (2012) | Patrimoine | RISD Museum, Providence / Wikimedia Commons / CC0 |
 | `costume_fluide_schema.svg` | Schéma pédagogique du costume fluide non genré | Schéma | Modor / Schéma Pédagogique Original |
+| `robe_polonaise_met_1976.jpg` | Robe à la polonaise en coton imprimé, France (vers 1780) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `levite_gallerie_modes_1780.jpg` | Lévite simple vue par derrière, « Gallerie des Modes et Costumes Français » (1780) | Patrimoine | Rijksmuseum, Amsterdam / Wikimedia Commons / CC0 |
+| `toilette_bal_la_mode_1830.jpg` | Toilette de bal, « La Mode », planche 105 (1830) | Patrimoine | Rijksmuseum, Amsterdam / Wikimedia Commons / CC0 |
+| `garibaldi_chemise_rouge_scarpelli.jpg` | Garibaldi et Anita défendant Rome en 1849, illustration de Tancredi Scarpelli (vers 1929) | Patrimoine | Wikimedia Commons (illustration de « Storia d’Italia », Nerbini) / Domaine Public |
+| `robe_visite_pingat_1872.jpg` | Robe de visite par Émile Pingat (vers 1872) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `robe_promenade_pingat_1888.jpg` | Robe de promenade par Émile Pingat (vers 1888) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `chemisier_shirtwaist_1910s.jpg` | Jeune femme en chemisier à col marin et jupe sombre, photographie de Charles Elliott Gill (années 1910) | Patrimoine | Missouri State Archives / Wikimedia Commons / No restrictions |
+| `robe_delphos_fortuny.jpg` | Robe Delphos de Mariano Fortuny, exposition « Jazz Age », Cleveland Museum of Art | Patrimoine | Cleveland Museum of Art / Wikimedia Commons / CC BY-SA 2.0 |
 | `robe_francaise_detail.jpg` | Robe à la française | Patrimoine | The Metropolitan Museum of Art / CC0 |
 | `panier_schema.svg` | Paniers à coudes articulés | Schéma | Modor / Schéma Pédagogique Original |
 | `robe_empire_met.jpg` | Robe Empire en mousseline | Patrimoine | Collections publiques / Domaine Public |
