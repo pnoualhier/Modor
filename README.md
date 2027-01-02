@@ -21,16 +21,16 @@
 
 ---
 
-## 🚧 État d'avancement (1er janvier 2027)
+## 🚧 État d'avancement (2 janvier 2027)
 
 > [!IMPORTANT]
-> 🏷️ **Point au 2 janvier 2027** : la **v1.22.0** est publiée. Elle ajoute le filtre **Femme / Homme / Enfant** du vestiaire, après la v1.21.0 (accroche élargie, corrections d'affichage, 243 images). **Reste** : le test manuel de l'auteur et ses éventuelles corrections. Les autres chantiers gelés (Moyen Âge, variantes, créateurs à vérifier, collections transversales) attendent sa décision ([`CONTEXT.md` §7.21–7.22](./CONTEXT.md)).
+> 🏷️ **Point au 2 janvier 2027** : la **v1.27.0** est publiée. Le **Jalon 4** (cinq lots 7A → 8B) ajoute **42 pièces** pour rééquilibrer le vestiaire : **75 pièces portées par des hommes** (contre 45) et **14 par des enfants** (contre 4), plus 8 costumes régionaux choisis par provinces et « pays » historiques. **Reste** : le test manuel de l'auteur et ses éventuelles corrections, puis sa décision sur les chantiers gelés (Moyen Âge, variantes, créateurs à vérifier, filtres `usage` et `origineGeo`) ([`CONTEXT.md` §7.23](./CONTEXT.md)).
 
 > [!NOTE]
-> 🎉 **La feuille de route éditoriale est entièrement livrée** : les 15 sous-lots (1A → 6C) sont en ligne, et les **Jalons 1, 2 et 3** sont atteints (v1.8.0, v1.13.0 et v1.20.0).
+> 🎉 **La feuille de route éditoriale est entièrement livrée** : les 15 sous-lots (1A → 6C) sont en ligne, et les **Jalons 1, 2 et 3** sont atteints (v1.8.0, v1.13.0 et v1.20.0). Le **Jalon 4** (lots 7A → 8B, hommes, enfants et régions) est atteint en v1.27.0.
 > Le catalogue compte **175 vêtements**, **58 créateurs** et **243 images** : 222 planches et portraits libres et 21 schémas pédagogiques originaux.
 > Un **outil de recherche d'images** (`scripts/images/modor_images.py`) a ramené le tri des candidats de plusieurs minutes à quelques secondes par planche-contact.
-> Tout a été validé automatiquement (lint, typecheck, 82 tests, build, liens, 9 tests e2e) ; **la relecture et le test manuel par l'auteur restent à faire**. Le détail est dans [`CONTEXT.md`](./CONTEXT.md#7--journal-davancement--point-de-reprise).
+> Tout a été validé automatiquement (lint, typecheck, 83 tests, build, liens, 10 tests e2e) ; **la relecture et le test manuel par l'auteur restent à faire**. Le détail est dans [`CONTEXT.md`](./CONTEXT.md#7--journal-davancement--point-de-reprise).
 
 | | Étape | Statut |
 | :---: | --- | :---: |
@@ -49,6 +49,8 @@
 | 🔧 | Contrôle visuel, 8 captures refaites, reconstruction des images (`rebuild`), 24 images en 1600 px, premières vérifications historiques | ✅ 2 janvier 2027 |
 | 🏷️ | **Publication de la v1.21.0** | ✅ 2 janvier 2027 |
 | 👥 | **Filtre Femme / Homme / Enfant** (direction C des chantiers gelés) | ✅ v1.22.0 |
+| 🎩 | **7A** Homme XVIe–XVIIIe · **7B** Homme XIXe · **7C** Homme et mixte XXe–XXIe | ✅ v1.23.0 · v1.24.0 · v1.25.0 |
+| 🧒 | **8A** Vestiaire des enfants · **8B** Costumes régionaux (**Jalon 4**) | ✅ v1.26.0 · v1.27.0 |
 | 🔎 | Suite de la relecture historique et des images faibles (facultatif) | ⏳ |
 
 ### 🎯 Jalons éditoriaux
@@ -58,7 +60,8 @@
 | Départ (v1.5.1) | 34 | 35 | 89 | Base encyclopédique féminine XVIe–XXe |
 | Jalon 1 ✅ (v1.8.0) | 58 | 35 | — | Vestiaire masculin XVIe–XIXe, onglet `coiffures` |
 | Jalon 2 ✅ (v1.13.0) | 82 | 50 | — | `chaussures`, `sous-vetements`, populaire/sport, métiers d'art |
-| **Jalon 3 ✅ (v1.20.0)** | **133** | **58** | **200** | XXIe siècle (`21e`), accessoires, régional, enfantin, professionnel |
+| Jalon 3 ✅ (v1.20.0) | 133 | 58 | 200 | XXIe siècle (`21e`), accessoires, régional, enfantin, professionnel |
+| **Jalon 4 ✅ (v1.27.0)** | **175** | **58** | **243** | Rééquilibrage : 75 pièces d'homme, 14 d'enfant, 8 costumes régionaux |
 
 ---
 
@@ -87,6 +90,22 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **8. Accueil & Mentions Légales** | [![Onboarding Mentions Légales](./docs/screenshots/08_onboarding_mentions.jpg)](./docs/screenshots/08_onboarding_mentions.png) | • Parcours d'accueil didactique en 3 étapes<br />• **Clause exonératoire de responsabilité explicite**<br />• Engagement de stricte confidentialité (zéro pistage)<br />• Infobulles d'aide contextuelle pour novices |
 
 ---
+
+## 🗺️ Nouveautés du Jalon 4 (v1.23.0 → v1.27.0, 2 janvier 2027)
+
+Cinq lots pour que le vestiaire ne soit plus presque seulement féminin. Le but est la **représentativité**, pas l'exhaustivité : les régions sont prises par **provinces et « pays » historiques**, car le costume traditionnel ne suit pas les départements.
+
+| Lot | Version | Contenu |
+| :---: | :---: | --- |
+| 🎩 **7A** | v1.23.0 | Homme XVIe–XVIIIe : cape courte Renaissance, rhingrave, rabat, bottes à entonnoir, chapeau de feutre à plumes, cravate Steinkerque, robe de chambre, chemise à jabot |
+| 🎩 **7B** | v1.24.0 | Homme XIXe : bicorne, habit de cour brodé, redingote romantique, pantalon à sous-pieds, lavallière, macfarlane, chapeau claque, canne |
+| 🧥 **7C** | v1.25.0 | Homme et mixte XXe–XXIe : blazer, duffle-coat, perfecto, tee-shirt, veste à col Mao, béret basque, espadrilles, mocassins, nœud papillon |
+| 🧒 **8A** | v1.26.0 | Enfants : robe des petits garçons (le « culottage »), bourrelet et lisières, maillot, robe de baptême, communion, culotte courte, barboteuse, uniforme scout, robe à smocks |
+| 🗺️ **8B** | v1.27.0 | Régions : gardian de Camargue, chupenn et bragou braz bretons, berger landais sur échasses, bonnet cauchois, chapeau bressan, sabots, frontière de Tarentaise |
+
+- 📈 **175 pièces** (+42) et **243 images** (+42) : 38 images libres nouvelles (Louvre, Met, Rijksmuseum, BnF, Musée de l'Armée, Mucem, Musée départemental breton…) et 4 nouveaux schémas pédagogiques (tee-shirt, col Mao, culotte courte, bonnet cauchois).
+- 👥 Public : **122** pièces portées par des femmes, **75** par des hommes, **14** par des enfants.
+- 🔎 66 synonymes de recherche de plus (« rhingrave », « banyan », « gibus », « perfecto », « culottage », « tchanques »…).
 
 ## 👥 Nouveautés de la v1.22.0 (2 janvier 2027)
 

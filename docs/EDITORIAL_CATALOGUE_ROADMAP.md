@@ -28,6 +28,7 @@
 | **Après `2B` (v1.9.0)** | **66** (+32) | 35 | Activation de `chaussures` (8 fiches, au-delà des 4 prévues pour le Jalon 2) |
 | **Jalon 2 — Cible principale (+ sélections `2B` [4], `3A` [4], `3B` [4] + `6A` [9] + `6B` [6]) — ✅ atteint en v1.13.0 (82 vêtements, 50 créateurs)** | **70** (+36) | **50** (+15) | Activation de `chaussures`, `sous-vetements`, populaire/sport, métiers d’art & grands couturiers absents |
 | **Jalon 3 — Longue traîne (tous sous-lots `1A`–`5A` & `6A`–`6C`) — ✅ atteint en v1.20.0 (133 vêtements, 58 créateurs, 200 images)** | **133** (+99) | **58** (+23) | Couverture complète XXe, XXIe (`21e`), régional, enfantin, professionnel & créateurs 2e vague |
+| **Jalon 4 — Hommes, enfants et régions (lots `7A`–`8B`, hors feuille initiale) — ✅ atteint en v1.27.0 (175 vêtements, 58 créateurs, 243 images)** | **175** (+42) | **58** | 75 pièces d'homme, 14 d'enfant, 8 costumes régionaux par provinces et « pays » historiques (détail dans `CONTEXT.md` §7.23) |
 
 > Ne jamais sacrifier la fiabilité des sources ou des licences pour atteindre un objectif numérique.
 

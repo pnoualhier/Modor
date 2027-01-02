@@ -109,15 +109,22 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 | 2027-01-01 | `1.20.0` (`21a73f7`) | **Sous-lot 3C : 8 costumes régionaux & professionnels — Jalon 3 atteint, feuille de route terminée.** |
 | 2027-01-01 | `02b82c2` | Documentation finale de la feuille de route (README, CONTEXT, CHANGELOG, jalons, capture du catalogue) ; `bump_counts.py` durci. |
 | 2027-01-01 | `c285cdb` | **Accroche élargie** : « Histoire de la mode en France » remplace « mode féminine » (application, landing, PWA, SEO, documents). |
+| 2027-01-02 | `1.21.0` (`efc059e`) | Corrections d'affichage, reconstruction des images depuis le manifeste (24 images en 1600 px), premières vérifications historiques, deuxième image de l'éventail (201 images). |
+| 2027-01-02 | `1.22.0` (`3599334`) | Filtre **Femme / Homme / Enfant** du vestiaire (champ obligatoire `audience`). |
+| 2027-01-02 | `1.23.0` (`3556110`) | **Lot 7A** : 8 pièces masculines XVIe–XVIIIe (cape courte → chemise à jabot). |
+| 2027-01-02 | `1.24.0` (`81e6df1`) | **Lot 7B** : 8 pièces masculines XIXe (bicorne → canne). |
+| 2027-01-02 | `1.25.0` (`5906b89`) | **Lot 7C** : 9 pièces masculines et mixtes XXe–XXIe (blazer → nœud papillon), 2 schémas. |
+| 2027-01-02 | `1.26.0` (`65e2ea4`) | **Lot 8A** : 9 pièces d'enfant (robe des petits garçons → robe à smocks), 1 schéma. |
+| 2027-01-02 | `1.27.0` (`9936d11`) | **Lot 8B** : 8 costumes régionaux (gardian → frontière de Tarentaise), 1 schéma — **Jalon 4 atteint**. |
 
-**État chiffré de référence (v1.20.0)** : 22 périodes · **133 vêtements** (13 catégories, du XVIe au XXIe siècle, dont coiffures, chaussures, sous-vêtements et accessoires) · **58 créateurs** (42 portraits, 16 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · **200 images locales** (183 planches et portraits, 17 schémas SVG) · 82 tests Vitest · 9 tests e2e.
+**État chiffré de référence (v1.27.0)** : 22 périodes · **175 vêtements** (13 catégories, du XVIe au XXIe siècle ; public : 122 femme, 75 homme, 14 enfant) · **58 créateurs** (42 portraits, 16 monogrammes) · 13 silhouettes · 4 modèles anatomiques (30 hotspots) · 18 questions de quiz · 13 sources · **243 images locales** (222 planches et portraits, 21 schémas SVG) · 83 tests Vitest · 10 tests e2e.
 
 ---
 
 ## 7. 📍 Journal d'avancement & point de reprise
 
 > [!IMPORTANT]
-> **Point de reprise actuel (2 janvier 2027, v1.22.0 publiée)** : la feuille de route éditoriale est terminée (15 sous-lots, Jalons 1 à 3). La v1.21.0 a élargi l'accroche, corrigé l'affichage et porté le total à 201 images. La **v1.22.0** ajoute le **filtre Femme / Homme / Enfant** (direction C de §7.21, détail en §7.22). Tout est commité et poussé. **Reste** : le test manuel de l'auteur et ses corrections, la décision sur les clés d'API, et la suite des chantiers gelés (§7.21 : Moyen Âge, variantes, créateurs à vérifier, champs `usage` et `origineGeo`, collections transversales). Les §7.1 à 7.21 sont conservés comme historique.
+> **Point de reprise actuel (2 janvier 2027, v1.27.0 publiée)** : la feuille de route éditoriale (15 sous-lots, Jalons 1 à 3) est terminée. La v1.22.0 a ajouté le filtre Femme / Homme / Enfant. Le **Jalon 4** (lots 7A → 8B, v1.23.0 → v1.27.0) rééquilibre le vestiaire : **175 pièces**, dont 75 portées par des hommes et 14 par des enfants, et 8 costumes régionaux (§7.23). Tout est commité et poussé. **Reste** (détail en §7.23) : le test manuel de l'auteur, la relecture historique des 42 nouvelles fiches, la décision sur les clés d'API et sur les chantiers gelés (§7.21). Les §7.1 à 7.22 sont conservés comme historique.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -607,3 +614,49 @@ Les 4 groupes gelés :
 - Éventuellement, afficher le public sur les cartes du vestiaire ; pour l'instant, il n'apparaît que dans la fiche détaillée.
 - Ajouter le filtre à la recherche globale et à la landing.
 - Les 8 captures d’écran ont été refaites : `04_catalogue_vestiaire` montre la rangée « Public ».
+
+### 7.23. Jalon 4 — hommes, enfants et régions (lots 7A → 8B, 2 janvier 2027)
+
+**Demande de l'auteur** : enrichir le catalogue, où hommes et enfants étaient sous-représentés (45 et 4 pièces sur 133), et savoir s'il faut parcourir la France par département ou par région.
+
+**Réponse et règle retenue** : ni l'un ni l'autre au sens administratif. Le costume traditionnel suit les **provinces et les « pays » historiques** (pays bigouden, pays de Caux, Bresse, Tarentaise…), pas les départements créés en 1790. Le but est la **représentativité**, pas l'exhaustivité : une pièce emblématique par grande aire culturelle. Plan en cinq lots approuvé par l'auteur, livrés d'affilée sans arrêt entre les lots, avec un commit et un push par lot.
+
+**Ce qui a été livré** :
+
+| Lot | Version | Pièces | Images | Public ajouté |
+| :---: | :---: | --- | --- | --- |
+| 7A | v1.23.0 | cape courte Renaissance, rhingrave, rabat, bottes à entonnoir, chapeau de feutre à plumes, cravate Steinkerque, robe de chambre, chemise à jabot | 8 (Louvre, NGA, Rijksmuseum ×2, Met ×4) | 8 homme (Steinkerque aussi femme) |
+| 7B | v1.24.0 | bicorne, habit de cour brodé, redingote romantique, pantalon à sous-pieds, lavallière, macfarlane, chapeau claque, canne | 8 (Musée de l'Armée, Met ×3, Rijksmuseum ×2, Missouri History Museum, dessin de 1835) | 8 homme (lavallière aussi femme) |
+| 7C | v1.25.0 | blazer, duffle-coat, perfecto, tee-shirt, veste à col Mao, béret basque, espadrilles, mocassins, nœud papillon | 7 + 2 schémas | 9 homme, dont 7 mixtes |
+| 8A | v1.26.0 | robe des petits garçons et des fillettes, bourrelet et lisières, maillot, robe de baptême, communion, culotte courte, barboteuse, uniforme scout, robe à smocks | 8 + 1 schéma | 9 enfant |
+| 8B | v1.27.0 | gardian, chupenn, bragou braz, berger landais, bonnet cauchois, chapeau bressan, sabots, frontière | 7 + 1 schéma | 4 homme, 3 femme, plus les sabots (femme, homme et enfant) |
+
+- Bilan : **133 → 175 pièces**, **201 → 243 images** (38 images libres, 4 schémas), **66 synonymes** de recherche de plus. Public : femme 109 → 122, homme 45 → 75, enfant 4 → 14.
+- Écarts au plan initial, décidés pour éviter les doublons : le « gilet de dandy » de 7B est abandonné (doublon de `GAR_GILET_BRODE`) ; le « costume basque » de 8B aussi (béret et espadrilles sont déjà en 7C). 7C et 8A comptent 9 pièces, 7A, 7B et 8B en comptent 8.
+- Deux fiches du lot 7B reprennent des « variantes » gelées en P4 (habit de cour masculin, redingote romantique) : elles faisaient partie du plan approuvé.
+- Images non françaises signalées dans la légende : Ter Borch (rhingrave), portrait de Rome (lavallière), macfarlane et canne (États-Unis), duffle-coat (Royal Navy), mocassins, nœud papillon (Pays-Bas), maillot (Côme III de Médicis), barboteuse, robe à smocks.
+- Images recadrées à la main, donc différentes de ce que produirait `rebuild` : communion de Voisenon (passe-partout retiré), daguerréotype à la canne (plaque seule), carte postale du berger landais (filigrane de revendeur retiré). **Ne pas lancer `rebuild --write` sur ces trois fichiers.** Le chapeau claque reste en 500 px : Commons refuse de servir l'original de 728 px.
+- `make_schema.py` a quatre dessins de plus : `tshirt`, `col_mao`, `culotte_courte`, `coiffe_haute`. ImageMagick ne rend pas tous les contours de ces SVG (les têtes en cercle vide n'apparaissent pas) ; un navigateur les affiche normalement. À vérifier à l'écran.
+- Aucune recherche n'a abouti pour le tee-shirt, la veste à col Mao, la culotte courte et le bonnet cauchois : d'où les schémas. Les catégories Commons du type `Category:Costumes of Brittany…` n'existent pas ; les recherches en texte libre (« Bretons en costume carte postale », « Costume de la Tarentaise ») et les cartes postales de la BnF ont bien mieux marché.
+
+**Méthode de travail (à reprendre pour un prochain lot)** :
+1. Rédiger les fiches dans un module Python (`GARMENTS`, `SYNONYMS`) qui lit un second module d'images (`IMG`, `MANIFEST`).
+2. Lancer `modor_images.py bank <fichier> 15` en arrière-plan (une ligne `lot | requête`), puis `sheet`, `show`, `save`. Commons répond parfois « occupé » : relancer les requêtes abandonnées dans une banque suivante.
+3. `add_entries.py <lot.py>`, puis ajouter la boucle d'identifiants du lot dans `integrity.test.ts`, recalculer les compteurs du test de public, ajouter les lignes du tableau 4.2 de `SOURCES_ET_LICENCES.md`.
+4. `bump_counts.py <version>`, puis corriger à la main : badge `Images-N%20libres` du README, nombre de schémas (README, `SOURCES_ET_LICENCES.md`), et les deux compteurs du test e2e « filtre du vestiaire par public » (Homme et Tous).
+5. Validation complète (lint, typecheck, Vitest, builds, liens, e2e), puis commit et push. **N'ajouter que les images du lot** : celles des lots suivants attendent dans `public/images/historical` sans être suivies par git.
+
+**À faire ensuite** (rien n'est lancé sans l'auteur) :
+1. 🧪 **Test manuel** de l'application : filtres Homme (75) et Enfant (14), les 42 nouvelles fiches, les 4 nouveaux schémas à l'écran (clair et sombre), la recherche par les nouveaux synonymes, la fiche de la robe des petits garçons.
+2. 📚 **Relecture historique des 42 nouvelles fiches.** Points à vérifier en priorité :
+   - 7A : la date de la steinkerque (bataille de 1692) et son port par les femmes ; les dates de la rhingrave (vers 1655–1680).
+   - 7B : l'origine du nom « macfarlane » (présentée comme discutée) ; la date du gibus (brevet de la maison Gibus dans les années 1830) ; l'habit de cour de l'Empire et de la Restauration.
+   - 7C : l'étymologie du blazer (deux récits, aucun certain) ; le mocassin « 180 » de J.M. Weston (1946, d'après l'histoire de la maison) ; le rôle de Pierre Cardin dans la veste à col Mao ; les « hirondelles » de Mauléon.
+   - 8A : l'âge du culottage ; Rousseau et le maillot (*Émile*, 1762) ; Éclaireurs de France (1911) et Scouts de France (1920) ; la date de la maison Bonpoint (1975).
+   - 8B : Folco de Baroncelli et la confrérie des gardians ; la loi de 1857 sur les Landes ; l'étymologie de « sabotage » (présentée comme populaire) ; la Savoie rattachée en 1860.
+3. 🖼️ Images faibles à remplacer si une meilleure source libre se présente : chapeau claque (500 px), canne (petite plaque de daguerréotype), gardian (photo de 2025 en tenue de travail, pas le costume de fête), bourrelet (gravure de 500 px), blazer, perfecto et mocassins (photos modernes), et les 4 schémas.
+4. 🗺️ **Régions encore absentes**, à ajouter seulement si l'auteur veut aller plus loin : Alsace (coiffe à grand nœud), Pays basque (costume complet), Auvergne et Limousin, Provence (costume d'Arlésienne), Corse, Lorraine, Poitou-Charentes, Pays nantais, outre-mer. Chaque ajout devrait rester emblématique d'une aire culturelle.
+5. 🧒 Enfants, pistes non traitées : le costume Skeleton (vers 1800), la tenue de pensionnaire ou d'uniforme scolaire, la mode enfantine de créateur (années 1960–1980).
+6. ✅ Les 8 captures d'écran ont été refaites le 2 janvier 2027 après la v1.27.0 : `04_catalogue_vestiaire` montre 175 pièces et les filtres Femme (122), Homme (75) et Enfant (14).
+7. ❄️ Chantiers toujours gelés (§7.21), en attente de décision : Moyen Âge, variantes restantes (13 sur 15), créateurs à vérifier (7), filtres `usage` et `origineGeo`, collections transversales, et la question des clés d'API (Paris Musées, Rijksmuseum), qui relève de l'auteur.
+

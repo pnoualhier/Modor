@@ -12,6 +12,10 @@ _Rien pour l'instant._
 
 ## [1.27.0] — 2027-01-02
 
+### 🏁 Jalon 4 atteint (lots 7A → 8B, v1.23.0 → v1.27.0)
+- Le vestiaire passe de 133 à **175 pièces** et de 201 à **243 images** ; pièces d'homme 45 → **75**, d'enfant 4 → **14**.
+- Documentation : 8 captures d’écran refaites, README (état, jalons, nouveautés du Jalon 4), `CONTEXT.md` §6 et §7.23 (bilan, méthode et suite), ligne « Jalon 4 » dans `docs/EDITORIAL_CATALOGUE_ROADMAP.md`.
+
 ### 🗺️ Lot 8B — costumes régionaux (Jalon 4)
 - **8 nouvelles fiches**, par provinces et « pays » historiques plutôt que par départements : costume de gardian (Camargue), chupenn (veste bretonne), bragou braz (Basse-Bretagne), tenue du berger landais sur échasses (Gascogne), bonnet cauchois (pays de Caux), chapeau bressan (Bresse), sabots (toute la France rurale), frontière (coiffe de Tarentaise, Savoie).
 - **7 nouvelles images libres** : BnF (conscrit du pays de Pontivy, Bressanes de 1920 par l’agence Rol, femmes de Tarentaise de 1930 par l’agence Meurisse), Musée départemental breton (homme de Châteaulin en bragou braz, photographie de Joseph Villard), Mucem (*Le Sabotier breton* d’Henri Rachou, 1883), carte postale du berger landais (recadrée pour ôter un filigrane de revendeur), gardian de Saint-Laurent-d’Aigouze ; **1 nouveau schéma** (`schema_bonnet_cauchois.svg`, dessin `coiffe_haute`).
