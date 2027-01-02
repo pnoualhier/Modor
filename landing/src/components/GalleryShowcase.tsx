@@ -129,7 +129,7 @@ export const GalleryShowcase: React.FC = () => {
               href={`${METRICS.appUrl}#gallery`}
               className="inline-flex items-center gap-2 text-xs font-semibold text-[#9A3412] hover:text-[#7C2D12]"
             >
-              <span>Explorer la galerie iconographique complète (209 ressources)</span>
+              <span>Explorer la galerie iconographique complète (217 ressources)</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>

@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 192 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 200 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -784,6 +784,38 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'chapeau_plumes_bosse_soldat.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/A_Soldier_on_Duty_MET_DP818056.jpg?width=2000'
+  },
+  {
+    filename: 'habit_cour_met_1810.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Court_suit_MET_83.51.1a-c_front_CP4.jpg?width=2000'
+  },
+  {
+    filename: 'bicorne_napoleon_musee_armee.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Paris_-_Mus%C3%A9e_de_l%27Arm%C3%A9e_-_Chapeau_ayant_appartenu_%C3%A0_Napol%C3%A9on_Bonaparte.jpg?width=2000'
+  },
+  {
+    filename: 'redingote_journal_tailleurs_1838.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Journal_des_Marchands-Tailleurs,_d%C3%A9cembre_1838,_No._19,_RP-P-2009-3154.jpg?width=2000'
+  },
+  {
+    filename: 'sous_pieds_journal_tailleurs_1845.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Journal_des_Marchands_Tailleurs,_juin_1845,_No._97,_RP-P-2009-3238.jpg?width=2000'
+  },
+  {
+    filename: 'lavalliere_agricola_pollak_1835.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Portr%C3%A4t_Eduard_Agricola,_gezeichnet_von_Leopold_Pollak,_Rom_1835.jpg?width=2000'
+  },
+  {
+    filename: 'macfarlane_inverness_missouri.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Man%27s_Black_Inverness_Cape_-_DPLA_-_74e87d0f292ab02f1e53aa44cc0cf7df_(page_1).jpg?width=2000'
+  },
+  {
+    filename: 'chapeau_claque_met_1870.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Opera_hat_MET_CI50.5.2.jpg?width=2000'
+  },
+  {
+    filename: 'canne_daguerreotype_met_1840.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/-Elderly_Man_Holding_Ivory-topped_Walking_Stick-_MET_DP700026.jpg?width=2000'
   }
 ];
 

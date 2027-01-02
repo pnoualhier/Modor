@@ -10,6 +10,16 @@ _Rien pour l'instant._
 
 ---
 
+## [1.24.0] — 2027-01-02
+
+### 🎩 Lot 7B — vestiaire masculin du XIXe siècle (Jalon 4)
+- **8 nouvelles fiches** : bicorne, habit de cour brodé (Empire et Restauration), redingote romantique cintrée, pantalon à sous-pieds, lavallière (portée aussi par les femmes), macfarlane, chapeau claque (gibus), canne de ville.
+- **8 nouvelles images libres** : Musée de l’Armée (bicorne de Napoléon), Met (habit de cour français vers 1810, chapeau claque parisien vers 1870, daguerréotype à la canne), Rijksmuseum (deux planches du *Journal des Marchands-Tailleurs*, 1838 et 1845), Missouri History Museum (macfarlane), portrait dessiné de 1835 (lavallière).
+- 11 synonymes de recherche (« gibus », « inverness », « frock coat »…).
+- Catalogue : **149 pièces**, **217 images** ; public : 111 femme, 61 homme, 4 enfant.
+
+---
+
 ## [1.23.0] — 2027-01-02
 
 ### 🎩 Lot 7A — vestiaire masculin XVIe–XVIIIe siècle (Jalon 4)

@@ -248,7 +248,17 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'steinkirk': ['cravate a la steinkerque'],
   'banyan': ['robe de chambre masculine'],
   'jabot': ['chemise a jabot'],
-  'mantelet': ['cape courte']
+  'mantelet': ['cape courte'],
+  'bicorne en bataille': ['bicorne'],
+  'chapeau de napoleon': ['bicorne'],
+  'habit brode': ['habit de cour brode'],
+  'frock coat': ['redingote romantique cintree'],
+  'dandy': ['redingote romantique cintree', 'canne de ville'],
+  'sous-pied': ['pantalon a sous-pieds'],
+  'cravate d artiste': ['lavalliere'],
+  'inverness': ['macfarlane'],
+  'opera hat': ['chapeau claque'],
+  'canne a systeme': ['canne de ville']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

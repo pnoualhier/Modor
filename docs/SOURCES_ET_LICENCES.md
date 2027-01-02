@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **209 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **217 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **145 ressources de vêtements & structures** (`src/data/garments.ts`, soit **128** planches patrimoniales et **17** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`, ainsi que les onze planches `schema_*.svg` des lots 2C, 4A, 4B et 3C) ;
+- **153 ressources de vêtements & structures** (`src/data/garments.ts`, soit **136** planches patrimoniales et **17** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`, ainsi que les onze planches `schema_*.svg` des lots 2C, 4A, 4B et 3C) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -118,7 +118,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **209 ressources 
 | **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
 | **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (145 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (153 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -244,6 +244,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **209 ressources 
 | `chapeau_plumes_bosse_soldat.jpg` | Un soldat en faction (XVIIe siècle) | Patrimoine | The Metropolitan Museum of Art, New York / Wikimedia Commons / CC0 |
 | `cape_bal_duc_de_joyeuse_1581.jpg` | Bal des noces du duc de Joyeuse au Louvre (1581–1582) | Patrimoine | Musée du Louvre, Paris / Wikimedia Commons / Domaine Public |
 | `chemise_jabot_met_1780.jpg` | Chemise d’homme à jabot (vers 1780) | Patrimoine | The Metropolitan Museum of Art, New York (24.430) / Wikimedia Commons / CC0 |
+| `bicorne_napoleon_musee_armee.jpg` | Chapeau ayant appartenu à Napoléon Bonaparte (vers 1799–1804) | Patrimoine | Musée de l’Armée, Paris / Wikimedia Commons / CC BY-SA 3.0 |
+| `redingote_journal_tailleurs_1838.jpg` | Journal des Marchands-Tailleurs, décembre 1838 | Patrimoine | Rijksmuseum, Amsterdam (RP-P-2009-3154) / Wikimedia Commons / CC0 |
+| `sous_pieds_journal_tailleurs_1845.jpg` | Journal des Marchands-Tailleurs, juin 1845 | Patrimoine | Rijksmuseum, Amsterdam (RP-P-2009-3238) / Wikimedia Commons / CC0 |
+| `lavalliere_agricola_pollak_1835.jpg` | Portrait d’Eduard Agricola (Rome, 1835) | Patrimoine | Bildindex der Kunst und Architektur / Wikimedia Commons / Domaine Public |
+| `macfarlane_inverness_missouri.jpg` | Manteau macfarlane (Inverness) en laine noire | Patrimoine | Missouri History Museum, Saint-Louis (via DPLA) / Wikimedia Commons / Domaine Public |
+| `chapeau_claque_met_1870.jpg` | Chapeau claque parisien (vers 1870) | Patrimoine | The Metropolitan Museum of Art, New York (C.I.50.5.2) / Wikimedia Commons / CC0 |
+| `canne_daguerreotype_met_1840.jpg` | Homme âgé tenant une canne à pommeau d’ivoire (années 1840) | Patrimoine | The Metropolitan Museum of Art, New York (DP700026) / Wikimedia Commons / CC0 |
+| `habit_cour_met_1810.jpg` | Habit de cour français en velours brodé (vers 1810) | Patrimoine | The Metropolitan Museum of Art, New York (83.51.1a–c) / Wikimedia Commons / CC0 |
 
 ---
 

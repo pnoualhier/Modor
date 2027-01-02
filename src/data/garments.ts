@@ -4211,6 +4211,270 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_BRUNA_DESSOUS']
   },
   {
+    id: 'GAR_BICORNE',
+    name: 'Bicorne',
+    category: 'coiffures',
+    periodIds: ['PER_REVOLUTION_DIRECTOIRE', 'PER_XIX_EMPIRE'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'vers 1790 – 1830 (puis uniformes de cérémonie)',
+    definition: 'Chapeau de feutre noir dont le bord est relevé en deux pans formant un croissant, porté soit en bataille (les pointes sur les épaules), soit en colonne (une pointe devant) ; il succède au tricorne et devient, porté en bataille, la silhouette de Napoléon Ier.',
+    anatomicalRole: 'Couvre le sommet de la tête ; ses deux pointes prolongent la tête vers les côtés ou vers l’avant et l’arrière.',
+    constructionDetails: 'Feutre de castor ou de laine relevé en deux pans cousus ou agrafés ; cocarde tricolore fixée par une ganse et un bouton ; bords parfois galonnés d’or ou garnis de plumes pour les officiers généraux.',
+    materials: [
+      'Feutre de castor ou de laine',
+      'Ganse et galon d’or ou de soie',
+      'Cocarde de soie',
+      'Plumes d’autruche (uniformes)'
+    ],
+    socialContext: 'Sous la Révolution, la cocarde tricolore sur le chapeau est un signe politique obligatoire pour les hommes. Napoléon porte un bicorne de feutre noir sans galon, « en bataille », qui contraste volontairement avec les chapeaux chargés de plumes de ses maréchaux ; plusieurs de ses chapeaux sont aujourd’hui conservés dans les musées.',
+    evolution: 'Le haut-de-forme le remplace dans la vie civile après 1820 ; il reste la coiffure de cérémonie des officiers de marine, des diplomates, des académiciens et des élèves de l’École polytechnique.',
+    silhouetteEffect: 'Silhouette horizontale et martiale au sommet, qui élargit la tête et accompagne l’habit à col montant.',
+    images: [
+      {
+        id: 'IMG_GAR_BICORNE',
+        title: 'Chapeau ayant appartenu à Napoléon Bonaparte (vers 1799–1804)',
+        author: 'Photographie : Thesupermat',
+        year: 'vers 1799–1804 (objet) ; 2011 (photographie)',
+        institution: 'Musée de l’Armée, Paris / Wikimedia Commons',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Paris_-_Mus%C3%A9e_de_l%27Arm%C3%A9e_-_Chapeau_ayant_appartenu_%C3%A0_Napol%C3%A9on_Bonaparte.jpg',
+        imageUrl: '/images/historical/bicorne_napoleon_musee_armee.jpg',
+        caption: 'Bicorne de feutre noir de Napoléon Bonaparte : porté « en bataille », les pointes sur les épaules, il devient la silhouette la plus reconnaissable de l’Empire.',
+        credit: 'Photographie : Thesupermat, CC BY-SA 3.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_LELOIR', 'SRC_RACINET', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_HABIT_COUR_EMPIRE',
+    name: 'Habit de cour brodé (Empire et Restauration)',
+    category: 'vestes',
+    periodIds: ['PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'vers 1804 – 1830',
+    definition: 'Habit masculin de cérémonie à col droit et basques, couvert de broderies d’or, d’argent ou de soie selon un dessin fixé par le rang ou la fonction, porté à la cour impériale puis royale avec culotte, bas de soie et épée ; c’est la version du XIXe siècle de l’habit à la française (voir cette fiche).',
+    anatomicalRole: 'Ajusté au buste, échancré devant sous la taille et prolongé par des basques étroites derrière, il laisse voir le gilet et la culotte.',
+    constructionDetails: 'Drap de laine ou velours de soie ; col montant droit et parements brodés, broderie courant le long des devants, des poches et des basques ; boutons de métal ciselés ; souvent porté avec un gilet de satin blanc brodé.',
+    materials: ['Velours de soie', 'Drap de laine fin', 'Fils d’or et d’argent, paillettes', 'Satin de soie (gilet)'],
+    socialContext: 'Napoléon rétablit en 1804 une cour et une étiquette inspirées de l’Ancien Régime : les dignitaires, chambellans et ministres portent des habits brodés dont la couleur et le motif sont réglementés. Les brodeurs lyonnais et parisiens en tirent une commande considérable. La Restauration garde cet usage.',
+    evolution: 'Après 1830, l’habit de cour ne survit que dans les uniformes de cérémonie (habit vert des académiciens, tenues diplomatiques et préfectorales) ; la vie civile adopte l’habit noir sans ornement.',
+    silhouetteEffect: 'Silhouette verticale et rigide, buste bombé par le col droit et les broderies, jambes mises en valeur par la culotte et les bas blancs.',
+    images: [
+      {
+        id: 'IMG_GAR_HABIT_COUR_EMPIRE',
+        title: 'Habit de cour français en velours brodé (vers 1810)',
+        author: 'Anonyme (France)',
+        year: 'vers 1810',
+        institution: 'The Metropolitan Museum of Art, New York (83.51.1a–c) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Court_suit_MET_83.51.1a-c_front_CP4.jpg',
+        imageUrl: '/images/historical/habit_cour_met_1810.jpg',
+        caption: 'Habit, gilet et culotte de velours violet, couverts de broderies de soie polychrome aux bords, aux poches et aux parements : le grand habit que la cour impériale remet à l’honneur.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_REDINGOTE_ROMANTIQUE',
+    name: 'Redingote romantique cintrée',
+    category: 'manteaux',
+    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'vers 1820 – 1850',
+    definition: 'Redingote masculine de ville, très cintrée à la taille, à poitrine bombée et à jupe évasée descendant aux genoux, portée sur le gilet et le pantalon ; elle donne à l’homme de l’époque romantique la silhouette « en sablier » qu’on associe aux dandys.',
+    anatomicalRole: 'Moule le buste et la taille comme un corsage, puis s’évase sur les hanches en une jupe qui couvre les cuisses.',
+    constructionDetails: 'Corps séparé de la jupe par une couture à la taille (nouveauté de la coupe des années 1820) ; épaules hautes et manches gigot légères ; col à revers en M ; poitrine parfois ouatinée ; certains élégants portent dessous un corset ou une ceinture de maintien.',
+    materials: [
+      'Drap de laine fin (bleu, vert bouteille, brun)',
+      'Col de velours',
+      'Ouate de rembourrage',
+      'Boutons de soie ou de métal'
+    ],
+    socialContext: 'Le dandy, venu d’Angleterre avec George Brummell, impose l’élégance par la coupe et la propreté plus que par l’ornement. À Paris, les « lions » et les « fashionables » des années 1830 rivalisent de taille fine ; les tailleurs parisiens deviennent réputés dans toute l’Europe.',
+    evolution: 'Elle diffère de la redingote masculine du XVIIIe siècle (voir cette fiche), ample vêtement de dessus pour monter à cheval. À partir des années 1850, la taille se relâche, et la redingote devient la tenue de jour sobre du bourgeois, avant d’être remplacée par la jaquette et le veston.',
+    silhouetteEffect: 'Silhouette masculine en sablier : épaules arrondies, poitrine bombée, taille serrée, jupe évasée.',
+    images: [
+      {
+        id: 'IMG_GAR_REDINGOTE_ROMANTIQUE',
+        title: 'Journal des Marchands-Tailleurs, décembre 1838',
+        author: 'Anonyme (gravure de mode parisienne)',
+        year: '1838',
+        institution: 'Rijksmuseum, Amsterdam (RP-P-2009-3154) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Journal_des_Marchands-Tailleurs,_d%C3%A9cembre_1838,_No._19,_RP-P-2009-3154.jpg',
+        imageUrl: '/images/historical/redingote_journal_tailleurs_1838.jpg',
+        caption: 'Gravure d’un journal de tailleurs parisien : redingotes cintrées à taille marquée et jupe ample, l’une à grand col de fourrure, portées avec gilet, cravate et haut-de-forme.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_PANTALON_SOUS_PIEDS',
+    name: 'Pantalon à sous-pieds',
+    category: 'pantalons',
+    periodIds: ['PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'vers 1815 – 1850',
+    definition: 'Pantalon long et collant, tendu par une bande de tissu ou de cuir, le sous-pied, qui passe sous la chaussure ; il remplace la culotte dans la tenue de ville et donne à la jambe une ligne lisse et sans pli.',
+    anatomicalRole: 'Couvre la jambe de la taille à la cheville en la moulant ; le sous-pied empêche le bas de remonter et tend le tissu.',
+    constructionDetails: 'Pont à l’avant (ouverture à rabat boutonné), taille haute tenue par des bretelles ; jambes étroites, parfois coupées dans le biais ; sous-pieds boutonnés à l’intérieur du bas.',
+    materials: ['Drap de laine', 'Nankin (coton jaune) pour l’été', 'Casimir', 'Sous-pieds de cuir ou de drap'],
+    socialContext: 'Longtemps marque des travailleurs et des sans-culottes, le pantalon devient sous la Restauration le vêtement de l’homme élégant ; la culotte ne se porte plus qu’à la cour et le soir. Les sous-pieds suppriment les plis, idéal de la coupe impeccable des dandys.',
+    evolution: 'Vers 1850, les sous-pieds disparaissent et le pantalon s’élargit ; il devient le vêtement masculin universel, avec le pli de repassage au début du XXe siècle.',
+    silhouetteEffect: 'Jambes longues et lisses, prolongeant la taille cintrée de la redingote.',
+    images: [
+      {
+        id: 'IMG_GAR_PANTALON_SOUS_PIEDS',
+        title: 'Journal des Marchands-Tailleurs, juin 1845',
+        author: 'Anonyme (gravure de mode parisienne)',
+        year: '1845',
+        institution: 'Rijksmuseum, Amsterdam (RP-P-2009-3238) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Journal_des_Marchands_Tailleurs,_juin_1845,_No._97,_RP-P-2009-3238.jpg',
+        imageUrl: '/images/historical/sous_pieds_journal_tailleurs_1845.jpg',
+        caption: 'Pantalons clairs très ajustés, tendus jusqu’au cou-de-pied par la bride passée sous la chaussure, avec habit ou redingote courte : la ligne élégante des années 1840.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_LELOIR', 'SRC_BNF_GALLICA', 'SRC_MET_COSTUME']
+  },
+  {
+    id: 'GAR_LAVALLIERE',
+    name: 'Lavallière',
+    category: 'accessoires',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    audience: ['homme', 'femme'],
+    eraDates: 'vers 1860 – 1914',
+    definition: 'Cravate souple en soie nouée en un large nœud à deux boucles flottantes, portée par les artistes, les poètes et les étudiants ; son nom évoque Louise de La Vallière, favorite de Louis XIV, et elle s’oppose à la cravate serrée du bourgeois.',
+    anatomicalRole: 'Se noue sous le col de la chemise et retombe sur la poitrine en deux boucles et deux pans.',
+    constructionDetails: 'Large bande de soie souple (faille, foulard), de couleur sombre ou vive, nouée à la main ; parfois montée sur une bande de col avec attache.',
+    materials: ['Soie (foulard, faille, crêpe)', 'Velours', 'Satin'],
+    socialContext: 'À Montmartre et au Quartier latin, la lavallière, avec le chapeau à larges bords et les cheveux longs, signale l’artiste, le bohème ou l’anarchiste, en marge de la respectabilité bourgeoise. Les femmes l’adoptent avec le chemisier et le tailleur à la fin du siècle.',
+    evolution: 'Elle décline après la Première Guerre mondiale devant la cravate étroite, mais reste un emblème de la bohème artistique et revient régulièrement dans la mode féminine (blouses à lavallière).',
+    silhouetteEffect: 'Tache de couleur souple au cou, qui adoucit le costume sombre et le signe comme « artiste ».',
+    images: [
+      {
+        id: 'IMG_GAR_LAVALLIERE',
+        title: 'Portrait d’Eduard Agricola (Rome, 1835)',
+        author: 'Leopold Pollak',
+        year: '1835',
+        institution: 'Bildindex der Kunst und Architektur / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_Eduard_Agricola,_gezeichnet_von_Leopold_Pollak,_Rom_1835.jpg',
+        imageUrl: '/images/historical/lavalliere_agricola_pollak_1835.jpg',
+        caption: 'Portrait dessiné d’un peintre au col ouvert et à la cravate souple nouée en grosse boucle : l’ancêtre romantique de la lavallière des artistes. (Image non française.)',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_LELOIR', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_MACFARLANE',
+    name: 'Macfarlane',
+    category: 'manteaux',
+    periodIds: ['PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'vers 1860 – 1920',
+    definition: 'Manteau masculin sans manches, muni d’une pèlerine qui couvre les épaules et les bras, avec de larges emmanchures fendues ; venu d’Écosse, où on l’appelle « Inverness », il se porte en voyage et le soir, sur l’habit.',
+    anatomicalRole: 'Enveloppe le corps jusqu’aux genoux ; la pèlerine protège les épaules de la pluie tout en laissant les bras libres par les fentes.',
+    constructionDetails: 'Corps de manteau sans manches, à emmanchures larges ; pèlerine cousue au col, de la longueur des bras ; col rabattu, fermeture par boutons ; tissu épais de laine, souvent à carreaux pour le voyage, noir pour le soir.',
+    materials: ['Tweed et drap de laine', 'Loden', 'Doublure de soie ou de laine', 'Boutons de corne'],
+    socialContext: 'Le nom français vient d’un nom écossais (il serait celui d’un tailleur ou d’un clan, l’étymologie exacte est discutée) et témoigne de l’anglomanie de la mode masculine. Le macfarlane accompagne le voyage en train et en voiture découverte ; la fiction populaire en habille les détectives.',
+    evolution: 'Elle disparaît de la ville après la Première Guerre mondiale, mais reste un manteau de chasse et de campagne et un costume de théâtre.',
+    silhouetteEffect: 'Silhouette en cloche aux épaules, sans ligne de bras, ample et enveloppante.',
+    images: [
+      {
+        id: 'IMG_GAR_MACFARLANE',
+        title: 'Manteau macfarlane (Inverness) en laine noire',
+        author: 'Anonyme',
+        year: 'fin du XIXe siècle',
+        institution: 'Missouri History Museum, Saint-Louis (via DPLA) / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Man%27s_Black_Inverness_Cape_-_DPLA_-_74e87d0f292ab02f1e53aa44cc0cf7df_(page_1).jpg',
+        imageUrl: '/images/historical/macfarlane_inverness_missouri.jpg',
+        caption: 'Manteau droit sans manches apparentes, couvert d’une pèlerine courte qui protège les épaules et laisse passer les bras : la forme du macfarlane. (Pièce conservée aux États-Unis.)',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_LELOIR', 'SRC_MET_COSTUME', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_CHAPEAU_CLAQUE',
+    name: 'Chapeau claque (gibus)',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'vers 1835 – 1930',
+    definition: 'Haut-de-forme de soirée dont la calotte se replie à plat grâce à un ressort intérieur, pour être glissé sous le bras ou sous le fauteuil au théâtre et à l’opéra ; on l’appelle aussi gibus, du nom du chapelier parisien Antoine Gibus, qui en fait breveter un modèle dans les années 1830.',
+    anatomicalRole: 'Couvre la tête comme un haut-de-forme ; replié, il devient un disque plat qu’on tient à la main.',
+    constructionDetails: 'Calotte de soie mate (faille ou mérinos) montée sur une armature de ressorts d’acier articulés ; fond et bord rigides ; on l’ouvre d’un coup sec, d’où le nom de « claque ».',
+    materials: ['Faille de soie ou mérinos noir', 'Ressorts d’acier', 'Carton et bougran', 'Doublure de satin'],
+    socialContext: 'Le haut-de-forme rigide (voir cette fiche) est encombrant dans les salles de spectacle ; le gibus répond à la vie mondaine du théâtre, de l’opéra et des bals. Il fait partie de la tenue de soirée avec l’habit noir, la cravate blanche et la cape.',
+    evolution: 'Il disparaît avec l’habit de soirée dans l’entre-deux-guerres ; il est aujourd’hui un accessoire de spectacle et de magie.',
+    silhouetteEffect: 'Même silhouette verticale que le haut-de-forme, mais mate et sombre.',
+    images: [
+      {
+        id: 'IMG_GAR_CHAPEAU_CLAQUE',
+        title: 'Chapeau claque parisien (vers 1870)',
+        author: 'Anonyme (France)',
+        year: 'vers 1870',
+        institution: 'The Metropolitan Museum of Art, New York (C.I.50.5.2) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Opera_hat_MET_CI50.5.2.jpg',
+        imageUrl: '/images/historical/chapeau_claque_met_1870.jpg',
+        caption: 'Chapeau haut de forme en soie noire monté sur ressorts, vendu rue de Richelieu à Paris : d’un coup sec, il s’aplatit pour se glisser sous le bras ou sous le fauteuil.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_CANNE',
+    name: 'Canne de ville',
+    category: 'accessoires',
+    periodIds: ['PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'XVIIe siècle – années 1920 (apogée au XIXe siècle)',
+    definition: 'Bâton léger à pommeau, tenu à la main en promenade, accessoire d’élégance plus que soutien de la marche ; au XIXe siècle, aucun homme élégant ne sort sans canne, dont le pommeau d’or, d’argent, d’ivoire ou de porcelaine dit le goût et la fortune.',
+    anatomicalRole: 'Prolonge le bras et rythme la marche ; elle occupe la main, que les gants laissent sinon inactive.',
+    constructionDetails: 'Fût de jonc (rotin), d’ébène, de bois précieux ou de bambou, terminé par un embout de métal ; pommeau rapporté, ciselé ou sculpté ; certaines cannes « à système » cachent une épée, une montre, un flacon ou un siège.',
+    materials: [
+      'Jonc de Malacca et rotin',
+      'Ébène et bois exotiques',
+      'Pommeau d’or, d’argent, d’ivoire ou de porcelaine',
+      'Embout de laiton ou de fer'
+    ],
+    socialContext: 'La canne prend la place de l’épée, que les civils cessent de porter après la Révolution : elle reste l’attribut de l’homme du monde. Le boulevard parisien, le « flâneur » de Baudelaire et le dandy l’exhibent ; les cannes à système traduisent le goût du XIXe siècle pour les inventions.',
+    evolution: 'Elle disparaît de la tenue de ville après la Première Guerre mondiale, avec l’automobile et la marche pressée ; elle redevient un objet médical ou de collection.',
+    silhouetteEffect: 'Ligne verticale supplémentaire qui accompagne le haut-de-forme et la redingote, et donne de l’assurance à la pose.',
+    images: [
+      {
+        id: 'IMG_GAR_CANNE',
+        title: 'Homme âgé tenant une canne à pommeau d’ivoire (années 1840)',
+        author: 'Studio Plumbe (daguerréotype)',
+        year: 'années 1840',
+        institution: 'The Metropolitan Museum of Art, New York (DP700026) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:-Elderly_Man_Holding_Ivory-topped_Walking_Stick-_MET_DP700026.jpg',
+        imageUrl: '/images/historical/canne_daguerreotype_met_1840.jpg',
+        caption: 'Daguerréotype d’un homme en redingote et cravate blanche, la main posée sur le pommeau d’ivoire de sa canne, accessoire obligé du bourgeois du XIXe siècle. (Image américaine, recadrée sur la plaque.)',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_MAD_PARIS', 'SRC_LELOIR']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',
