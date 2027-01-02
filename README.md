@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.20.0-9A3412?style=flat-square" alt="Version 1.20.0" />
+  <img src="https://img.shields.io/badge/Version-1.21.0-9A3412?style=flat-square" alt="Version 1.21.0" />
   <img src="https://img.shields.io/badge/PWA-100%25%20Hors--Ligne-242321?style=flat-square" alt="PWA Hors-Ligne" />
   <img src="https://img.shields.io/badge/Tests-82%20passed%20·%20e2e%209-10B981?style=flat-square" alt="Tests Vitest et e2e" />
   <img src="https://img.shields.io/badge/Vestiaire-133%20pièces-9A3412?style=flat-square" alt="133 Vêtements" />
@@ -24,7 +24,7 @@
 ## 🚧 État d'avancement (1er janvier 2027)
 
 > [!IMPORTANT]
-> ⏸️ **Point au 2 janvier 2027** : tout est commité et poussé. Les étapes faisables sans l'auteur sont faites (contrôle visuel, captures, reconstruction des images, premières vérifications historiques, voir [`CONTEXT.md` §7.20](./CONTEXT.md)). **Reste** : le test manuel de l'auteur, ses corrections, puis la publication de la version ([`CONTEXT.md` §7.19](./CONTEXT.md)).
+> 🏷️ **Point au 2 janvier 2027** : la **v1.21.0** est publiée : accroche élargie, corrections d'affichage, images plus nettes et 201 images. **Reste** : le test manuel de l'auteur et ses éventuelles corrections. Les chantiers gelés (Moyen Âge, etc.) attendent sa décision ([`CONTEXT.md` §7.19–7.21](./CONTEXT.md)).
 
 > [!NOTE]
 > 🎉 **La feuille de route éditoriale est entièrement livrée** : les 15 sous-lots (1A → 6C) sont en ligne, et les **Jalons 1, 2 et 3** sont atteints (v1.8.0, v1.13.0 et v1.20.0).
@@ -46,8 +46,8 @@
 | 🧑‍🍳 | **3C** Costumes régionaux & professionnels | ✅ v1.20.0 (**Jalon 3**) |
 | ✍️ | Accroche élargie : « Histoire de la mode en France » | ✅ Fait |
 | 🧪 | Test manuel complet par l'auteur | ⏭️ Prochaine session |
-| 🏷️ | Publication de la version suivante (v1.20.1 ou v1.21.0) | ⏳ Après le test |
 | 🔧 | Contrôle visuel, 8 captures refaites, reconstruction des images (`rebuild`), 24 images en 1600 px, premières vérifications historiques | ✅ 2 janvier 2027 |
+| 🏷️ | **Publication de la v1.21.0** | ✅ 2 janvier 2027 |
 | 🔎 | Suite de la relecture historique et des images faibles (facultatif) | ⏳ |
 
 ### 🎯 Jalons éditoriaux
@@ -87,7 +87,22 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 
 ---
 
-## 🌟 Nouveautés Récentes (v1.10.0 → v1.20.0)
+## 🏷️ Nouveautés de la v1.21.0 (2 janvier 2027)
+
+- ✍️ **Accroche élargie** : « Histoire de la mode en France » remplace « mode féminine » (application, landing, PWA, SEO).
+- 🖥️ **Affichage corrigé** :
+  - l'introduction du catalogue cite les vêtements féminins, masculins et enfantins ;
+  - les dates longues des cartes ne chevauchent plus la catégorie ;
+  - les schémas ne sont plus recadrés ;
+  - l'onglet des accessoires s'appelle « Accessoires, Sacs & Gants ».
+- 🖼️ **Images** :
+  - 24 photographies passent de 1200 à 1600 px ;
+  - l'éventail reçoit une deuxième image, une feuille aux assignats (vers 1795), ce qui porte le total à **201 images** ;
+  - la commande `modor_images.py rebuild` reconstruit toutes les images à partir du manifeste.
+- 🔎 **Vérifications historiques** : robe d'avocat (arrêté de 1802, décret de 1810), zazous, polo Lacoste.
+- 📸 **Captures d'écran** : les 8 sont régénérées.
+
+## 🌟 Nouveautés de la feuille de route (v1.10.0 → v1.20.0)
 
 - ⚡ **Outil de recherche d'images** `scripts/images/modor_images.py`. Il cherche sur Wikimedia Commons, en texte libre ou dans une catégorie (`Category:…`).
   - **Tri rapide** : planches-contacts numérotées, cache par lot et normalisation des licences.

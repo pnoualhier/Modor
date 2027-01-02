@@ -117,7 +117,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 ## 7. 📍 Journal d'avancement & point de reprise
 
 > [!IMPORTANT]
-> **Point de reprise actuel (2 janvier 2027)** : **la feuille de route éditoriale est terminée** (15 sous-lots sur 15, v1.6.0 → v1.20.0, Jalons 1 à 3 atteints), l'accroche est élargie à « Histoire de la mode en France », et les étapes de §7.19 réalisables sans l'auteur ont été faites le 2 janvier (§7.20). Tout est commité et poussé. **Reste avant tout le test manuel de l'auteur (§7.19, étape 1)**, puis ses corrections, la publication de la version (étape 3), la décision sur les clés d'API (étape 7) et, facultativement, la suite de la relecture et des images (§7.20, « Ce qui reste »). Les §7.1 à 7.18 sont conservés comme historique.
+> **Point de reprise actuel (2 janvier 2027, v1.21.0 publiée)** : **la feuille de route éditoriale est terminée** (15 sous-lots, Jalons 1 à 3) et la **v1.21.0** est publiée : accroche élargie, corrections d'affichage, 24 images en 1600 px, deuxième image de l'éventail, 201 images. Tout est commité et poussé. **Reste** : le test manuel de l'auteur (§7.19, étape 1) et ses corrections, la décision sur les clés d'API (étape 7), puis **la décision sur les chantiers gelés** (§7.21), qui définira une éventuelle nouvelle feuille de route (Jalon 4). Les §7.1 à 7.20 sont conservés comme historique.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -467,7 +467,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
    - nouvelle accroche : barre de navigation, onboarding, pied de page, landing (titre du Hero, FAQ « Pourquoi ce projet est-il centré sur la France ? ») ;
    - mobile (largeur 375 px) et installation PWA / hors-ligne.
 2. 🛠️ **Corriger ce que l'auteur relève** pendant son test (une correction = un commit, validation complète à chaque fois).
-3. 🏷️ **Publier une version** une fois le test validé : transformer `[Non publié]` en `[1.20.1]` (ou `1.21.0` si les corrections touchent le contenu), avec `python3 scripts/editorial/bump_counts.py <version>` puis relecture du diff (voir §7.18 sur ses défauts passés).
+3. ✅ *(v1.21.0 publiée le 2 janvier 2027)* 🏷️ **Publier une version** une fois le test validé : transformer `[Non publié]` en `[1.20.1]` (ou `1.21.0` si les corrections touchent le contenu), avec `python3 scripts/editorial/bump_counts.py <version>` puis relecture du diff (voir §7.18 sur ses défauts passés).
 4. ✅ *(fait le 2 janvier, §7.20)* 📸 **Régénérer les captures d'écran** : au minimum `07_menu_navigation` et `08_onboarding_mentions` (ancienne accroche), idéalement les 8 (compteurs anciens). Méthode utilisée pour `04` : `npx vite preview --port 4173`, script Playwright de capture, conversion en JPEG 1600×1000 avec Pillow, copie dans `public/screenshots/`.
 5. 🟡 *(en partie fait le 2 janvier, §7.20)* 🔎 **Relecture historique** des fiches des lots 1A → 3C, en priorité : dates de lois et décrets (robe d'avocat, tablier d'écolier), anecdotes de marques (2.55, Kelly, Hermès), zazous, Garibaldi. Consulter les notices des musées cités et ajuster les formulations prudentes.
 6. 🟡 *(en partie fait le 2 janvier, §7.20)* 🖼️ **Améliorer les images faibles** (§7.18 et §7.15) avec `scripts/images/modor_images.py` : lancer `search` en arrière-plan avec des requêtes `Category:` ; remplacer une image se fait en gardant le même nom de fichier ou en mettant à jour fiche, manifeste et `docs/SOURCES_ET_LICENCES.md`. Les 17 schémas pourraient aussi devenir des photos muséales si une source libre apparaît.
@@ -526,3 +526,51 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 - Relecture historique des autres fiches : Garibaldi, tablier d'écolier (aucune date précise à vérifier), costumes régionaux (bigoudène, Arlésienne, coiffe alsacienne), lots 1A à 2B. Mieux vaut consulter les notices des musées que des sites grand public.
 - Images faibles sans meilleure version sur Commons : éventail, Garibaldi, bottes go-go, portraits de Kenzo, Mugler, Givenchy et Louis-Hippolyte Leroy, Gazette du Bon Ton. Il faudra chercher d'autres fichiers.
   - Recherche du 2 janvier : `Category:Garibaldi blouses`, `Garibaldi blouse MET` et `Category:Saharienne` ne donnent rien. `Fan MET 18th century French` ne donne que des photos d'archives en noir et blanc et un dessin de feuille d'éventail vers 1795 (*Fan Design with Republican Assignats*, MET DP881198, CC0). À la demande de l'auteur, ce dessin est devenu la **deuxième image** de la fiche éventail (`eventail_assignats_met_1795.jpg`) ; l'image couleur reste la première. Le catalogue compte donc **201 images** (184 photographies et planches, 17 schémas).
+
+### 7.21. Publication de la v1.21.0 et chantiers gelés (2 janvier 2027)
+
+**Publication** :
+- La section `[Non publié]` du CHANGELOG devient `[1.21.0] — 2027-01-02`. Elle regroupe tout ce qui a été fait depuis la v1.20.0 :
+  - l'accroche élargie ;
+  - les corrections d'affichage ;
+  - les captures d'écran ;
+  - la commande `rebuild` et les 24 images en 1600 px ;
+  - les vérifications historiques ;
+  - la deuxième image de l'éventail.
+- La version est changée par `bump_counts.py 1.21.0` : `package.json`, `landing/package.json`, `package-lock.json`, `updateService.ts`, le test `updates-and-onboarding`, le Hero de la landing et le SVG d'aperçu. Le badge du README est changé à la main.
+- Comme pour les versions précédentes, il n'y a **ni tag git ni release GitHub**. À créer si l'auteur le souhaite : `git tag v1.21.0 && git push origin v1.21.0`.
+
+**Pourquoi des chantiers sont gelés** : le plan `docs/EDITORIAL_CATALOGUE_EXPANSION_PLAN.md` (partie G, « P4 — Recherche complémentaire ») a mis de côté 33 candidats (26 pièces, 7 créateurs).
+- Pour les ajouter, il ne suffit pas d'écrire des fiches : il faut d'abord **une décision de l'auteur** ou **une vérification documentaire**.
+- Règle du plan : « un lot n'est jamais clôturé pour atteindre un quota ».
+
+Les 4 groupes gelés :
+
+1. **Moyen Âge (11 pièces)** : bliaud, surcot, houppelande, pourpoint médiéval, cotte hardie, hennin, poulaine, chausses, chaperon, escoffion, aumônière.
+   - *Pourquoi gelé* : c'est une **décision de périmètre**. Modor se présente partout comme « XVIe – XXIe siècle » et « 1500–2026 » : barre de navigation, onboarding, landing, manifeste PWA, SEO, README, guide éditorial.
+   - *Ce que cela implique techniquement* (risque jugé **élevé** par le plan) :
+     - le type `Century` (`16 | 17 | 18 | 19 | 20 | 21`) doit accepter le Moyen Âge (`15`, voire `12`–`15`, ou une ère dédiée) ;
+     - il faut au moins une ou deux **nouvelles périodes** dans `periods.ts` (textes, image, liens symétriques) ;
+     - la frise chronologique, les filtres par siècle du catalogue et de la frise, `validation.ts` et les tests doivent suivre ;
+     - idéalement, il faut aussi une silhouette et des questions de quiz ;
+     - toutes les mentions « XVIe–XXIe » et « 1500 » du site et de la landing doivent changer.
+   - *Difficultés de fond* :
+     - on dispose de peu de vêtements médiévaux conservés ; l'iconographie vient surtout d'enluminures (BnF, domaine public) et non de pièces de musée ;
+     - les datations sont plus larges ;
+     - le vocabulaire varie selon les sources.
+   - Cela représenterait un **lot complet**, d'environ 11 fiches et 11 images, plus l'outillage.
+2. **Variantes à scinder (15 pièces)** : vertugadin en tambour, pierrot, robe à l'antique, Merveilleuse, robe de cour impériale, habit de cour masculin, redingote romantique, etc.
+   - *Pourquoi gelé* : chacune est proche d'une fiche existante (`GAR_VERTUGADIN`, `GAR_ROBE_EMPIRE`, `GAR_GRAND_HABIT`…). Il faut décider s'il s'agit d'une nouvelle fiche ou d'un enrichissement de la fiche existante, pour respecter la règle « 0 doublon ».
+3. **Créateurs à vérifier (7)** : Marguerite et Maggy Rouff (risque de confusion entre deux personnes), Augustabernard (dates), Matthieu Blazy, Glenn Martens, Demna (nominations récentes), Jacques-Henri Lartigue (photographe, mais pas de mode à proprement parler).
+   - *Pourquoi gelé* : au moment du plan (décembre 2026), les dates et les postes n'étaient pas confirmés par des sources fiables.
+   - Les trois nominations sont désormais publiques : Blazy chez Chanel (annoncée fin 2024), Demna chez Gucci et Glenn Martens chez Maison Margiela (2025). Elles **peuvent être vérifiées et dégelées** en priorité si l'auteur le souhaite.
+4. **Évolutions techniques optionnelles** :
+   - champs `public`, `usage` et `origineGeo` sur `Garment` (pour filtrer masculin, enfant, populaire, sport et origine étrangère) ;
+   - collections transversales (`src/data/collections.ts`, 15 parcours thématiques) ;
+   - petites corrections du guide éditorial.
+   - *Pourquoi gelé* : elles changent le modèle de données ou ajoutent une vue. Le plan interdit les refontes sans décision dédiée (§7.6).
+
+**Options proposées à l'auteur** (aucune n'est lancée sans son accord) :
+- A. Garder le périmètre XVIe–XXIe et dégeler seulement les créateurs vérifiables (groupe 3) et quelques variantes (groupe 2) : c'est le plus léger.
+- B. Ouvrir Modor au Moyen Âge : décision de périmètre, lot technique puis lot éditorial (nouveau Jalon 4).
+- C. Faire les évolutions techniques (groupe 4), par exemple des filtres « homme / femme / enfant » qui valoriseraient le vestiaire mixte désormais présent.

@@ -6,6 +6,15 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ## [Non publié]
 
+_Rien pour l'instant._
+
+---
+
+## [1.21.0] — 2027-01-02
+
+### 🏷️ Publication
+- Version **1.21.0** : `package.json`, `landing/package.json`, `package-lock.json`, `updateService.ts`, test `updates-and-onboarding`, Hero de la landing, SVG d'aperçu, badge du README.
+
 ### 🪭 Deuxième image pour l'éventail (+1 image, total 201)
 - La fiche **Éventail** (`GAR_EVENTAIL`) reçoit une deuxième image : `eventail_assignats_met_1795.jpg`.
   - C'est une feuille d'éventail imprimée vers 1795, couverte d'assignats républicains (The Metropolitan Museum of Art, Drawings and Prints, MET DP881198, CC0).
