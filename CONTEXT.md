@@ -117,7 +117,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 ## 7. 📍 Journal d'avancement & point de reprise
 
 > [!IMPORTANT]
-> **Point de reprise actuel (pause du 1er janvier 2027 au soir)** : **la feuille de route éditoriale est terminée** (15 sous-lots sur 15, v1.6.0 → v1.20.0, Jalons 1 à 3 atteints) et **l'accroche a été élargie** à « Histoire de la mode en France » (`c285cdb`). Tout est commité et poussé ; `main` local = `origin/main`. **La prochaine session commence par le test manuel de l'auteur (§7.19, étape 1)**, puis les corrections qu'il demandera ; les chantiers facultatifs suivent dans l'ordre de §7.19. Bilan de la journée : §7.17 ; points ouverts : §7.18. Les §7.1 à 7.16 sont conservés comme historique.
+> **Point de reprise actuel (2 janvier 2027)** : **la feuille de route éditoriale est terminée** (15 sous-lots sur 15, v1.6.0 → v1.20.0, Jalons 1 à 3 atteints), l'accroche est élargie à « Histoire de la mode en France », et les étapes de §7.19 réalisables sans l'auteur ont été faites le 2 janvier (§7.20). Tout est commité et poussé. **Reste avant tout le test manuel de l'auteur (§7.19, étape 1)**, puis ses corrections, la publication de la version (étape 3), la décision sur les clés d'API (étape 7) et, facultativement, la suite de la relecture et des images (§7.20, « Ce qui reste »). Les §7.1 à 7.18 sont conservés comme historique.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -446,8 +446,8 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
   - il remplaçait aussi les pourcentages : `width="90%"` du README était passé à 133 % ;
   - il touchait une ligne historique de la v1.5.1 (35 créateurs passés à 58).
   - Il faut toujours relire le diff des documents après son passage.
-- 📸 La capture `docs/screenshots/04_catalogue_vestiaire.*` a été régénérée (133 pièces). Les autres captures montrent des compteurs plus anciens ; **`07_menu_navigation` et `08_onboarding_mentions` montrent encore l'ancienne accroche « mode féminine »** (changée après la capture).
-- 📦 Le manifeste `scripts/download_all_wiki_images.mjs` ne recompresse toujours pas les images : voir §7.15.
+- ✅ 📸 Les 8 captures d'écran ont été régénérées le 2 janvier 2027 (§7.20).
+- ✅ 📦 Reconstruction des images depuis le manifeste : commande `rebuild` ajoutée le 2 janvier 2027 (§7.20).
 
 ### 7.19. 🗺️ Programme de la prochaine session (après la pause du 1er janvier 2027)
 
@@ -468,14 +468,61 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
    - mobile (largeur 375 px) et installation PWA / hors-ligne.
 2. 🛠️ **Corriger ce que l'auteur relève** pendant son test (une correction = un commit, validation complète à chaque fois).
 3. 🏷️ **Publier une version** une fois le test validé : transformer `[Non publié]` en `[1.20.1]` (ou `1.21.0` si les corrections touchent le contenu), avec `python3 scripts/editorial/bump_counts.py <version>` puis relecture du diff (voir §7.18 sur ses défauts passés).
-4. 📸 **Régénérer les captures d'écran** : au minimum `07_menu_navigation` et `08_onboarding_mentions` (ancienne accroche), idéalement les 8 (compteurs anciens). Méthode utilisée pour `04` : `npx vite preview --port 4173`, script Playwright de capture, conversion en JPEG 1600×1000 avec Pillow, copie dans `public/screenshots/`.
-5. 🔎 **Relecture historique** des fiches des lots 1A → 3C, en priorité : dates de lois et décrets (robe d'avocat, tablier d'écolier), anecdotes de marques (2.55, Kelly, Hermès), zazous, Garibaldi. Consulter les notices des musées cités et ajuster les formulations prudentes.
-6. 🖼️ **Améliorer les images faibles** (§7.18 et §7.15) avec `scripts/images/modor_images.py` : lancer `search` en arrière-plan avec des requêtes `Category:` ; remplacer une image se fait en gardant le même nom de fichier ou en mettant à jour fiche, manifeste et `docs/SOURCES_ET_LICENCES.md`. Les 17 schémas pourraient aussi devenir des photos muséales si une source libre apparaît.
+4. ✅ *(fait le 2 janvier, §7.20)* 📸 **Régénérer les captures d'écran** : au minimum `07_menu_navigation` et `08_onboarding_mentions` (ancienne accroche), idéalement les 8 (compteurs anciens). Méthode utilisée pour `04` : `npx vite preview --port 4173`, script Playwright de capture, conversion en JPEG 1600×1000 avec Pillow, copie dans `public/screenshots/`.
+5. 🟡 *(en partie fait le 2 janvier, §7.20)* 🔎 **Relecture historique** des fiches des lots 1A → 3C, en priorité : dates de lois et décrets (robe d'avocat, tablier d'écolier), anecdotes de marques (2.55, Kelly, Hermès), zazous, Garibaldi. Consulter les notices des musées cités et ajuster les formulations prudentes.
+6. 🟡 *(en partie fait le 2 janvier, §7.20)* 🖼️ **Améliorer les images faibles** (§7.18 et §7.15) avec `scripts/images/modor_images.py` : lancer `search` en arrière-plan avec des requêtes `Category:` ; remplacer une image se fait en gardant le même nom de fichier ou en mettant à jour fiche, manifeste et `docs/SOURCES_ET_LICENCES.md`. Les 17 schémas pourraient aussi devenir des photos muséales si une source libre apparaît.
 7. 🔑 **Décision de l'auteur** : créer ou non des clés d'API Paris Musées / Rijksmuseum (jamais sans son accord) pour élargir les sources françaises.
-8. 📦 **Aligner le manifeste** `scripts/download_all_wiki_images.mjs` sur le traitement réel (vignette standard Commons, 1600 px, JPEG q80) pour pouvoir reconstruire les images à l'identique.
+8. ✅ *(fait le 2 janvier, §7.20)* 📦 **Aligner le manifeste** `scripts/download_all_wiki_images.mjs` sur le traitement réel (vignette standard Commons, 1600 px, JPEG q80) pour pouvoir reconstruire les images à l'identique.
 9. ❄️ **Éléments gelés (P4, §7.5)** : ouverture au Moyen Âge, variantes à scinder, vérifications de créateurs, champs `public` / `usage` / `origineGeo`, collections transversales. **Ne rien démarrer sans arbitrage de l'auteur** ; ils constitueraient une nouvelle feuille de route (Jalon 4).
 
 **Rappels de méthode** :
 - Validation complète avant chaque commit (§7.6 et §7.15) : lint, typecheck, Vitest, build, `check:links`, e2e, puis nettoyage de `test-results/`.
 - Messages de commit en anglais, avec le trailer `Co-Authored-By`.
 - Outils permanents : `scripts/images/` (recherche d'images), `scripts/editorial/` (insertion des fiches, compteurs, schémas). Leur mode d'emploi est en §7.17.
+
+### 7.20. Session du 2 janvier 2027 — étapes de §7.19 faites sans l'auteur
+
+**Consigne de l'auteur** : « Continue les étapes suivantes s'il en reste. » Les étapes qui demandent l'auteur (1 test, 2 corrections, 3 publication après test, 7 clés d'API, 9 éléments gelés) n'ont pas été faites.
+
+**Contrôle visuel** (build de production servi par `vite preview`, ordinateur puis mobile 375 px) :
+- La phrase d'introduction du catalogue (`GarmentCatalog.tsx`) parlait encore de « 133 vêtements féminins ». Elle cite désormais les vêtements « féminins, masculins et enfantins », les coiffures, chaussures, accessoires et tenues de métier.
+- Sur les cartes du vestiaire, les dates longues (par ex. « XVIe – fin XVIIIe siècle (vers 1550 – 1789) ») chevauchaient la catégorie : la ligne passe désormais à la ligne (`items-start`, `text-right`).
+- Les schémas SVG étaient recadrés (`object-cover`) sur les cartes et dans la galerie. Ils s'affichent désormais en entier sur fond blanc (`object-contain`), comme dans la fiche détaillée.
+- L'onglet « Accessoires & Fraises » devient « Accessoires, Sacs & Gants » : il contient 10 pièces, dont une seule fraise.
+- Rien d'autre d'anormal sur les pages vues : vestiaire, accessoires, fiche du Chiquito, accueil mobile. Le reste (chaque onglet, chaque fiche, la landing) relève toujours du test de l'auteur.
+- Astuce : après un nouveau build, le service worker sert l'ancienne version. Désinscrire le service worker et vider les caches, ou recharger deux fois.
+
+**Captures d'écran** :
+- Les 8 écrans sont régénérés : `node scripts/capture_screenshots.cjs` (application servie sur `http://localhost:4173`, ou `MODOR_URL`), puis `python3 scripts/screenshots_to_jpg.py`.
+- Le script de capture utilise le Chromium de Playwright si le chemin d'origine (`/ms-playwright/...`) n'existe pas.
+- Une configuration `.claude/launch.json` (non versionnée) sert à lancer `vite preview` depuis l'application de bureau.
+
+**Reconstruction des images** (`python3 -I scripts/images/modor_images.py rebuild [--write] [fichiers…]`) :
+- La commande lit les 183 entrées du manifeste `scripts/download_all_wiki_images.mjs`, interroge l'API Commons (titres par paquets de 40), télécharge la vignette standard et applique le traitement de `save`. Le résultat va dans `scripts/images/cache/rebuild/` et est comparé aux images du dépôt.
+- Premier passage :
+  - **183 images reconstruites, 0 échec**, en une dizaine de minutes ;
+  - **54 identiques** à l'octet près (toutes celles enregistrées avec l'outil depuis la v1.10.0) ;
+  - 129 différentes, parce que traitées autrement avant l'outil.
+- **24 images** n'existaient dans le dépôt qu'en 1200 px alors que la source permet 1600 px. Elles ont été remplacées après comparaison visuelle (même image, même cadrage) : environ +1,5 Mo sur 44 Mo. Par exemple : New Look, tailleur Chanel, saharienne, robe Mondrian, robe à la française, Paquin, Doucet, fraise.
+- Trois images ont été laissées telles quelles, parce que leur version reconstruite a un autre cadrage (le dépôt contient un recadrage manuel) : costume de cycliste, redingote féminine 1790, robe portefeuille DVF.
+- Pour les autres différences (le même nombre de pixels ou moins), l'image du dépôt a été gardée.
+- Les images faibles de §7.18 (éventail 500 px, Garibaldi 307 px, etc.) ne peuvent pas être agrandies : leur source sur Commons est elle-même petite. Il faut une autre source.
+
+**Vérifications historiques** (recherches web : Ordre des avocats de Paris, décision du Conseil d'État du 3 mars 2025, pages d'histoire de Lacoste, études sur les zazous) :
+- Robe d'avocat : c'est un **arrêté des consuls du 2 nivôse an XI (23 décembre 1802)**, et non un décret. Le **décret du 14 décembre 1810** reconstitue l'ordre et réintroduit l'épitoge. Fiche corrigée.
+- Costume zazou :
+  - l'origine du nom (refrain de « Je suis swing » de Johnny Hess) est donnée comme « l'explication la plus courante », car les sources se contredisent sur la date ;
+  - la campagne de presse collaborationniste de 1942 et les étoiles « Zazou » ou « Swing » de juin 1942 sont précisées.
+- Polo Lacoste : aucune source ne confirme la date « 1929 ». Elle devient « fin des années 1920 » ; la société fondée avec André Gillier en 1933 et le « petit piqué » sont confirmés.
+- Confirmés sans changement :
+  - sac 2.55 : février 1955, réédition en 2005 ;
+  - Kelly : photographie de 1956, nom officiel en 1977 ; la légende d'une couverture de *Life* est contestée, elle n'est pas dans la fiche ;
+  - carré Hermès : 1937 ;
+  - bikini : 5 juillet 1946, Molitor, Micheline Bernardini ;
+  - petite robe noire : *Vogue*, octobre 1926 ;
+  - lois Ferry : 1881–1882.
+
+**Ce qui reste** (en plus des étapes 1, 2, 3, 7 et 9 de §7.19) :
+- Relecture historique des autres fiches : Garibaldi, tablier d'écolier (aucune date précise à vérifier), costumes régionaux (bigoudène, Arlésienne, coiffe alsacienne), lots 1A à 2B. Mieux vaut consulter les notices des musées que des sites grand public.
+- Images faibles sans meilleure version sur Commons : éventail, Garibaldi, bottes go-go, portraits de Kenzo, Mugler, Givenchy et Louis-Hippolyte Leroy, Gazette du Bon Ton. Il faudra chercher d'autres fichiers.
+  - Recherche du 2 janvier : `Category:Garibaldi blouses`, `Garibaldi blouse MET` et `Category:Saharienne` ne donnent rien. `Fan MET 18th century French` ne donne que des photos d'archives en noir et blanc et un dessin de feuille d'éventail vers 1795 (*Fan Design with Republican Assignats*, MET DP881198, CC0). Ce dessin pourrait être une **deuxième image** de la fiche éventail, au choix de l'auteur ; l'image couleur actuelle est gardée.

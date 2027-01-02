@@ -2151,12 +2151,12 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     category: 'corsages',
     periodIds: ['PER_XX_1930_1940', 'PER_XX_1950_1960', 'PER_XX_1980_1990', 'PER_XXI_2010_2020'],
     century: 20,
-    eraDates: '1929 (modèle) – 1933 (commercialisation) – aujourd’hui',
+    eraDates: 'fin des années 1920 (modèle) – 1933 (commercialisation) – aujourd’hui',
     definition: 'Chemise de sport en maille piquée de coton, à manches courtes, col souple et patte boutonnée, mise au point par le joueur de tennis français René Lacoste et ornée du crocodile brodé, l’un des premiers logos visibles sur un vêtement.',
     anatomicalRole: 'Laisse respirer le corps grâce à la maille aérée, libère les bras par les manches courtes et protège la nuque du soleil par le col relevable.',
     constructionDetails: 'Tricot « petit piqué » de coton ; col tricoté côtelé, patte de boutonnage à deux ou trois boutons, manches courtes à bord-côte, dos plus long que le devant pour rester rentré dans le pantalon.',
     materials: ['Maille petit piqué de coton', 'Col et bords-côtes tricotés', 'Crocodile brodé'],
-    socialContext: 'Surnommé « l’Alligator » puis « le Crocodile » par la presse, René Lacoste porte sa chemise à partir de 1927–1929 au lieu de la chemise tissée à manches longues. En 1933, il fonde avec le bonnetier André Gillier la société qui la commercialise.',
+    socialContext: 'Surnommé « l’Alligator » puis « le Crocodile » par la presse, René Lacoste porte sur les courts, à la fin des années 1920, une chemise en maille à manches courtes au lieu de la chemise tissée à manches longues. En 1933, il fonde avec le bonnetier André Gillier la société qui la commercialise en « petit piqué ».',
     evolution: 'Vêtement de tennis, puis de golf et de loisirs, le polo devient dans les années 1980 un signe du style « BCBG », puis est adopté par la culture hip-hop et le streetwear.',
     silhouetteEffect: 'Silhouette sportive et décontractée, entre chemise et tee-shirt.',
     images: [
@@ -3161,7 +3161,7 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     periodIds: ['PER_XX_1940_1950'],
     century: 20,
     eraDates: 'vers 1940 – 1945',
-    definition: 'Tenue provocante des jeunes amateurs de jazz swing du Paris de l’Occupation : veste longue à épaules larges, pantalon étroit et court, chaussures à semelles épaisses, parapluie toujours fermé ; le nom vient de la chanson « Je suis swing » de Johnny Hess (1938).',
+    definition: 'Tenue provocante des jeunes amateurs de jazz swing du Paris de l’Occupation : veste longue à épaules larges, pantalon étroit et court, chaussures à semelles épaisses, parapluie toujours fermé ; le nom vient, selon l’explication la plus courante, du refrain « zazou » de la chanson « Je suis swing » de Johnny Hess (fin des années 1930).',
     anatomicalRole: 'Exagère les proportions : veste très longue qui descend presque aux genoux, pantalon resserré qui laisse voir les chaussettes blanches, cheveux longs gominés.',
     constructionDetails: 'Veste à carreaux ou à rayures, très longue, à épaules rembourrées et col haut ; pantalon étroit « tuyau de poêle » raccourci ; cravate fine, chemise à col haut ; chaussures à semelles compensées. Les jeunes femmes zazous portent jupes courtes, vestes longues, épaules carrées et lunettes noires.',
     materials: [
@@ -3169,7 +3169,7 @@ export const HISTORICAL_GARMENTS: Garment[] = [
       'Tissus de remplacement (fibres artificielles)',
       'Semelles de liège ou de bois'
     ],
-    socialContext: 'En pleine pénurie de tissu et sous le contrôle de la propagande de Vichy, l’excès vestimentaire des zazous est une provocation. Ils sont dénoncés par la presse collaborationniste et pourchassés en 1942 ; certains arborent une étoile jaune marquée « Zazou » pour se moquer de l’étoile imposée aux juifs, ce qui les expose à l’arrestation.',
+    socialContext: 'En pleine pénurie de tissu et sous le contrôle de la propagande de Vichy, l’excès vestimentaire des zazous est une provocation. La presse collaborationniste mène contre eux en 1942 une campagne de « chasse aux zazous » ; en juin 1942, quand l’étoile jaune est imposée aux juifs, certains jeunes non juifs arborent par défi une étoile marquée « Zazou » ou « Swing », geste qui peut valoir l’arrestation.',
     evolution: 'Inspiré du « zoot suit » des jeunes Afro-Américains et Mexicains-Américains, il disparaît à la Libération mais annonce les cultures jeunes qui s’expriment par le vêtement (rockers, yéyés, punks).',
     silhouetteEffect: 'Veste longue et large sur un pantalon étroit : une silhouette en trapèze inversé.',
     images: [
@@ -3715,7 +3715,7 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     periodIds: ['PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME', 'PER_XIX_FIN_SIECLE', 'PER_XX_1950_1960'],
     century: 19,
     eraDates: 'Moyen Âge – aujourd’hui (rétablie en 1802)',
-    definition: 'Longue robe noire ample à manches larges, portée au tribunal avec le rabat blanc et l’épitoge ; supprimée par la Révolution en 1790–1791, elle est rétablie sous le Consulat (1802), avant que le décret impérial de décembre 1810 ne reconstitue l’ordre des avocats.',
+    definition: 'Longue robe noire ample à manches larges, portée au tribunal avec le rabat blanc et l’épitoge ; supprimée par la Révolution avec l’ordre des avocats (1790), elle est rétablie par l’arrêté des consuls du 2 nivôse an XI (23 décembre 1802) ; le décret du 14 décembre 1810 reconstitue l’ordre et réintroduit l’épitoge.',
     anatomicalRole: 'Couvre entièrement les vêtements de ville et efface l’individu derrière la fonction : tous les avocats sont égaux devant le tribunal.',
     constructionDetails: 'Robe de laine ou de soie noire, fermée devant par une rangée de petits boutons (traditionnellement 33), plis dans le dos, manches larges ; rabat de batiste blanc noué au cou ; épitoge sur l’épaule gauche, bordée d’hermine pour les docteurs en droit ; la toque, autrefois obligatoire, n’est presque plus portée.',
     materials: ['Laine ou soie noire', 'Batiste blanche (rabat)', 'Hermine ou fourrure blanche (épitoge)'],

@@ -22,7 +22,7 @@ const CATEGORIES: { value: 'all' | GarmentCategory; label: string }[] = [
   { value: 'vestes', label: 'Vestes, Habits & Tailleurs' },
   { value: 'jupes', label: 'Jupes' },
   { value: 'pantalons', label: 'Culottes, Pantalons & Jupe-culottes' },
-  { value: 'accessoires', label: 'Accessoires & Fraises' },
+  { value: 'accessoires', label: 'Accessoires, Sacs & Gants' },
   { value: 'coiffures', label: 'Coiffures & Chapeaux' },
   { value: 'chaussures', label: 'Chaussures & Bottes' },
   { value: 'sous-vetements', label: 'Sous-vêtements & Lingerie' },
@@ -109,7 +109,7 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
               Catalogue des Vêtements &amp; Structures
             </h2>
             <p className="text-sm text-[#77736D] max-w-2xl mt-2 leading-relaxed">
-              Explorez l'inventaire typologique des {HISTORICAL_GARMENTS.length} vêtements féminins et sous-structures : robes d'apparat, armatures métalliques, corsets, crinolines et pièces conservées dans les collections patrimoniales ouvertes.
+              Explorez l'inventaire typologique des {HISTORICAL_GARMENTS.length} vêtements et sous-structures — féminins, masculins et enfantins : robes d'apparat, habits, armatures, coiffures, chaussures, accessoires, tenues de métier et pièces conservées dans les collections patrimoniales ouvertes.
             </p>
           </div>
 
@@ -201,7 +201,7 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
                     alt={primaryImage.title || garment.name}
                     fallbackTitle={garment.name}
                     fallbackSubtitle={garment.eraDates}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className={`w-full h-full ${primaryImage.type === 'schema' ? 'object-contain bg-white p-2' : 'object-cover'} group-hover:scale-105 transition-transform duration-500`}
                   />
                   {/* Provenance badge at bottom */}
                   <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-2.5 text-white flex items-center justify-between gap-2 pointer-events-none">
@@ -216,11 +216,11 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
               )}
 
               <div className="p-5 space-y-3">
-                <div className="flex items-center justify-between text-xs text-[#77736D]">
-                  <span className="font-semibold text-[#9A3412] uppercase tracking-wider text-[10px]">
+                <div className="flex items-start justify-between gap-3 text-xs text-[#77736D]">
+                  <span className="shrink-0 font-semibold text-[#9A3412] uppercase tracking-wider text-[10px] leading-[1.6]">
                     {garment.category}
                   </span>
-                  <span className="font-mono text-[11px] text-[#242321]">{garment.eraDates}</span>
+                  <span className="min-w-0 text-right font-mono text-[11px] leading-snug text-[#242321]">{garment.eraDates}</span>
                 </div>
 
                 <div className="flex items-start justify-between gap-2">

@@ -1,11 +1,19 @@
+// Capture des 8 écrans de référence (docs/screenshots et public/screenshots).
+// Usage : npm run build && npx vite preview --port 4173, puis
+//   node scripts/capture_screenshots.cjs            (MODOR_URL pour une autre adresse)
+//   python3 scripts/screenshots_to_jpg.py           (copies JPEG 1600×1000)
 const { chromium } = require('playwright-core');
 const fs = require('fs');
 const path = require('path');
 
+const BASE_URL = process.env.MODOR_URL || 'http://localhost:4173';
+const CHROME = process.env.CHROME_PATH || '/ms-playwright/chromium-1254/chrome-linux64/chrome';
+
 async function run() {
   console.log('Starting screenshot capture...');
   const browser = await chromium.launch({
-    executablePath: '/ms-playwright/chromium-1254/chrome-linux64/chrome',
+    // Chemin explicite s'il existe (conteneur d'origine), sinon le Chromium installé par Playwright.
+    ...(fs.existsSync(CHROME) ? { executablePath: CHROME } : {}),
     args: ['--no-sandbox', '--disable-gpu']
   });
 
@@ -20,7 +28,7 @@ async function run() {
   fs.mkdirSync('docs/screenshots', { recursive: true });
 
   console.log('1. Capturing Onboarding modal...');
-  await page.goto('http://localhost:3000', { waitUntil: 'networkidle' });
+  await page.goto(BASE_URL, { waitUntil: 'networkidle' });
   await page.waitForTimeout(1000);
   await page.screenshot({ path: 'public/screenshots/08_onboarding_mentions.png' });
   console.log('Captured: 08_onboarding_mentions.png');
@@ -52,15 +60,15 @@ async function run() {
   await page.screenshot({ path: 'public/screenshots/03_anatomie_costume.png' });
   console.log('Captured: 03_anatomie_costume.png');
 
-  // 4. Catalogue Vestiaire (34 pièces)
-  console.log('5. Capturing Vestiaire (34 pièces)...');
+  // 4. Catalogue Vestiaire
+  console.log('5. Capturing Vestiaire...');
   await page.click('button[data-nav-id="garments"]');
   await page.waitForTimeout(1200);
   await page.screenshot({ path: 'public/screenshots/04_catalogue_vestiaire.png' });
   console.log('Captured: 04_catalogue_vestiaire.png');
 
-  // 5. Panthéon des Créateurs (35 créateurs)
-  console.log('6. Capturing Créateurs (35 créateurs)...');
+  // 5. Panthéon des Créateurs
+  console.log('6. Capturing Créateurs...');
   await page.click('button[data-nav-id="designers"]');
   await page.waitForTimeout(1200);
   await page.screenshot({ path: 'public/screenshots/05_pantheon_createurs.png' });

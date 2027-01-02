@@ -13,6 +13,9 @@ Commandes :
   show    <lot> <n>                             → métadonnées complètes du candidat n
   save    <lot> <n> <nom_fichier_sans_ext>      → public/images/historical/<nom>.jpg
           + affiche le bloc ImageCredit (TypeScript) et la ligne du manifeste
+  rebuild [--write] [fichier.jpg ...]           → reconstruit les images du manifeste
+          (scripts/download_all_wiki_images.mjs) avec le même traitement que save,
+          dans cache/rebuild/ ; compare au fichier du dépôt ; --write remplace les images locales
 
 Dépendance : Pillow. Le cache (scripts/images/cache/) n'est pas versionné.
 """
@@ -258,18 +261,14 @@ def cmd_show(lot: str, n: int):
     print(json.dumps(c, ensure_ascii=False, indent=1))
 
 
-def cmd_save(lot: str, n: int, name: str):
-    c = next(c for c in load(lot) if c['n'] == n)
-    url = c['full']
-    w = c.get('width') or 0
-    if c['source'] == 'commons' and '/thumb/' in c['thumb']:
-        # Wikimedia limite les originaux et les tailles non standard (429) : toujours une vignette standard
-        std = [x for x in (330, 500, 960, 1280, 1920) if x < w]
-        if std:
-            url = width_url(c['thumb'], max(std))
-    raw = get_bytes(url, CACHE / lot / f'full_{n}.img')
-    if not raw:
-        sys.exit('téléchargement impossible')
+def standard_url(thumb: str, width: int) -> str:
+    """Plus grande vignette standard de Wikimedia sous la largeur de l'original (évite les 429)."""
+    std = [x for x in (330, 500, 960, 1280, 1920) if x < width]
+    return width_url(thumb, max(std)) if std and '/thumb/' in thumb else thumb
+
+
+def process(raw: bytes) -> tuple[Image.Image, bytes]:
+    """Traitement unique des images publiées : fond blanc, 1600 px maximum, JPEG q80 progressif."""
     im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw)))
     if im.mode in ('RGBA', 'LA', 'P'):
         im = im.convert('RGBA')
@@ -280,7 +279,85 @@ def cmd_save(lot: str, n: int, name: str):
     im.thumbnail((1600, 1600))
     buf = io.BytesIO()
     im.save(buf, 'JPEG', quality=80, optimize=True, progressive=True)
-    data = buf.getvalue()
+    return im, buf.getvalue()
+
+
+MANIFEST = ROOT / 'scripts' / 'download_all_wiki_images.mjs'
+
+
+def cmd_rebuild(args: list[str]):
+    write = '--write' in args
+    only = {a for a in args if a != '--write'}
+    text = MANIFEST.read_text()
+    items = re.findall(r"filename: '([^']+)',\s*url: '([^']+)'", text)
+    if only:
+        items = [i for i in items if i[0] in only]
+    titles = {}
+    for fn, url in items:
+        m = re.search(r'Special:FilePath/([^?]+)', url)
+        if m:
+            titles[fn] = urllib.parse.unquote(m.group(1)).replace('_', ' ')
+        else:
+            print(f'  ignoré (URL hors Commons) : {fn}', file=sys.stderr)
+    info = {}
+    names = sorted(set(titles.values()))
+    for i in range(0, len(names), 40):
+        params = {'action': 'query', 'format': 'json', 'prop': 'imageinfo', 'iiprop': 'url|size',
+                  'iiurlwidth': SHEET_W, 'titles': '|'.join('File:' + t for t in names[i:i + 40])}
+        data = fetch(API + '?' + urllib.parse.urlencode(params)) or {}
+        q = data.get('query', {})
+        alias = {n['to']: n['from'] for n in q.get('normalized', []) + q.get('redirects', [])}
+        for p in q.get('pages', {}).values():
+            ii = (p.get('imageinfo') or [{}])[0]
+            t = p['title']
+            while t in alias:
+                t = alias[t]
+            info[t[5:]] = ii
+    out_dir = CACHE / 'rebuild'
+    out_dir.mkdir(parents=True, exist_ok=True)
+    same = diff = fail = 0
+
+    def one(fn: str):
+        ii = info.get(titles[fn]) or {}
+        if not ii.get('thumburl'):
+            return fn, None, 'introuvable sur Commons'
+        raw = get_bytes(standard_url(ii['thumburl'], ii.get('width') or 0), out_dir / (fn + '.src'))
+        if not raw:
+            return fn, None, 'téléchargement impossible'
+        return fn, process(raw)[1], ''
+
+    with cf.ThreadPoolExecutor(3) as ex:
+        for fn, data, err in ex.map(one, list(titles)):
+            if data is None:
+                fail += 1
+                print(f'✗ {fn} : {err}')
+                continue
+            (out_dir / fn).write_bytes(data)
+            cur = DEST / fn
+            if cur.exists() and cur.read_bytes() == data:
+                same += 1
+                continue
+            diff += 1
+            old = f'{cur.stat().st_size // 1024} Ko' if cur.exists() else 'absent'
+            print(f'≠ {fn} : dépôt {old}, reconstruit {len(data) // 1024} Ko')
+            if write:
+                cur.write_bytes(data)
+    print(f'{same} identiques, {diff} différentes, {fail} échecs — sortie : {out_dir}')
+    if write and diff:
+        print('Images locales remplacées : relancer npm test (SHA-256 uniques) et relire les diffs.')
+
+
+def cmd_save(lot: str, n: int, name: str):
+    c = next(c for c in load(lot) if c['n'] == n)
+    url = c['full']
+    w = c.get('width') or 0
+    if c['source'] == 'commons' and '/thumb/' in c['thumb']:
+        # Wikimedia limite les originaux et les tailles non standard (429) : toujours une vignette standard
+        url = standard_url(c['thumb'], w)
+    raw = get_bytes(url, CACHE / lot / f'full_{n}.img')
+    if not raw:
+        sys.exit('téléchargement impossible')
+    im, data = process(raw)
     sha = hashlib.sha256(data).hexdigest()
     for f in DEST.iterdir():
         if f.is_file() and hashlib.sha256(f.read_bytes()).hexdigest() == sha:
@@ -294,6 +371,8 @@ def cmd_save(lot: str, n: int, name: str):
 
 
 def main(argv: list[str]):
+    if argv[:1] == ['rebuild']:
+        return cmd_rebuild(argv[1:])
     if len(argv) < 2:
         sys.exit(__doc__)
     cmd, lot, rest = argv[0], argv[1], argv[2:]

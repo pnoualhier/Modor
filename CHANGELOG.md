@@ -6,6 +6,27 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ## [Non publié]
 
+### 🔧 Étapes suivantes sans l'auteur (2 janvier 2027)
+- **Contrôle visuel** de l'application compilée, sur ordinateur et sur mobile (375 px). Quatre corrections :
+  - la phrase d'introduction du catalogue ne parle plus de « 133 vêtements féminins » mais des vêtements « féminins, masculins et enfantins » ;
+  - dates longues : sur les cartes, la date passe à la ligne et ne chevauche plus la catégorie ;
+  - les schémas pédagogiques s'affichent en entier (sans recadrage) sur les cartes du vestiaire et dans la galerie ;
+  - l'onglet « Accessoires & Fraises » devient « Accessoires, Sacs & Gants » (10 pièces, dont une seule fraise).
+- **Captures d'écran** : les 8 écrans de `docs/screenshots/` et `public/screenshots/` sont régénérés (v1.20.0, nouvelle accroche).
+  - `scripts/capture_screenshots.cjs` est rendu portable (adresse `MODOR_URL`, par défaut `vite preview` sur le port 4173 ; Chromium de Playwright si le chemin d'origine n'existe pas).
+  - Nouveau `scripts/screenshots_to_jpg.py` pour les copies JPEG 1600×1000.
+- **Reconstruction des images** : nouvelle commande `python3 scripts/images/modor_images.py rebuild [--write] [fichiers…]`.
+  - Elle relit le manifeste `scripts/download_all_wiki_images.mjs`, télécharge la vignette standard de Commons et applique le traitement de `save` (1600 px, JPEG q80).
+  - Elle compare le résultat aux images du dépôt.
+  - Le traitement est factorisé (`process`, `standard_url`).
+  - Premier passage : 183 images reconstruites sans échec, dont 54 identiques à l'octet près.
+  - **24 images passent de 1200 à 1600 px** (même image, même cadrage, vérifiées côte à côte ; environ +1,5 Mo), par exemple New Look, tailleur Chanel, saharienne, robe Mondrian et robe à la française.
+- **Vérifications historiques** (sources : Ordre des avocats de Paris, Conseil d'État, histoire de Lacoste, études sur les zazous) :
+  - robe d'avocat : arrêté des consuls du 2 nivôse an XI (23 décembre 1802), puis décret du 14 décembre 1810 qui reconstitue l'ordre et réintroduit l'épitoge ;
+  - costume zazou : origine du nom formulée avec prudence, campagne de presse de 1942, étoiles « Zazou » ou « Swing » datées de juin 1942 ;
+  - polo Lacoste : la date « 1929 » n'a pas été confirmée et devient « fin des années 1920 » ; mention du « petit piqué ».
+  - Confirmés sans changement : sac 2.55 (février 1955, réédition en 2005), Kelly (photographie de 1956, nom officiel en 1977), carré Hermès (1937), bikini (5 juillet 1946, piscine Molitor), petite robe noire (Vogue, octobre 1926), lois Ferry.
+
 ### ⏸️ Pause du 1er janvier 2027 au soir
 - `CONTEXT.md` : point de reprise mis à jour, historique §6 complété (`02b82c2`, `c285cdb`), nouveau §7.19 « Programme de la prochaine session » (test manuel, corrections, publication, captures, relecture, images, clés d'API, manifeste, éléments gelés).
 - `README.md` : encart de pause et étapes suivantes dans l'état d'avancement.

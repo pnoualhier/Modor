@@ -24,7 +24,7 @@
 ## 🚧 État d'avancement (1er janvier 2027)
 
 > [!IMPORTANT]
-> ⏸️ **Pause du 1er janvier 2027 au soir** : tout est commité et poussé. **Reprise** : test manuel par l'auteur, puis les corrections demandées, la publication d'une version, les nouvelles captures d'écran et les améliorations facultatives (relecture historique, images plus nettes). Le programme détaillé est dans [`CONTEXT.md` §7.19](./CONTEXT.md).
+> ⏸️ **Point au 2 janvier 2027** : tout est commité et poussé. Les étapes faisables sans l'auteur sont faites (contrôle visuel, captures, reconstruction des images, premières vérifications historiques, voir [`CONTEXT.md` §7.20](./CONTEXT.md)). **Reste** : le test manuel de l'auteur, ses corrections, puis la publication de la version ([`CONTEXT.md` §7.19](./CONTEXT.md)).
 
 > [!NOTE]
 > 🎉 **La feuille de route éditoriale est entièrement livrée** : les 15 sous-lots (1A → 6C) sont en ligne, et les **Jalons 1, 2 et 3** sont atteints (v1.8.0, v1.13.0 et v1.20.0).
@@ -47,8 +47,8 @@
 | ✍️ | Accroche élargie : « Histoire de la mode en France » | ✅ Fait |
 | 🧪 | Test manuel complet par l'auteur | ⏭️ Prochaine session |
 | 🏷️ | Publication de la version suivante (v1.20.1 ou v1.21.0) | ⏳ Après le test |
-| 📸 | Nouvelles captures d'écran (menu et onboarding montrent l'ancienne accroche) | ⏳ |
-| 🔎 | Relecture historique et images plus nettes (facultatif) | ⏳ |
+| 🔧 | Contrôle visuel, 8 captures refaites, reconstruction des images (`rebuild`), 24 images en 1600 px, premières vérifications historiques | ✅ 2 janvier 2027 |
+| 🔎 | Suite de la relecture historique et des images faibles (facultatif) | ⏳ |
 
 ### 🎯 Jalons éditoriaux
 
