@@ -6,6 +6,13 @@ Toutes les modifications notables apportées au projet **Modor** sont consignée
 
 ## [Non publié]
 
+### 🪭 Deuxième image pour l'éventail (+1 image, total 201)
+- La fiche **Éventail** (`GAR_EVENTAIL`) reçoit une deuxième image : `eventail_assignats_met_1795.jpg`.
+  - C'est une feuille d'éventail imprimée vers 1795, couverte d'assignats républicains (The Metropolitan Museum of Art, Drawings and Prints, MET DP881198, CC0).
+  - Elle est enregistrée avec l'outil (1600×928 px), puis reconstruite à l'identique par `rebuild`.
+- Compteurs : 200 → **201 images** (137 de vêtements, 184 photographies et planches, 17 schémas) dans les tests, la landing, le badge de la galerie, le manifeste et la documentation.
+  - Le badge « Images » du README a été corrigé à la main : `bump_counts.py` ignore les nombres suivis de `%`, comme `200%20` dans une URL de badge.
+
 ### 🔧 Étapes suivantes sans l'auteur (2 janvier 2027)
 - **Contrôle visuel** de l'application compilée, sur ordinateur et sur mobile (375 px). Quatre corrections :
   - la phrase d'introduction du catalogue ne parle plus de « 133 vêtements féminins » mais des vêtements « féminins, masculins et enfantins » ;

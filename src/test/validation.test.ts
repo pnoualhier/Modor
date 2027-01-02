@@ -18,8 +18,8 @@ describe('Modor — Rapport de validation et audit d\'intégrité', () => {
     expect(report.stats.silhouettesCount).toBe(13);
     expect(report.stats.quizzesCount).toBe(18);
     expect(report.stats.anatomyModelsCount).toBe(4);
-    expect(report.stats.totalImagesReferenced).toBe(200);
-    expect(report.stats.imagesWithCompleteProvenance).toBe(200);
+    expect(report.stats.totalImagesReferenced).toBe(201);
+    expect(report.stats.imagesWithCompleteProvenance).toBe(201);
   });
 
   it('doit catégoriser les avertissements et informations sans faire échouer isValid', () => {

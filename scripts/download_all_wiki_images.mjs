@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 183 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 184 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -656,6 +656,10 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'eventail_met_xviii.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Fan_MET_CI55.43.21.jpg?width=2000'
+  },
+  {
+    filename: 'eventail_assignats_met_1795.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Fan_Design_with_Republican_Assignats_(French_Revolutionary_Money)_MET_DP881198.jpg?width=2000'
   },
   {
     filename: 'chale_cachemire_met_1860.jpg',

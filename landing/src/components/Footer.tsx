@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
     { label: 'Anatomie interactive du costume', href: `${METRICS.appUrl}#anatomy` },
     { label: 'Catalogue des 133 vêtements', href: `${METRICS.appUrl}#garments` },
     { label: 'Panthéon des 58 créateurs', href: `${METRICS.appUrl}#designers` },
-    { label: 'Galerie iconographique (200 ressources)', href: `${METRICS.appUrl}#gallery` },
+    { label: 'Galerie iconographique (201 ressources)', href: `${METRICS.appUrl}#gallery` },
     { label: 'Grand Quiz culturel (18 questions)', href: `${METRICS.appUrl}#quiz` },
     { label: 'Carnet de favoris & notes', href: `${METRICS.appUrl}#favorites` },
   ];

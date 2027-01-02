@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Tests-82%20passed%20·%20e2e%209-10B981?style=flat-square" alt="Tests Vitest et e2e" />
   <img src="https://img.shields.io/badge/Vestiaire-133%20pièces-9A3412?style=flat-square" alt="133 Vêtements" />
   <img src="https://img.shields.io/badge/Créateurs-58%20fiches-242321?style=flat-square" alt="58 Créateurs" />
-  <img src="https://img.shields.io/badge/Images-200%20libres-242321?style=flat-square" alt="200 images libres" />
+  <img src="https://img.shields.io/badge/Images-201%20libres-242321?style=flat-square" alt="201 images libres" />
   <img src="https://img.shields.io/badge/Confidentialité-Zéro%20Tracking-242321?style=flat-square" alt="Confidentialité" />
   <img src="https://img.shields.io/badge/Licence-MIT%20%2F%20Open%20Access-77736D?style=flat-square" alt="Licence MIT & Open Access" />
   <img src="https://img.shields.io/badge/Roadmap-15%2F15%20sous--lots%20livrés-10B981?style=flat-square" alt="Roadmap : 15 sous-lots sur 15 livrés" />
@@ -28,7 +28,7 @@
 
 > [!NOTE]
 > 🎉 **La feuille de route éditoriale est entièrement livrée** : les 15 sous-lots (1A → 6C) sont en ligne, et les **Jalons 1, 2 et 3** sont atteints (v1.8.0, v1.13.0 et v1.20.0).
-> Le catalogue compte **133 vêtements**, **58 créateurs** et **200 images** : 183 planches et portraits libres et 17 schémas pédagogiques originaux.
+> Le catalogue compte **133 vêtements**, **58 créateurs** et **201 images** : 184 planches et portraits libres et 17 schémas pédagogiques originaux.
 > Un **outil de recherche d'images** (`scripts/images/modor_images.py`) a ramené le tri des candidats de plusieurs minutes à quelques secondes par planche-contact.
 > Tout a été validé automatiquement (lint, typecheck, 82 tests, build, liens, 9 tests e2e) ; **la relecture et le test manuel par l'auteur restent à faire**. Le détail est dans [`CONTEXT.md`](./CONTEXT.md#7--journal-davancement--point-de-reprise).
 
@@ -155,7 +155,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
     - *Anatomie* (Dissection par strates et points tactiles)
     - *Vestiaire* (Catalogue des 133 pièces et structures)
     - *Créateurs* (Panthéon des 58 maisons et modistes)
-    - *Galerie* (200 œuvres et photographies d'archives)
+    - *Galerie* (201 œuvres et photographies d'archives)
     - *Quiz* (Grand test d'érudition de 18 questions)
     - *Favoris & Notes* (Espace privé sauvegardé localement)
   - Défilement tactile fluide sur mobile, chevrons d'assistance, fil d'Ariane contextuel, menu déroulant « Saut rapide » et raccourcis clavier `Alt+1` à `Alt+8`.
@@ -281,7 +281,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **Design & Stylisme** | Tailwind CSS v4, Cormorant Garamond (titres), Plus Jakarta Sans (corps de texte) |
 | **Composants & Icônes** | Lucide React |
 | **Architecture PWA** | Web App Manifest, Service Worker avec stratégies de mise en cache intelligentes (CacheFirst + StaleWhileRevalidate) |
-| **Qualité & Tests** | Vitest (82 tests automatisés : validation bidirectionnelle de schéma, intégrité et déduplication SHA-256 des 200 images, parité landing page, interactions UI, navigation rapide), ESLint |
+| **Qualité & Tests** | Vitest (82 tests automatisés : validation bidirectionnelle de schéma, intégrité et déduplication SHA-256 des 201 images, parité landing page, interactions UI, navigation rapide), ESLint |
 | **Déploiement** | 100% statique (Cloudflare Pages, Vercel, Netlify, Nginx) |
 
 ---

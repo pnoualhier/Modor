@@ -2,7 +2,7 @@
  * Données officielles vérifiées de la landing page Modor
  * Reflète strictement l'état réel de l'application :
  * 22 époques historiques, 133 pièces de vestiaire, 58 créateurs et modistes,
- * 13 silhouettes analysées, 4 modèles d'anatomie, 18 questions de quiz, 200 images d'archives.
+ * 13 silhouettes analysées, 4 modèles d'anatomie, 18 questions de quiz, 201 images d'archives.
  */
 
 export interface PeriodHighlight {
@@ -204,9 +204,9 @@ export const UNIVERS_MODULES: UniversItem[] = [
   {
     id: 'galerie',
     name: 'Galerie & Iconographie',
-    tagline: '200 œuvres et gravures de musée',
+    tagline: '201 œuvres et gravures de musée',
     description: 'Une collection d’archives d’exception : toiles de cour, gravures de journaux de mode, schémas structurels et photographies d’époque avec métadonnées complètes.',
-    features: ['200 archives haute définition', 'Crédits et fonds muséaux précis', 'Agrandissement plein écran', 'Filtrage thématique'],
+    features: ['201 archives haute définition', 'Crédits et fonds muséaux précis', 'Agrandissement plein écran', 'Filtrage thématique'],
     icon: 'Image',
     screenshotId: '06_grand_quiz',
     path: '#gallery',
@@ -447,7 +447,7 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     category: 'contenu',
     question: 'D’où proviennent les données historiques et les images ?',
-    answer: 'Toutes les données textuelles sont vérifiées d’après des travaux universitaires de référence (historiens du costume, catalogues du Palais Galliera, Musée des Arts Décoratifs, BnF). Les 200 ressources iconographiques (183 planches et portraits + 17 schémas pédagogiques originaux) proviennent exclusivement de fonds patrimoniaux du domaine public, CC0 ou Creative Commons dûment crédités (Gallica / BnF, Musées de la Ville de Paris, Metropolitan Museum of Art, Rijksmuseum, Wikimedia Commons).',
+    answer: 'Toutes les données textuelles sont vérifiées d’après des travaux universitaires de référence (historiens du costume, catalogues du Palais Galliera, Musée des Arts Décoratifs, BnF). Les 201 ressources iconographiques (184 planches et portraits + 17 schémas pédagogiques originaux) proviennent exclusivement de fonds patrimoniaux du domaine public, CC0 ou Creative Commons dûment crédités (Gallica / BnF, Musées de la Ville de Paris, Metropolitan Museum of Art, Rijksmuseum, Wikimedia Commons).',
   },
   {
     category: 'contenu',

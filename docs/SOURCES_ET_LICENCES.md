@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **200 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **201 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **136 ressources de vêtements & structures** (`src/data/garments.ts`, soit **119** planches patrimoniales et **17** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`, ainsi que les onze planches `schema_*.svg` des lots 2C, 4A, 4B et 3C) ;
+- **137 ressources de vêtements & structures** (`src/data/garments.ts`, soit **120** planches patrimoniales et **17** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`, ainsi que les onze planches `schema_*.svg` des lots 2C, 4A, 4B et 3C) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -118,7 +118,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **200 ressources 
 | **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
 | **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (136 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (137 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -191,6 +191,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **200 ressources 
 | `chemisier_shirtwaist_1910s.jpg` | Jeune femme en chemisier à col marin et jupe sombre, photographie de Charles Elliott Gill (années 1910) | Patrimoine | Missouri State Archives / Wikimedia Commons / No restrictions |
 | `robe_delphos_fortuny.jpg` | Robe Delphos de Mariano Fortuny, exposition « Jazz Age », Cleveland Museum of Art | Patrimoine | Cleveland Museum of Art / Wikimedia Commons / CC BY-SA 2.0 |
 | `eventail_met_xviii.jpg` | Éventail plié français peint d’un paysage (XVIIIe siècle) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
+| `eventail_assignats_met_1795.jpg` | Feuille d’éventail aux assignats républicains (vers 1795) | Patrimoine | The Metropolitan Museum of Art, New York (Drawings and Prints) / Wikimedia Commons / CC0 |
 | `chale_cachemire_met_1860.jpg` | Châle long à rayures et palmes, probablement français (1860–1875) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
 | `reticule_met_1800s.jpg` | Réticule en forme de lanterne (premier quart du XIXe siècle) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |
 | `ombrelle_met_1860s.jpg` | Ombrelle française en dentelle noire (années 1860) | Patrimoine | The Metropolitan Museum of Art, New York (Costume Institute) / Wikimedia Commons / CC0 |

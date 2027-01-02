@@ -442,7 +442,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 - 🔎 **Vérifications d'historien conseillées** : les fiches ont été écrites à partir de connaissances générales, sans consultation des notices des musées.
   - Les affirmations les plus incertaines ont été retirées ou formulées avec prudence (« selon la tradition de la maison », « dit-on »).
   - À relire en priorité : dates des lois et décrets (robe d'avocat, tablier d'écolier), anecdotes de marques (2.55, Kelly), zazous.
-- 🧰 **`bump_counts.py`**, deux défauts corrigés à la fin de la session :
+- 🧰 **`bump_counts.py`** ignore les nombres suivis de `%` : le badge du README (`Images-201%20libres`) se met donc à jour à la main. Deux défauts corrigés à la fin de la session :
   - il remplaçait aussi les pourcentages : `width="90%"` du README était passé à 133 % ;
   - il touchait une ligne historique de la v1.5.1 (35 créateurs passés à 58).
   - Il faut toujours relire le diff des documents après son passage.
@@ -453,7 +453,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 
 **État au moment de la pause** :
 - Version **1.20.0**, plus deux commits de documentation et d'accroche (`02b82c2`, `c285cdb`). Section `[Non publié]` du CHANGELOG non vide.
-- 133 vêtements (13 catégories), 58 créateurs (42 portraits, 16 monogrammes), 22 périodes, 200 images (183 photos et portraits, 17 schémas SVG).
+- 133 vêtements (13 catégories), 58 créateurs (42 portraits, 16 monogrammes), 22 périodes, 200 images (183 photos et portraits, 17 schémas SVG) ; **201 images depuis le 2 janvier** (deuxième image de l'éventail, §7.20).
 - Validation au vert au dernier commit : lint, typecheck, 82 tests Vitest, build de l'application et de la landing, `check:links` (0 erreur, 2 avertissements anti-bot connus), 9 tests e2e.
 - Aucun travail en cours, rien de non commité, aucune branche ouverte.
 
@@ -525,4 +525,4 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 **Ce qui reste** (en plus des étapes 1, 2, 3, 7 et 9 de §7.19) :
 - Relecture historique des autres fiches : Garibaldi, tablier d'écolier (aucune date précise à vérifier), costumes régionaux (bigoudène, Arlésienne, coiffe alsacienne), lots 1A à 2B. Mieux vaut consulter les notices des musées que des sites grand public.
 - Images faibles sans meilleure version sur Commons : éventail, Garibaldi, bottes go-go, portraits de Kenzo, Mugler, Givenchy et Louis-Hippolyte Leroy, Gazette du Bon Ton. Il faudra chercher d'autres fichiers.
-  - Recherche du 2 janvier : `Category:Garibaldi blouses`, `Garibaldi blouse MET` et `Category:Saharienne` ne donnent rien. `Fan MET 18th century French` ne donne que des photos d'archives en noir et blanc et un dessin de feuille d'éventail vers 1795 (*Fan Design with Republican Assignats*, MET DP881198, CC0). Ce dessin pourrait être une **deuxième image** de la fiche éventail, au choix de l'auteur ; l'image couleur actuelle est gardée.
+  - Recherche du 2 janvier : `Category:Garibaldi blouses`, `Garibaldi blouse MET` et `Category:Saharienne` ne donnent rien. `Fan MET 18th century French` ne donne que des photos d'archives en noir et blanc et un dessin de feuille d'éventail vers 1795 (*Fan Design with Republican Assignats*, MET DP881198, CC0). À la demande de l'auteur, ce dessin est devenu la **deuxième image** de la fiche éventail (`eventail_assignats_met_1795.jpg`) ; l'image couleur reste la première. Le catalogue compte donc **201 images** (184 photographies et planches, 17 schémas).

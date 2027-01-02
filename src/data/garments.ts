@@ -2701,6 +2701,18 @@ export const HISTORICAL_GARMENTS: Garment[] = [
         imageUrl: '/images/historical/eventail_met_xviii.jpg',
         caption: 'Éventail plié : feuille peinte d’un paysage animé, montée sur des brins ajourés.',
         type: 'patrimoine'
+      },
+      {
+        id: 'IMG_GAR_EVENTAIL_ASSIGNATS',
+        title: 'Feuille d’éventail aux assignats républicains (vers 1795)',
+        author: 'Anonyme (France)',
+        year: 'vers 1795',
+        institution: 'The Metropolitan Museum of Art, New York (Drawings and Prints) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Fan_Design_with_Republican_Assignats_(French_Revolutionary_Money)_MET_DP881198.jpg',
+        imageUrl: '/images/historical/eventail_assignats_met_1795.jpg',
+        caption: 'Feuille d’éventail imprimée, non montée, couverte d’assignats, le papier-monnaie de la Révolution : l’éventail se fait aussi objet d’actualité politique.',
+        type: 'patrimoine'
       }
     ],
     sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_MAD_PARIS']
