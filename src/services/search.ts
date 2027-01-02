@@ -288,7 +288,21 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'romper': ['barboteuse'],
   'eclaireurs': ['uniforme scout'],
   'scoutisme': ['uniforme scout'],
-  'smocks': ['robe a smocks']
+  'smocks': ['robe a smocks'],
+  'gardian': ['costume de gardian'],
+  'camargue': ['costume de gardian'],
+  'veste bretonne': ['chupenn'],
+  'jiletenn': ['chupenn'],
+  'bragou': ['bragou braz'],
+  'braies': ['bragou braz'],
+  'echasses': ['tenue du berger landais'],
+  'tchanques': ['tenue du berger landais'],
+  'cauchoise': ['bonnet cauchois'],
+  'bresse': ['chapeau bressan'],
+  'galoches': ['sabots'],
+  'sabotier': ['sabots'],
+  'tarentaise': ['frontiere'],
+  'coiffe savoyarde': ['frontiere']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

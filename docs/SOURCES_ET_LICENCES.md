@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **235 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **243 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **171 ressources de vêtements & structures** (`src/data/garments.ts`, soit **151** planches patrimoniales et **20** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`, ainsi que les quatorze planches `schema_*.svg` des lots 2C, 4A, 4B, 3C, 7C et 8A) ;
+- **179 ressources de vêtements & structures** (`src/data/garments.ts`, soit **158** planches patrimoniales et **21** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`, ainsi que les quinze planches `schema_*.svg` des lots 2C, 4A, 4B, 3C, 7C, 8A et 8B) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -118,7 +118,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **235 ressources 
 | **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
 | **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (171 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (179 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -270,6 +270,14 @@ Le corpus embarqué dans `/public/images/historical/` totalise **235 ressources 
 | `robe_smocks_1941.jpg` | Robe d’enfant à smocks (vers 1941) | Patrimoine | Collection particulière / Wikimedia Commons / CC BY-SA 4.0 |
 | `barboteuse_annees_1950.jpg` | Barboteuse de bébé en coton rayé (années 1950) | Patrimoine | Collection particulière / Wikimedia Commons / CC BY-SA 4.0 |
 | `schema_culotte_courte.svg` | Schéma de la culotte courte de garçon | Schéma | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `gardian_saint_laurent_aigouze.jpg` | Gardian à cheval à Saint-Laurent-d’Aigouze (2025) | Patrimoine | Wikimedia Commons / CC BY-SA 4.0 |
+| `chupenn_conscrit_pontivy.jpg` | Conscrit breton du pays de Pontivy (début du XXe siècle) | Patrimoine | Bibliothèque nationale de France / Wikimedia Commons / Domaine Public |
+| `bragou_braz_chateaulin_villard.jpg` | Homme en costume de Châteaulin (fin du XIXe siècle) | Patrimoine | Musée départemental breton, Quimper / Wikimedia Commons / Domaine Public |
+| `berger_landais_echasses_1890.jpg` | Type landais, échassier gardien de vaches (carte postale) | Patrimoine | Wikimedia Commons / Domaine Public |
+| `chapeau_bressan_agence_rol_1920.jpg` | Bressanes et Mâconnaises en costume de fête (15 août 1920) | Patrimoine | Bibliothèque nationale de France / Wikimedia Commons / Domaine Public |
+| `sabotier_breton_rachou_1883.jpg` | Le Sabotier breton (1883) | Patrimoine | Mucem, Marseille (exposé à Lavaur) / Wikimedia Commons / Domaine Public |
+| `frontiere_tarentaise_meurisse_1930.jpg` | Costumes de la Tarentaise à Saint-Jean-de-Maurienne (1930) | Patrimoine | Bibliothèque nationale de France / Wikimedia Commons / Domaine Public |
+| `schema_bonnet_cauchois.svg` | Schéma du bonnet cauchois | Schéma | Modor — Mode & Mémoire / Schéma Pédagogique Original |
 
 ---
 

@@ -147,6 +147,10 @@ describe('Modor — Intégrité des données historiques', () => {
     for (const id of ['GAR_ROBE_ENFANT', 'GAR_BOURRELET_LISIERES', 'GAR_MAILLOT_EMMAILLOTAGE', 'GAR_ROBE_BAPTEME', 'GAR_TENUE_COMMUNION', 'GAR_CULOTTE_COURTE', 'GAR_BARBOTEUSE', 'GAR_UNIFORME_SCOUT', 'GAR_ROBE_SMOCKS']) {
       expect(garmentIds).toContain(id);
     }
+    // Lot 8B — costumes régionaux
+    for (const id of ['GAR_COSTUME_GARDIAN', 'GAR_CHUPENN', 'GAR_BRAGOU_BRAZ', 'GAR_BERGER_LANDAIS', 'GAR_BONNET_CAUCHOIS', 'GAR_CHAPEAU_BRESSAN', 'GAR_SABOTS', 'GAR_FRONTIERE_SAVOYARDE']) {
+      expect(garmentIds).toContain(id);
+    }
     expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'accessoires').length).toBeGreaterThanOrEqual(8);
   });
 
@@ -287,14 +291,14 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(byId.get('GAR_MARINIERE')?.audience).toEqual(['femme', 'homme']);
     expect(byId.get('GAR_COSTUME_MARIN')?.audience).toEqual(['enfant']);
     const count = (a: string) => HISTORICAL_GARMENTS.filter((g) => g.audience.includes(a as never)).length;
-    expect(count('femme')).toBe(118);
-    expect(count('homme')).toBe(70);
-    expect(count('enfant')).toBe(13);
+    expect(count('femme')).toBe(122);
+    expect(count('homme')).toBe(75);
+    expect(count('enfant')).toBe(14);
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 167 vêtements, 58 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 175 vêtements, 58 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(167);
+    expect(HISTORICAL_GARMENTS).toHaveLength(175);
     expect(HISTORICAL_DESIGNERS).toHaveLength(58);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

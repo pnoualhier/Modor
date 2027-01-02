@@ -10,6 +10,16 @@ _Rien pour l'instant._
 
 ---
 
+## [1.27.0] — 2027-01-02
+
+### 🗺️ Lot 8B — costumes régionaux (Jalon 4)
+- **8 nouvelles fiches**, par provinces et « pays » historiques plutôt que par départements : costume de gardian (Camargue), chupenn (veste bretonne), bragou braz (Basse-Bretagne), tenue du berger landais sur échasses (Gascogne), bonnet cauchois (pays de Caux), chapeau bressan (Bresse), sabots (toute la France rurale), frontière (coiffe de Tarentaise, Savoie).
+- **7 nouvelles images libres** : BnF (conscrit du pays de Pontivy, Bressanes de 1920 par l’agence Rol, femmes de Tarentaise de 1930 par l’agence Meurisse), Musée départemental breton (homme de Châteaulin en bragou braz, photographie de Joseph Villard), Mucem (*Le Sabotier breton* d’Henri Rachou, 1883), carte postale du berger landais (recadrée pour ôter un filigrane de revendeur), gardian de Saint-Laurent-d’Aigouze ; **1 nouveau schéma** (`schema_bonnet_cauchois.svg`, dessin `coiffe_haute`).
+- 14 synonymes de recherche (« tchanques », « galoches », « Tarentaise », « coiffe savoyarde »…).
+- Catalogue : **175 pièces**, **243 images** (222 planches, 21 schémas) ; public : 122 femme, 75 homme, 14 enfant.
+
+---
+
 ## [1.26.0] — 2027-01-02
 
 ### 🧒 Lot 8A — vestiaire des enfants (Jalon 4)

@@ -102,7 +102,7 @@ export const QuickNavBar: React.FC<QuickNavBarProps> = ({
       shortLabel: 'Galerie',
       icon: Image,
       shortcut: '6',
-      badge: '235',
+      badge: '243',
       hint: 'Iconographie et archives visuelles'
     },
     {

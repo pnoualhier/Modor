@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 215 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 222 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -876,6 +876,34 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'barboteuse_annees_1950.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Baby%27s_romper_suit,_c.1950s.jpg?width=2000'
+  },
+  {
+    filename: 'gardian_saint_laurent_aigouze.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Laurent-d%27Aigouze_-_Camargue_horses_-_08.jpg?width=2000'
+  },
+  {
+    filename: 'chupenn_conscrit_pontivy.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Conscrit_Breton_-_carte_postale_-_Pays_de_Pontivy_(Morbihan)_-_btv1b10106029v.jpg?width=2000'
+  },
+  {
+    filename: 'bragou_braz_chateaulin_villard.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/163_Mus%C3%A9e_breton_Joseph_Villard_Homme_en_costume_de_Ch%C3%A2teaulin.JPG?width=2000'
+  },
+  {
+    filename: 'berger_landais_echasses_1890.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Landais_sur_%C3%A9chasses_et_vaches_bretonnes.jpg?width=2000'
+  },
+  {
+    filename: 'chapeau_bressan_agence_rol_1920.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bressanes_(et)_M%C3%A2connaises_(en_costume_de_f%C3%AAte,_pr%C3%A8s_de_la_Sa%C3%B4ne,_15-8-20)_-_btv1b53053654x.jpg?width=2000'
+  },
+  {
+    filename: 'sabotier_breton_rachou_1883.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/(Lavaur)_Le_Sabotier_breton_-_Henri_Rachou_1883_-_MUCEM,_Marseille.jpg?width=2000'
+  },
+  {
+    filename: 'frontiere_tarentaise_meurisse_1930.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Jean_de_Maurienne_-_costumes_de_la_Tarentaise_-_btv1b9049169j.jpg?width=2000'
   }
 ];
 

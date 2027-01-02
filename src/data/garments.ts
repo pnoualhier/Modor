@@ -5064,6 +5064,255 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_MET_COSTUME', 'SRC_BRUNA_DEMEY', 'SRC_MAD_PARIS']
   },
   {
+    id: 'GAR_COSTUME_GARDIAN',
+    name: 'Costume de gardian (Camargue)',
+    category: 'vestes',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1920_1930'],
+    century: 20,
+    audience: ['homme'],
+    eraDates: 'fin du XIXe siècle – aujourd’hui',
+    definition: 'Tenue des gardians, cavaliers qui gardent les taureaux et les chevaux des manades de Camargue : veste de velours noir, chemise provençale à fleurs, pantalon de moleskine à bandes, large chapeau de feutre noir et trident de bois ferré.',
+    anatomicalRole: 'Tenue de cavalier ajustée au buste et souple aux jambes, qui protège du soleil, du vent et des moustiques du delta.',
+    constructionDetails: 'Veste courte de velours côtelé noir ou de drap, à col droit ou petit revers ; chemise de coton imprimé (indienne provençale) ; pantalon de moleskine gris ou noir à bande latérale ; chapeau de feutre à bord large et plat ; bottes ou bottines de cheval.',
+    materials: ['Velours de coton', 'Indiennes provençales', 'Moleskine (toile de coton épaisse)', 'Feutre'],
+    socialContext: 'La tenue du gardian se codifie au début du XXe siècle autour du marquis Folco de Baroncelli, manadier et poète proche de Frédéric Mistral, qui défend la culture provençale et la Camargue. La confrérie des gardians, placée sous la protection de saint Georges, fait remonter sa fondation au début du XVIe siècle.',
+    evolution: 'Elle reste portée lors des fêtes, des abrivados, des courses camarguaises et des pèlerinages des Saintes-Maries-de-la-Mer ; elle a inspiré la mode, notamment Christian Lacroix, né à Arles.',
+    silhouetteEffect: 'Silhouette sombre et droite de cavalier, éclairée par la chemise fleurie.',
+    images: [
+      {
+        id: 'IMG_GAR_COSTUME_GARDIAN',
+        title: 'Gardian à cheval à Saint-Laurent-d’Aigouze (2025)',
+        author: 'Benjamin Smith',
+        year: '2025',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Saint-Laurent-d%27Aigouze_-_Camargue_horses_-_08.jpg',
+        imageUrl: '/images/historical/gardian_saint_laurent_aigouze.jpg',
+        caption: 'Un gardian mène les chevaux blancs de Camargue dans les marais, coiffé du feutre noir et tenant le trident : la tenue de travail d’aujourd’hui, plus simple que le costume de fête.',
+        credit: 'Photographie : Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_BRUNA_DEMEY']
+  },
+  {
+    id: 'GAR_CHUPENN',
+    name: 'Chupenn (veste bretonne)',
+    category: 'vestes',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'XIXe siècle – début du XXe siècle',
+    definition: 'Veste courte sans col ou à petit col droit du costume masculin breton, souvent superposée en deux ou trois épaisseurs de longueurs décroissantes et brodée de motifs propres à chaque pays (Glazik, Bigouden, Léon…) ; le mot breton « chupenn » désigne simplement une veste.',
+    anatomicalRole: 'S’arrête à la taille ; les vestes superposées laissent voir leurs bords brodés et le gilet.',
+    constructionDetails: 'Drap de laine épais, bleu, noir ou violet ; bandes de velours noir et broderies de soie jaune, orange ou verte au bas des manches et sur les devants ; boutons de métal ; portée sur un gilet (jiletenn) et avec le bragou braz (voir cette fiche) ou un pantalon.',
+    materials: ['Drap de laine', 'Velours', 'Fils de soie à broder', 'Boutons de laiton'],
+    socialContext: 'Les tailleurs-brodeurs bretons, hommes pour la plupart, créent au XIXe siècle des costumes de fête très riches : chaque pays se reconnaît à la couleur, à la coupe et aux motifs, et l’abondance des broderies marque la richesse du paysan. Le costume des dimanches et des pardons se garde toute une vie.',
+    evolution: 'Le costume masculin breton disparaît plus tôt que le costume féminin, dès l’entre-deux-guerres ; il est aujourd’hui porté par les cercles celtiques et les bagadoù lors des festivals.',
+    silhouetteEffect: 'Buste court et coloré, superposition de bords brodés.',
+    images: [
+      {
+        id: 'IMG_GAR_CHUPENN',
+        title: 'Conscrit breton du pays de Pontivy (début du XXe siècle)',
+        author: 'E. Hamonic (éditeur de cartes postales)',
+        year: 'début du XXe siècle',
+        institution: 'Bibliothèque nationale de France / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Conscrit_Breton_-_carte_postale_-_Pays_de_Pontivy_(Morbihan)_-_btv1b10106029v.jpg',
+        imageUrl: '/images/historical/chupenn_conscrit_pontivy.jpg',
+        caption: 'Jeune conscrit en costume de fête : vestes superposées bordées de larges bandes de velours, chapeau rond à rubans et gilet boutonné.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_BRAGOU_BRAZ',
+    name: 'Bragou braz',
+    category: 'pantalons',
+    periodIds: ['PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME', 'PER_XIX_CRINOLINE'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'XVIIe siècle – vers 1880',
+    definition: 'Culotte bouffante très large, froncée à la taille et serrée au-dessus du genou, portée par les hommes de Basse-Bretagne, notamment en Cornouaille et dans le Léon ; « bragou braz » signifie en breton « grandes braies ».',
+    anatomicalRole: 'Enveloppe le bassin et les cuisses d’un large volume de toile, tombant en plis jusqu’au genou ; les jambes sont couvertes de guêtres ou de bas.',
+    constructionDetails: 'Toile de lin ou de chanvre blanche, ou drap pour l’hiver ; nombreuses fronces à la ceinture ; jambes serrées par un lien ou un bouton sous le genou ; portée avec de grandes guêtres de drap et des sabots.',
+    materials: ['Toile de lin ou de chanvre', 'Drap de laine', 'Lacets et boutons'],
+    socialContext: 'Elle rappelle, par sa forme, les culottes très amples du XVIIe siècle et témoigne de la conservation dans les campagnes de modes anciennes. Les voyageurs et les peintres du XIXe siècle, attirés par une Bretagne qu’ils jugent pittoresque, la dessinent souvent.',
+    evolution: 'Elle cède la place au pantalon dans la seconde moitié du XIXe siècle ; vers 1900, elle n’est plus portée que par quelques vieillards et dans les costumes de noce.',
+    silhouetteEffect: 'Bassin très large, jambes fines guêtrées : silhouette proche de la rhingrave (voir cette fiche).',
+    images: [
+      {
+        id: 'IMG_GAR_BRAGOU_BRAZ',
+        title: 'Homme en costume de Châteaulin (fin du XIXe siècle)',
+        author: 'Joseph Villard',
+        year: 'fin du XIXe siècle',
+        institution: 'Musée départemental breton, Quimper / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:163_Mus%C3%A9e_breton_Joseph_Villard_Homme_en_costume_de_Ch%C3%A2teaulin.JPG',
+        imageUrl: '/images/historical/bragou_braz_chateaulin_villard.jpg',
+        caption: 'Vieil homme en bragou braz, la large culotte de toile bouffant au-dessus des guêtres, avec veste courte, ceinture, chapeau à larges bords et sabots.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_QUICHERAT']
+  },
+  {
+    id: 'GAR_BERGER_LANDAIS',
+    name: 'Tenue du berger landais (échasses)',
+    category: 'manteaux',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE'],
+    century: 19,
+    audience: ['homme'],
+    eraDates: 'XVIIIe siècle – fin du XIXe siècle',
+    definition: 'Tenue des bergers des landes de Gascogne : pelisse en peau de mouton, béret, guêtres, et surtout des échasses (les « tchanques ») d’environ un mètre et demi qui leur permettaient de traverser les landes marécageuses et de surveiller le troupeau de loin.',
+    anatomicalRole: 'Les échasses prolongent les jambes, fixées par des sangles au pied et au mollet ; la pelisse protège du froid, de la pluie et du vent.',
+    constructionDetails: 'Pelisse sans manches ou à manches en peau de mouton, laine à l’intérieur ; guêtres de laine ; échasses de bois avec repose-pied, attachées par des courroies ; long bâton servant à la fois de canne et de siège pour se reposer en restant debout.',
+    materials: ['Peau de mouton', 'Laine tricotée', 'Bois (pin, chêne)', 'Courroies de cuir'],
+    socialContext: 'Les landes, pauvres et inondées l’hiver, servaient de pâturage aux moutons. On raconte que les bergers tricotaient perchés sur leurs échasses, appuyés sur le bâton. La loi de 1857 sur l’assainissement et la plantation de pins transforme les landes en forêt et met fin à ce mode de vie.',
+    evolution: 'Les échasses disparaissent de l’usage pastoral à la fin du XIXe siècle ; elles survivent dans les groupes folkloriques et les courses d’échassiers.',
+    silhouetteEffect: 'Silhouette surélevée et étirée, emblème de la Gascogne des landes.',
+    images: [
+      {
+        id: 'IMG_GAR_BERGER_LANDAIS',
+        title: 'Type landais, échassier gardien de vaches (carte postale)',
+        author: 'Marcel Delboy (phototypie, Bordeaux)',
+        year: 'vers 1890–1900',
+        institution: 'Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Landais_sur_%C3%A9chasses_et_vaches_bretonnes.jpg',
+        imageUrl: '/images/historical/berger_landais_echasses_1890.jpg',
+        caption: 'Sur ses échasses, vêtu de la pelisse en peau de mouton et appuyé sur son long bâton, un Landais surveille son troupeau de loin. (Recadré.)',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_QUICHERAT']
+  },
+  {
+    id: 'GAR_BONNET_CAUCHOIS',
+    name: 'Bonnet cauchois',
+    category: 'coiffures',
+    periodIds: ['PER_ROCOCO_XVIII', 'PER_XIX_EMPIRE', 'PER_XIX_ROMANTISME'],
+    century: 19,
+    audience: ['femme'],
+    eraDates: 'vers 1780 – 1850',
+    definition: 'Très haute coiffe normande du pays de Caux, formée d’un fond conique rigide, haut parfois de plus de cinquante centimètres, couvert de mousseline ou de tulle et orné de dentelles qui retombent en ailes ; elle est portée par les fermières aisées.',
+    anatomicalRole: 'Se dresse à l’arrière du crâne, au-dessus d’un serre-tête qui cache les cheveux, et ajoute une grande hauteur à la silhouette.',
+    constructionDetails: 'Fond de carton ou de toile empesée en forme de cône ou de cylindre, recouvert de soie brochée ; toile fine tendue ; barbes et volants de dentelle ; épingles et rubans pour la fixer.',
+    materials: ['Carton et toile empesée', 'Soie brochée', 'Mousseline et tulle', 'Dentelle de Normandie'],
+    socialContext: 'Le pays de Caux, riche pays de grandes fermes et de toiles, est connu pour la prospérité de ses fermières, qui affichent leur aisance par la coiffe, les bijoux d’or (croix, « saint-esprit ») et les tissus. Les lithographes romantiques en font une image de la Normandie.',
+    evolution: 'Jugée démodée dès les années 1840–1850, elle est remplacée par des bonnets plus petits ; elle n’est plus portée que par les groupes folkloriques.',
+    silhouetteEffect: 'Tête très haute et étroite, silhouette élancée et majestueuse.',
+    images: [
+      {
+        id: 'IMG_GAR_BONNET_CAUCHOIS_SCHEMA',
+        title: 'Schéma du bonnet cauchois',
+        author: 'Modor (modèle pédagogique d\'après sources patrimoniales)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_bonnet_cauchois.svg',
+        caption: 'Schéma pédagogique : le haut fond rigide posé à l’arrière du crâne et les ailes de dentelle qui en retombent.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_CHAPEAU_BRESSAN',
+    name: 'Chapeau bressan',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE'],
+    century: 19,
+    audience: ['femme'],
+    eraDates: 'XIXe siècle',
+    definition: 'Petit chapeau de fête des femmes de la Bresse, fait d’un plateau rond de feutre ou de dentelle noire, posé à plat sur une coiffe blanche, surmonté d’une haute calotte étroite en forme de cheminée et garni de dentelle et de perles de jais.',
+    anatomicalRole: 'Se pose au sommet de la tête, incliné, au-dessus d’une coiffe de dentelle blanche qui encadre le visage.',
+    constructionDetails: 'Plateau de dentelle noire ou de feutre monté sur une armature de laiton ; calotte en « cheminée » ; longues dentelles qui retombent en cascade sur le dos ; perles de jais ; brides nouées sous le menton.',
+    materials: ['Feutre ou dentelle noire', 'Armature de laiton', 'Perles de jais', 'Dentelle blanche (coiffe)'],
+    socialContext: 'Le chapeau, très coûteux, fait partie de la dot et se porte les jours de fête et de mariage ; sa hauteur et la richesse de ses dentelles disent le rang de la famille. On le garde toute la vie dans une boîte.',
+    evolution: 'Il disparaît de l’usage à la fin du XIXe siècle ; il est aujourd’hui un objet de musée et de groupe folklorique en Bresse.',
+    silhouetteEffect: 'Tête surmontée d’un petit chapeau noir pointu, contraste entre le noir du chapeau et le blanc de la coiffe.',
+    images: [
+      {
+        id: 'IMG_GAR_CHAPEAU_BRESSAN',
+        title: 'Bressanes et Mâconnaises en costume de fête (15 août 1920)',
+        author: 'Agence Rol',
+        year: '1920',
+        institution: 'Bibliothèque nationale de France / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bressanes_(et)_M%C3%A2connaises_(en_costume_de_f%C3%AAte,_pr%C3%A8s_de_la_Sa%C3%B4ne,_15-8-20)_-_btv1b53053654x.jpg',
+        imageUrl: '/images/historical/chapeau_bressan_agence_rol_1920.jpg',
+        caption: 'Au centre, une Bressane coiffée du chapeau à haute calotte en cheminée et dentelles noires tombantes, entre deux Mâconnaises.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_QUICHERAT']
+  },
+  {
+    id: 'GAR_SABOTS',
+    name: 'Sabots',
+    category: 'chaussures',
+    periodIds: ['PER_ROCOCO_XVIII', 'PER_XIX_CRINOLINE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910'],
+    century: 19,
+    audience: ['femme', 'homme', 'enfant'],
+    eraDates: 'Moyen Âge – milieu du XXe siècle',
+    definition: 'Chaussures taillées d’une seule pièce dans un bloc de bois (hêtre, noyer, bouleau), portées par les paysans, les artisans et les enfants de toute la France ; on les garnit de paille ou de chaussons pour le confort.',
+    anatomicalRole: 'Enveloppe et isole tout le pied de l’humidité et de la boue ; la semelle épaisse surélève le pied.',
+    constructionDetails: 'Bloc de bois creusé à la main à l’herminette, à la cuillère et à la rouanne par le sabotier ; dessus parfois sculpté ou peint pour les jours de fête ; bride de cuir ou clous sous la semelle ; variante à semelle de bois et dessus de cuir (galoche).',
+    materials: ['Hêtre, noyer ou bouleau', 'Paille et chaussons de laine', 'Bride de cuir', 'Clous'],
+    socialContext: 'Le sabot est la chaussure de la France rurale jusqu’au XXe siècle : à l’école, les enfants les alignent devant le poêle. Le mot « sabotage » viendrait, selon une étymologie populaire, des ouvriers qui jetaient leurs sabots dans les machines ; les linguistes le rattachent plutôt à « saboter », faire du travail mal fait.',
+    evolution: 'Le sabot recule après la Première Guerre mondiale devant la chaussure de cuir et la botte en caoutchouc ; il survit dans l’agriculture, le jardin et les fêtes régionales, et dans les sabots suédois de la mode des années 1970.',
+    silhouetteEffect: 'Pied lourd et massif, démarche bruyante et caractéristique.',
+    images: [
+      {
+        id: 'IMG_GAR_SABOTS',
+        title: 'Le Sabotier breton (1883)',
+        author: 'Henri Rachou ; photographie : Didier Descouens',
+        year: '1883',
+        institution: 'Mucem, Marseille (exposé à Lavaur) / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:(Lavaur)_Le_Sabotier_breton_-_Henri_Rachou_1883_-_MUCEM,_Marseille.jpg',
+        imageUrl: '/images/historical/sabotier_breton_rachou_1883.jpg',
+        caption: 'Un sabotier creuse un sabot dans un bloc de bois, assis parmi les copeaux : le sabot est la chaussure de toute la France rurale.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_FRONTIERE_SAVOYARDE',
+    name: 'Frontière (coiffe de Tarentaise)',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE'],
+    century: 19,
+    audience: ['femme'],
+    eraDates: 'XIXe siècle – aujourd’hui (fêtes)',
+    definition: 'Coiffe des femmes de Tarentaise, en Savoie, formée d’un bandeau de velours noir rigide, galonné d’or ou d’argent, qui encadre le visage en trois pointes, l’une sur le front et deux sur les tempes, au-dessus d’un bonnet qui cache les cheveux.',
+    anatomicalRole: 'Cerne le front et les tempes et dessine autour du visage un cadre noir en forme de cœur.',
+    constructionDetails: 'Armature de carton ou de toile raide recouverte de velours noir ; galons dorés ou argentés et broderies ; bonnet de dessous en tissu ou en dentelle ; rubans noués dans la nuque.',
+    materials: ['Velours noir', 'Galons d’or et d’argent', 'Carton ou toile raide', 'Dentelle'],
+    socialContext: 'Le nom de « frontière » évoque la limite que la coiffe trace autour du visage ; les galons plus ou moins nombreux distinguent les jeunes filles, les femmes mariées et les veuves selon les villages. La Savoie, rattachée à la France en 1860, garde longtemps ses costumes de vallée.',
+    evolution: 'Portée au quotidien jusqu’au début du XXe siècle dans certaines vallées, elle reste la coiffe des fêtes de village et des groupes folkloriques de Tarentaise.',
+    silhouetteEffect: 'Visage encadré d’un cœur noir et or, silhouette sobre de montagnarde.',
+    images: [
+      {
+        id: 'IMG_GAR_FRONTIERE_SAVOYARDE',
+        title: 'Costumes de la Tarentaise à Saint-Jean-de-Maurienne (1930)',
+        author: 'Agence Meurisse',
+        year: '1930',
+        institution: 'Bibliothèque nationale de France / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Saint-Jean_de_Maurienne_-_costumes_de_la_Tarentaise_-_btv1b9049169j.jpg',
+        imageUrl: '/images/historical/frontiere_tarentaise_meurisse_1930.jpg',
+        caption: 'Femmes de Tarentaise coiffées de la frontière, le bandeau de velours noir galonné qui encadre le visage en trois pointes, avec châle et croix.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BNF_GALLICA', 'SRC_QUICHERAT']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

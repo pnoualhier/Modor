@@ -8,7 +8,7 @@ La suite couvre notamment :
 1. **L'intégrité référentielle bidirectionnelle et l'anatomie UI** (`src/test/integrity.test.ts`) ;
 2. **La normalisation et le moteur de recherche historique** (`src/test/search.test.ts`) ;
 3. **Le moteur d'audit, les statistiques et la liste blanche de licences** (`src/test/validation.test.ts`) ;
-4. **La provenance, la déduplication SHA-256 et la validité SVG des 235 visuels** (`src/test/images-integrity.test.ts`) ;
+4. **La provenance, la déduplication SHA-256 et la validité SVG des 243 visuels** (`src/test/images-integrity.test.ts`) ;
 5. **La cohérence de la landing page et des routes par hash** (`src/test/landing.test.ts`) ;
 6. **Les modèles anatomiques, la navigation, les mises à jour et le stockage local** (`anatomy`, `quick-nav`, `updates-and-onboarding`, `storage`, `interactions`, `ui-states`).
 
@@ -42,7 +42,7 @@ npm run build
   - Chaque période référencée dans la fiche d'un vêtement existe dans `HISTORICAL_PERIODS` ;
   - Chaque créateur référencé dans une période existe dans `HISTORICAL_DESIGNERS` ;
   - Chaque source bibliographique existe dans `HISTORICAL_SOURCES`.
-- **Ressources iconographiques locales** : Vérification que l'intégralité des 235 ressources locales commence par `/images/historical/`, correspond exactement aux fichiers présents sur disque (zéro fichier orphelin, zéro doublon SHA-256) et respecte `VALID_IMAGE_LICENSES`, `author`, `year` et `sourceUrl`.
+- **Ressources iconographiques locales** : Vérification que l'intégralité des 243 ressources locales commence par `/images/historical/`, correspond exactement aux fichiers présents sur disque (zéro fichier orphelin, zéro doublon SHA-256) et respecte `VALID_IMAGE_LICENSES`, `author`, `year` et `sourceUrl`.
 
 ### 3.2. Moteur de Recherche et Synonymes
 - Test de stripping des accents (`é`, `è`, `ê`, `à`, `ç` normalisés sans diacritiques) ;
