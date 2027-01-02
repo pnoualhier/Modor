@@ -8,3 +8,4 @@ coverage/
 !.env.example
 scripts/images/cache/
 .claude/launch.json
+__pycache__/
