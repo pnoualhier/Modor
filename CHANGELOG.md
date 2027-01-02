@@ -10,6 +10,26 @@ _Rien pour l'instant._
 
 ---
 
+## [1.22.0] — 2027-01-02
+
+### 👥 Filtre Femme / Homme / Enfant dans le vestiaire (direction C des chantiers gelés)
+- Nouveau type `Audience` (`'femme' | 'homme' | 'enfant'`) et champ **obligatoire** `audience: Audience[]` sur `Garment` (`src/types/index.ts`).
+- Les 133 pièces sont classées d'après leur fiche :
+  - **85** féminines, **21** masculines et **23** mixtes (femme et homme) ;
+  - **2** d'enfant (costume marin, tablier d'écolier), plus la pantalette (femme et enfant) et la casquette de gavroche (homme et enfant) ;
+  - soit 109 pièces portées par des femmes, 45 par des hommes et 4 par des enfants.
+- `GarmentCatalog.tsx` :
+  - nouvelle rangée **« Public : Tous / Femme / Homme / Enfant »** avec le nombre de pièces (boutons `aria-pressed`, groupe « Filtrer par public »), combinable avec le siècle, la catégorie et la recherche ; « Réinitialiser les filtres » la remet à « Tous » ;
+  - le public s'affiche aussi dans l'en-tête de la fiche détaillée.
+- `validation.ts` : erreur `INVALID_GARMENT_AUDIENCE` si le public est absent, inconnu ou en double.
+- `scripts/editorial/add_entries.py` : `audience` fait partie des clés des nouvelles fiches.
+- Tests :
+  - Vitest : un nouveau test d'intégrité vérifie les valeurs, quatre repères (pourpoint, corset, marinière, costume marin) et la répartition 109 / 45 / 4. **83 tests.**
+  - e2e : un nouveau parcours « filtre du vestiaire par public ». **10 tests.** Un contraste insuffisant sur les compteurs, relevé par axe-core, a été corrigé avant le commit.
+- Documentation : `GUIDE_EDITORIAL.md` (§3.1, règle de classement), `TESTS.md`, README, CONTEXT §7.22 ; les 8 captures d’écran sont refaites (rangée « Public » visible).
+
+---
+
 ## [1.21.0] — 2027-01-02
 
 ### 🏷️ Publication

@@ -4,7 +4,7 @@
 Usage : python3 scripts/editorial/add_entries.py <fichier_lot.py>
 
 Le fichier de lot est un module Python qui définit :
-  GARMENTS  = [ {id, name, category, periodIds, century, eraDates, definition, anatomicalRole,
+  GARMENTS  = [ {id, name, category, periodIds, century, audience, eraDates, definition, anatomicalRole,
                  constructionDetails, materials, socialContext, evolution, silhouetteEffect,
                  images: [ {...ImageCredit} ], sourceIds}, ... ]
   DESIGNERS = [ {id, name, birthYear, deathYear?, nationality, fashionHouse, activeDecades,
@@ -36,7 +36,7 @@ PER = ROOT / 'src/data/periods.ts'
 SEARCH = ROOT / 'src/services/search.ts'
 MANIFEST_FILE = ROOT / 'scripts/download_all_wiki_images.mjs'
 
-GARMENT_KEYS = ['id', 'name', 'category', 'periodIds', 'century', 'eraDates', 'definition', 'anatomicalRole',
+GARMENT_KEYS = ['id', 'name', 'category', 'periodIds', 'century', 'audience', 'eraDates', 'definition', 'anatomicalRole',
                 'constructionDetails', 'materials', 'socialContext', 'evolution', 'silhouetteEffect', 'images', 'sourceIds']
 DESIGNER_KEYS = ['id', 'name', 'birthYear', 'deathYear', 'nationality', 'fashionHouse', 'activeDecades', 'periodIds',
                  'biography', 'innovations', 'iconicCreations', 'historicalInfluence', 'quote', 'images', 'sourceIds']

@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.21.0-9A3412?style=flat-square" alt="Version 1.21.0" />
+  <img src="https://img.shields.io/badge/Version-1.22.0-9A3412?style=flat-square" alt="Version 1.22.0" />
   <img src="https://img.shields.io/badge/PWA-100%25%20Hors--Ligne-242321?style=flat-square" alt="PWA Hors-Ligne" />
-  <img src="https://img.shields.io/badge/Tests-82%20passed%20·%20e2e%209-10B981?style=flat-square" alt="Tests Vitest et e2e" />
+  <img src="https://img.shields.io/badge/Tests-83%20passed%20·%20e2e%2010-10B981?style=flat-square" alt="Tests Vitest et e2e" />
   <img src="https://img.shields.io/badge/Vestiaire-133%20pièces-9A3412?style=flat-square" alt="133 Vêtements" />
   <img src="https://img.shields.io/badge/Créateurs-58%20fiches-242321?style=flat-square" alt="58 Créateurs" />
   <img src="https://img.shields.io/badge/Images-201%20libres-242321?style=flat-square" alt="201 images libres" />
@@ -24,7 +24,7 @@
 ## 🚧 État d'avancement (1er janvier 2027)
 
 > [!IMPORTANT]
-> 🏷️ **Point au 2 janvier 2027** : la **v1.21.0** est publiée : accroche élargie, corrections d'affichage, images plus nettes et 201 images. **Reste** : le test manuel de l'auteur et ses éventuelles corrections. Les chantiers gelés (Moyen Âge, etc.) attendent sa décision ([`CONTEXT.md` §7.19–7.21](./CONTEXT.md)).
+> 🏷️ **Point au 2 janvier 2027** : la **v1.22.0** est publiée. Elle ajoute le filtre **Femme / Homme / Enfant** du vestiaire, après la v1.21.0 (accroche élargie, corrections d'affichage, 201 images). **Reste** : le test manuel de l'auteur et ses éventuelles corrections. Les autres chantiers gelés (Moyen Âge, variantes, créateurs à vérifier, collections transversales) attendent sa décision ([`CONTEXT.md` §7.21–7.22](./CONTEXT.md)).
 
 > [!NOTE]
 > 🎉 **La feuille de route éditoriale est entièrement livrée** : les 15 sous-lots (1A → 6C) sont en ligne, et les **Jalons 1, 2 et 3** sont atteints (v1.8.0, v1.13.0 et v1.20.0).
@@ -48,6 +48,7 @@
 | 🧪 | Test manuel complet par l'auteur | ⏭️ Prochaine session |
 | 🔧 | Contrôle visuel, 8 captures refaites, reconstruction des images (`rebuild`), 24 images en 1600 px, premières vérifications historiques | ✅ 2 janvier 2027 |
 | 🏷️ | **Publication de la v1.21.0** | ✅ 2 janvier 2027 |
+| 👥 | **Filtre Femme / Homme / Enfant** (direction C des chantiers gelés) | ✅ v1.22.0 |
 | 🔎 | Suite de la relecture historique et des images faibles (facultatif) | ⏳ |
 
 ### 🎯 Jalons éditoriaux
@@ -86,6 +87,12 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **8. Accueil & Mentions Légales** | [![Onboarding Mentions Légales](./docs/screenshots/08_onboarding_mentions.jpg)](./docs/screenshots/08_onboarding_mentions.png) | • Parcours d'accueil didactique en 3 étapes<br />• **Clause exonératoire de responsabilité explicite**<br />• Engagement de stricte confidentialité (zéro pistage)<br />• Infobulles d'aide contextuelle pour novices |
 
 ---
+
+## 👥 Nouveautés de la v1.22.0 (2 janvier 2027)
+
+- 👥 **Filtre par public dans le vestiaire** : **Tous / Femme / Homme / Enfant**, avec le nombre de pièces. Il se combine avec le siècle, la catégorie et la recherche.
+  - Chaque pièce porte désormais un champ `audience` : 109 pièces portées par des femmes, 45 par des hommes (dont 23 mixtes), 4 par des enfants.
+  - Le public s'affiche aussi dans la fiche détaillée.
 
 ## 🏷️ Nouveautés de la v1.21.0 (2 janvier 2027)
 
@@ -296,7 +303,7 @@ Les captures d'écran ci-dessous sont issues directement de l'application en cou
 | **Design & Stylisme** | Tailwind CSS v4, Cormorant Garamond (titres), Plus Jakarta Sans (corps de texte) |
 | **Composants & Icônes** | Lucide React |
 | **Architecture PWA** | Web App Manifest, Service Worker avec stratégies de mise en cache intelligentes (CacheFirst + StaleWhileRevalidate) |
-| **Qualité & Tests** | Vitest (82 tests automatisés : validation bidirectionnelle de schéma, intégrité et déduplication SHA-256 des 201 images, parité landing page, interactions UI, navigation rapide), ESLint |
+| **Qualité & Tests** | Vitest (83 tests automatisés : validation bidirectionnelle de schéma, intégrité et déduplication SHA-256 des 201 images, parité landing page, interactions UI, navigation rapide), ESLint |
 | **Déploiement** | 100% statique (Cloudflare Pages, Vercel, Netlify, Nginx) |
 
 ---
@@ -314,7 +321,7 @@ npm install
 # 3. Démarrer le serveur de développement local (port 3000)
 npm run dev
 
-# 4. Exécuter l'ensemble des 82 tests automatisés
+# 4. Exécuter l'ensemble des 83 tests automatisés
 npm test -- --run
 
 # 5. Valider la qualité du code (linter ESLint)

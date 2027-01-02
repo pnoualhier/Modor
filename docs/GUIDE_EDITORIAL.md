@@ -45,6 +45,15 @@ Les 133 pièces du catalogue relèvent des catégories définies dans `src/types
 - **Pantalons (`pantalons`)** : Costume de cycliste, jupe-culotte, pantalon pattes d'éléphant.
 - **Accessoires (`accessoires`)** : Éléments d'encadrement emblématiques (fraise tuyautée, manche gigot).
 
+### 3.1. Public (`audience`, obligatoire)
+
+Chaque pièce indique qui la porte : `audience: ['femme']`, `['homme']`, `['enfant']` ou une combinaison.
+- Une pièce **mixte** liste `'femme'` et `'homme'`, par exemple la marinière, le trench, le jean ou la veste de cuisinier.
+- Une pièce portée aussi par les enfants ajoute `'enfant'` : pantalette (fillettes), casquette de gavroche.
+- Le classement suit l'usage historique décrit dans la fiche, pas l'usage actuel. Le smoking masculin reste `['homme']` ; le smoking féminin d'Yves Saint Laurent est `['femme']`.
+- `validation.ts` refuse une pièce sans public, avec un doublon ou une valeur inconnue (erreur `INVALID_GARMENT_AUDIENCE`). Le vestiaire propose le filtre **Public : Tous / Femme / Homme / Enfant**.
+- Répartition en v1.22.0 : 109 pièces portées par des femmes, 45 par des hommes (dont 23 mixtes), 4 par des enfants.
+
 ---
 
 ## 4. Panthéon des Créateurs, Nationalités & Iconographie

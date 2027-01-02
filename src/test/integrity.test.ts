@@ -259,6 +259,23 @@ describe('Modor — Intégrité des données historiques', () => {
     });
   });
 
+  it('doit attribuer à chaque pièce un public (femme, homme, enfant) cohérent', () => {
+    const byId = new Map(HISTORICAL_GARMENTS.map((g) => [g.id, g]));
+    HISTORICAL_GARMENTS.forEach((g) => {
+      expect(g.audience.length, `${g.id} sans public`).toBeGreaterThan(0);
+      g.audience.forEach((a) => expect(['femme', 'homme', 'enfant']).toContain(a));
+    });
+    // repères : masculin, féminin, mixte et enfantin
+    expect(byId.get('GAR_POURPOINT')?.audience).toEqual(['homme']);
+    expect(byId.get('GAR_CORSET')?.audience).toEqual(['femme']);
+    expect(byId.get('GAR_MARINIERE')?.audience).toEqual(['femme', 'homme']);
+    expect(byId.get('GAR_COSTUME_MARIN')?.audience).toEqual(['enfant']);
+    const count = (a: string) => HISTORICAL_GARMENTS.filter((g) => g.audience.includes(a as never)).length;
+    expect(count('femme')).toBe(109);
+    expect(count('homme')).toBe(45);
+    expect(count('enfant')).toBe(4);
+  });
+
   it('doit respecter les effectifs exacts du corpus (22 périodes, 133 vêtements, 58 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
     expect(HISTORICAL_GARMENTS).toHaveLength(133);

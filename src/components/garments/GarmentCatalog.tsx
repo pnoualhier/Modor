@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { HISTORICAL_GARMENTS } from '../../data/garments';
 import { HISTORICAL_SOURCES } from '../../data/sources';
-import { Garment, GarmentCategory } from '../../types';
+import { Audience, Garment, GarmentCategory } from '../../types';
 import { Search, Heart, X, ZoomIn, Camera, Sparkles, BookOpen, ExternalLink } from 'lucide-react';
 import { ImageWithFallback } from '../common/ImageWithFallback';
 import { HelpTooltip } from '../common/HelpTooltip';
@@ -11,6 +11,15 @@ interface GarmentCatalogProps {
   favorites: string[];
   onToggleFavorite: (id: string) => void;
 }
+
+const AUDIENCES: { value: 'all' | Audience; label: string }[] = [
+  { value: 'all', label: 'Tous' },
+  { value: 'femme', label: 'Femme' },
+  { value: 'homme', label: 'Homme' },
+  { value: 'enfant', label: 'Enfant' },
+];
+
+const AUDIENCE_LABELS: Record<Audience, string> = { femme: 'Femme', homme: 'Homme', enfant: 'Enfant' };
 
 const CATEGORIES: { value: 'all' | GarmentCategory; label: string }[] = [
   { value: 'all', label: 'Toutes les catégories' },
@@ -36,6 +45,7 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
 }) => {
   const [selectedCategory, setSelectedCategory] = useState<'all' | GarmentCategory>('all');
   const [selectedCentury, setSelectedCentury] = useState<number | 'all'>('all');
+  const [selectedAudience, setSelectedAudience] = useState<'all' | Audience>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedGarment, setSelectedGarment] = useState<Garment | null>(null);
   const [selectedImageIndex, setSelectedImageIndex] = useState<number>(0);
@@ -54,6 +64,9 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
       return false;
     }
     if (selectedCentury !== 'all' && garment.century !== selectedCentury) {
+      return false;
+    }
+    if (selectedAudience !== 'all' && !garment.audience.includes(selectedAudience)) {
       return false;
     }
     if (searchQuery.trim()) {
@@ -158,6 +171,31 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
               </button>
             ))}
           </div>
+        </div>
+
+        {/* Audience Filter (femme / homme / enfant) */}
+        <div className="mt-4 flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none" role="group" aria-label="Filtrer par public">
+          <span className="text-xs text-[#77736D] mr-1 shrink-0 whitespace-nowrap">Public :</span>
+          {AUDIENCES.map((aud) => {
+            const count =
+              aud.value === 'all'
+                ? HISTORICAL_GARMENTS.length
+                : HISTORICAL_GARMENTS.filter((g) => g.audience.includes(aud.value as Audience)).length;
+            return (
+              <button
+                key={aud.value}
+                onClick={() => setSelectedAudience(aud.value)}
+                aria-pressed={selectedAudience === aud.value}
+                className={`px-2.5 py-1 text-xs rounded-md transition-colors whitespace-nowrap ${
+                  selectedAudience === aud.value
+                    ? 'bg-[#242321] text-white font-medium'
+                    : 'bg-white text-[#77736D] hover:text-[#242321] border border-[#D9CBB7]/40'
+                }`}
+              >
+                {aud.label} <span className="tabular-nums">({count})</span>
+              </button>
+            );
+          })}
         </div>
 
         {/* Category Filter Tabs */}
@@ -284,6 +322,7 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
             onClick={() => {
               setSelectedCategory('all');
               setSelectedCentury('all');
+              setSelectedAudience('all');
               setSearchQuery('');
             }}
             className="mt-3 text-xs font-semibold text-[#9A3412] underline"
@@ -315,6 +354,10 @@ export const GarmentCatalog: React.FC<GarmentCatalogProps> = ({
                   </span>
                   <span>·</span>
                   <span className="font-mono text-[#242321]">{selectedGarment.eraDates}</span>
+                  <span>·</span>
+                  <span data-testid="garment-audience">
+                    {selectedGarment.audience.map((a) => AUDIENCE_LABELS[a]).join(' · ')}
+                  </span>
                 </div>
                 <h3 className="text-3xl font-serif font-bold text-[#242321] mt-1">
                   {selectedGarment.name}

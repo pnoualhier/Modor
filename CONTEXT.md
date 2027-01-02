@@ -117,7 +117,7 @@ L'ensemble des données est centralisé dans des fichiers TypeScript typés de m
 ## 7. 📍 Journal d'avancement & point de reprise
 
 > [!IMPORTANT]
-> **Point de reprise actuel (2 janvier 2027, v1.21.0 publiée)** : **la feuille de route éditoriale est terminée** (15 sous-lots, Jalons 1 à 3) et la **v1.21.0** est publiée : accroche élargie, corrections d'affichage, 24 images en 1600 px, deuxième image de l'éventail, 201 images. Tout est commité et poussé. **Reste** : le test manuel de l'auteur (§7.19, étape 1) et ses corrections, la décision sur les clés d'API (étape 7), puis **la décision sur les chantiers gelés** (§7.21), qui définira une éventuelle nouvelle feuille de route (Jalon 4). Les §7.1 à 7.20 sont conservés comme historique.
+> **Point de reprise actuel (2 janvier 2027, v1.22.0 publiée)** : la feuille de route éditoriale est terminée (15 sous-lots, Jalons 1 à 3). La v1.21.0 a élargi l'accroche, corrigé l'affichage et porté le total à 201 images. La **v1.22.0** ajoute le **filtre Femme / Homme / Enfant** (direction C de §7.21, détail en §7.22). Tout est commité et poussé. **Reste** : le test manuel de l'auteur et ses corrections, la décision sur les clés d'API, et la suite des chantiers gelés (§7.21 : Moyen Âge, variantes, créateurs à vérifier, champs `usage` et `origineGeo`, collections transversales). Les §7.1 à 7.21 sont conservés comme historique.
 
 ### 7.1. Session du 30 décembre 2026 — ce qui a été fait
 
@@ -573,4 +573,37 @@ Les 4 groupes gelés :
 **Options proposées à l'auteur** (aucune n'est lancée sans son accord) :
 - A. Garder le périmètre XVIe–XXIe et dégeler seulement les créateurs vérifiables (groupe 3) et quelques variantes (groupe 2) : c'est le plus léger.
 - B. Ouvrir Modor au Moyen Âge : décision de périmètre, lot technique puis lot éditorial (nouveau Jalon 4).
-- C. Faire les évolutions techniques (groupe 4), par exemple des filtres « homme / femme / enfant » qui valoriseraient le vestiaire mixte désormais présent.
+- C. Faire les évolutions techniques (groupe 4), par exemple des filtres « homme / femme / enfant » qui valoriseraient le vestiaire mixte désormais présent. ✅ **Choisie par l'auteur et livrée en v1.22.0 pour le filtre par public (§7.22).**
+
+### 7.22. v1.22.0 — filtre Femme / Homme / Enfant (2 janvier 2027)
+
+**Demande de l'auteur** : direction C, c'est-à-dire ajouter des filtres homme, femme et enfant qui mettent en valeur le vestiaire mixte.
+
+**Choix de conception** :
+- **Un seul champ, `audience: Audience[]`** (`'femme' | 'homme' | 'enfant'`). On n'a pas créé de valeur « mixte » : une pièce mixte liste `['femme', 'homme']` et apparaît donc dans les deux filtres. Le filtre « Homme » montre ainsi tout ce qu'un homme a porté, marinière et jean compris.
+- Le champ est **obligatoire**, alors que le plan le prévoyait facultatif. Toutes les pièces sont classées, le contrôle de `validation.ts` l'impose, et une future fiche ne peut pas l'oublier (`add_entries.py` le connaît).
+- Le classement suit **l'usage historique décrit dans la fiche** (règle écrite dans `GUIDE_EDITORIAL.md` §3.1).
+- Cas tranchés :
+  - féminines : bottines (la fiche dit « chaussure de ville féminine par excellence du XIXe »), chemise de jour (portée sous le corset), Tabi, collant, éventail ;
+  - mixtes : talons rouges (courtisans des deux sexes), fraise, richelieu, gants glacés, costume de bain, robe d'avocat, blouse blanche, veste de cuisinier ;
+  - masculines : blouse ouvrière, costume zazou (la fiche décrit la tenue des garçons) ;
+  - homme et enfant : casquette de gavroche ;
+  - femme et enfant : pantalette (portée par les fillettes).
+- Les filtres **usage** (travail, sport, cérémonie…) et **origine géographique**, prévus dans le même chantier, **n'ont pas été faits** : ils restent au groupe 4 de §7.21.
+
+**Fichiers touchés** :
+- `src/types/index.ts`, `src/data/garments.ts` (133 champs `audience`) ;
+- `src/components/garments/GarmentCatalog.tsx` : rangée « Public », compteurs, réinitialisation, affichage dans la fiche ;
+- `src/services/validation.ts` (`INVALID_GARMENT_AUDIENCE`) ;
+- `src/test/integrity.test.ts` (83 tests) et `tests/e2e/app-flows.spec.ts` (10 e2e) ;
+- `scripts/editorial/add_entries.py`, `docs/GUIDE_EDITORIAL.md`, `docs/TESTS.md`, README, CHANGELOG.
+
+**Vérifications** :
+- Lint, typecheck, 83 tests Vitest, builds de l'application et de la landing, 10 tests e2e, dont l'audit axe-core : il a relevé un contraste insuffisant sur les compteurs, corrigé.
+- Contrôle dans le navigateur, sur ordinateur et sur mobile : filtres Homme (45) et Enfant (4), affichage « Enfant » dans la fiche du costume marin. L'étiquette « Public : » passait sur deux lignes sur mobile : corrigé.
+
+**À faire ensuite, au choix de l'auteur** :
+- Relire le classement des 133 pièces (liste complète dans `src/data/garments.ts`, champ `audience`).
+- Éventuellement, afficher le public sur les cartes du vestiaire ; pour l'instant, il n'apparaît que dans la fiche détaillée.
+- Ajouter le filtre à la recherche globale et à la landing.
+- Les 8 captures d’écran ont été refaites : `04_catalogue_vestiaire` montre la rangée « Public ».

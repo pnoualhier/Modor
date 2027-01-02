@@ -1,5 +1,8 @@
 export type Century = 16 | 17 | 18 | 19 | 20 | 21;
 
+/** Public qui porte la pièce ; une pièce mixte liste « femme » et « homme ». */
+export type Audience = 'femme' | 'homme' | 'enfant';
+
 export type GarmentCategory =
   | 'robes'
   | 'jupes'
@@ -77,6 +80,7 @@ export interface Garment {
   category: GarmentCategory;
   periodIds: string[];
   century: Century;
+  audience: Audience[];
   eraDates: string;
   definition: string;
   anatomicalRole: string;

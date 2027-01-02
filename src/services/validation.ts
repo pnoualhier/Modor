@@ -201,6 +201,16 @@ export function validateEncyclopediaIntegrity(): ValidationReport {
       addIssue('error', 'INCOMPLETE_GARMENT', `Vêtement ${garment.id} sans nom ou définition`, 'garment', garment.id);
     }
 
+    const validAudiences = ['femme', 'homme', 'enfant'];
+    if (
+      !garment.audience ||
+      garment.audience.length === 0 ||
+      garment.audience.some((a) => !validAudiences.includes(a)) ||
+      new Set(garment.audience).size !== garment.audience.length
+    ) {
+      addIssue('error', 'INVALID_GARMENT_AUDIENCE', `Vêtement ${garment.id} sans public valide (femme, homme, enfant)`, 'garment', garment.id);
+    }
+
     if (!garment.periodIds || garment.periodIds.length === 0) {
       addIssue('warning', 'ORPHAN_GARMENT', `Vêtement ${garment.id} n'est rattaché à aucune période`, 'garment', garment.id);
     }

@@ -120,7 +120,7 @@ export const Hero: React.FC = () => {
 
                 {/* Floating caption under card */}
                 <div className="mt-3 flex items-center justify-between text-xs text-[#77736D]">
-                  <span className="italic font-serif">Modor — v1.21.0 Production</span>
+                  <span className="italic font-serif">Modor — v1.22.0 Production</span>
                   <a
                     href={METRICS.appUrl}
                     className="text-[#9A3412] hover:underline font-semibold flex items-center gap-1"

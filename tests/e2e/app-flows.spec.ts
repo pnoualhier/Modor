@@ -29,6 +29,24 @@ test.describe('Parcours essentiels de Modor', () => {
     }
   });
 
+  test('filtre du vestiaire par public (femme, homme, enfant)', async ({ page }) => {
+    await page.goto('/#garments');
+    const group = page.getByRole('group', { name: /Filtrer par public/i });
+    await expect(group).toBeVisible();
+
+    await group.getByRole('button', { name: /^Homme/ }).click();
+    await expect(page.getByText(/^45$/).first()).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Pourpoint' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Corset' })).toHaveCount(0);
+
+    await group.getByRole('button', { name: /^Enfant/ }).click();
+    await expect(page.getByRole('heading', { name: /Costume marin/ })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Pourpoint' })).toHaveCount(0);
+
+    await group.getByRole('button', { name: /^Tous/ }).click();
+    await expect(page.getByText(/^133$/).first()).toBeVisible();
+  });
+
   test('recherche globale (Ctrl+K) et ouverture d’une fiche', async ({ page }) => {
     await page.goto('/');
     await expect(page.getByRole('button', { name: /Recherche/i }).first()).toBeVisible();

@@ -60,7 +60,7 @@ npm run build
 | Suite de Tests | Nombre de Tests | Statut |
 | :--- | :--- | :--- |
 | `src/test/storage.test.ts` | 15 tests | **PASSÉ (0 erreur)** |
-| `src/test/integrity.test.ts` | 12 tests | **PASSÉ (0 erreur)** |
+| `src/test/integrity.test.ts` | 13 tests | **PASSÉ (0 erreur)** |
 | `src/test/landing.test.ts` | 11 tests | **PASSÉ (0 erreur)** |
 | `src/test/interactions.test.ts` | 10 tests | **PASSÉ (0 erreur)** |
 | `src/test/ui-states.test.ts` | 9 tests | **PASSÉ (0 erreur)** |
@@ -70,4 +70,4 @@ npm run build
 | `src/test/quick-nav.test.ts` | 4 tests | **PASSÉ (0 erreur)** |
 | `src/test/validation.test.ts` | 3 tests | **PASSÉ (0 erreur)** |
 | `src/test/anatomy.test.ts` | 2 tests | **PASSÉ (0 erreur)** |
-| **Total Global** | **82 tests** | **100% SUCCÈS** |
+| **Total Global** | **83 tests** | **100% SUCCÈS** |
