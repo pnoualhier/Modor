@@ -44,7 +44,7 @@ test.describe('Parcours essentiels de Modor', () => {
     await expect(page.getByRole('heading', { name: 'Pourpoint' })).toHaveCount(0);
 
     await group.getByRole('button', { name: /^Tous/ }).click();
-    await expect(page.getByText(/^158$/).first()).toBeVisible();
+    await expect(page.getByText(/^167$/).first()).toBeVisible();
   });
 
   test('recherche globale (Ctrl+K) et ouverture d’une fiche', async ({ page }) => {

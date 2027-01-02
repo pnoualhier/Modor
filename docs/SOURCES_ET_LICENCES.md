@@ -80,9 +80,9 @@ Toutes les œuvres iconographiques et textuelles intégrées relèvent exclusive
 
 ## 4. Répertoire des 129 Ressources Visuelles Locales
 
-Le corpus embarqué dans `/public/images/historical/` totalise **226 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
+Le corpus embarqué dans `/public/images/historical/` totalise **235 ressources uniques** (unicité vérifiée par empreinte SHA-256) :
 - **22 planches d'époques** (`src/data/periods.ts`) ;
-- **162 ressources de vêtements & structures** (`src/data/garments.ts`, soit **143** planches patrimoniales et **19** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`, ainsi que les treize planches `schema_*.svg` des lots 2C, 4A, 4B, 3C et 7C) ;
+- **171 ressources de vêtements & structures** (`src/data/garments.ts`, soit **151** planches patrimoniales et **20** schémas vectoriels SVG originaux : `vertugadin_schema.svg`, `panier_schema.svg`, `tournure_schema.svg`, `costume_slim_schema.svg`, `chiquito_schema.svg`, `costume_fluide_schema.svg`, ainsi que les quatorze planches `schema_*.svg` des lots 2C, 4A, 4B, 3C, 7C et 8A) ;
 - **42 portraits et œuvres de créateurs** (`src/data/designers.ts`). Seize créateurs sans portrait libre vérifié (*Gaby Aghion*, *Claude Montana*, *Adeline André*, *Martin Margiela*, *Marine Serre*, *Callot Sœurs*, *Redfern*, *Marcel Rochas*, *Nina Ricci*, *Robert Piguet*, *René Gruau*, *Jacques Heim*, *Jacques Griffe*, *Guy Laroche*, *Nicolas Ghesquière*, *Phoebe Philo*) utilisent le repli typographique monogrammé (`images: []`).
 
 ### 4.1. Échantillon des Portraits & Pièces de Créateurs (42 ressources)
@@ -118,7 +118,7 @@ Le corpus embarqué dans `/public/images/historical/` totalise **226 ressources 
 | **Jean Dessès** (1904–1970) | `jean_desses_van_de_poll.jpg` | Nationaal Archief, La Haye (collection Van de Poll) / Wikimedia Commons | CC0 |
 | **Emanuel Ungaro** (1933–2019) | `emanuel_ungaro_2009.jpg` | Wikimedia Commons | CC BY 2.5 |
 
-### 4.2. Échantillon des Ressources de Vêtements & Structures (162 ressources)
+### 4.2. Échantillon des Ressources de Vêtements & Structures (171 ressources)
 
 | Référence Fichier | Sujet Documenté | Type | Provenance / Licence |
 | :--- | :--- | :--- | :--- |
@@ -261,6 +261,15 @@ Le corpus embarqué dans `/public/images/historical/` totalise **226 ressources 
 | `beret_ouvriers_mauleon_1909.jpg` | Groupe d’ouvriers sandaliers à Mauléon (vers 1909) | Patrimoine | Wikimedia Commons / Domaine Public |
 | `schema_tee_shirt.svg` | Schéma du tee-shirt | Schéma | Modor — Mode & Mémoire / Schéma Pédagogique Original |
 | `schema_veste_col_mao.svg` | Schéma de la veste à col Mao | Schéma | Modor — Mode & Mémoire / Schéma Pédagogique Original |
+| `robe_enfant_louis_xiv_champaigne.jpg` | Louis XIV enfant, d’après Philippe de Champaigne | Patrimoine | Paris Musées / Wikimedia Commons / CC0 |
+| `bourrelet_chariot_boucher.jpg` | Le Chariot à roulettes, d’après François Boucher (XVIIIe siècle) | Patrimoine | Wikimedia Commons / Domaine Public |
+| `maillot_cosme_iii_sustermans.jpg` | Côme III de Médicis au maillot (vers 1642–1643) | Patrimoine | Photographié à la Biennale dell’Antiquariato de Florence (2015) / Wikimedia Commons / CC BY 3.0 |
+| `robe_bapteme_met_xixe.jpg` | Robe de baptême en coton blanc (milieu du XIXe siècle) | Patrimoine | The Metropolitan Museum of Art, New York (1974.259.12) / Wikimedia Commons / CC0 |
+| `communion_voisenon_1936_bnf.jpg` | Première communion à Voisenon (1936) | Patrimoine | Bibliothèque nationale de France / Wikimedia Commons / Domaine Public |
+| `scouts_villeneuve_sur_yonne_1930.jpg` | Scouts de Villeneuve-sur-Yonne (années 1930) | Patrimoine | Fonds photographique villeneuvien / Wikimedia Commons / CC BY-SA 4.0 |
+| `robe_smocks_1941.jpg` | Robe d’enfant à smocks (vers 1941) | Patrimoine | Collection particulière / Wikimedia Commons / CC BY-SA 4.0 |
+| `barboteuse_annees_1950.jpg` | Barboteuse de bébé en coton rayé (années 1950) | Patrimoine | Collection particulière / Wikimedia Commons / CC BY-SA 4.0 |
+| `schema_culotte_courte.svg` | Schéma de la culotte courte de garçon | Schéma | Modor — Mode & Mémoire / Schéma Pédagogique Original |
 
 ---
 

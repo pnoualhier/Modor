@@ -10,6 +10,16 @@ _Rien pour l'instant._
 
 ---
 
+## [1.26.0] — 2027-01-02
+
+### 🧒 Lot 8A — vestiaire des enfants (Jalon 4)
+- **9 nouvelles fiches** : robe des petits garçons et des fillettes (le « culottage » à l’âge de raison), bourrelet et lisières, maillot (emmaillotage), robe de baptême, tenue de première communion, culotte courte de garçon, barboteuse, uniforme scout, robe à smocks.
+- **8 nouvelles images libres** : Paris Musées (Louis XIV enfant en robe, d’après Philippe de Champaigne), gravure d’après Boucher (*Le Chariot à roulettes*), portrait de Côme III de Médicis au maillot (Sustermans), Met (robe de baptême), BnF (autochrome d’une première communion, 1936, recadré sur la plaque), scouts de Villeneuve-sur-Yonne (années 1930), barboteuse et robe à smocks ; **1 nouveau schéma** (`schema_culotte_courte.svg`, dessin `culotte_courte`).
+- 15 synonymes de recherche (« culottage », « emmaillotage », « grenouillère », « scoutisme »…).
+- Catalogue : **167 pièces**, **235 images** (215 planches, 20 schémas) ; public : 118 femme, 70 homme, **13 enfant** (contre 4 auparavant).
+
+---
+
 ## [1.25.0] — 2027-01-02
 
 ### 🧥 Lot 7C — vestiaire masculin et mixte XXe–XXIe siècle (Jalon 4)

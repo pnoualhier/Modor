@@ -273,7 +273,22 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'loafers': ['mocassins'],
   'penny loafer': ['mocassins'],
   'noeud pap': ['noeud papillon'],
-  'bow tie': ['noeud papillon']
+  'bow tie': ['noeud papillon'],
+  'culottage': ['robe des petits garcons'],
+  'robe d enfant': ['robe des petits garcons et des fillettes'],
+  'tenir en lisiere': ['bourrelet et lisieres'],
+  'lisieres': ['bourrelet et lisieres'],
+  'emmaillotage': ['maillot'],
+  'langes': ['maillot'],
+  'bapteme': ['robe de bapteme'],
+  'communion solennelle': ['tenue de premiere communion'],
+  'brassard de communion': ['tenue de premiere communion'],
+  'short': ['culotte courte de garcon'],
+  'grenouillere': ['barboteuse'],
+  'romper': ['barboteuse'],
+  'eclaireurs': ['uniforme scout'],
+  'scoutisme': ['uniforme scout'],
+  'smocks': ['robe a smocks']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

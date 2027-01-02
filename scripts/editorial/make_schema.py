@@ -182,6 +182,33 @@ DRAWINGS = {
   <path d="M330 600 L345 860 L390 860 L398 630 L402 630 L410 860 L455 860 L470 600 Z" fill="#3F4A5A" stroke="{INK}" stroke-width="3"/>
   <text x="470" y="265" font-family="Georgia, serif" font-size="16" fill="{ACC}">col droit sans revers</text>
   <text x="505" y="420" font-family="Georgia, serif" font-size="16" fill="{ACC}">boutonnage jusqu’au cou</text>''',
+    # Garçonnet en culotte courte : genoux nus, chaussettes montantes
+    'culotte_courte': f'''
+  <circle cx="400" cy="250" r="38" fill="none" stroke="{INK}" stroke-width="3"/>
+  <path d="M350 305 L450 305 L462 500 L338 500 Z" fill="#FFFFFF" stroke="{INK}" stroke-width="3"/>
+  <path d="M350 305 L325 470 L342 474 L362 360 M450 305 L475 470 L458 474 L438 360" fill="#FFFFFF" stroke="{INK}" stroke-width="3"/>
+  <path d="M338 500 L462 500 L470 615 L408 615 L400 560 L392 615 L330 615 Z" fill="#5B4636" stroke="{INK}" stroke-width="3"/>
+  <line x1="338" y1="505" x2="462" y2="505" stroke="{INK}" stroke-width="4"/>
+  <path d="M345 615 L350 660 M455 615 L450 660" stroke="{INK}" stroke-width="3"/>
+  <rect x="338" y="660" width="28" height="140" fill="#D9CBB7" stroke="{INK}" stroke-width="2"/>
+  <rect x="434" y="660" width="28" height="140" fill="#D9CBB7" stroke="{INK}" stroke-width="2"/>
+  <path d="M332 800 L372 800 L376 822 L322 822 Z M428 800 L468 800 L478 822 L424 822 Z" fill="{INK}"/>
+  <text x="490" y="560" font-family="Georgia, serif" font-size="16" fill="{ACC}">culotte au-dessus du genou</text>
+  <text x="490" y="640" font-family="Georgia, serif" font-size="16" fill="{ACC}">genoux nus</text>
+  <text x="490" y="740" font-family="Georgia, serif" font-size="16" fill="{ACC}">chaussettes montantes</text>''',
+    # Très haute coiffe conique posée à l'arrière du crâne, volants de dentelle
+    'coiffe_haute': f'''
+  <circle cx="400" cy="560" r="62" fill="none" stroke="{INK}" stroke-width="3"/>
+  <path d="M345 520 C360 480 440 480 455 520" fill="#FFFFFF" stroke="{INK}" stroke-width="3"/>
+  <path d="M365 500 L420 200 L470 212 L455 505 Z" fill="#E9D8C0" stroke="{INK}" stroke-width="3"/>
+  <path d="M420 200 C450 190 475 200 470 212" fill="none" stroke="{INK}" stroke-width="2"/>
+  <path d="M455 300 C540 320 560 420 520 520 C500 470 480 430 458 410" fill="#FFFFFF" fill-opacity="0.85" stroke="{INK}" stroke-width="2"/>
+  <path d="M370 330 C300 360 280 450 310 540 C330 490 345 450 372 430" fill="#FFFFFF" fill-opacity="0.85" stroke="{INK}" stroke-width="2"/>
+  <path d="M380 420 L455 430 M390 340 L460 350" stroke="{ACC}" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="300" y1="200" x2="300" y2="500" stroke="{ACC}" stroke-width="2"/>
+  <text x="290" y="350" font-family="Georgia, serif" font-size="16" fill="{ACC}" text-anchor="end">50 cm et plus</text>
+  <text x="560" y="230" font-family="Georgia, serif" font-size="16" fill="{ACC}">fond rigide conique</text>
+  <text x="560" y="480" font-family="Georgia, serif" font-size="16" fill="{ACC}">ailes de dentelle</text>''',
     'generic': f'<rect x="300" y="300" width="200" height="400" fill="none" stroke="{INK}" stroke-width="3"/>',
 }
 

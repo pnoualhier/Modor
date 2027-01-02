@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 207 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 215 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -844,6 +844,38 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'beret_ouvriers_mauleon_1909.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Maul%C3%A9on-Groupe_d%27Ouvriers_Sandaliers_(cropped).jpg?width=2000'
+  },
+  {
+    filename: 'robe_enfant_louis_xiv_champaigne.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Reproduction_d%27un_portrait_de_Louis_XIV_enfant_par_P._de_Champaigne._CP1419.jpg?width=2000'
+  },
+  {
+    filename: 'bourrelet_chariot_boucher.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Boucher_-_Le_Chariot_%C3%A0_roulettes.png?width=2000'
+  },
+  {
+    filename: 'maillot_cosme_iii_sustermans.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Justus_sustermans,_ritratto_di_cosimo_III_in_fasce.JPG?width=2000'
+  },
+  {
+    filename: 'robe_bapteme_met_xixe.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Christening_dress_MET_1974.259.12_F.jpg?width=2000'
+  },
+  {
+    filename: 'communion_voisenon_1936_bnf.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/1ere_communion._Mahel_(Marie-H%C3%A9l%C3%A8ne)_%C3%A0_Voisenon,_1936_-_btv1b6904531c.jpg?width=2000'
+  },
+  {
+    filename: 'scouts_villeneuve_sur_yonne_1930.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Scouts_de_VSY.jpg?width=2000'
+  },
+  {
+    filename: 'robe_smocks_1941.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/GesmoktesKinderkleid.jpg?width=2000'
+  },
+  {
+    filename: 'barboteuse_annees_1950.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Baby%27s_romper_suit,_c.1950s.jpg?width=2000'
   }
 ];
 

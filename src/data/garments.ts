@@ -4771,6 +4771,299 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_LELOIR', 'SRC_MET_COSTUME', 'SRC_BRUNA_DEMEY']
   },
   {
+    id: 'GAR_ROBE_ENFANT',
+    name: 'Robe des petits garçons et des fillettes',
+    category: 'robes',
+    periodIds: ['PER_RENAISSANCE', 'PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII'],
+    century: 17,
+    audience: ['enfant'],
+    eraDates: 'XVIe siècle – vers 1900',
+    definition: 'Longue robe que portent tous les jeunes enfants, garçons compris, jusqu’à quatre à sept ans environ ; le petit garçon ne reçoit ses premières culottes qu’à « l’âge de raison », lors d’un passage familial parfois appelé le culottage.',
+    anatomicalRole: 'Couvre l’enfant des épaules aux pieds ; elle facilite les soins et la propreté, et ne distingue pas encore les sexes par la forme.',
+    constructionDetails: 'Corsage ajusté, parfois baleiné comme celui des adultes, jupe longue froncée ; tablier, collerette ou col rabattu ; bourrelet sur la tête et lisières dans le dos pour les plus petits (voir la fiche « Bourrelet et lisières »).',
+    materials: [
+      'Soie, satin ou velours (familles aisées)',
+      'Laine et toile (familles modestes)',
+      'Dentelle et linon',
+      'Tablier de toile'
+    ],
+    socialContext: 'Les portraits royaux montrent le futur Louis XIII ou le jeune Louis XIV en robe à côté de leurs sœurs : seuls les accessoires (épée, chapeau à plumes, couleurs) disent le sexe et le rang. Le passage à la culotte marque l’entrée dans le monde des hommes et l’éducation confiée à un gouverneur.',
+    evolution: 'Au XIXe siècle, la robe des garçons raccourcit et l’âge du culottage baisse ; vers 1900, les petits garçons portent des culottes courtes dès deux ou trois ans.',
+    silhouetteEffect: 'Silhouette d’adulte en miniature, avec corsage serré et jupe longue, jusqu’au XVIIIe siècle.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_ENFANT',
+        title: 'Louis XIV enfant, d’après Philippe de Champaigne',
+        author: 'Greff (éditeur), d’après Philippe de Champaigne',
+        year: 'vers 1640 (modèle) ; carte postale du XXe siècle',
+        institution: 'Paris Musées / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Reproduction_d%27un_portrait_de_Louis_XIV_enfant_par_P._de_Champaigne._CP1419.jpg',
+        imageUrl: '/images/historical/robe_enfant_louis_xiv_champaigne.jpg',
+        caption: 'Le futur Louis XIV, vers deux ou trois ans, en longue robe rouge à col de dentelle, comme tous les jeunes enfants avant le passage à la culotte.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_BOURRELET_LISIERES',
+    name: 'Bourrelet et lisières',
+    category: 'coiffures',
+    periodIds: ['PER_RENAISSANCE', 'PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII'],
+    century: 17,
+    audience: ['enfant'],
+    eraDates: 'XVIe – XVIIIe siècle',
+    definition: 'Équipement de l’enfant qui apprend à marcher : le bourrelet est un bandeau ou une couronne rembourrée posée sur un béguin, qui protège la tête lors des chutes ; les lisières sont deux bandes d’étoffe cousues aux épaules de la robe, par lesquelles l’adulte retient l’enfant.',
+    anatomicalRole: 'Le bourrelet entoure le crâne au-dessus du front ; les lisières partent des épaules et pendent dans le dos.',
+    constructionDetails: 'Bourrelet en toile ou en velours rembourré de crin, de laine ou de son, parfois en forme de boudin tressé ; lisières en ruban ou en galon solide, de la longueur d’un bras.',
+    materials: ['Toile et velours', 'Crin ou laine de rembourrage', 'Rubans et galons'],
+    socialContext: 'Ces accessoires figurent dans de nombreux portraits d’enfants et scènes de genre, de Chardin notamment. L’expression « tenir en lisière », c’est-à-dire diriger quelqu’un comme un enfant, en garde le souvenir dans la langue.',
+    evolution: 'Ils disparaissent au tournant du XIXe siècle, avec une nouvelle idée de l’enfance qui laisse plus de liberté au corps ; le bourrelet est aujourd’hui repris par certains casques de protection pour bébés.',
+    silhouetteEffect: 'Tête couronnée d’un boudin, robe longue et bras libres.',
+    images: [
+      {
+        id: 'IMG_GAR_BOURRELET_LISIERES',
+        title: 'Le Chariot à roulettes, d’après François Boucher (XVIIIe siècle)',
+        author: 'François Boucher',
+        year: 'avant 1770',
+        institution: 'Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Boucher_-_Le_Chariot_%C3%A0_roulettes.png',
+        imageUrl: '/images/historical/bourrelet_chariot_boucher.jpg',
+        caption: 'Une mère penchée sur un enfant qui apprend à marcher dans un chariot à roulettes, la tête protégée d’un bourrelet.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_MAILLOT_EMMAILLOTAGE',
+    name: 'Maillot (emmaillotage)',
+    category: 'sous-vetements',
+    periodIds: ['PER_RENAISSANCE', 'PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII'],
+    century: 17,
+    audience: ['enfant'],
+    eraDates: 'Moyen Âge – XIXe siècle',
+    definition: 'Ensemble de langes et de bandes dans lequel on enveloppe étroitement le nouveau-né, bras et jambes allongés, pendant ses premiers mois ; on pensait ainsi redresser ses membres et le protéger du froid.',
+    anatomicalRole: 'Immobilise le corps entier du nourrisson, sauf la tête, en le maintenant droit comme un fuseau.',
+    constructionDetails: 'Chemise et couche de toile, langes de laine ou de coton, puis longues bandes enroulées en spirale ou croisées autour du corps ; béguin et têtière sur la tête ; lange de dessus brodé pour le baptême ou les visites.',
+    materials: ['Toile de lin ou de chanvre', 'Langes de laine', 'Bandes de toile', 'Béguin de toile ou de dentelle'],
+    socialContext: 'Dans son traité « Émile ou De l’éducation » (1762), Jean-Jacques Rousseau condamne le maillot, qu’il juge contraire à la nature, et recommande l’allaitement par la mère plutôt que par une nourrice. Ses idées inspirent les élites de la fin du XVIIIe siècle, mais les campagnes conservent longtemps l’usage.',
+    evolution: 'Le maillot serré recule au XIXe siècle au profit de langes plus lâches, puis de la brassière et de la couche ; il ne disparaît des campagnes qu’au début du XXe siècle.',
+    silhouetteEffect: 'Corps de nourrisson réduit à un fuseau de tissu.',
+    images: [
+      {
+        id: 'IMG_GAR_MAILLOT_EMMAILLOTAGE',
+        title: 'Côme III de Médicis au maillot (vers 1642–1643)',
+        author: 'Justus Sustermans ; photographie : Sailko',
+        year: 'vers 1642–1643 (peinture) ; 2015 (photographie)',
+        institution: 'Photographié à la Biennale dell’Antiquariato de Florence (2015) / Wikimedia Commons',
+        license: 'CC BY 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Justus_sustermans,_ritratto_di_cosimo_III_in_fasce.JPG',
+        imageUrl: '/images/historical/maillot_cosme_iii_sustermans.jpg',
+        caption: 'Le nouveau-né princier emmailloté de bandes de dentelle, bras et jambes serrés comme un fuseau : l’usage était le même en France. (Tableau italien.)',
+        credit: 'Photographie : Sailko, CC BY 3.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_BRUNA_DESSOUS', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_ROBE_BAPTEME',
+    name: 'Robe de baptême',
+    category: 'robes',
+    periodIds: ['PER_XIX_CRINOLINE', 'PER_XIX_TOURNURE', 'PER_XX_1900_1910'],
+    century: 19,
+    audience: ['enfant'],
+    eraDates: 'XVIIIe siècle – aujourd’hui (apogée au XIXe siècle)',
+    definition: 'Longue robe blanche, beaucoup plus longue que l’enfant, portée par le nourrisson, fille ou garçon, le jour de son baptême, avec un bonnet assorti ; souvent transmise dans une même famille sur plusieurs générations.',
+    anatomicalRole: 'Enveloppe le bébé et retombe bien au-delà de ses pieds, jusqu’à près d’un mètre, sur le bras de la marraine ou du parrain.',
+    constructionDetails: 'Corsage court, plastron et manches brodés, jupe très longue ornée d’entre-deux de dentelle et de broderie blanche ; jupon assorti ; bonnet et cape ou pelisse de baptême.',
+    materials: [
+      'Batiste et linon de coton',
+      'Broderie blanche',
+      'Dentelle de Valenciennes ou mécanique',
+      'Rubans de satin'
+    ],
+    socialContext: 'Le blanc est la couleur de la pureté du baptême. La broderie blanche, réalisée souvent à domicile ou en atelier par des brodeuses (Nancy, la Lorraine), montre le soin et l’aisance de la famille ; la robe se garde dans le trousseau et passe d’un enfant à l’autre.',
+    evolution: 'La robe raccourcit au XXe siècle et le baptême se fait souvent plus tard ; mais la tradition de la robe de famille se maintient, et l’on confectionne encore des robes de baptême à l’ancienne.',
+    silhouetteEffect: 'Cascade de blanc très longue qui fait du nourrisson le centre de la cérémonie.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_BAPTEME',
+        title: 'Robe de baptême en coton blanc (milieu du XIXe siècle)',
+        author: 'Anonyme (Europe ou États-Unis)',
+        year: 'milieu du XIXe siècle',
+        institution: 'The Metropolitan Museum of Art, New York (1974.259.12) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Christening_dress_MET_1974.259.12_F.jpg',
+        imageUrl: '/images/historical/robe_bapteme_met_xixe.jpg',
+        caption: 'Robe de baptême à corsage court, manches brodées et très longue jupe ornée d’entre-deux de broderie blanche, bien plus longue que l’enfant.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_BRUNA_DESSOUS', 'SRC_GALLIERA']
+  },
+  {
+    id: 'GAR_TENUE_COMMUNION',
+    name: 'Tenue de première communion',
+    category: 'robes',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1900_1910', 'PER_XX_1950_1960'],
+    century: 19,
+    audience: ['enfant'],
+    eraDates: 'XIXe siècle – années 1960',
+    definition: 'Tenue de cérémonie de la communion solennelle, vers onze ou douze ans : les filles portent une robe blanche et un voile, comme une petite mariée ; les garçons un costume sombre avec un brassard de soie blanche noué au bras.',
+    anatomicalRole: 'Reprend les formes de la tenue adulte de cérémonie, à la taille de l’enfant.',
+    constructionDetails: 'Robe blanche longue en mousseline ou en organdi, voile de tulle fixé par une couronne, aumônière et gants blancs ; pour les garçons, costume à culotte courte ou à pantalon long, brassard frangé ; missel et chapelet.',
+    materials: ['Mousseline, organdi et tulle', 'Soie blanche (brassard)', 'Drap de laine (costume)', 'Dentelle'],
+    socialContext: 'Dans la France catholique du XIXe et du XXe siècle, la communion solennelle est une fête familiale majeure, souvent la première occasion pour un enfant de porter une tenue neuve faite pour lui ; on pose chez le photographe, et la photographie se garde dans l’album de famille.',
+    evolution: 'À partir des années 1960, l’aube blanche, identique pour filles et garçons, remplace dans la plupart des paroisses la robe et le costume, pour réduire les dépenses et les inégalités.',
+    silhouetteEffect: 'Silhouette blanche et solennelle pour les filles, silhouette d’adulte miniature pour les garçons.',
+    images: [
+      {
+        id: 'IMG_GAR_TENUE_COMMUNION',
+        title: 'Première communion à Voisenon (1936)',
+        author: 'Léon Girardot (autochrome)',
+        year: '1936',
+        institution: 'Bibliothèque nationale de France / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:1ere_communion._Mahel_(Marie-H%C3%A9l%C3%A8ne)_%C3%A0_Voisenon,_1936_-_btv1b6904531c.jpg',
+        imageUrl: '/images/historical/communion_voisenon_1936_bnf.jpg',
+        caption: 'Autochrome d’une fillette en robe blanche et voile, agenouillée à un prie-Dieu devant un autel fleuri, le jour de sa communion solennelle. (Recadré sur la plaque.)',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BNF_GALLICA', 'SRC_GALLIERA', 'SRC_BRUNA_DEMEY']
+  },
+  {
+    id: 'GAR_CULOTTE_COURTE',
+    name: 'Culotte courte de garçon',
+    category: 'pantalons',
+    periodIds: ['PER_XX_1900_1910', 'PER_XX_1920_1930', 'PER_XX_1930_1940', 'PER_XX_1950_1960'],
+    century: 20,
+    audience: ['enfant'],
+    eraDates: 'fin du XIXe siècle – années 1960',
+    definition: 'Pantalon court s’arrêtant au-dessus du genou, porté par les garçons avec des chaussettes montantes jusqu’à douze ou quatorze ans ; « passer au pantalon long » est pour eux un signe qu’ils ont grandi.',
+    anatomicalRole: 'Couvre la taille et les cuisses ; les genoux restent nus, été comme hiver.',
+    constructionDetails: 'Drap de laine, velours côtelé ou toile selon la saison ; ceinture boutonnée, bretelles ou ceinture élastique ; poches latérales ; portée avec chemise, pull et chaussettes de laine hautes.',
+    materials: ['Drap de laine', 'Velours côtelé', 'Toile de coton', 'Boutons de corne ou de métal'],
+    socialContext: 'Elle est, avec la blouse ou le tablier (voir « Tablier d’écolier »), l’uniforme des écoliers de la IIIe République et des mouvements de jeunesse. Les genoux écorchés et les chaussettes tombantes font partie de l’imagerie de l’enfance, du « Petit Nicolas » (1959) aux photographies de Doisneau.',
+    evolution: 'Dans les années 1960–1970, le pantalon long et le jean se généralisent pour tous les âges ; le short devient un vêtement d’été et de sport.',
+    silhouetteEffect: 'Silhouette d’enfant aux jambes nues et au buste de petit homme.',
+    images: [
+      {
+        id: 'IMG_GAR_CULOTTE_COURTE_SCHEMA',
+        title: 'Schéma de la culotte courte de garçon',
+        author: 'Modor (modèle pédagogique d\'après sources patrimoniales)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_culotte_courte.svg',
+        caption: 'Schéma pédagogique : culotte arrêtée au-dessus du genou, genoux nus et chaussettes montantes, la silhouette des écoliers jusqu’aux années 1960.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DEMEY', 'SRC_BNF_GALLICA', 'SRC_LELOIR']
+  },
+  {
+    id: 'GAR_BARBOTEUSE',
+    name: 'Barboteuse',
+    category: 'pantalons',
+    periodIds: ['PER_XX_1920_1930', 'PER_XX_1930_1940', 'PER_XX_1950_1960'],
+    century: 20,
+    audience: ['enfant'],
+    eraDates: 'années 1910 – aujourd’hui',
+    definition: 'Vêtement d’une seule pièce pour les petits enfants, qui réunit un haut et une culotte bouffante resserrée aux cuisses, boutonné à l’entrejambe ou dans le dos ; son nom vient de « barboter », jouer dans l’eau et la boue.',
+    anatomicalRole: 'Couvre le buste et le bassin en laissant les jambes et souvent les bras libres pour ramper et jouer.',
+    constructionDetails: 'Coupe en une pièce, parfois à bretelles ; culotte ample serrée aux cuisses par un élastique ou un biais ; boutonnage à l’entrejambe pour changer la couche ; smocks ou broderies sur le plastron.',
+    materials: ['Coton (vichy, piqué, percale)', 'Lin', 'Jersey de coton', 'Boutons de nacre ou de plastique'],
+    socialContext: 'Elle correspond aux idées hygiénistes de l’entre-deux-guerres, qui veulent des vêtements lavables, aérés et commodes pour que l’enfant bouge au grand air. Elle habille aussi bien les garçons que les filles.',
+    evolution: 'Elle se décline en version chaude, la grenouillère, à jambes longues et pieds fermés, et reste un classique du vestiaire des tout-petits.',
+    silhouetteEffect: 'Petite silhouette ronde et libre, aux jambes nues.',
+    images: [
+      {
+        id: 'IMG_GAR_BARBOTEUSE',
+        title: 'Barboteuse de bébé en coton rayé (années 1950)',
+        author: 'Mabalu',
+        year: 'années 1950',
+        institution: 'Collection particulière / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Baby%27s_romper_suit,_c.1950s.jpg',
+        imageUrl: '/images/historical/barboteuse_annees_1950.jpg',
+        caption: 'Barboteuse d’une seule pièce en coton rayé, à culotte bouffante resserrée aux cuisses, qui laisse les jambes libres pour ramper et jouer. (Pièce britannique.)',
+        credit: 'Photographie : Mabalu, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DEMEY', 'SRC_MAD_PARIS', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_UNIFORME_SCOUT',
+    name: 'Uniforme scout',
+    category: 'vestes',
+    periodIds: ['PER_XX_1910_1920', 'PER_XX_1920_1930', 'PER_XX_1930_1940', 'PER_XX_1950_1960'],
+    century: 20,
+    audience: ['enfant'],
+    eraDates: 'années 1910 – aujourd’hui',
+    definition: 'Tenue des mouvements scouts inspirée de l’uniforme militaire colonial britannique : chemise à poches et pattes d’épaule, foulard noué d’une bague, culotte courte, chaussettes hautes et chapeau à larges bords ou béret ; le scoutisme est fondé en Angleterre par Robert Baden-Powell en 1907–1908.',
+    anatomicalRole: 'Tenue de plein air qui laisse libres bras et genoux, pensée pour la marche, le camp et les jeux.',
+    constructionDetails: 'Chemise de toile kaki, bleue ou beige avec insignes cousus (badges, brevets, écusson de troupe) ; foulard triangulaire aux couleurs du groupe ; culotte courte ; ceinture de cuir, sifflet, couteau.',
+    materials: ['Toile de coton', 'Drap de laine (culotte, pull)', 'Feutre (chapeau)', 'Insignes brodés'],
+    socialContext: 'En France, les Éclaireurs de France (laïques) sont fondés en 1911 et les Scouts de France (catholiques) en 1920 ; les Éclaireuses et les Guides de France organisent les filles. L’uniforme efface les différences sociales, comme le tablier à l’école, et donne aux enfants une première tenue de groupe.',
+    evolution: 'L’uniforme se simplifie à partir des années 1960–1970 (pantalon long, chemise de couleur, foulard conservé), et le foulard reste le signe commun de tous les mouvements.',
+    silhouetteEffect: 'Silhouette d’explorateur en miniature, genoux nus et foulard au cou.',
+    images: [
+      {
+        id: 'IMG_GAR_UNIFORME_SCOUT',
+        title: 'Scouts de Villeneuve-sur-Yonne (années 1930)',
+        author: 'Anonyme ; reproduction : Thomon',
+        year: 'années 1930',
+        institution: 'Fonds photographique villeneuvien / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Scouts_de_VSY.jpg',
+        imageUrl: '/images/historical/scouts_villeneuve_sur_yonne_1930.jpg',
+        caption: 'Une troupe scoute pose sur les marches de l’église : chemises à poches, foulards noués, culottes courtes et chaussettes hautes.',
+        credit: 'Photographie : Thomon, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BNF_GALLICA', 'SRC_BRUNA_DEMEY', 'SRC_LELOIR']
+  },
+  {
+    id: 'GAR_ROBE_SMOCKS',
+    name: 'Robe à smocks',
+    category: 'robes',
+    periodIds: ['PER_XX_1920_1930', 'PER_XX_1950_1960', 'PER_XX_1970_1980'],
+    century: 20,
+    audience: ['enfant'],
+    eraDates: 'fin du XIXe siècle – aujourd’hui',
+    definition: 'Robe de petite fille dont le plastron est froncé par des smocks, broderie qui resserre le tissu en petits plis élastiques en formant des motifs ; le mot vient de la blouse des paysans anglais (« smock ») qui portait ce travail à l’aiguille.',
+    anatomicalRole: 'Les smocks ajustent la robe sur la poitrine sans boutons ni pinces ; la jupe s’évase librement et laisse les genoux libres.',
+    constructionDetails: 'Tissu fin froncé en plis réguliers, brodés au point de nid d’abeille ou au point de cordonnet ; col Claudine, manches ballon, jupe aux genoux ; souvent en imprimés fleuris ou en vichy.',
+    materials: ['Liberty et cotons imprimés', 'Vichy', 'Batiste', 'Fils de coton à broder'],
+    socialContext: 'Associée à la mode enfantine anglaise de l’époque victorienne, elle devient en France un classique de l’enfance bourgeoise et des photographies de famille ; la maison parisienne Bonpoint, fondée en 1975, en fait un de ses modèles emblématiques.',
+    evolution: 'Toujours portée pour les cérémonies, elle reste un symbole de l’élégance enfantine « à la française » et inspire régulièrement la mode adulte.',
+    silhouetteEffect: 'Buste rond et froncé, jupe en trapèze, silhouette d’enfance sage.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_SMOCKS',
+        title: 'Robe d’enfant à smocks (vers 1941)',
+        author: 'Duschan 1944',
+        year: 'vers 1941',
+        institution: 'Collection particulière / Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:GesmoktesKinderkleid.jpg',
+        imageUrl: '/images/historical/robe_smocks_1941.jpg',
+        caption: 'Petite robe dont le plastron est froncé par des smocks brodés au point de nid d’abeille. (Pièce allemande.)',
+        credit: 'Photographie : Duschan 1944, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_BRUNA_DEMEY', 'SRC_MAD_PARIS']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

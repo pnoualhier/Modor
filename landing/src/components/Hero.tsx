@@ -71,7 +71,7 @@ export const Hero: React.FC = () => {
               <span className="hidden sm:inline text-[#D9CBB7]" aria-hidden="true">•</span>
               <span>22 époques (1500 – 2026)</span>
               <span className="hidden sm:inline text-[#D9CBB7]" aria-hidden="true">•</span>
-              <span>158 pièces analysées</span>
+              <span>167 pièces analysées</span>
               <span className="hidden sm:inline text-[#D9CBB7]" aria-hidden="true">•</span>
               <span>58 maîtres couturiers</span>
             </div>
@@ -120,7 +120,7 @@ export const Hero: React.FC = () => {
 
                 {/* Floating caption under card */}
                 <div className="mt-3 flex items-center justify-between text-xs text-[#77736D]">
-                  <span className="italic font-serif">Modor — v1.25.0 Production</span>
+                  <span className="italic font-serif">Modor — v1.26.0 Production</span>
                   <a
                     href={METRICS.appUrl}
                     className="text-[#9A3412] hover:underline font-semibold flex items-center gap-1"
