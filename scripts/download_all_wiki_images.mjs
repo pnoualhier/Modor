@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 184 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 192 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -752,6 +752,38 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'costume_marin_holland_day_1906.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/%22Chug%22_in_sailor_suit,_standing_in_doorway_LCCN93510314.jpg?width=2000'
+  },
+  {
+    filename: 'cape_bal_duc_de_joyeuse_1581.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wedding_of_Duc_de_Joyeuse_with_Marguerite_de_Vaudemont_24_September_1581_French_school_1581_1582.jpg?width=2000'
+  },
+  {
+    filename: 'chemise_jabot_met_1780.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shirt_MET_24.430_CP4.jpg?width=2000'
+  },
+  {
+    filename: 'rhingrave_ter_borch_suchtelen_1666.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Gerard_ter_Borch_the_Younger,_Gerhard_van_Suchtelen,_c._1666,_NGA_195615.jpg?width=2000'
+  },
+  {
+    filename: 'rabat_portrait_olonne_rijksmuseum.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_een_man,_misschien_Philippe_de_la_Tr%C3%A9mo%C3%AFlle_(geb._1596)._Graaf_van_Olonne_Rijksmuseum_SK-A-3744.jpeg?width=2000'
+  },
+  {
+    filename: 'steinkerque_mlle_de_loube_1692.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Franse_prenten_propageren_Franse_mode_Mejuffrouw_De_Loube_in_jachtkostuum_Mademoiselle_de_Loube,_Fille_d%27honneur_de_madame,_en_habit_de_Chasse._(titel_op_object),_RP-P-2005-97.jpg?width=2000'
+  },
+  {
+    filename: 'robe_de_chambre_met_1730.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Banyan_MET_C.I.53.74.7ab_F.jpg?width=2000'
+  },
+  {
+    filename: 'bottes_entonnoir_bosse_1635.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/A_Frenchman,_Sword_in_Hand_MET_DP818281.jpg?width=2000'
+  },
+  {
+    filename: 'chapeau_plumes_bosse_soldat.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/A_Soldier_on_Duty_MET_DP818056.jpg?width=2000'
   }
 ];
 

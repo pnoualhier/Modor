@@ -24,8 +24,8 @@ describe('Landing Page Metrics & Integrity', () => {
   });
 
   it('should match exact counts of garments and structures', () => {
-    expect(METRICS.garmentsCount).toBe(133);
-    expect(HISTORICAL_GARMENTS.length).toBe(133);
+    expect(METRICS.garmentsCount).toBe(141);
+    expect(HISTORICAL_GARMENTS.length).toBe(141);
   });
 
   it('should match exact counts of historical designers', () => {

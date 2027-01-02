@@ -237,7 +237,18 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'col marin': ['costume marin'],
   'sailor suit': ['costume marin'],
   'ecole': ['tablier d ecolier'],
-  'jules ferry': ['tablier d ecolier']
+  'jules ferry': ['tablier d ecolier'],
+  'petticoat breeches': ['rhingrave'],
+  'falling band': ['rabat'],
+  'col rabattu': ['rabat'],
+  'bottes a revers': ['bottes a entonnoir'],
+  'bottes de mousquetaire': ['bottes a entonnoir'],
+  'chapeau de mousquetaire': ['chapeau de feutre a plumes'],
+  'castor': ['chapeau de feutre a plumes'],
+  'steinkirk': ['cravate a la steinkerque'],
+  'banyan': ['robe de chambre masculine'],
+  'jabot': ['chemise a jabot'],
+  'mantelet': ['cape courte']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

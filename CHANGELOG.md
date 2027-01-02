@@ -10,6 +10,17 @@ _Rien pour l'instant._
 
 ---
 
+## [1.23.0] — 2027-01-02
+
+### 🎩 Lot 7A — vestiaire masculin XVIe–XVIIIe siècle (Jalon 4)
+- **8 nouvelles fiches** : cape courte Renaissance, rhingrave, rabat, bottes à entonnoir, chapeau de feutre à plumes, cravate Steinkerque (portée aussi par les femmes), robe de chambre masculine, chemise à jabot.
+- **8 nouvelles images libres** : Louvre (bal des noces du duc de Joyeuse, 1581–1582), National Gallery of Art (Ter Borch, vers 1666), Rijksmuseum (rabat ; estampe de mode de Mlle de Loube, vers 1692–1695), Met (robe de chambre française vers 1730, chemise française vers 1780, deux estampes d’Abraham Bosse).
+- 11 synonymes de recherche (« petticoat breeches », « banyan », « steinkirk »…).
+- Catalogue : **141 pièces**, **209 images** ; public : 110 femme, 53 homme, 4 enfant.
+- Tests : boucle d’identifiants « Lot 7A » dans `integrity.test.ts`, compteurs de public et e2e mis à jour.
+
+---
+
 ## [1.22.0] — 2027-01-02
 
 ### 👥 Filtre Femme / Homme / Enfant dans le vestiaire (direction C des chantiers gelés)

@@ -3932,6 +3932,285 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_STEELE', 'SRC_MAD_PARIS', 'SRC_BNF_GALLICA']
   },
   {
+    id: 'GAR_CAPE_RENAISSANCE',
+    name: 'Cape courte',
+    category: 'manteaux',
+    periodIds: ['PER_RENAISSANCE'],
+    century: 16,
+    audience: ['homme'],
+    eraDates: 'vers 1540 – 1620',
+    definition: 'Cape circulaire ou en demi-cercle qui s’arrête aux hanches ou à mi-cuisse, portée par-dessus le pourpoint, souvent jetée sur une seule épaule ; à la mode « à l’espagnole », elle complète la tenue du gentilhomme jusque dans les salles du palais.',
+    anatomicalRole: 'Couvre une épaule ou les deux et le haut du buste ; elle élargit la carrure et laisse libres les bras et l’épée.',
+    constructionDetails: 'Pièce taillée en rond ou en demi-rond, parfois munie d’un petit collet montant ou d’un capuchon décoratif ; doublure contrastée (soie, fourrure), bords galonnés ; maintenue par des cordons noués sous le bras ou à l’épaule.',
+    materials: [
+      'Velours de soie',
+      'Drap de laine fin',
+      'Satin',
+      'Doublure de soie ou de fourrure',
+      'Galons d’or et d’argent'
+    ],
+    socialContext: 'Sous Henri II puis sous les derniers Valois, la cour de France adopte largement les modes venues d’Espagne : noir, pourpoint rembourré, fraise et cape courte. La cape se porte à l’intérieur comme à l’extérieur ; sa richesse et sa doublure, que le porteur laisse voir, signalent le rang.',
+    evolution: 'Elle se raccourcit encore à la fin du XVIe siècle, puis s’allonge sous Louis XIII en manteau de cavalier ; le justaucorps la remplace comme pièce de dessus après 1665, mais la cape survit dans les costumes d’ordres de chevalerie et dans les tenues de pluie.',
+    silhouetteEffect: 'Silhouette masculine élargie aux épaules et resserrée aux jambes, asymétrique quand la cape est jetée sur une épaule.',
+    images: [
+      {
+        id: 'IMG_GAR_CAPE_RENAISSANCE',
+        title: 'Bal des noces du duc de Joyeuse au Louvre (1581–1582)',
+        author: 'Anonyme (école française)',
+        year: 'vers 1581–1582',
+        institution: 'Musée du Louvre, Paris / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Wedding_of_Duc_de_Joyeuse_with_Marguerite_de_Vaudemont_24_September_1581_French_school_1581_1582.jpg',
+        imageUrl: '/images/historical/cape_bal_duc_de_joyeuse_1581.jpg',
+        caption: 'À la cour d’Henri III, les gentilshommes portent la cape courte jetée sur une épaule, sur le pourpoint et les hauts-de-chausses, avec la fraise au cou.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_RHINGRAVE',
+    name: 'Rhingrave',
+    category: 'pantalons',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV'],
+    century: 17,
+    audience: ['homme'],
+    eraDates: 'vers 1655 – 1680',
+    definition: 'Culotte masculine si large qu’elle ressemble à une jupe courte, froncée à la taille, garnie de rubans (les « galants ») et portée avec des canons de dentelle aux genoux ; son nom viendrait, selon la tradition, d’un rhingrave (comte du Rhin) de la maison de Salm.',
+    anatomicalRole: 'Enveloppe les hanches et les cuisses dans un grand volume flottant qui tombe jusqu’au-dessus du genou, où les canons prennent le relais.',
+    constructionDetails: 'Deux jambes très amples, ou une seule pièce en forme de jupe doublée d’une culotte de dessous ; fronces ou plis à la ceinture ; boucles de rubans en grappes à la taille et sur les côtés ; canons (volants de toile ou de dentelle) attachés sous le genou.',
+    materials: [
+      'Soie, taffetas ou drap fin',
+      'Rubans de soie par dizaines de mètres',
+      'Dentelle au point de France ou de Flandre (canons)',
+      'Toile de lin'
+    ],
+    socialContext: 'Portée par le jeune Louis XIV et sa cour dans les années 1660, la rhingrave est le vêtement de l’apparat et de la danse : les rubans, changés au gré de la mode, coûtent cher et montrent la dépense. Molière s’en moque dans ses comédies, à travers les petits marquis chargés de rubans.',
+    evolution: 'Vers 1675–1680, avec le justaucorps long, la culotte redevient étroite et ajustée au genou : c’est la culotte à la française, qui dure jusqu’à la Révolution.',
+    silhouetteEffect: 'Silhouette masculine volumineuse au bassin, presque féminine aux yeux d’aujourd’hui, allongée par des bas clairs et des souliers à talons.',
+    images: [
+      {
+        id: 'IMG_GAR_RHINGRAVE',
+        title: 'Gerhard van Suchtelen en rhingrave (vers 1666)',
+        author: 'Gerard ter Borch le Jeune',
+        year: 'vers 1666',
+        institution: 'National Gallery of Art, Washington / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_the_Younger,_Gerhard_van_Suchtelen,_c._1666,_NGA_195615.jpg',
+        imageUrl: '/images/historical/rhingrave_ter_borch_suchtelen_1666.jpg',
+        caption: 'Portrait hollandais montrant la rhingrave, culotte très ample en forme de jupe, portée avec un manteau court : la mode lancée à la cour de France gagne toute l’Europe du Nord. (Image non française.)',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_RABAT',
+    name: 'Rabat (col rabattu)',
+    category: 'accessoires',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV'],
+    century: 17,
+    audience: ['homme'],
+    eraDates: 'vers 1620 – 1670 (survit chez les magistrats, avocats et ecclésiastiques)',
+    definition: 'Grand col de lin blanc ou de dentelle qui se rabat à plat sur les épaules et la poitrine, au lieu de se dresser comme la fraise ; réduit à deux languettes blanches, il est encore porté avec la robe d’avocat (voir cette fiche).',
+    anatomicalRole: 'Encadre le cou et dégage le visage ; il couvre le haut des épaules et la naissance du buste.',
+    constructionDetails: 'Pièce de toile fine empesée, coupée en demi-cercle ou en rectangle, fermée sous le menton par des cordons à glands ; bordure de dentelle aux fuseaux ou à l’aiguille parfois très large ; assortie à des manchettes.',
+    materials: [
+      'Batiste et toile de lin',
+      'Dentelle aux fuseaux de Flandre',
+      'Point de Venise puis point de France',
+      'Empois'
+    ],
+    socialContext: 'Vers 1620–1630, la fraise, rigide et encombrante, cède la place au col rabattu, plus commode avec les cheveux longs et les chapeaux à larges bords. La qualité de la dentelle révèle la fortune : Colbert crée en 1665 des manufactures royales de dentelle pour limiter les achats à Venise et en Flandre.',
+    evolution: 'À partir des années 1670, la cravate de dentelle le remplace dans le costume civil ; le rabat se maintient dans le costume des gens de robe et du clergé, où il devient un simple insigne de deux bandes blanches.',
+    silhouetteEffect: 'Ligne d’épaules horizontale et blanche, qui fait ressortir le visage et la chevelure.',
+    images: [
+      {
+        id: 'IMG_GAR_RABAT',
+        title: 'Portrait d’un homme au rabat, peut-être le comte d’Olonne (milieu du XVIIe siècle)',
+        author: 'Anonyme',
+        year: 'entre 1641 et 1681',
+        institution: 'Rijksmuseum, Amsterdam (SK-A-3744) / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Portret_van_een_man,_misschien_Philippe_de_la_Tr%C3%A9mo%C3%AFlle_(geb._1596)._Graaf_van_Olonne_Rijksmuseum_SK-A-3744.jpeg',
+        imageUrl: '/images/historical/rabat_portrait_olonne_rijksmuseum.jpg',
+        caption: 'Grand col de toile blanche rabattu à plat sur le pourpoint noir, noué par deux glands : le rabat remplace la fraise dans la première moitié du XVIIe siècle.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_BOTTES_ENTONNOIR',
+    name: 'Bottes à entonnoir',
+    category: 'chaussures',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV'],
+    century: 17,
+    audience: ['homme'],
+    eraDates: 'vers 1620 – 1670',
+    definition: 'Bottes de cuir souple dont la tige s’évase au-dessus du genou en un large entonnoir, souvent rabattu en revers ; on les porte avec des bas de botte garnis de dentelle qui débordent du revers. Ce sont les bottes des cavaliers et des mousquetaires du règne de Louis XIII.',
+    anatomicalRole: 'Enveloppent le pied et la jambe jusqu’au genou ; le revers évasé encadre le genou et laisse voir la dentelle des bas.',
+    constructionDetails: 'Cuir de veau ou de vache souple, tige cousue, revers pouvant se relever à cheval pour protéger la cuisse ; talon carré et semelle débordante ; souvent munies d’une large soulette (pièce de cuir en papillon) qui porte l’éperon.',
+    materials: [
+      'Cuir de veau ou de vache',
+      'Cuir de Russie',
+      'Éperons de fer ou d’argent',
+      'Bas de botte en toile et dentelle'
+    ],
+    socialContext: 'Sous Louis XIII, la botte n’est plus seulement une chaussure de voyage : les gentilshommes la gardent en ville et même à l’intérieur, pour affirmer leur état militaire. Les graveurs comme Abraham Bosse montrent des élégants bottés jusque dans les salons.',
+    evolution: 'Après 1660, à la cour de Louis XIV, le soulier à talon et à boucle remplace la botte dans le costume civil ; la botte revient à la cavalerie, puis reprend une forme rigide et montante (bottes fortes) pour les postillons et les dragons.',
+    silhouetteEffect: 'Jambes élargies au genou, démarche de cavalier, silhouette martiale en accord avec le chapeau à plumes et l’épée.',
+    images: [
+      {
+        id: 'IMG_GAR_BOTTES_ENTONNOIR',
+        title: 'Un Français l’épée à la main (vers 1635)',
+        author: 'Abraham Bosse (dessin), Jean Leblond (éditeur)',
+        year: 'vers 1635',
+        institution: 'The Metropolitan Museum of Art, New York / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_Frenchman,_Sword_in_Hand_MET_DP818281.jpg',
+        imageUrl: '/images/historical/bottes_entonnoir_bosse_1635.jpg',
+        caption: 'Gentilhomme du règne de Louis XIII en bottes à revers évasés en entonnoir, avec genouillères de dentelle et éperons, chapeau à plumes et épée.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_MET_COSTUME']
+  },
+  {
+    id: 'GAR_CHAPEAU_FEUTRE_PLUMES',
+    name: 'Chapeau de feutre à plumes',
+    category: 'coiffures',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV'],
+    century: 17,
+    audience: ['homme'],
+    eraDates: 'vers 1620 – 1680',
+    definition: 'Chapeau de feutre à larges bords souples, relevés d’un côté ou retombants, à calotte moyenne, orné d’une ou de plusieurs plumes d’autruche ; c’est le chapeau du gentilhomme et du mousquetaire sous Louis XIII et dans la jeunesse de Louis XIV.',
+    anatomicalRole: 'Couvre la tête et ombrage le visage ; ses bords et ses plumes élargissent la silhouette au niveau des épaules.',
+    constructionDetails: 'Feutre de poil de castor, foulé et mis en forme sur une tête de bois ; bord large parfois soutenu par une ganse ; cordon de chapeau, agrafe de bijou et plumes d’autruche fixées sur le côté ou rabattues sur le bord.',
+    materials: ['Feutre de castor', 'Plumes d’autruche teintes', 'Cordon de soie ou d’or', 'Agrafe d’orfèvrerie'],
+    socialContext: 'Le meilleur feutre est fait de poil de castor, importé notamment du Canada par le commerce des fourrures de la Nouvelle-France : le chapeau de castor est un produit de luxe. L’homme garde son chapeau à l’intérieur et le retire pour saluer, selon des règles de politesse très codifiées.',
+    evolution: 'À partir des années 1670–1690, le bord est relevé sur trois côtés pour former le tricorne (voir cette fiche), plus commode avec la grande perruque ; le chapeau à larges bords ne survit que dans certains costumes régionaux et religieux.',
+    silhouetteEffect: 'Silhouette panachée et large au sommet, qui équilibre les cheveux longs, le col rabattu et les bottes évasées.',
+    images: [
+      {
+        id: 'IMG_GAR_CHAPEAU_FEUTRE_PLUMES',
+        title: 'Un soldat en faction (XVIIe siècle)',
+        author: 'Abraham Bosse',
+        year: 'XVIIe siècle',
+        institution: 'The Metropolitan Museum of Art, New York / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_Soldier_on_Duty_MET_DP818056.jpg',
+        imageUrl: '/images/historical/chapeau_plumes_bosse_soldat.jpg',
+        caption: 'Soldat coiffé d’un large chapeau de feutre à bord relevé, garni d’un panache de plumes d’autruche, tel qu’on le porte sous Louis XIII.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_RACINET']
+  },
+  {
+    id: 'GAR_CRAVATE_STEINKERQUE',
+    name: 'Cravate à la Steinkerque',
+    category: 'accessoires',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII'],
+    century: 17,
+    audience: ['homme', 'femme'],
+    eraDates: 'vers 1692 – 1720',
+    definition: 'Longue cravate de dentelle ou de mousseline nouée lâchement autour du cou, dont un pan est tordu puis passé dans une boutonnière du justaucorps ; elle doit son nom à la bataille de Steinkerque (3 août 1692), où, selon le récit du temps, des officiers français surpris se seraient habillés à la hâte.',
+    anatomicalRole: 'Entoure le cou et descend sur la poitrine en un pan négligemment torsadé, fixé sur le devant du vêtement.',
+    constructionDetails: 'Bande de dentelle, de mousseline ou de batiste d’environ un mètre et demi ; les extrémités sont souvent ornées de dentelle ; le pan est passé dans une boutonnière ou fixé par une épingle.',
+    materials: ['Dentelle de Flandre ou point de France', 'Mousseline', 'Batiste', 'Épingle'],
+    socialContext: 'Le mot « cravate » viendrait des cavaliers croates (Cravates) au service de la France au XVIIe siècle, qui portaient un foulard noué. La steinkerque transforme une anecdote militaire en mode : les femmes l’adoptent aussi avec leurs habits d’amazone, signe que la mode masculine circule vers les tenues féminines.',
+    evolution: 'Elle cède la place au col (col-cravate plissé fermé à l’arrière) et au jabot dans le premier tiers du XVIIIe siècle, avant le retour de la cravate nouée sous le Directoire et au XIXe siècle.',
+    silhouetteEffect: 'Détail de désinvolture étudiée sur une tenue par ailleurs très ordonnée, qui attire le regard vers le visage.',
+    images: [
+      {
+        id: 'IMG_GAR_CRAVATE_STEINKERQUE',
+        title: 'Mademoiselle de Loube en habit de chasse (vers 1692–1695)',
+        author: 'Anonyme (estampe de mode parisienne)',
+        year: 'vers 1692–1695',
+        institution: 'Rijksmuseum, Amsterdam (RP-P-2005-97) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Franse_prenten_propageren_Franse_mode_Mejuffrouw_De_Loube_in_jachtkostuum_Mademoiselle_de_Loube,_Fille_d%27honneur_de_madame,_en_habit_de_Chasse._(titel_op_object),_RP-P-2005-97.jpg',
+        imageUrl: '/images/historical/steinkerque_mlle_de_loube_1692.jpg',
+        caption: 'Fille d’honneur de Madame en habit de chasse à la manière masculine, la cravate de dentelle passée négligemment dans une boutonnière : la steinkerque est portée aussi par les femmes.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_QUICHERAT', 'SRC_LELOIR', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_ROBE_DE_CHAMBRE',
+    name: 'Robe de chambre masculine',
+    category: 'manteaux',
+    periodIds: ['PER_BAROQUE_LOUIS_XIV', 'PER_ROCOCO_XVIII'],
+    century: 18,
+    audience: ['homme'],
+    eraDates: 'vers 1680 – 1800 (puis XIXe siècle)',
+    definition: 'Longue robe ample et confortable, droite ou en forme de kimono, que l’homme porte chez lui le matin sur la chemise et la culotte pour recevoir, lire ou écrire ; taillée dans des soies ou des toiles peintes venues d’Asie, elle est aussi une pièce d’apparat domestique.',
+    anatomicalRole: 'Couvre le corps des épaules aux chevilles sans le contraindre ; elle remplace l’habit ajusté dans l’intimité.',
+    constructionDetails: 'Coupe en T ou en panneaux, larges manches, devant croisé fermé par une ceinture ou un cordon ; doublure de soie ou d’indienne contrastée ; souvent assortie d’un bonnet d’intérieur qui remplace la perruque.',
+    materials: [
+      'Damas et satin de soie',
+      'Indiennes (toiles de coton peintes ou imprimées)',
+      'Soies de Chine',
+      'Doublure ouatinée pour l’hiver'
+    ],
+    socialContext: 'Recevoir en robe de chambre est un privilège de l’intimité et du rang. La mode des indiennes, que la France interdit à la fabrication et à l’importation de 1686 à 1759 pour protéger ses manufactures, n’empêche pas les élégants de s’en procurer. Diderot en fait un sujet littéraire dans ses « Regrets sur ma vieille robe de chambre » (vers 1768).',
+    evolution: 'Elle reste au XIXe siècle la tenue d’intérieur de l’homme de lettres et du bourgeois, avant de se réduire à la veste d’intérieur et au peignoir.',
+    silhouetteEffect: 'Silhouette longue et relâchée, à l’opposé de l’habit ajusté, qui suggère le loisir, l’étude et le confort.',
+    images: [
+      {
+        id: 'IMG_GAR_ROBE_DE_CHAMBRE',
+        title: 'Robe de chambre masculine en soie (vers 1730)',
+        author: 'Anonyme (France)',
+        year: 'vers 1730',
+        institution: 'The Metropolitan Museum of Art, New York (C.I.53.74.7a–b) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Banyan_MET_C.I.53.74.7ab_F.jpg',
+        imageUrl: '/images/historical/robe_de_chambre_met_1730.jpg',
+        caption: 'Robe de chambre française en soie façonnée à motifs floraux, longue et ample, à porter chez soi sur la chemise et la veste.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_QUICHERAT']
+  },
+  {
+    id: 'GAR_CHEMISE_JABOT',
+    name: 'Chemise à jabot',
+    category: 'corsages',
+    periodIds: ['PER_ROCOCO_XVIII'],
+    century: 18,
+    audience: ['homme'],
+    eraDates: 'vers 1700 – 1790',
+    definition: 'Chemise d’homme en toile de lin blanche, longue et ample, dont l’ouverture du devant est garnie d’un volant de dentelle ou de mousseline, le jabot, et les poignets de manchettes ; seules ces parties se voient sous l’habit et la veste.',
+    anatomicalRole: 'Premier vêtement sur la peau ; le jabot déborde sur la poitrine par l’ouverture de la veste, et les manchettes couvrent à moitié les mains.',
+    constructionDetails: 'Coupe géométrique faite de rectangles et de goussets, sans pinces ; col étroit fermé par un bouton ou un col-cravate ; jabot froncé cousu le long de la fente du devant ; manchettes de dentelle cousues ou amovibles.',
+    materials: [
+      'Toile de lin fine (Cambrai, Laval)',
+      'Batiste',
+      'Dentelle aux fuseaux ou à l’aiguille',
+      'Mousseline de coton'
+    ],
+    socialContext: 'La blancheur du linge est au XVIIIe siècle un signe de propreté et de rang : on change de chemise plutôt que de se laver à l’eau. Le nombre de chemises d’un trousseau et la finesse de la dentelle du jabot séparent nettement le gentilhomme de l’artisan.',
+    evolution: 'Le jabot se réduit à la fin du siècle ; sous le Directoire et l’Empire, la cravate haute et le col montant de la chemise prennent le relais, avant la chemise empesée à plastron du XIXe siècle.',
+    silhouetteEffect: 'Cascade de blanc sur la poitrine qui donne du relief au buste et contraste avec les étoffes colorées de l’habit.',
+    images: [
+      {
+        id: 'IMG_GAR_CHEMISE_JABOT',
+        title: 'Chemise d’homme à jabot (vers 1780)',
+        author: 'Anonyme (France)',
+        year: 'vers 1780',
+        institution: 'The Metropolitan Museum of Art, New York (24.430) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Shirt_MET_24.430_CP4.jpg',
+        imageUrl: '/images/historical/chemise_jabot_met_1780.jpg',
+        caption: 'Chemise française de lin, longue et ample, à col montant et jabot de volants froncés sur la fente de poitrine, destiné à dépasser du gilet.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_MET_COSTUME', 'SRC_LELOIR', 'SRC_BRUNA_DESSOUS']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

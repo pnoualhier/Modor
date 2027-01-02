@@ -35,7 +35,7 @@ test.describe('Parcours essentiels de Modor', () => {
     await expect(group).toBeVisible();
 
     await group.getByRole('button', { name: /^Homme/ }).click();
-    await expect(page.getByText(/^45$/).first()).toBeVisible();
+    await expect(page.getByText(/^53$/).first()).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Pourpoint' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Corset' })).toHaveCount(0);
 
@@ -44,7 +44,7 @@ test.describe('Parcours essentiels de Modor', () => {
     await expect(page.getByRole('heading', { name: 'Pourpoint' })).toHaveCount(0);
 
     await group.getByRole('button', { name: /^Tous/ }).click();
-    await expect(page.getByText(/^133$/).first()).toBeVisible();
+    await expect(page.getByText(/^141$/).first()).toBeVisible();
   });
 
   test('recherche globale (Ctrl+K) et ouverture d’une fiche', async ({ page }) => {
