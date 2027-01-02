@@ -258,7 +258,22 @@ export const HISTORICAL_SYNONYMS: Record<string, string[]> = {
   'cravate d artiste': ['lavalliere'],
   'inverness': ['macfarlane'],
   'opera hat': ['chapeau claque'],
-  'canne a systeme': ['canne de ville']
+  'canne a systeme': ['canne de ville'],
+  'veste de club': ['blazer'],
+  'duffel coat': ['duffle-coat'],
+  'montgomery': ['duffle-coat'],
+  'perfecto': ['blouson de motard'],
+  'blouson noir': ['blouson de motard'],
+  'tshirt': ['tee-shirt'],
+  't-shirt': ['tee-shirt'],
+  'col mao': ['veste a col mao'],
+  'col nehru': ['veste a col mao'],
+  'beret': ['beret basque'],
+  'alpargatas': ['espadrilles'],
+  'loafers': ['mocassins'],
+  'penny loafer': ['mocassins'],
+  'noeud pap': ['noeud papillon'],
+  'bow tie': ['noeud papillon']
 };
 
 export function searchEncyclopedia(query: string): SearchResultItem[] {

@@ -4475,6 +4475,302 @@ export const HISTORICAL_GARMENTS: Garment[] = [
     sourceIds: ['SRC_MET_COSTUME', 'SRC_MAD_PARIS', 'SRC_LELOIR']
   },
   {
+    id: 'GAR_BLAZER',
+    name: 'Blazer',
+    category: 'vestes',
+    periodIds: ['PER_XX_1920_1930', 'PER_XX_1950_1960', 'PER_XX_1980_1990'],
+    century: 20,
+    audience: ['homme', 'femme'],
+    eraDates: 'fin du XIXe siècle – aujourd’hui',
+    definition: 'Veste droite ou croisée, le plus souvent bleu marine, à boutons de métal doré, portée avec un pantalon dépareillé ; issue des vestes de clubs d’aviron et de la marine britanniques, elle est la veste « habillée mais pas trop » du XXe siècle.',
+    anatomicalRole: 'Couvre le buste et les hanches avec une carrure légèrement structurée, sans l’obligation du pantalon assorti.',
+    constructionDetails: 'Coupe de veste de costume, mais en flanelle ou en serge de laine unie ; boutons de métal parfois gravés d’un écusson ; poches plaquées ou à rabats ; écusson de club ou d’école brodé sur la poche de poitrine.',
+    materials: [
+      'Serge ou flanelle de laine',
+      'Boutons de laiton doré',
+      'Doublure de soie ou de viscose',
+      'Écusson brodé'
+    ],
+    socialContext: 'Son nom est souvent rattaché aux vestes rouges « flamboyantes » d’un club d’aviron de Cambridge ou à l’équipage du navire britannique HMS Blazer : les deux récits circulent, aucun n’est certain. En France, il devient l’uniforme du week-end et des écoles privées, puis un signe du style « BCBG » des années 1980.',
+    evolution: 'Adopté par les femmes dès l’entre-deux-guerres, il est décliné par Chanel, puis par toutes les marques ; il reste une pièce de base du vestiaire mixte.',
+    silhouetteEffect: 'Silhouette nette et décontractée, entre la veste de costume et la veste de sport.',
+    images: [
+      {
+        id: 'IMG_GAR_BLAZER',
+        title: 'Blazer bleu marine à boutons dorés (2004)',
+        author: 'Dr. Meierhofer (autoportrait au retardateur)',
+        year: '2004',
+        institution: 'Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Blazer.JPG',
+        imageUrl: '/images/historical/blazer_boutons_dores_2004.jpg',
+        caption: 'Blazer droit bleu marine à boutons de métal doré, porté sur une chemise à carreaux et une cravate : la veste « habillée mais pas trop » du XXe siècle.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_LELOIR', 'SRC_BRUNA_DEMEY', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_DUFFLE_COAT',
+    name: 'Duffle-coat',
+    category: 'manteaux',
+    periodIds: ['PER_XX_1940_1950', 'PER_XX_1950_1960', 'PER_XX_1960_1970'],
+    century: 20,
+    audience: ['homme', 'femme'],
+    eraDates: 'années 1890 (usage militaire) – aujourd’hui',
+    definition: 'Manteau court à capuche, en drap de laine épais, fermé par des bûchettes de bois ou de corne passées dans des brides de cordelette ; son nom vient de Duffel, ville des Flandres où l’on tissait ce drap, et il habille les marins de la Royal Navy pendant la Seconde Guerre mondiale.',
+    anatomicalRole: 'Couvre le corps jusqu’à mi-cuisse, avec une capuche assez large pour passer sur une casquette.',
+    constructionDetails: 'Drap de laine foulé, épais et doublé de carreaux ; empiècement d’épaules ; fermeture à quatre bûchettes et brides de corde ou de cuir, manipulables avec des gants ; grandes poches plaquées.',
+    materials: [
+      'Drap de laine foulé (duffel)',
+      'Bûchettes de bois ou de corne',
+      'Cordelette de chanvre ou cuir',
+      'Doublure écossaise'
+    ],
+    socialContext: 'Après 1945, les surplus militaires britanniques sont vendus en masse : le duffle-coat devient le manteau des étudiants, des intellectuels et des jeunes de Saint-Germain-des-Prés dans les années 1950–1960, puis celui des écoliers.',
+    evolution: 'Il reste un classique du vestiaire d’hiver pour tous les âges, régulièrement réinterprété par les créateurs.',
+    silhouetteEffect: 'Silhouette droite et carrée, décontractée, qui évoque la mer et l’étudiant.',
+    images: [
+      {
+        id: 'IMG_GAR_DUFFLE_COAT',
+        title: 'Officier de la Royal Navy en duffle-coat (1942)',
+        author: 'Photographe officiel de la Royal Navy',
+        year: '1942',
+        institution: 'Imperial War Museums, Londres / Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_Royal_Navy_officer_using_a_sextant_aboard_a_destroyer_on_convoy_protection_duties,_1942._TR92.jpg',
+        imageUrl: '/images/historical/duffle_coat_royal_navy_1942.jpg',
+        caption: 'À bord d’un destroyer d’escorte, un officier en duffle-coat à capuche et fermeture à bûchettes : le manteau des marins avant de devenir celui des étudiants. (Image britannique.)',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DEMEY', 'SRC_LELOIR', 'SRC_MAD_PARIS']
+  },
+  {
+    id: 'GAR_BLOUSON_MOTARD',
+    name: 'Blouson de motard (perfecto)',
+    category: 'vestes',
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1970_1980', 'PER_XX_1980_1990'],
+    century: 20,
+    audience: ['homme', 'femme'],
+    eraDates: '1928 – aujourd’hui',
+    definition: 'Blouson court en cuir noir, croisé, fermé par une fermeture éclair oblique, à col à revers boutonnés, ceinture à boucle et poches zippées ; le modèle créé par la marque américaine Schott en 1928 sous le nom de Perfecto a donné son nom à toute la famille.',
+    anatomicalRole: 'S’arrête à la taille et épouse le buste ; la fermeture oblique superpose deux épaisseurs de cuir sur la poitrine contre le vent.',
+    constructionDetails: 'Cuir de vachette ou de cheval épais ; fermeture éclair asymétrique ; épaulettes boutonnées ; poches à glissière, ceinture à boucle, manches zippées aux poignets.',
+    materials: [
+      'Cuir de vachette ou de cheval',
+      'Fermetures éclair de métal',
+      'Pressions et boucles de métal',
+      'Doublure de coton matelassé'
+    ],
+    socialContext: 'Vêtement de motocycliste, il devient un symbole de révolte quand Marlon Brando le porte dans « L’Équipée sauvage » (1953). En France, il habille les « blousons noirs » de la fin des années 1950, les rockers, puis les punks des années 1970–1980.',
+    evolution: 'Repris par les créateurs (Saint Laurent, Gaultier) et adopté par les femmes, il devient un basique de la mode, porté aussi bien sur une robe que sur un jean.',
+    silhouetteEffect: 'Buste carré et court, allure rebelle, qui contraste avec un bas étroit.',
+    images: [
+      {
+        id: 'IMG_GAR_BLOUSON_MOTARD',
+        title: 'Blouson de motard en cuir noir, type Perfecto',
+        author: 'Sand',
+        year: '2006 (photographie)',
+        institution: 'Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Perfecto01.jpg',
+        imageUrl: '/images/historical/perfecto_blouson_cuir.jpg',
+        caption: 'Blouson court en cuir noir à fermeture éclair oblique, col à revers pressionnés, poches zippées et ceinture à boucle.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DEMEY', 'SRC_LELOIR', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_TEE_SHIRT',
+    name: 'Tee-shirt',
+    category: 'corsages',
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1960_1970', 'PER_XX_1970_1980', 'PER_XXI_2000_2010'],
+    century: 20,
+    audience: ['homme', 'femme'],
+    eraDates: 'début du XXe siècle (sous-vêtement) – aujourd’hui',
+    definition: 'Haut en jersey de coton à manches courtes et encolure ronde, sans col ni boutons, dont la forme rappelle la lettre T ; sous-vêtement des marins et des soldats américains au début du XXe siècle, il devient après 1945 un vêtement de dessus porté par tous.',
+    anatomicalRole: 'Couvre le buste et le haut des bras près du corps, sans aucune structure.',
+    constructionDetails: 'Corps en jersey tubulaire ou en deux panneaux ; manches montées courtes ; encolure bordée d’une bande côtelée ; aucune fermeture ; souvent imprimé depuis les années 1960.',
+    materials: ['Jersey de coton', 'Côtes de coton (encolure)', 'Encres de sérigraphie'],
+    socialContext: 'Longtemps jugé indécent en dehors du sport et du travail, il est rendu désirable par le cinéma américain des années 1950 (Marlon Brando, James Dean). En France, il devient dans les années 1960–1970 un support de messages, de logos et de slogans, et le vêtement le plus produit au monde.',
+    evolution: 'Il passe de la confection de masse au luxe : les créateurs (Saint Laurent, Agnès b., puis les maisons de streetwear) en font un objet de mode à part entière.',
+    silhouetteEffect: 'Silhouette simple et décontractée, qui montre les bras et la forme du buste.',
+    images: [
+      {
+        id: 'IMG_GAR_TEE_SHIRT_SCHEMA',
+        title: 'Schéma du tee-shirt',
+        author: 'Modor (modèle pédagogique d\'après sources patrimoniales)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_tee_shirt.svg',
+        caption: 'Schéma pédagogique : la forme en T, les manches courtes montées et l’encolure ronde côtelée d’un haut de jersey sans aucune fermeture.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DEMEY', 'SRC_LELOIR', 'SRC_STEELE']
+  },
+  {
+    id: 'GAR_VESTE_COL_MAO',
+    name: 'Veste à col Mao',
+    category: 'vestes',
+    periodIds: ['PER_XX_1960_1970'],
+    century: 20,
+    audience: ['homme'],
+    eraDates: 'vers 1964 – 1970 (puis retours réguliers)',
+    definition: 'Veste masculine ajustée, boutonnée jusqu’au cou et fermée par un col droit sans revers, appelé col Mao ou col Nehru ; popularisée en Occident au milieu des années 1960, elle remplace la cravate dans une tenue qui se veut moderne.',
+    anatomicalRole: 'Couvre le buste en le serrant près du corps ; le col droit encadre le cou sans cravate.',
+    constructionDetails: 'Coupe étroite, épaules naturelles, boutonnage simple jusqu’au col ; col montant de 3 à 4 cm ; souvent sans poches apparentes ; parfois en tissus colorés ou en velours.',
+    materials: ['Drap de laine', 'Gabardine', 'Velours côtelé', 'Soie sauvage'],
+    socialContext: 'Le col droit vient des vestes indiennes (achkan, portée par Jawaharlal Nehru) et de la tunique chinoise popularisée sous Sun Yat-sen puis Mao Zedong. Pierre Cardin, qui explore une mode masculine futuriste, contribue à la lancer à Paris ; les Beatles et les vedettes de la télévision la portent.',
+    evolution: 'Très marquée par les années 1966–1968, elle disparaît rapidement puis revient périodiquement dans les costumes de créateurs et de cérémonie.',
+    silhouetteEffect: 'Silhouette verticale, lisse et sans cravate, qui suggère la modernité et le voyage.',
+    images: [
+      {
+        id: 'IMG_GAR_VESTE_COL_MAO_SCHEMA',
+        title: 'Schéma de la veste à col Mao',
+        author: 'Modor (modèle pédagogique d\'après sources patrimoniales)',
+        year: '2027',
+        institution: 'Modor — Mode & Mémoire',
+        license: 'Schéma Pédagogique Original',
+        sourceUrl: 'https://github.com/pnoualhier/Modor',
+        imageUrl: '/images/historical/schema_veste_col_mao.svg',
+        caption: 'Schéma pédagogique : veste étroite boutonnée jusqu’au cou, fermée par un col droit sans revers qui remplace la cravate.',
+        type: 'schema'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DEMEY', 'SRC_MAD_PARIS', 'SRC_LELOIR']
+  },
+  {
+    id: 'GAR_BERET_BASQUE',
+    name: 'Béret basque',
+    category: 'coiffures',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1930_1940', 'PER_XX_1940_1950'],
+    century: 20,
+    audience: ['homme', 'femme'],
+    eraDates: 'XIXe siècle – aujourd’hui',
+    definition: 'Coiffure ronde et plate en laine tricotée puis feutrée, sans bord ni visière, garnie d’une petite queue au sommet ; traditionnelle des bergers des Pyrénées occidentales, elle devient au XXe siècle un symbole, parfois caricatural, du Français.',
+    anatomicalRole: 'Couvre le sommet de la tête et se porte incliné sur le côté ou enfoncé jusqu’aux oreilles.',
+    constructionDetails: 'Tricot circulaire de laine feutré, teint (noir, bleu, rouge), bordé d’un cuir intérieur ; le « cabillou », petite queue au sommet, est la trace de la fin du tricot.',
+    materials: ['Laine mérinos tricotée et feutrée', 'Bande de cuir', 'Doublure de satin'],
+    socialContext: 'Bien qu’appelé « basque », il est fabriqué industriellement surtout en Béarn, autour d’Oloron-Sainte-Marie, dès le XIXe siècle. L’armée l’adopte (chasseurs alpins, troupes blindées), les ouvriers et les paysans en font leur coiffure de tous les jours, et les artistes et les résistants le popularisent.',
+    evolution: 'Le béret décline comme coiffure quotidienne après les années 1960, mais reste une coiffure militaire et un accessoire de mode féminine régulièrement remis au goût du jour.',
+    silhouetteEffect: 'Tête ronde et basse, silhouette familière et populaire.',
+    images: [
+      {
+        id: 'IMG_GAR_BERET_BASQUE',
+        title: 'Groupe d’ouvriers sandaliers à Mauléon (vers 1909)',
+        author: 'Anonyme (carte postale)',
+        year: 'vers 1909',
+        institution: 'Wikimedia Commons',
+        license: 'Domaine Public',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Maul%C3%A9on-Groupe_d%27Ouvriers_Sandaliers_(cropped).jpg',
+        imageUrl: '/images/historical/beret_ouvriers_mauleon_1909.jpg',
+        caption: 'Ouvriers des ateliers d’espadrilles de Mauléon, en Soule, presque tous coiffés du béret : la coiffure quotidienne des travailleurs du Sud-Ouest.',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BRUNA_DEMEY', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_ESPADRILLES',
+    name: 'Espadrilles',
+    category: 'chaussures',
+    periodIds: ['PER_XIX_FIN_SIECLE', 'PER_XX_1930_1940', 'PER_XX_1970_1980'],
+    century: 20,
+    audience: ['homme', 'femme'],
+    eraDates: 'XIXe siècle (production industrielle) – aujourd’hui',
+    definition: 'Chaussures de toile à semelle de corde de jute tressée et cousue, légères et bon marché, portées par les travailleurs du Sud-Ouest et de Catalogne, puis par les vacanciers ; Mauléon, en Soule, en devient la capitale française à la fin du XIXe siècle.',
+    anatomicalRole: 'Protège la plante du pied par une semelle souple ; la toile couvre le dessus du pied, parfois maintenue par des rubans noués à la cheville.',
+    constructionDetails: 'Tresse de jute enroulée en spirale puis cousue pour former la semelle, parfois doublée de caoutchouc ; empeigne de toile de coton cousue à la main sur la semelle ; lacets de coton croisés sur la cheville pour les modèles traditionnels.',
+    materials: ['Jute tressé', 'Toile de coton', 'Caoutchouc vulcanisé', 'Fil de lin ou de coton'],
+    socialContext: 'Les ateliers de Mauléon emploient des ouvrières venues d’Espagne, les « hirondelles », qui passent chaque saison les Pyrénées pour y coudre les espadrilles. La chaussure des mineurs, des paysans et des soldats devient celle des congés payés et des plages après 1936.',
+    evolution: 'Dans les années 1970, Yves Saint Laurent commande une espadrille à talon compensé : elle entre dans la mode de luxe et revient chaque été.',
+    silhouetteEffect: 'Pied léger et plat, allure de vacances et de simplicité.',
+    images: [
+      {
+        id: 'IMG_GAR_ESPADRILLES',
+        title: 'Espadrilles de lin rouge brodé (années 1950)',
+        author: 'Museum Rotterdam',
+        year: 'années 1950',
+        institution: 'Museum Rotterdam / Wikimedia Commons',
+        license: 'CC BY-SA 3.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Espadrilles_van_rood_linnen_geborduurd_met_geel,_wit_en_groen,_rijgveter_door_het_linnen,_touwzool_met_daaromheen_een_leren_rand,_objectnr_62631-1-2.JPG',
+        imageUrl: '/images/historical/espadrilles_museum_rotterdam_1950.jpg',
+        caption: 'Espadrilles à semelle de corde tressée et empeigne de lin rouge brodé, avec les longs lacets qui se croisent sur la cheville, selon le modèle traditionnel des Pyrénées.',
+        credit: 'Photographie : Museum Rotterdam, CC BY-SA 3.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_RACINET', 'SRC_BRUNA_DEMEY', 'SRC_BNF_GALLICA']
+  },
+  {
+    id: 'GAR_MOCASSINS',
+    name: 'Mocassins',
+    category: 'chaussures',
+    periodIds: ['PER_XX_1950_1960', 'PER_XX_1960_1970', 'PER_XX_1980_1990'],
+    century: 20,
+    audience: ['homme', 'femme'],
+    eraDates: 'années 1930 – aujourd’hui',
+    definition: 'Chaussures basses sans lacets, à empeigne cousue en U sur le dessus du pied, qu’on enfile d’un geste ; leur nom vient des chaussures de peau des peuples autochtones d’Amérique du Nord, et le modèle moderne s’impose aux États-Unis puis en Europe à partir des années 1930.',
+    anatomicalRole: 'Enveloppe le pied jusqu’au cou-de-pied, sans laçage ; le bord haut maintient le talon.',
+    constructionDetails: 'Plateau de cuir remontant sur les côtés et cousu à la main à une pièce d’empeigne ; bride décorative (où l’on glissait une pièce dans le « penny loafer » américain) ou mors de métal ; semelle de cuir cousue Goodyear ou Blake.',
+    materials: ['Cuir de veau', 'Cuir velours', 'Semelle de cuir', 'Mors de métal'],
+    socialContext: 'En France, la maison limousine J.M. Weston crée, selon son histoire, un mocassin à bride en 1946, le « 180 », qui devient dans les années 1960–1980 la chaussure des jeunes gens de bonne famille et un signe de reconnaissance sociale.',
+    evolution: 'Gucci lui ajoute dans les années 1950 un mors de cheval doré ; le mocassin, d’abord de loisir, se porte désormais avec le costume et se décline pour les femmes.',
+    silhouetteEffect: 'Pied allongé et décontracté, sans lacets, entre chaussure de ville et chaussure de loisir.',
+    images: [
+      {
+        id: 'IMG_GAR_MOCASSINS',
+        title: 'Deux paires de mocassins de cuir',
+        author: 'Toxophilus',
+        year: '2019 (photographie)',
+        institution: 'Wikimedia Commons',
+        license: 'CC BY-SA 4.0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Florsheim_Shoes,_loafers.jpg',
+        imageUrl: '/images/historical/mocassins_florsheim.jpg',
+        caption: 'Mocassins de cuir à plateau cousu et bride à mors de métal, chaussures sans lacets qu’on enfile d’un geste. (Modèles américains.)',
+        credit: 'Photographie : Toxophilus, CC BY-SA 4.0, via Wikimedia Commons',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_BRUNA_DEMEY', 'SRC_MAD_PARIS', 'SRC_LELOIR']
+  },
+  {
+    id: 'GAR_NOEUD_PAPILLON',
+    name: 'Nœud papillon',
+    category: 'accessoires',
+    periodIds: ['PER_XIX_TOURNURE', 'PER_XIX_FIN_SIECLE', 'PER_XX_1920_1930', 'PER_XX_1950_1960'],
+    century: 20,
+    audience: ['homme'],
+    eraDates: 'vers 1880 – aujourd’hui',
+    definition: 'Petite cravate nouée en un nœud symétrique à deux ailes, comme un papillon, portée sous un col cassé ou rabattu ; blanc avec l’habit (« white tie »), noir avec le smoking (« black tie »), il est aussi porté de jour par les intellectuels, les médecins et les professeurs.',
+    anatomicalRole: 'Se place à la base du cou, sous le menton, sans pan qui retombe sur la chemise.',
+    constructionDetails: 'Bande de soie façonnée en deux ailes, nouée à la main ou montée sur un tour de cou à crochet (nœud tout fait) ; formes dites « papillon », « droite » ou « pointue ».',
+    materials: ['Soie, faille ou satin', 'Piqué de coton blanc (soirée)', 'Velours', 'Laine'],
+    socialContext: 'Dérivé de la cravate nouée du XIXe siècle, il devient le complément obligatoire de l’habit et du smoking (voir ces fiches). Porté de jour, il distingue l’homme qui ne veut pas d’une cravate qui tombe dans la soupe ou sur le patient.',
+    evolution: 'Il reste indispensable aux tenues de soirée codifiées et revient comme accessoire de fantaisie, parfois en bois ou en tissu imprimé.',
+    silhouetteEffect: 'Point horizontal au cou, qui élargit le visage et donne une touche d’élégance ou d’excentricité.',
+    images: [
+      {
+        id: 'IMG_GAR_NOEUD_PAPILLON',
+        title: 'Portrait gravé d’A. F. Pantekoek (seconde moitié du XIXe siècle)',
+        author: 'Anonyme',
+        year: 'seconde moitié du XIXe siècle',
+        institution: 'Rijksmuseum, Amsterdam (RP-P-1911-221) / Wikimedia Commons',
+        license: 'CC0',
+        sourceUrl: 'https://commons.wikimedia.org/wiki/File:Portret_van_A.F._Pantekoek,_RP-P-1911-221.jpg',
+        imageUrl: '/images/historical/noeud_papillon_pantekoek_rijksmuseum.jpg',
+        caption: 'Portrait gravé d’un homme en redingote sombre, col cassé et petit nœud papillon noir noué sous le menton. (Image néerlandaise.)',
+        type: 'patrimoine'
+      }
+    ],
+    sourceIds: ['SRC_LELOIR', 'SRC_MET_COSTUME', 'SRC_BRUNA_DEMEY']
+  },
+  {
     id: 'GAR_ROBE_VOLANTE',
     name: 'Robe volante',
     category: 'robes',

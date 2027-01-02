@@ -161,6 +161,27 @@ DRAWINGS = {
   <path d="M400 360 L400 860" stroke="#4A4844" stroke-width="2"/>
   <text x="560" y="315" font-family="Georgia, serif" font-size="16" fill="{ACC}">rabat blanc</text>
   <text x="560" y="450" font-family="Georgia, serif" font-size="16" fill="{ACC}">épitoge (hermine)</text>''',
+    # Tee-shirt à plat : forme en T, manches courtes, encolure ronde côtelée
+    'tshirt': f'''
+  <path d="M320 260 C350 290 450 290 480 260 L590 320 L555 410 L505 385 L505 700 L295 700 L295 385 L245 410 L210 320 Z" fill="#FFFFFF" stroke="{INK}" stroke-width="3"/>
+  <path d="M320 260 C350 300 450 300 480 260" fill="none" stroke="{INK}" stroke-width="7" stroke-opacity="0.35"/>
+  <line x1="295" y1="385" x2="505" y2="385" stroke="{INK}" stroke-width="1" stroke-dasharray="5 5" stroke-opacity="0.5"/>
+  <line x1="295" y1="690" x2="505" y2="690" stroke="{INK}" stroke-width="1.5"/>
+  <text x="600" y="280" font-family="Georgia, serif" font-size="16" fill="{ACC}">encolure ronde côtelée</text>
+  <text x="600" y="380" font-family="Georgia, serif" font-size="16" fill="{ACC}">manche courte montée</text>
+  <text x="520" y="560" font-family="Georgia, serif" font-size="16" fill="{ACC}">jersey de coton</text>''',
+    # Veste à col Mao : col droit sans revers, boutonnage jusqu'au cou
+    'col_mao': f'''
+  <circle cx="400" cy="210" r="42" fill="none" stroke="{INK}" stroke-width="3"/>
+  <rect x="368" y="255" width="64" height="30" rx="4" fill="#3F4A5A" stroke="{INK}" stroke-width="3"/>
+  <path d="M340 285 L460 285 L485 600 L315 600 Z" fill="#3F4A5A" stroke="{INK}" stroke-width="3"/>
+  <line x1="400" y1="285" x2="400" y2="600" stroke="{INK}" stroke-width="2"/>
+  <circle cx="412" cy="310" r="6" fill="#D9CBB7"/><circle cx="412" cy="370" r="6" fill="#D9CBB7"/><circle cx="412" cy="430" r="6" fill="#D9CBB7"/><circle cx="412" cy="490" r="6" fill="#D9CBB7"/><circle cx="412" cy="550" r="6" fill="#D9CBB7"/>
+  <path d="M340 285 L312 560 L330 565 L356 340" fill="#3F4A5A" stroke="{INK}" stroke-width="3"/>
+  <path d="M460 285 L488 560 L470 565 L444 340" fill="#3F4A5A" stroke="{INK}" stroke-width="3"/>
+  <path d="M330 600 L345 860 L390 860 L398 630 L402 630 L410 860 L455 860 L470 600 Z" fill="#3F4A5A" stroke="{INK}" stroke-width="3"/>
+  <text x="470" y="265" font-family="Georgia, serif" font-size="16" fill="{ACC}">col droit sans revers</text>
+  <text x="505" y="420" font-family="Georgia, serif" font-size="16" fill="{ACC}">boutonnage jusqu’au cou</text>''',
     'generic': f'<rect x="300" y="300" width="200" height="400" fill="none" stroke="{INK}" stroke-width="3"/>',
 }
 

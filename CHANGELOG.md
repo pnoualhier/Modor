@@ -10,6 +10,16 @@ _Rien pour l'instant._
 
 ---
 
+## [1.25.0] — 2027-01-02
+
+### 🧥 Lot 7C — vestiaire masculin et mixte XXe–XXIe siècle (Jalon 4)
+- **9 nouvelles fiches** : blazer, duffle-coat, blouson de motard (perfecto), tee-shirt, veste à col Mao, béret basque, espadrilles, mocassins, nœud papillon. Sept pièces sur neuf sont mixtes.
+- **7 nouvelles images libres** (Imperial War Museums : duffle-coat de la Royal Navy, 1942 ; carte postale des ouvriers sandaliers de Mauléon, vers 1909 ; Museum Rotterdam : espadrilles brodées ; Rijksmuseum : nœud papillon ; photographies libres du blazer, du perfecto et des mocassins) et **2 nouveaux schémas pédagogiques** (`schema_tee_shirt.svg`, `schema_veste_col_mao.svg`, nouveaux dessins `tshirt` et `col_mao` dans `make_schema.py`).
+- 15 synonymes de recherche (« perfecto », « t-shirt », « col Nehru », « loafers »…).
+- Catalogue : **158 pièces**, **226 images** (207 planches, 19 schémas) ; public : 118 femme, 70 homme, 4 enfant.
+
+---
+
 ## [1.24.0] — 2027-01-02
 
 ### 🎩 Lot 7B — vestiaire masculin du XIXe siècle (Jalon 4)

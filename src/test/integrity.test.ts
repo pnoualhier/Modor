@@ -139,6 +139,10 @@ describe('Modor — Intégrité des données historiques', () => {
     for (const id of ['GAR_BICORNE', 'GAR_HABIT_COUR_EMPIRE', 'GAR_REDINGOTE_ROMANTIQUE', 'GAR_PANTALON_SOUS_PIEDS', 'GAR_LAVALLIERE', 'GAR_MACFARLANE', 'GAR_CHAPEAU_CLAQUE', 'GAR_CANNE']) {
       expect(garmentIds).toContain(id);
     }
+    // Lot 7C — vestiaire masculin et mixte XXe–XXIe
+    for (const id of ['GAR_BLAZER', 'GAR_DUFFLE_COAT', 'GAR_BLOUSON_MOTARD', 'GAR_TEE_SHIRT', 'GAR_VESTE_COL_MAO', 'GAR_BERET_BASQUE', 'GAR_ESPADRILLES', 'GAR_MOCASSINS', 'GAR_NOEUD_PAPILLON']) {
+      expect(garmentIds).toContain(id);
+    }
     expect(HISTORICAL_GARMENTS.filter((g) => g.category === 'accessoires').length).toBeGreaterThanOrEqual(8);
   });
 
@@ -279,14 +283,14 @@ describe('Modor — Intégrité des données historiques', () => {
     expect(byId.get('GAR_MARINIERE')?.audience).toEqual(['femme', 'homme']);
     expect(byId.get('GAR_COSTUME_MARIN')?.audience).toEqual(['enfant']);
     const count = (a: string) => HISTORICAL_GARMENTS.filter((g) => g.audience.includes(a as never)).length;
-    expect(count('femme')).toBe(111);
-    expect(count('homme')).toBe(61);
+    expect(count('femme')).toBe(118);
+    expect(count('homme')).toBe(70);
     expect(count('enfant')).toBe(4);
   });
 
-  it('doit respecter les effectifs exacts du corpus (22 périodes, 149 vêtements, 58 créateurs, 13 silhouettes)', () => {
+  it('doit respecter les effectifs exacts du corpus (22 périodes, 158 vêtements, 58 créateurs, 13 silhouettes)', () => {
     expect(HISTORICAL_PERIODS).toHaveLength(22);
-    expect(HISTORICAL_GARMENTS).toHaveLength(149);
+    expect(HISTORICAL_GARMENTS).toHaveLength(158);
     expect(HISTORICAL_DESIGNERS).toHaveLength(58);
     expect(SILHOUETTE_DEFINITIONS).toHaveLength(13);
   });

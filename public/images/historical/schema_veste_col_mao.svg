@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#F4EEE3"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#9A3412" stroke-width="1.2" stroke-opacity="0.45"/>
+  <rect x="36" y="36" width="728" height="928" fill="none" stroke="#242321" stroke-width="0.6" stroke-opacity="0.25"/>
+  <text x="400" y="76" font-family="Georgia, serif" font-size="11" fill="#77736D" text-anchor="middle" letter-spacing="1.5" font-weight="bold">ARCHIVES DOCUMENTAIRES MODOR — SCHÉMA PÉDAGOGIQUE</text>
+  <text x="400" y="110" font-family="Georgia, serif" font-size="26" fill="#242321" text-anchor="middle" font-weight="bold">La veste à col Mao</text>
+  <text x="400" y="140" font-family="Georgia, serif" font-size="17" fill="#9A3412" text-anchor="middle" font-style="italic">Veste masculine sans cravate, vers 1964–1970</text>
+  <line x1="250" y1="156" x2="550" y2="156" stroke="#9A3412" stroke-width="1"/>
+  <circle cx="400" cy="210" r="42" fill="none" stroke="#242321" stroke-width="3"/>
+  <rect x="368" y="255" width="64" height="30" rx="4" fill="#3F4A5A" stroke="#242321" stroke-width="3"/>
+  <path d="M340 285 L460 285 L485 600 L315 600 Z" fill="#3F4A5A" stroke="#242321" stroke-width="3"/>
+  <line x1="400" y1="285" x2="400" y2="600" stroke="#242321" stroke-width="2"/>
+  <circle cx="412" cy="310" r="6" fill="#D9CBB7"/><circle cx="412" cy="370" r="6" fill="#D9CBB7"/><circle cx="412" cy="430" r="6" fill="#D9CBB7"/><circle cx="412" cy="490" r="6" fill="#D9CBB7"/><circle cx="412" cy="550" r="6" fill="#D9CBB7"/>
+  <path d="M340 285 L312 560 L330 565 L356 340" fill="#3F4A5A" stroke="#242321" stroke-width="3"/>
+  <path d="M460 285 L488 560 L470 565 L444 340" fill="#3F4A5A" stroke="#242321" stroke-width="3"/>
+  <path d="M330 600 L345 860 L390 860 L398 630 L402 630 L410 860 L455 860 L470 600 Z" fill="#3F4A5A" stroke="#242321" stroke-width="3"/>
+  <text x="470" y="265" font-family="Georgia, serif" font-size="16" fill="#9A3412">col droit sans revers</text>
+  <text x="505" y="420" font-family="Georgia, serif" font-size="16" fill="#9A3412">boutonnage jusqu’au cou</text>
+  <text x="90" y="905" font-family="Georgia, serif" font-size="17" fill="#242321">• Col droit venu de l’achkan indien et de la tunique chinoise</text>
+  <text x="90" y="931" font-family="Georgia, serif" font-size="17" fill="#242321">• Coupe étroite, épaules naturelles, sans revers</text>
+  <text x="90" y="957" font-family="Georgia, serif" font-size="17" fill="#242321">• Lancée à Paris par les créateurs, dont Pierre Cardin</text>
+</svg>

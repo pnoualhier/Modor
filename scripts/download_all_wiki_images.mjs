@@ -4,7 +4,7 @@ import https from 'https';
 
 const TARGET_DIR = path.resolve('public/images/historical');
 
-// Manifeste synchronisé des 200 ressources photographiques patrimoniales (Wikimedia Commons)
+// Manifeste synchronisé des 207 ressources photographiques patrimoniales (Wikimedia Commons)
 // Les 6 schémas pédagogiques vectoriels (vertugadin, panier, tournure, costume slim, Chiquito, costume fluide : *_schema.svg)
 // sont des diagrammes pédagogiques originaux maintenus localement dans public/images/historical/.
 const IMAGES_TO_DOWNLOAD = [
@@ -816,6 +816,34 @@ const IMAGES_TO_DOWNLOAD = [
   {
     filename: 'canne_daguerreotype_met_1840.jpg',
     url: 'https://commons.wikimedia.org/wiki/Special:FilePath/-Elderly_Man_Holding_Ivory-topped_Walking_Stick-_MET_DP700026.jpg?width=2000'
+  },
+  {
+    filename: 'blazer_boutons_dores_2004.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Blazer.JPG?width=2000'
+  },
+  {
+    filename: 'duffle_coat_royal_navy_1942.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/A_Royal_Navy_officer_using_a_sextant_aboard_a_destroyer_on_convoy_protection_duties,_1942._TR92.jpg?width=2000'
+  },
+  {
+    filename: 'espadrilles_museum_rotterdam_1950.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Espadrilles_van_rood_linnen_geborduurd_met_geel,_wit_en_groen,_rijgveter_door_het_linnen,_touwzool_met_daaromheen_een_leren_rand,_objectnr_62631-1-2.JPG?width=2000'
+  },
+  {
+    filename: 'mocassins_florsheim.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Florsheim_Shoes,_loafers.jpg?width=2000'
+  },
+  {
+    filename: 'noeud_papillon_pantekoek_rijksmuseum.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_A.F._Pantekoek,_RP-P-1911-221.jpg?width=2000'
+  },
+  {
+    filename: 'perfecto_blouson_cuir.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Perfecto01.jpg?width=2000'
+  },
+  {
+    filename: 'beret_ouvriers_mauleon_1909.jpg',
+    url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Maul%C3%A9on-Groupe_d%27Ouvriers_Sandaliers_(cropped).jpg?width=2000'
   }
 ];
 
